@@ -1,0 +1,12 @@
+{
+  "runtime": "158.0.8127.0",
+  "surface": "Vite development snapshot, port 4266",
+  "date": "2026-12-04",
+  "files": [
+    "van-kampen-figure-desktop.png",
+    "r3-proof-desktop.png",
+    "jones-dependency-desktop.png",
+    "mayer-vietoris-mobile.png"
+  ],
+  "pageHorizontalOverflow": false
+}

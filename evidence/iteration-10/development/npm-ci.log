@@ -1,0 +1,8 @@
+Command: npm exec --yes --package=npm@11.13.0 -- npm ci --ignore-scripts
+Working directory: KnotLab-Iteration-10
+Exit code: 0
+Raw tool output:
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 67 packages in 3s
+

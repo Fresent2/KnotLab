@@ -1,0 +1,250 @@
+{
+  "copiedAt": "2026-12-04T12:39:13.422058+00:00",
+  "source": "verify-iteration-04/evidence",
+  "destination": "evidence/iteration-04/independent",
+  "scope": "Copied JSON/log/PNG evidence only; no dependency directory, trace ZIP or project build copied. Hashes here describe the copy-stage bytes before final package host-path normalization; archive-manifest.json covers the final packaged bytes.",
+  "copiedFiles": 48,
+  "copiedBytes": 4050027,
+  "files": [
+    {
+      "path": "INDEPENDENT-UNPACK.json",
+      "bytes": 5740,
+      "sha256": "bad507864bb33f49edede7616e696939a0cff438d96d98ea80fc27dff1098c50"
+    },
+    {
+      "path": "candidate-archive-verification.json",
+      "bytes": 424,
+      "sha256": "7664b6ae0a5ca67c0e6e4e996215e782107272d368a6f2cdeda5995e59840cd2"
+    },
+    {
+      "path": "candidate-archive-verification.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "candidate-extracted-verification.json",
+      "bytes": 272,
+      "sha256": "cca48d86eaf1c3e98cad6f94c3a44e260033ee0554d1c691549122a0f610e798"
+    },
+    {
+      "path": "candidate-extracted-verification.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "candidate-initial-freeze.json",
+      "bytes": 205,
+      "sha256": "5fa9c3ed7c1ebb18311eba9f66c1dfa6bd1188ef8c0024b09bb4b938bab1d1dc"
+    },
+    {
+      "path": "clean-extraction-summary.json",
+      "bytes": 469,
+      "sha256": "f05e06c8797235f23d6cd37dcd18a92413a2e02c5a9e8600cc35a08a3b2c93c1"
+    },
+    {
+      "path": "fixed-npm-ci.log",
+      "bytes": 325,
+      "sha256": "bbdbe3fcc34e91a27b972e2c3dd3e3456d86517cdac55c47f36c17b8177a4d59"
+    },
+    {
+      "path": "fixed-npm-version.log",
+      "bytes": 158,
+      "sha256": "2d399b80da417f6a68245a2d2c6369bac4f3348055ad159e1d4a57838b50ef95"
+    },
+    {
+      "path": "fresh-build-browser-steps.json",
+      "bytes": 1380,
+      "sha256": "496de34afea75771eebe40b6d3f8456d3197c51a2edb6c2a884e4aacdc2f0520"
+    },
+    {
+      "path": "fresh-final-build.log",
+      "bytes": 10549,
+      "sha256": "27109c64e915cba502b4534cc1c821cd606fa2a1555800f074f1e77563a0c964"
+    },
+    {
+      "path": "fresh-final-freeze.log",
+      "bytes": 205,
+      "sha256": "58846e72caf95e7e3591fa9b219968428ce57b8cc7c6ee29e62f757694b5d4c3"
+    },
+    {
+      "path": "fresh-npm-unit-steps.json",
+      "bytes": 1110,
+      "sha256": "3ffe67d7237ff2d2e17e4ae5dbafcd0c7fc8532bb8873943e7e086c80c9b022c"
+    },
+    {
+      "path": "fresh-npm-unit-summary.json",
+      "bytes": 1511,
+      "sha256": "ee281d54ce8dd2b5df3d26d3fc4b82292bbea937a6169e784e3692124d2b1dfd"
+    },
+    {
+      "path": "fresh-post-browser-freeze.log",
+      "bytes": 205,
+      "sha256": "cb3229aeb50627c8bf2f75fc720169aa3bb7e99293b038984c81329eb582af4c"
+    },
+    {
+      "path": "fresh-production.log",
+      "bytes": 16371,
+      "sha256": "d84eca9f00e4ed455074d89fba7d2e6143d6ade69f46f164cdaf65ce766d0e3b"
+    },
+    {
+      "path": "fresh-static.log",
+      "bytes": 3532,
+      "sha256": "d55c2c2af591ef6e283dbee3aea6e149b346ff5d387e3475f56f17b9c6ad3097"
+    },
+    {
+      "path": "fresh-unit.log",
+      "bytes": 2567,
+      "sha256": "3d9e31956184ad6c303d99ad72ac45aa8887b6ca54e8c293f2a7bdb192e64f22"
+    },
+    {
+      "path": "node-version.log",
+      "bytes": 9,
+      "sha256": "4409d3bfa08b82f385bd424eeda65fc63b756129f0e89e82df77f1fecafccc14"
+    },
+    {
+      "path": "production-artifacts/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/attachments/三叶结-ABA-的真实-Lean-单态回执-45ad954fc6a48b5cf2d8e6a72ae32173aa0245e5.png",
+      "bytes": 148490,
+      "sha256": "f806d4bf8a679d7d8629eb123b37db96055d134f88e671c891c5b1cd996cca0a"
+    },
+    {
+      "path": "production-artifacts/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/smoothing-receipt.png",
+      "bytes": 148490,
+      "sha256": "f806d4bf8a679d7d8629eb123b37db96055d134f88e671c891c5b1cd996cca0a"
+    },
+    {
+      "path": "production-artifacts/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/attachments/三叶结-C₂-的-B-平滑-f1d96063d116804e230f9977a153c84387b360be.png",
+      "bytes": 144959,
+      "sha256": "e9464d533c35131d73709f3c861ffee52e047d807b6ffe51bc73986f0970c420"
+    },
+    {
+      "path": "production-artifacts/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/course-trefoil-c2.png",
+      "bytes": 144959,
+      "sha256": "e9464d533c35131d73709f3c861ffee52e047d807b6ffe51bc73986f0970c420"
+    },
+    {
+      "path": "production-artifacts/course-links-figure-eight--26284-the-selected-cell-on-return/attachments/八字结原图与-Burau-乘加-32296ab7377d04c8a7e608b5996b1230ee9b4c4e.png",
+      "bytes": 146433,
+      "sha256": "784049c193c53f0922b6f49359625b8dc3363c00a2e09560f865bc6593513511"
+    },
+    {
+      "path": "production-artifacts/course-links-figure-eight--26284-the-selected-cell-on-return/course-figure-eight-cell.png",
+      "bytes": 146433,
+      "sha256": "784049c193c53f0922b6f49359625b8dc3363c00a2e09560f865bc6593513511"
+    },
+    {
+      "path": "production-artifacts/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/attachments/手机课程阅读-1808e1a85555f1d08934498e1889937b49bd54b8.png",
+      "bytes": 75976,
+      "sha256": "94ddd40b2d57cfac8657d2a4cdb70628ae9d2f4ffcad7205b55de360c5f01503"
+    },
+    {
+      "path": "production-artifacts/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/course-mobile-reader.png",
+      "bytes": 75976,
+      "sha256": "94ddd40b2d57cfac8657d2a4cdb70628ae9d2f4ffcad7205b55de360c5f01503"
+    },
+    {
+      "path": "production-artifacts/drawing-constructs-a-twelv-9c574-pects-Jones-and-Fox-ledgers/mouse-trefoil-fox.png",
+      "bytes": 158865,
+      "sha256": "e00a33a56dcb848252889c3262722bb3315e7640daed2bb73ffa8de0a0615983"
+    },
+    {
+      "path": "production-artifacts/drawing-draws-an-unknot-fr-d7463-nd-computes-both-invariants/mouse-unknot-alexander.png",
+      "bytes": 158679,
+      "sha256": "58ca9536a08f4296d65153ad0a88179aaaa9179db2ef72d79f749779c8816463"
+    },
+    {
+      "path": "production-artifacts/drawing-exports-and-reimpo-1bdae--than-trusting-saved-values/KnotLab-custom-knot.json",
+      "bytes": 2498,
+      "sha256": "6f7239f380696c1fc40d5af1986ce76372a8a46ca0d3bad0099f45ff259482ec"
+    },
+    {
+      "path": "production-artifacts/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-browser.json",
+      "bytes": 921,
+      "sha256": "a47dac8c5040c42d27b84bc1a9289311e7e273b3e6ef94cdb9a53fa2483d0d20"
+    },
+    {
+      "path": "production-artifacts/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-fox-ledger.png",
+      "bytes": 229931,
+      "sha256": "a4f98ffb921281b3a664657a788f93901716df2df4b668e147bdbdc5b35343bd"
+    },
+    {
+      "path": "production-artifacts/drawing-reliability-keeps--6906b-he-display-resolution-limit/small-drawing-local-glyphs.png",
+      "bytes": 161162,
+      "sha256": "1bc1c368bb0175961b316cad98c0096a2f50bebf460323c00e9d60b631cce4e3"
+    },
+    {
+      "path": "production-artifacts/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/attachments/多项式页的原图与完整平滑图-90f1c0f50907692a7613c905f9f2f7b55e42c332.png",
+      "bytes": 148347,
+      "sha256": "1b386f8fb387ee6ac2d10056e7cf4ea21e9f54b5446df82aa5c831daf574d3ff"
+    },
+    {
+      "path": "production-artifacts/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/polynomial-diagrams.png",
+      "bytes": 148347,
+      "sha256": "1b386f8fb387ee6ac2d10056e7cf4ea21e9f54b5446df82aa5c831daf574d3ff"
+    },
+    {
+      "path": "production-artifacts/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/attachments/实际结图上的-RII-手柄-a0af9b3faa64592a969b81c47909bd9e07202f9a.png",
+      "bytes": 236004,
+      "sha256": "f5f35dae2ccaaa18ca33071e5aec28362a0b77be396735fb79c2191084fcf1fe"
+    },
+    {
+      "path": "production-artifacts/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/rii-drag-preview.png",
+      "bytes": 236004,
+      "sha256": "f5f35dae2ccaaa18ca33071e5aec28362a0b77be396735fb79c2191084fcf1fe"
+    },
+    {
+      "path": "production-artifacts/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/attachments/C₂-平滑与闭环-4f93dec94480b1328651a4674833aaccf8ba2383.png",
+      "bytes": 202725,
+      "sha256": "75a075bd2fd15ac5b02e3e4f930028128a085b5c7b22cae8c5cad2d7c315a31d"
+    },
+    {
+      "path": "production-artifacts/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/trefoil-classroom.png",
+      "bytes": 202725,
+      "sha256": "75a075bd2fd15ac5b02e3e4f930028128a085b5c7b22cae8c5cad2d7c315a31d"
+    },
+    {
+      "path": "production-artifacts/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/attachments/工作台-f577e8888e64f965d93063d21818b367bff7eada.png",
+      "bytes": 233024,
+      "sha256": "d0dc1181c44d2d23b21f43dc6ae09d6d2375d78fa1e4885682705eece6f38b17"
+    },
+    {
+      "path": "production-artifacts/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/workbench.png",
+      "bytes": 233024,
+      "sha256": "d0dc1181c44d2d23b21f43dc6ae09d6d2375d78fa1e4885682705eece6f38b17"
+    },
+    {
+      "path": "production-artifacts/real-lean-actual-local-Lea-04d60-tion-on-a-tilted-projection/attachments/Actual-ABA-acceptance-fc03794d037fc8b3beb53fcc2c1addab2ae5b53f.png",
+      "bytes": 48097,
+      "sha256": "efbdc61f89e98c31da85bc7b50c72d213ad3c48c9ea68f7e67e15734bbe5aae5"
+    },
+    {
+      "path": "production-artifacts/real-lean-actual-local-Lea-3293a-cker-accepts-this-operation/attachments/Actual-RII-acceptance-cd8d7520882f813b2d9d60be61689078e45c1bd4.png",
+      "bytes": 23368,
+      "sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7"
+    },
+    {
+      "path": "production-results.json",
+      "bytes": 139460,
+      "sha256": "8cd6e2c4e9598a917849a244ad2f6b425937d1c483a52e8142bf613485bb3acc"
+    },
+    {
+      "path": "static-artifacts/drawing-keeps-the-mobile-c-5de04-independent-panel-scrolling-static-root/mobile-drawing-fox.png",
+      "bytes": 157260,
+      "sha256": "3fc2d13461971cca39436101f3b167358536cb25dd36732d9d14413771f2c66c"
+    },
+    {
+      "path": "static-artifacts/drawing-keeps-the-mobile-c-5de04-independent-panel-scrolling-static-subpath/mobile-drawing-fox.png",
+      "bytes": 157260,
+      "sha256": "3fc2d13461971cca39436101f3b167358536cb25dd36732d9d14413771f2c66c"
+    },
+    {
+      "path": "static-results.json",
+      "bytes": 20477,
+      "sha256": "6cb8169c74a0c8308e868995e2908f810c31796823478f54e8aada232334d7af"
+    },
+    {
+      "path": "unit-results.json",
+      "bytes": 75101,
+      "sha256": "88c3f8bea13ef9bee441177224aa06db713bf2f3eaca92d6c7fc839ccbb9c455"
+    }
+  ]
+}

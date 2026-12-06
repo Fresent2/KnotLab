@@ -1,0 +1,5323 @@
+[
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "free-groups",
+    "nodeId": "free-group",
+    "locators": [
+      "§1.2，印刷 pp.40–42：Free Products of Groups；本轮补读",
+      "§1.2，Theorem 1.20，pp.43–46；Proposition 1.26，p.50"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "free-group-universal-property",
+      "free-word-normal-form"
+    ],
+    "definitionSections": [
+      "free-word-definition",
+      "free-group-operation"
+    ],
+    "theoremSections": [
+      "free-normal-form",
+      "free-universal-property"
+    ],
+    "proofSections": [
+      "free-normal-form-proof",
+      "free-universal-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=unknot",
+    "exerciseQuestions": [
+      "基础题：约化 $x y^{-1} y x^{-1} z^{-1} z$。",
+      "证明题：为什么非空约化交换子不能表示单位？",
+      "计算题：求 $(x y^{-1} z)^{-1}$。"
+    ],
+    "formalDeclarations": [
+      "KnotLab.GroupCourse.freeGroup_universal",
+      "KnotLab.GroupCourse.free_reduction_terminates",
+      "KnotLab.GroupCourse.reduced_representative_unique"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "free-groups",
+    "nodeId": "free-group",
+    "locators": [
+      "§8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=unknot",
+    "exerciseQuestions": [
+      "基础题：约化 $x y^{-1} y x^{-1} z^{-1} z$。",
+      "证明题：为什么非空约化交换子不能表示单位？",
+      "计算题：求 $(x y^{-1} z)^{-1}$。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "group-presentations",
+    "nodeId": "group-presentation",
+    "locators": [
+      "§1.2，印刷 pp.40–42：Free Products of Groups；本轮补读",
+      "§1.2，Theorem 1.20，pp.43–46；Proposition 1.26，p.50"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "presentation-universal-property"
+    ],
+    "definitionSections": [
+      "presentation-definition"
+    ],
+    "theoremSections": [
+      "presentation-universal"
+    ],
+    "proofSections": [
+      "presentation-universal-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么 $\\langle x,y\\mid x=1\\rangle$ 中 $yxy^{-1}$ 也为1？",
+      "证明题：仅把一个生成元从屏幕上删掉是否足以证明群不变？",
+      "综合题：$o=u=v$ 时，$r_{+}$ 的 Fox 导数一定为零吗？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.GroupCourse.presentedGroup_universal"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "group-presentations",
+    "nodeId": "group-presentation",
+    "locators": [
+      "§8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "trefoil-group"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "presentation-elimination"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么 $\\langle x,y\\mid x=1\\rangle$ 中 $yxy^{-1}$ 也为1？",
+      "证明题：仅把一个生成元从屏幕上删掉是否足以证明群不变？",
+      "综合题：$o=u=v$ 时，$r_{+}$ 的 Fox 导数一定为零吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "loops-and-gluing",
+    "nodeId": "van-kampen",
+    "locators": [
+      "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+      "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "solid-torus-fundamental-group",
+      "van-kampen"
+    ],
+    "definitionSections": [
+      "three-equivalences",
+      "pi-one"
+    ],
+    "theoremSections": [
+      "van-kampen-statement"
+    ],
+    "proofSections": [
+      "van-kampen-proof",
+      "solid-torus"
+    ],
+    "experiment": "peripheral",
+    "experimentHref": "#draw?example=unknot",
+    "exerciseQuestions": [
+      "基础题：在两圆楔和中能否把 $\\mu \\lambda \\mu ^{-1}\\lambda ^{-1}$ 消成空字？",
+      "基础题：一条闭路在 $S^{3}$ 中可缩，为什么它在 $S^{3}\\setminus K$ 中可能不可缩？",
+      "计算题：$\\pi _{1}$ 的同伦是否要求每条中间闭路都是嵌入？",
+      "基础题：结本身是一条圆，为什么我们不直接用它自身的基本群区分结型？",
+      "计算题：自由群与环面群中，字 $a^2ba^{-1}b^3$ 分别能化简到什么？",
+      "证明题：换一条接柄为什么会使经线生成元发生共轭？",
+      "综合题：把一个空间拆成 U、V 时，仅知道两个基本群是否足够应用 van Kampen？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.torus_commutator_iff"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "abelianization-homology",
+    "nodeId": "abelianization-h-one",
+    "locators": [
+      "§2.A，Theorem 2A.1 及证明，pp.166–168"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "abelianization-h-one",
+      "integer-presentation-abelianization",
+      "trefoil-abelianization"
+    ],
+    "definitionSections": [
+      "abelianization-definition"
+    ],
+    "theoremSections": [
+      "hurewicz-one",
+      "exponent-matrix"
+    ],
+    "proofSections": [
+      "hurewicz-mechanism",
+      "trefoil-abelian-proof"
+    ],
+    "experiment": "wirtinger",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：交换化以后，关系 $z=xyx^{-1}$ 变成什么？",
+      "计算题：求 $\\langle a,b|a^{2}=1,b^{4}=1\\rangle$ 的交换化。",
+      "证明题：三叶结和平凡结 $H_{1}$ 都为 $\\mathbb{Z}$，这能证明它们相同吗？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.conjugation_abelianizes",
+      "KnotLab.Surgery.trefoilAbelianEquiv",
+      "KnotLab.Surgery.trefoil_additive_relation",
+      "KnotLab.Surgery.trefoil_relation_kernel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "abelianization-homology",
+    "nodeId": "abelianization-h-one",
+    "locators": [
+      "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+      "§8.3，Exercises 8.3.15–8.3.16，p.124"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "integer-presentation-abelianization",
+      "trefoil-abelianization"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "exponent-matrix"
+    ],
+    "proofSections": [
+      "trefoil-abelian-proof"
+    ],
+    "experiment": "wirtinger",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：交换化以后，关系 $z=xyx^{-1}$ 变成什么？",
+      "计算题：求 $\\langle a,b|a^{2}=1,b^{4}=1\\rangle$ 的交换化。",
+      "证明题：三叶结和平凡结 $H_{1}$ 都为 $\\mathbb{Z}$，这能证明它们相同吗？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.trefoilAbelianEquiv",
+      "KnotLab.Surgery.trefoil_additive_relation",
+      "KnotLab.Surgery.trefoil_relation_kernel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§2.1–2.2，pp.14–17",
+      "§2.1–2.3，pp.14–21；此前核读",
+      "§2.1–2.3，印刷页14–21；此前核读",
+      "§2.1–2.3，印刷pp.14–21；§8.4，Theorem8.4.4，pp.125–126"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "ambient-isotopy-complement-homeomorphism",
+      "reidemeister-theorem"
+    ],
+    "definitionSections": [
+      "iteration04-topological-object",
+      "iteration04-ambient-isotopy",
+      "iteration04-projection-definition",
+      "iteration07-space-path-definition"
+    ],
+    "theoremSections": [
+      "iteration04-reidemeister-statement",
+      "iteration04-exterior-homeomorphism"
+    ],
+    "proofSections": [
+      "iteration04-reidemeister-proof-scope",
+      "iteration04-exterior-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-knot-theory-2025",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§1.1–1.2，pp.1–8"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "radko-knot-course-2005",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "Lecture 1，PDF p.1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§1.2，Theorem 1.20，pp.43–46；Proposition 1.26，p.50"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4，p.398；Theorem 2.6，p.399",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorem 2.6，p.399"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "thomson-vortex-atoms-1867",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "原文开篇公开excerpt；Proceedings会议1866–67、卷6标1869，pp.94–105；本轮未把摘录记为全文阅读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "tait-on-knots-1877",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "Collected Scientific Papers再版pp.273–274，对应原刊pp.145–146"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "lackenby-elementary-2017",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§2，正则图、Reidemeister变换与结表的讨论；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "read-diagram",
+    "nodeId": "projection",
+    "locators": [
+      "§1引言与§2.1，PDF pp.3、12–13"
+    ],
+    "workedExampleSteps": [
+      "写下共同输入"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+      "基础题：一条没有交叉的闭圆是否也叫纽结？",
+      "基础题：空的PD交叉列表是否代表空链环？",
+      "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+      "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+      "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+      "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+      "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+      "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+      "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+      "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+      "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+      "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。",
+      "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+      "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "follow-components",
+    "nodeId": "braid",
+    "locators": [
+      "§1.1与§2.1，pp.3、14"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "braid-permutation-count"
+    ],
+    "definitionSections": [
+      "iteration04-components-successor"
+    ],
+    "theoremSections": [
+      "iteration04-components-braid-theorem"
+    ],
+    "proofSections": [
+      "iteration04-components-braid-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=unknot",
+    "exerciseQuestions": [
+      "计算题：两股正辫$[1,1,1,1]$的闭包有几个分支？",
+      "计算题：三股辫$[1]$有几条分支？",
+      "证明题：在三股辫中加入一股完全不参与交叉的新股，分支数如何变化？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "follow-components",
+    "nodeId": "braid",
+    "locators": [
+      "§1引言与§2.1，PDF pp.3、12–13"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=unknot",
+    "exerciseQuestions": [
+      "计算题：两股正辫$[1,1,1,1]$的闭包有几个分支？",
+      "计算题：三股辫$[1]$有几条分支？",
+      "证明题：在三股辫中加入一股完全不参与交叉的新股，分支数如何变化？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "przytycki-elementary-1998",
+    "lessonId": "follow-components",
+    "nodeId": "braid",
+    "locators": [
+      "§0，pp.275–276",
+      "Definition 0.1与Example 0.4，pp.275–276"
+    ],
+    "workedExampleSteps": [
+      "为什么分支数相同仍不够"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=unknot",
+    "exerciseQuestions": [
+      "计算题：两股正辫$[1,1,1,1]$的闭包有几个分支？",
+      "计算题：三股辫$[1]$有几条分支？",
+      "证明题：在三股辫中加入一股完全不参与交叉的新股，分支数如何变化？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "radko-knot-course-2005",
+    "lessonId": "crossing-arrows",
+    "nodeId": "pd",
+    "locators": [
+      "Lecture 1，PDF p.4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "crossing-sign-reversal"
+    ],
+    "definitionSections": [
+      "iteration04-arrows-sign-definition"
+    ],
+    "theoremSections": [
+      "iteration04-arrows-reversal"
+    ],
+    "proofSections": [
+      "iteration04-arrows-reversal-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+      "基础题：同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+      "基础题：为什么一张没有箭头的上下穿图还不足以确定每个交叉的符号？",
+      "计算题：上股切向量 $(2,1)$、下股切向量 $(-1,3)$ 的交叉，分别做镜像和整体反向后是什么符号？",
+      "证明题：定向保持的平面线性坐标变换为什么保留交叉符号？",
+      "综合题：两个图的 PD 都为空，能否判定它们都是平凡单结？",
+      "概念题（第七轮）：为什么一份交叉列表中的每条记录都正确，列表仍可能不是正确投影？",
+      "手算题（第七轮）：在局部有理交叉例中，求 $s,r$、深度差、正负号及从入射下穿端开始的端口顺序。",
+      "证明题（第七轮）：证明把四端口同时循环重标不会改变其数学交叉；为什么不能只改端口数字？",
+      "实验题（第七轮）：导出一个至少两交叉的真实投影，删除一条证据，再改变观察角度。应分别检验什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "przytycki-elementary-1998",
+    "lessonId": "crossing-arrows",
+    "nodeId": "pd",
+    "locators": [
+      "Definition 0.1，p.275"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+      "基础题：同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+      "基础题：为什么一张没有箭头的上下穿图还不足以确定每个交叉的符号？",
+      "计算题：上股切向量 $(2,1)$、下股切向量 $(-1,3)$ 的交叉，分别做镜像和整体反向后是什么符号？",
+      "证明题：定向保持的平面线性坐标变换为什么保留交叉符号？",
+      "综合题：两个图的 PD 都为空，能否判定它们都是平凡单结？",
+      "概念题（第七轮）：为什么一份交叉列表中的每条记录都正确，列表仍可能不是正确投影？",
+      "手算题（第七轮）：在局部有理交叉例中，求 $s,r$、深度差、正负号及从入射下穿端开始的端口顺序。",
+      "证明题（第七轮）：证明把四端口同时循环重标不会改变其数学交叉；为什么不能只改端口数字？",
+      "实验题（第七轮）：导出一个至少两交叉的真实投影，删除一条证据，再改变观察角度。应分别检验什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "crossing-arrows",
+    "nodeId": "pd",
+    "locators": [
+      "§2.2，p.17",
+      "§2.1–2.3，印刷pp.14–21；§8.4，Theorem8.4.4，pp.125–126"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration07-projection-evidence-contract"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+      "基础题：同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+      "基础题：为什么一张没有箭头的上下穿图还不足以确定每个交叉的符号？",
+      "计算题：上股切向量 $(2,1)$、下股切向量 $(-1,3)$ 的交叉，分别做镜像和整体反向后是什么符号？",
+      "证明题：定向保持的平面线性坐标变换为什么保留交叉符号？",
+      "综合题：两个图的 PD 都为空，能否判定它们都是平凡单结？",
+      "概念题（第七轮）：为什么一份交叉列表中的每条记录都正确，列表仍可能不是正确投影？",
+      "手算题（第七轮）：在局部有理交叉例中，求 $s,r$、深度差、正负号及从入射下穿端开始的端口顺序。",
+      "证明题（第七轮）：证明把四端口同时循环重标不会改变其数学交叉；为什么不能只改端口数字？",
+      "实验题（第七轮）：导出一个至少两交叉的真实投影，删除一条证据，再改变观察角度。应分别检验什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§2.3，pp.18–21",
+      "§8.4“ The knot group ”开头，p.125",
+      "§2.1–2.3，印刷pp.14–21；§8.4，Theorem8.4.4，pp.125–126",
+      "§2.3，pp.18–21；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "reidemeister-theorem"
+    ],
+    "definitionSections": [
+      "iteration03-move-hypotheses"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Braid.ReidemeisterStep"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-diagrammatics-2004",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§2，PDF pp.2–4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "polyak-reidemeister-2010",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§1，PDF pp.1–4",
+      "§1，changing disk与定向局部变换；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "henrich-kauffman-unknotting-2014",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§1，pp.379–380"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "lackenby-elementary-2017",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§2.4，PDF pp.6–7",
+      "§2.4，PDF pp.6–7；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "reidemeister-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "local-moves",
+    "nodeId": "r2-step",
+    "locators": [
+      "§2，局部括号关系与正则同痕；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "bracket-r3-invariance"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+      "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+      "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+      "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+      "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+      "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+      "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+      "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+      "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+      "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+      "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+      "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？",
+      "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+      "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "braid-ports",
+    "nodeId": "pd",
+    "locators": [
+      "§2.2，p.17"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "pd-relabeling"
+    ],
+    "definitionSections": [
+      "iteration04-braid-definition",
+      "iteration04-braid-disks",
+      "iteration04-braid-pd-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-braid-relabel"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：把标准$C_{2}$的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+      "基础题：两股空辫的PD为空，是否说明没有任何结？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bar-natan-topics-2020",
+    "lessonId": "braid-ports",
+    "nodeId": "pd",
+    "locators": [
+      "Week 2 notes，PDF pp.1–2"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：把标准$C_{2}$的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+      "基础题：两股空辫的PD为空，是否说明没有任何结？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "spherogram-reference",
+    "lessonId": "braid-ports",
+    "nodeId": "pd",
+    "locators": [
+      "Links: planar diagram notation / PD code"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：把标准$C_{2}$的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+      "基础题：两股空辫的PD为空，是否说明没有任何结？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§3.2，pp.27–28"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "invariant-separation"
+    ],
+    "definitionSections": [
+      "iteration04-invariant-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-invariant-separation"
+    ],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.LessonExamples.differentValuesExclude"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "przytycki-elementary-1998",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§0–1，pp.275–278"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "eliahou-kauffman-thistlethwaite-2003",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§1，pp.155–156"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "lackenby-elementary-2017",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§2.4，PDF pp.6–7"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "alexander-invariants-1928",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§3–4，印刷pp.278–281；三叶矩阵与未编号定理在p.281"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-original-1985",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "Theorems 1–3，pp.103–105；Theorem 15，p.107",
+      "pp.103–105；此前核读",
+      "pp.103–105，镜像变量反演与例子；此前核读",
+      "原多项式的例子与变换性质，pp.103–105；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "jones-chirality-test"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorems 2.6、2.8，pp.399–400",
+      "§2，括号归一化；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "jones-chirality-test"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-new-invariants-1988",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "§V，印刷pp.220–223（作者Bracket.pdf第27–30页），尤其p.222"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "lessonId": "invariant-test",
+    "nodeId": "mirror",
+    "locators": [
+      "Definition 2.2、Theorem 2.3，p.421；Definition 2.4、Proposition 2.5，p.422；§VI，pp.452–465",
+      "Proposition 3.2，p.432（作者IRH.pdf第17页）；Figure 4(3)，p.423",
+      "Definition2.2–2.4与后续特化讨论；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+      "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？",
+      "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+      "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？",
+      "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+      "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "four-ports",
+    "nodeId": "port-local-smoothing",
+    "locators": [
+      "Definition 2.1与Figure 2，pp.396–397",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4，p.398；Theorem 2.6，p.399",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorem 2.6，p.399"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "pd-relabeling"
+    ],
+    "definitionSections": [
+      "iteration04-ports-smoothing"
+    ],
+    "theoremSections": [
+      "iteration04-port-relabeling"
+    ],
+    "proofSections": [
+      "iteration04-port-relabel-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：端口0已与3相连，其余两个端口如何配？",
+      "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-tl-notes",
+    "lessonId": "four-ports",
+    "nodeId": "port-local-smoothing",
+    "locators": [
+      "手写PDF pp.1–2"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：端口0已与3相连，其余两个端口如何配？",
+      "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-knot-theory-2025",
+    "lessonId": "four-ports",
+    "nodeId": "port-local-smoothing",
+    "locators": [
+      "§5，p.39"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：端口0已与3相连，其余两个端口如何配？",
+      "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bar-natan-topics-2020",
+    "lessonId": "four-ports",
+    "nodeId": "port-local-smoothing",
+    "locators": [
+      "Week2，PDF pp.1–2；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration04-ports-data"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：端口0已与3相连，其余两个端口如何配？",
+      "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "ab-smoothing",
+    "nodeId": "smoothing",
+    "locators": [
+      "Definition 2.1与Figure 2，pp.396–397"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "state-expansion-order"
+    ],
+    "definitionSections": [
+      "iteration04-smoothing-two-pairings",
+      "iteration04-smoothing-a-b"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-smoothing-expansion",
+      "iteration04-smoothing-order"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：正三叶结保持$C_{1}$、$C_{3}$为$A$，$C_{2}$由$A$改$B$后，$a-b$是多少？",
+      "基础题：如果把交叉上下穿翻转，$A$按钮还一定是原来的几何配对吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "ab-smoothing",
+    "nodeId": "smoothing",
+    "locators": [
+      "§4.3，p.53"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：正三叶结保持$C_{1}$、$C_{3}$为$A$，$C_{2}$由$A$改$B$后，$a-b$是多少？",
+      "基础题：如果把交叉上下穿翻转，$A$按钮还一定是原来的几何配对吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bae-morton-extreme-2003",
+    "lessonId": "ab-smoothing",
+    "nodeId": "smoothing",
+    "locators": [
+      "§2，PDF pp.3–4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：正三叶结保持$C_{1}$、$C_{3}$为$A$，$C_{2}$由$A$改$B$后，$a-b$是多少？",
+      "基础题：如果把交叉上下穿翻转，$A$按钮还一定是原来的几何配对吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "whole-state",
+    "nodeId": "smoothing-state-check",
+    "locators": [
+      "Definition 4.3.1与Remark 4.3.3，p.53"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "smoothing-circle-change",
+      "smoothing-state-count"
+    ],
+    "definitionSections": [
+      "iteration04-state-definition",
+      "iteration04-state-loop-graph"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-state-count-proof",
+      "iteration04-state-switch-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶结AAB、ABA、BAA各有一圈且各贡献$A$，可以只留一行吗？",
+      "基础题：三股闭辫$[1]$的$A$态有几圈？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.FoxDerivative.smoothing_state_count"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bae-morton-extreme-2003",
+    "lessonId": "whole-state",
+    "nodeId": "smoothing-state-check",
+    "locators": [
+      "§1–2，PDF pp.2–4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶结AAB、ABA、BAA各有一圈且各贡献$A$，可以只留一行吗？",
+      "基础题：三股闭辫$[1]$的$A$态有几圈？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bar-natan-topics-2020",
+    "lessonId": "whole-state",
+    "nodeId": "smoothing-state-check",
+    "locators": [
+      "Week 2 notes，PDF pp.1–2"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶结AAB、ABA、BAA各有一圈且各贡献$A$，可以只留一行吗？",
+      "基础题：三股闭辫$[1]$的$A$态有几圈？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "loop-weight",
+    "nodeId": "bracket",
+    "locators": [
+      "Definition 2.1与Proposition 2.2，pp.396–397"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "extra-loop-normalization"
+    ],
+    "definitionSections": [
+      "iteration04-loop-ring",
+      "iteration04-loop-normalization"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-loop-power-proof",
+      "iteration04-loop-disjoint-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三股空辫没有交叉。按本项目约定bracket是多少？",
+      "基础题：某文献把一个圆记为$\\delta$，你能直接把它的三叶态和当成本项目的bracket吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-knot-theory-2025",
+    "lessonId": "loop-weight",
+    "nodeId": "bracket",
+    "locators": [
+      "Example 5.2，p.39"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三股空辫没有交叉。按本项目约定bracket是多少？",
+      "基础题：某文献把一个圆记为$\\delta$，你能直接把它的三叶态和当成本项目的bracket吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-new-invariants-1988",
+    "lessonId": "loop-weight",
+    "nodeId": "bracket",
+    "locators": [
+      "§2，pp.203–205，Lemma 2.1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：三股空辫没有交叉。按本项目约定bracket是多少？",
+      "基础题：某文献把一个圆记为$\\delta$，你能直接把它的三叶态和当成本项目的bracket吗？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "Proposition 2.2，p.397",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4，p.398；Theorem 2.6，p.399",
+      "Proposition2.2，p.397",
+      "Lemma2.3、Lemma2.4后参数特化段，p.398",
+      "Proposition2.5，p.398",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorem 2.6，p.399",
+      "§2，Definition2.1至Theorem2.6，pp.396–399；此前核读",
+      "§2，局部平滑和额外圈权；此前核读",
+      "§2，Definition2.1与Theorem2.6；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "annular-state-sum",
+      "smoothing-state-count"
+    ],
+    "definitionSections": [
+      "iteration03-state-set"
+    ],
+    "theoremSections": [
+      "iteration04-state-count"
+    ],
+    "proofSections": [
+      "iteration03-order-proof",
+      "iteration03-r2-proof",
+      "iteration03-curl-factor",
+      "iteration04-state-count-proof"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.AnnularBraid.bracket_eq_wiredBracket",
+      "KnotLab.ClassicalCourse.negative_curl_factor",
+      "KnotLab.ClassicalCourse.positive_curl_factor",
+      "KnotLab.TL.r2_laurent"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "§4.3，pp.53–54"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-knot-theory-2025",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "Exercise 5.1与Lemma 5.10，pp.39、42"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bae-morton-extreme-2003",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "§1，PDF pp.2–3"
+    ],
+    "workedExampleSteps": [
+      "写下结果并作边界检查"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-original-1985",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "pp.103–105；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-tl-notes",
+    "lessonId": "state-sum",
+    "nodeId": "bracket",
+    "locators": [
+      "Temperley–Lieb图式及乘法；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "annular-state-sum"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+      "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+      "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+      "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+      "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+      "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？",
+      "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+      "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "Lemmas 2.3–2.4与Proposition 2.5，p.398",
+      "Proposition 2.5，p.398"
+    ],
+    "workedExampleSteps": [
+      "看清RI边界"
+    ],
+    "theoremIds": [
+      "bracket-r3-invariance",
+      "r2-bracket"
+    ],
+    "definitionSections": [
+      "iteration04-regular-definition",
+      "iteration04-regular-tl"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-regular-r2",
+      "iteration04-regular-r3-local"
+    ],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.TL.r2_laurent"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-knots-essay",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "§V，Figure 28–29附近引理"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-tl-notes",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "手写PDF pp.1–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "radko-knot-course-2005",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "Lecture 5，PDF p.4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "Abstract与§I，p.417",
+      "Definition 2.2、Theorem 2.3，p.421；Definition 2.4、Proposition 2.5，p.422；§VI，pp.452–465",
+      "Figure 4(1)，p.423；与Definition 2.2，p.421合读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "kauffman-ri-normalization"
+    ],
+    "definitionSections": [
+      "iteration08-sum-four-diagrams"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration08-sum-ri-algebra"
+    ],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Kauffman.negative_curl_normalization",
+      "KnotLab.Kauffman.positive_curl_normalization"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-new-invariants-1988",
+    "lessonId": "regular-isotopy",
+    "nodeId": "r2-bracket",
+    "locators": [
+      "§V，印刷pp.220–223（作者Bracket.pdf第27–30页），尤其p.222"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration08-sum-four-diagrams"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+      "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？",
+      "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+      "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "oriented-sign",
+    "nodeId": "crossing-sign-reversal",
+    "locators": [
+      "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "crossing-sign-reversal"
+    ],
+    "definitionSections": [
+      "iteration04-sign-oriented-geometric"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-sign-transform-proof",
+      "iteration04-sign-knot-reversal"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：如果把整条有向纽结的方向反过来，所有交叉符号怎样变？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "collins-seifert-2007",
+    "lessonId": "oriented-sign",
+    "nodeId": "crossing-sign-reversal",
+    "locators": [
+      "§2.1, Definition 2.9, p. 5"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：如果把整条有向纽结的方向反过来，所有交叉符号怎样变？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "writhe-sum",
+    "nodeId": "writhe",
+    "locators": [
+      "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "writhe-regular-isotopy"
+    ],
+    "definitionSections": [
+      "iteration04-writhe-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-writhe-r1",
+      "iteration04-writhe-r3"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：辫词 $[1,1,1,-1,1]$ 的交叉数和 writhe 各是多少？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "watson-ubc-2023",
+    "lessonId": "writhe-sum",
+    "nodeId": "writhe",
+    "locators": [
+      "Lectures 17–20；Assignment 4, problem 1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：辫词 $[1,1,1,-1,1]$ 的交叉数和 writhe 各是多少？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "curl-correction",
+    "nodeId": "curl-normalization",
+    "locators": [
+      "§2"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "curl-normalization",
+      "ri-normalization-compensation"
+    ],
+    "definitionSections": [
+      "iteration04-curl-target"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-curl-positive",
+      "iteration04-curl-negative",
+      "iteration04-curl-cancel"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw",
+    "exerciseQuestions": [
+      "基础题：一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.ClassicalCourse.negative_curl_factor",
+      "KnotLab.ClassicalCourse.negative_curl_normalization",
+      "KnotLab.ClassicalCourse.normalization_successor",
+      "KnotLab.ClassicalCourse.positive_curl_factor",
+      "KnotLab.ClassicalCourse.positive_curl_normalization"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "curl-correction",
+    "nodeId": "curl-normalization",
+    "locators": [
+      "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw",
+    "exerciseQuestions": [
+      "基础题：一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "akveld-eth-2019",
+    "lessonId": "curl-correction",
+    "nodeId": "curl-normalization",
+    "locators": [
+      "Weeks 5–6"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw",
+    "exerciseQuestions": [
+      "基础题：一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "§2",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4，p.398；Theorem 2.6，p.399",
+      "Theorem2.6，p.399；Theorem2.8，p.400",
+      "Proposition2.5与Theorem2.6，pp.398–399",
+      "Proposition2.7，p.399",
+      "§2，Definition 2.1、Proposition 2.2，pp.396–397；Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorem 2.6，p.399",
+      "§2，pp.396–399；此前核读",
+      "Theorem2.6，p.399；此前核读"
+    ],
+    "workedExampleSteps": [
+      "从完整状态取得 bracket"
+    ],
+    "theoremIds": [
+      "jones-mirror",
+      "jones-topological-invariance",
+      "ri-normalization-compensation"
+    ],
+    "definitionSections": [
+      "iteration03-jones-definition"
+    ],
+    "theoremSections": [
+      "iteration04-jones-well-defined"
+    ],
+    "proofSections": [
+      "iteration03-ri-proof",
+      "iteration03-mirror-proof",
+      "iteration04-jones-ri-detailed",
+      "iteration04-jones-r2-r3",
+      "iteration04-jones-mirror-bijection"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [
+      "KnotLab.AnnularBraid.jones",
+      "KnotLab.ClassicalCourse.negative_curl_normalization",
+      "KnotLab.ClassicalCourse.normalization_successor",
+      "KnotLab.ClassicalCourse.positive_curl_normalization",
+      "KnotLab.LessonExamples.differentJonesCoefficients"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-survey-2005",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "§1, pp. 1–4"
+    ],
+    "workedExampleSteps": [
+      "逐项换元并核对"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-hecke-1987",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "§5, Theorem 5.1；§6, Definition 6.1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "§4.4，Definition 4.4.1、Theorem 4.4.2，pp.55–57；此前核读",
+      "§3.2，pp.27–28；§4.4，pp.55–57；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "jones-topological-invariance"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "iteration04-jones-well-defined"
+    ],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "Definition2.2/Theorem2.3，p.421；Definition2.4/Proposition2.5，p.422；此前核读",
+      "Proposition3.2，p.432；存在唯一性证明§VI，pp.452–465；此前核读",
+      "§II–III及§VI；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "alexander-invariants-1928",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "§3–4，pp.278–281；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-original-1985",
+    "lessonId": "jones-normalize",
+    "nodeId": "jones-term-trace",
+    "locators": [
+      "pp.103–105；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+      "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+      "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+      "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+      "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+      "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？",
+      "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+      "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-original-1985",
+    "lessonId": "jones-variable",
+    "nodeId": "jones",
+    "locators": [
+      "p. 105, Theorems 1–3",
+      "p. 107, Theorem 15"
+    ],
+    "workedExampleSteps": [
+      "用分支数做检查"
+    ],
+    "theoremIds": [
+      "jones-knot-exponent-integrality"
+    ],
+    "definitionSections": [
+      "iteration04-variable-formal"
+    ],
+    "theoremSections": [
+      "iteration04-variable-exponents"
+    ],
+    "proofSections": [
+      "iteration04-variable-mod-four",
+      "iteration04-variable-oriented-state"
+    ],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？",
+      "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+      "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-survey-2005",
+    "lessonId": "jones-variable",
+    "nodeId": "jones",
+    "locators": [
+      "§1, pp. 1–4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？",
+      "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+      "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "sage-knots-reference",
+    "lessonId": "jones-variable",
+    "nodeId": "jones",
+    "locators": [
+      "jones_polynomial(), skein_normalization examples"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？",
+      "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+      "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "lessonId": "jones-variable",
+    "nodeId": "jones",
+    "locators": [
+      "Proposition 3.2，p.432（作者IRH.pdf第17页）；Figure 4(3)，p.423",
+      "Figure 4(1)，p.423；与Definition 2.2，p.421合读",
+      "§VII，p.466（作者IRH.pdf第51页）"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？",
+      "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+      "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "kauffman-state-models-1987",
+    "lessonId": "jones-variable",
+    "nodeId": "jones",
+    "locators": [
+      "Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorems 2.6、2.8，pp.399–400"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？",
+      "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+      "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-original-1985",
+    "lessonId": "mirror-jones",
+    "nodeId": "jones-chirality-test",
+    "locators": [
+      "p. 105, Theorems 1–3"
+    ],
+    "workedExampleSteps": [
+      "比较相同指数"
+    ],
+    "theoremIds": [
+      "jones-chirality-test",
+      "mirror"
+    ],
+    "definitionSections": [
+      "iteration04-mirror-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-mirror-state-proof",
+      "iteration04-mirror-normalized-proof",
+      "iteration04-mirror-chirality"
+    ],
+    "experiment": "states",
+    "experimentHref": "#draw?example=mirror-trefoil",
+    "exerciseQuestions": [
+      "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+      "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ramadevi-chirality-1994",
+    "lessonId": "mirror-jones",
+    "nodeId": "jones-chirality-test",
+    "locators": [
+      "§1；§2, equation (1), p. 3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=mirror-trefoil",
+    "exerciseQuestions": [
+      "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+      "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "watson-ubc-2023",
+    "lessonId": "mirror-jones",
+    "nodeId": "jones-chirality-test",
+    "locators": [
+      "Lecture 19: Trefoils"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=mirror-trefoil",
+    "exerciseQuestions": [
+      "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+      "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "akveld-eth-2019",
+    "lessonId": "mirror-jones",
+    "nodeId": "jones-chirality-test",
+    "locators": [
+      "Week 6: mirror images；Knot_Examples.pdf"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#draw?example=mirror-trefoil",
+    "exerciseQuestions": [
+      "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+      "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "uzh-fox-calculus-2018",
+    "lessonId": "fox-calculus",
+    "nodeId": "fox-derivative",
+    "locators": [
+      "§4.1，Definitions 4.1、4.4、Example 4.5、Proposition 4.6，PDF pp.1–2",
+      "§4.1，Definition 4.9，pp.3–4；Observation 4.17，pp.8–9",
+      "§4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "abelianized-fox-fundamental-identity",
+      "abelianized-fox-product-rule",
+      "fox-free-cancellation",
+      "fox-fundamental-identity",
+      "fox-inverse-rule",
+      "fox-product-rule",
+      "fox-row-sum-zero",
+      "fox-wirtinger-row"
+    ],
+    "definitionSections": [
+      "fox-group-ring",
+      "fox-rules",
+      "fox-prefix"
+    ],
+    "theoremSections": [
+      "fox-fundamental",
+      "fox-abelianized-product"
+    ],
+    "proofSections": [
+      "fox-inverse",
+      "fox-cancellation",
+      "fox-fundamental-proof",
+      "fox-abelianized-fundamental",
+      "fox-positive-row",
+      "fox-negative-row",
+      "fox-row-sum"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+      "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+      "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+      "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+      "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+      "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+      "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+      "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？",
+      "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+      "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+      "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+      "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。",
+      "Iteration09 · 手算：取$r=xyx^{-1}z^{-1}$、$w=x^2y^{-1}$，求$s=wr^{-1}w^{-1}$的交换化Fox行。",
+      "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.FoxDerivative.groupDerivative_mul",
+      "KnotLab.FoxDerivative.group_fundamental_identity",
+      "KnotLab.FoxDerivative.wirtinger_negative",
+      "KnotLab.FoxDerivative.wirtinger_positive",
+      "KnotLab.FoxDerivative.wirtinger_row_sum"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "fox-calculus",
+    "nodeId": "fox-derivative",
+    "locators": [
+      "§11.5，pp.199–201；§11.5.1，Theorem 11.5.5",
+      "§11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "fox-relator-consequence"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+      "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+      "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+      "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+      "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+      "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+      "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+      "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？",
+      "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+      "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+      "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+      "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。",
+      "Iteration09 · 手算：取$r=xyx^{-1}z^{-1}$、$w=x^2y^{-1}$，求$s=wr^{-1}w^{-1}$的交换化Fox行。",
+      "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "fox-free-differential-calculus-ii-1954",
+    "lessonId": "fox-calculus",
+    "nodeId": "fox-derivative",
+    "locators": [
+      "§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "fox-relator-consequence"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+      "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+      "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+      "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+      "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+      "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+      "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+      "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？",
+      "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+      "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+      "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+      "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。",
+      "Iteration09 · 手算：取$r=xyx^{-1}z^{-1}$、$w=x^2y^{-1}$，求$s=wr^{-1}w^{-1}$的交换化Fox行。",
+      "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "stacks-fitting-ideals",
+    "lessonId": "fox-calculus",
+    "nodeId": "fox-derivative",
+    "locators": [
+      "§15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "fox-relator-consequence"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+      "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+      "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+      "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+      "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+      "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+      "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+      "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？",
+      "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+      "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+      "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+      "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。",
+      "Iteration09 · 手算：取$r=xyx^{-1}z^{-1}$、$w=x^2y^{-1}$，求$s=wr^{-1}w^{-1}$的交换化Fox行。",
+      "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§11.5，pp.199–201；§11.5.1，Theorem 11.5.5",
+      "§2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202",
+      "§11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6",
+      "§11.5–11.5.1，印刷pp.199–202，Theorem11.5.5及Corollary11.5.6",
+      "§11.5，Alexander模的覆盖定义；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-boundary-kernel-basis",
+      "alexander-cofactor-theorem",
+      "alexander-cover-chain-model"
+    ],
+    "definitionSections": [
+      "module-definition",
+      "module-relative",
+      "module-order",
+      "iteration07-cover-choose-lifts"
+    ],
+    "theoremSections": [
+      "module-kernel"
+    ],
+    "proofSections": [
+      "module-homology",
+      "module-kernel-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "uzh-fox-calculus-2018",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§4.1，Definition 4.9，pp.3–4；Observation 4.17，pp.8–9",
+      "§4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "fox-free-differential-calculus-ii-1954",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)",
+      "§2，pp.199–202；此前核读",
+      "§1–2，初等变换与矩阵；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "stacks-fitting-ideals",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文",
+      "Lemma15.8.2，Tag07Z8；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "gardner-seifert-notes",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§6.2，Theorem6.2.1及Corollaries6.2.2、6.2.4；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "seifert-alexander-formula"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§4.2，pp.8–9；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "seifert-alexander-formula"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "alexander-module",
+    "nodeId": "alexander-module",
+    "locators": [
+      "§1.2，Proposition1.26，p.50；§1.3，Theorem1.38，p.67及Proposition1.39，p.71；§2.A，Theorem2A.1，pp.166–168",
+      "§1.3及Theorem2A.1，p.166；此前核读",
+      "§1.3，图的覆盖与提升；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cover-chain-model"
+    ],
+    "definitionSections": [
+      "iteration07-cover-choose-lifts"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么所有生成边的边界都是 $t-1$？",
+      "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+      "综合题：若 $n=1$，差基公式给出什么？",
+      "基础题：覆盖空间中的 t 究竟在做什么？",
+      "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+      "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+      "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+      "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+      "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+      "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+      "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。",
+      "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+      "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+      "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+      "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "uzh-fox-calculus-2018",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§4.1，Definition 4.9，pp.3–4；Observation 4.17，pp.8–9",
+      "§4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "trefoil-fox-cofactor"
+    ],
+    "definitionSections": [
+      "matrix-data"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "matrix-trefoil-determinant"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§11.5，pp.199–201；§11.5.1，Theorem 11.5.5",
+      "§2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202",
+      "§11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6",
+      "§11.5–11.5.1，印刷pp.199–202，Theorem11.5.5及Corollary11.5.6"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "fox-relator-consequence"
+    ],
+    "definitionSections": [
+      "matrix-data",
+      "matrix-determinant",
+      "matrix-unit-normalization"
+    ],
+    "theoremSections": [
+      "matrix-cofactor-theorem"
+    ],
+    "proofSections": [
+      "matrix-delete-row-proof",
+      "matrix-delete-column-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem",
+      "fox-relator-consequence"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "matrix-cofactor-theorem"
+    ],
+    "proofSections": [
+      "matrix-delete-row-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "alexander-invariants-1928",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§3–4，印刷pp.278–281；三叶矩阵与未编号定理在p.281"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "fox-free-differential-calculus-ii-1954",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "stacks-fitting-ideals",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "morton-alexander-1998",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§2–2.1，pp.2–3，Theorem 1；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "gardner-seifert-notes",
+    "lessonId": "fox-alexander-matrix",
+    "nodeId": "alexander-matrix",
+    "locators": [
+      "§6.2，Theorem 6.2.1，pp.1、5；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "基础题：为什么空矩阵的行列式为1而不是0？",
+      "计算题：归一化 $-t^{2}+t-1$。",
+      "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+      "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+      "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+      "基础题：删除一列和删除一行在数学上分别依赖什么？",
+      "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+      "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+      "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+      "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+      "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+      "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+      "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。",
+      "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+      "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？",
+      "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+      "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "cut-braid",
+    "nodeId": "braid",
+    "locators": [
+      "§2.1, pp. 12–13"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "braid-permutation-count"
+    ],
+    "definitionSections": [
+      "iteration04-cut-data"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-cut-component-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "rolfsen-braids-2010",
+    "lessonId": "cut-braid",
+    "nodeId": "braid",
+    "locators": [
+      "pp. 20–21, Exercise 3.11"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration04-cut-data"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "spherogram-reference",
+    "lessonId": "cut-braid",
+    "nodeId": "braid",
+    "locators": [
+      "Tutorial: figure-eight as a closed braid"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "jones-hecke-1987",
+    "lessonId": "cut-braid",
+    "nodeId": "braid",
+    "locators": [
+      "§6, Definition 6.1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "generator-block",
+    "nodeId": "burau-inverse-block",
+    "locators": [
+      "arXiv v3, §4.2, pp. 8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "burau-inverse-block"
+    ],
+    "definitionSections": [
+      "iteration04-block-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-block-positive-negative",
+      "iteration04-block-negative-positive"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：把$t$暂取2，只做有理数检查，$G_{+}$与$G_{-}$分别是什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.LessonExamples.generatorRows_cancel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "generator-block",
+    "nodeId": "burau-inverse-block",
+    "locators": [
+      "§4.2, pp. 46–47"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "burau-inverse-block"
+    ],
+    "definitionSections": [
+      "iteration04-block-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-block-positive-negative",
+      "iteration04-block-negative-positive"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：把$t$暂取2，只做有理数检查，$G_{+}$与$G_{-}$分别是什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.LessonExamples.generatorRows_cancel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "rolfsen-braids-2010",
+    "lessonId": "generator-block",
+    "nodeId": "burau-inverse-block",
+    "locators": [
+      "pp. 20–21, Exercise 3.11"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：把$t$暂取2，只做有理数检查，$G_{+}$与$G_{-}$分别是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "row-column",
+    "nodeId": "alexander",
+    "locators": [
+      "arXiv v3, §4.2, pp. 8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "burau-inverse-block"
+    ],
+    "definitionSections": [
+      "iteration04-cell-matrix-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-cell-positive-update",
+      "iteration04-cell-negative-update",
+      "iteration04-cell-inverse-trace"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：同一负层中，若乘前相邻两格是$(t,1)$，乘后是什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.LessonExamples.generatorRows_cancel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "rolfsen-braids-2010",
+    "lessonId": "row-column",
+    "nodeId": "alexander",
+    "locators": [
+      "pp. 20–21, Exercise 3.11"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "burau-inverse-block"
+    ],
+    "definitionSections": [
+      "iteration04-cell-matrix-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-cell-positive-update",
+      "iteration04-cell-negative-update",
+      "iteration04-cell-inverse-trace"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：同一负层中，若乘前相邻两格是$(t,1)$，乘后是什么？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.LessonExamples.generatorRows_cancel"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "sage-knots-reference",
+    "lessonId": "row-column",
+    "nodeId": "alexander",
+    "locators": [
+      "alexander_polynomial(), figure-eight example"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "基础题：同一负层中，若乘前相邻两格是$(t,1)$，乘后是什么？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "burau-product",
+    "nodeId": "alexander",
+    "locators": [
+      "arXiv v3, §4.2, pp. 8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-fixed-vector"
+    ],
+    "definitionSections": [
+      "iteration04-product-definition"
+    ],
+    "theoremSections": [
+      "iteration04-product-fixed-theorem"
+    ],
+    "proofSections": [
+      "iteration04-product-fixed-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "证明题：为何不能将八字的$G_{1}G_{2}^{-1}G_{1}G_{2}^{-1}$改成$G_{1}^{2}G_{2}^{-2}$？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "burau-product",
+    "nodeId": "alexander",
+    "locators": [
+      "§4.2, pp. 46–47"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-fixed-vector"
+    ],
+    "definitionSections": [
+      "iteration04-product-definition"
+    ],
+    "theoremSections": [
+      "iteration04-product-fixed-theorem"
+    ],
+    "proofSections": [
+      "iteration04-product-fixed-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "证明题：为何不能将八字的$G_{1}G_{2}^{-1}G_{1}G_{2}^{-1}$改成$G_{1}^{2}G_{2}^{-2}$？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "rolfsen-braids-2010",
+    "lessonId": "burau-product",
+    "nodeId": "alexander",
+    "locators": [
+      "pp. 20–21"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#draw?example=figure-eight",
+    "exerciseQuestions": [
+      "证明题：为何不能将八字的$G_{1}G_{2}^{-1}G_{1}G_{2}^{-1}$改成$G_{1}^{2}G_{2}^{-2}$？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "arXiv v3, §4.2, pp. 8–9",
+      "§4.2，pp.8–9；此前核读"
+    ],
+    "workedExampleSteps": [
+      "写第一层与第二层"
+    ],
+    "theoremIds": [
+      "alexander-fixed-vector",
+      "burau-alexander-closure"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "iteration04-burau-closure-theorem"
+    ],
+    "proofSections": [
+      "iteration04-burau-zero-proof"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "birman-brendle-braids-2005",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§4.2, pp. 46–47"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "morton-alexander-1998",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§1, p. 1",
+      "§2、Theorem1，pp.2–3；此前核读",
+      "§2.1，Theorem1；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration04-burau-cofactor-scope"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "alexander-invariants-1928",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§3–4, pp. 278–281",
+      "§3–4，pp.278–281；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202",
+      "§11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [
+      "iteration04-burau-cofactor-scope"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "sage-knots-reference",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "alexander_polynomial 的八字闭辫示例；此前核读",
+      "alexander_polynomial(), figure-eight example"
+    ],
+    "workedExampleSteps": [
+      "用独立路径比较"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "fox-free-differential-calculus-ii-1954",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)",
+      "§4，pp.204–205，(4.1)；此前核读",
+      "§1–2与§4；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "stacks-fitting-ideals",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文",
+      "Definition15.8.3与Lemma15.8.2，Tags07Z6/07Z8；此前核读",
+      "§15.8，定义与呈示不变性；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-cofactor-theorem"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bar-natan-van-der-veen-gaussian-2023",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "§8.4，印刷pp.43–44：八字结固定Seifert矩阵；p.44 Equation(22)"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "spherogram-reference",
+    "lessonId": "alex-minor",
+    "nodeId": "alexander-fixed-vector",
+    "locators": [
+      "alexander_polynomial(), 4_1 example"
+    ],
+    "workedExampleSteps": [
+      "用独立路径比较"
+    ],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#invariants",
+    "exerciseQuestions": [
+      "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+      "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？",
+      "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+      "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？",
+      "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+      "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "bnv-polynomial-time-2019",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "arXiv v3, §4.2, pp. 8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "alexander-invariants-1928",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "p. 275"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "gardner-seifert-notes",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "§6.2, Corollaries 6.2.2 and 6.2.4",
+      "§6.2，Corollaries6.2.2与6.2.4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [
+      "iteration03-unit-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "cimasoni-seifert-2004",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "§2, Proposition 2.1, pp. 2–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "watson-ubc-2023",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "Assignment 6, problem 1"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "sage-knots-reference",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "alexander_polynomial(), figure-eight example"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "spherogram-reference",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "alexander_polynomial(), 4_1 example"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "§2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "alexander-unit-normalization",
+      "laurent-integer-units"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "iteration04-unit-support",
+      "iteration04-unit-unique-detailed"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "martelli-geometric-topology-2025",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "§11.3.2，p.356；此前核读",
+      "§11.3.2，Proposition11.3.4，p.356"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "collins-seifert-2007",
+    "lessonId": "alex-unit",
+    "nodeId": "alexander-unit-normalization",
+    "locators": [
+      "§3.2–3.3，pp.9–11",
+      "2013 更正本 §2.1，pp.3–5，Theorem 2.3、Lemma 2.6、Corollary 2.7；Definition 2.10",
+      "2013-07-30修订版，§2.1，PDF pp.3–5，尤其p.5正推离定义",
+      "§2.1, pp. 3–5；§3.1–3.3, pp. 8–11",
+      "§3.2–3.3, pp. 9–11"
+    ],
+    "workedExampleSteps": [
+      "先说明矩阵每格的对象",
+      "从辫的相邻带核对四个整数"
+    ],
+    "theoremIds": [
+      "seifert-circle-band-euler"
+    ],
+    "definitionSections": [
+      "iteration07-seifert-pairing-provenance"
+    ],
+    "theoremSections": [
+      "iteration05-seifert-circle-band-theorem"
+    ],
+    "proofSections": [
+      "iteration03-seifert-proof",
+      "seifert-circle-band-disks"
+    ],
+    "experiment": "alexander",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+      "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+      "基础题：空的两股辫的Alexander余子式是什么？",
+      "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+      "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+      "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+      "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+      "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+      "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+      "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+      "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+      "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+      "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.ClassicalCourse.trefoil_seifert_polynomial"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "martelli-geometric-topology-2025",
+    "lessonId": "exterior-peripheral",
+    "nodeId": "meridian-longitude",
+    "locators": [
+      "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+      "§11.3.2，Definition 11.3.3、Proposition 11.3.4，pp.355–356"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "meridian-longitude"
+    ],
+    "definitionSections": [
+      "exterior-definition",
+      "peripheral-definition"
+    ],
+    "theoremSections": [
+      "exterior-h-one"
+    ],
+    "proofSections": [
+      "mv-proof",
+      "integer-peripheral-proof",
+      "surface-proof"
+    ],
+    "experiment": "peripheral",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+      "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+      "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.peripheralHom",
+      "KnotLab.Surgery.peripheralQuotientEquiv",
+      "KnotLab.Surgery.peripheral_kernel",
+      "KnotLab.Surgery.preferred_longitude_unique"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-floer-2023",
+    "lessonId": "exterior-peripheral",
+    "nodeId": "meridian-longitude",
+    "locators": [
+      "§1.1.1–1.1.3，pp.1–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "meridian-longitude"
+    ],
+    "definitionSections": [
+      "peripheral-definition"
+    ],
+    "theoremSections": [
+      "exterior-h-one"
+    ],
+    "proofSections": [],
+    "experiment": "peripheral",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+      "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+      "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "exterior-peripheral",
+    "nodeId": "meridian-longitude",
+    "locators": [
+      "§2.2，Mayer–Vietoris 序列，pp.149–152"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "meridian-longitude"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "mv-proof"
+    ],
+    "experiment": "peripheral",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+      "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+      "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "exterior-peripheral",
+    "nodeId": "meridian-longitude",
+    "locators": [
+      "§2.4，Examples 2.5–2.6，pp.18–19"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "peripheral",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+      "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+      "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读",
+      "§2.1–2.3，印刷pp.14–21；§8.4，Theorem8.4.4，pp.125–126"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "wirtinger-abelianization",
+      "wirtinger-presentation"
+    ],
+    "definitionSections": [
+      "wirtinger-arc-definition",
+      "wirtinger-local"
+    ],
+    "theoremSections": [
+      "wirtinger-theorem"
+    ],
+    "proofSections": [
+      "wirtinger-proof-route",
+      "wirtinger-abelian-circle"
+    ],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§1.2，Theorem 1.20，pp.43–46；Proposition 1.26，p.50",
+      "§1.2，Proposition1.26，p.50；§1.3，Theorem1.38，p.67及Proposition1.39，p.71；§2.A，Theorem2A.1，pp.166–168",
+      "§1.2，Theorem1.20及Proposition1.26，pp.43–50；此前核读",
+      "§1.3，覆盖分类；Theorem2A.1，p.166；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "wirtinger-presentation"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "wirtinger-proof-route"
+    ],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "uzh-fox-calculus-2018",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§4.1，Definition 4.9，pp.3–4；Observation 4.17，pp.8–9",
+      "§4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§2.5，Example2.11，pp.21–22；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "fox-free-differential-calculus-ii-1954",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§2，交换化矩阵与初等理想；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "wirtinger-presentation"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+    "lessonId": "diagram-wirtinger",
+    "nodeId": "wirtinger-presentation",
+    "locators": [
+      "§11.5，绝对覆盖Alexander模；此前核读"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "states",
+    "experimentHref": "#spatial?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+      "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+      "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+      "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+      "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+      "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+      "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+      "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+      "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+      "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+      "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。",
+      "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+      "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "roberts-knotes-2015",
+    "lessonId": "wirtinger-trefoil",
+    "nodeId": "trefoil-group",
+    "locators": [
+      "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+      "§8.4，Remark 8.4.14，p.128"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "trefoil-abelianization",
+      "trefoil-group",
+      "wirtinger-presentation"
+    ],
+    "definitionSections": [
+      "wirtinger-arcs"
+    ],
+    "theoremSections": [
+      "wirtinger-theorem"
+    ],
+    "proofSections": [
+      "geometric-proof",
+      "trefoil-elimination",
+      "trefoil-abelianization"
+    ],
+    "experiment": "wirtinger",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在 $C_{1}$，哪条弧承担共轭生成元？",
+      "基础题：为什么原来的六个 PD 短弧只对应三个 Wirtinger 生成元？",
+      "基础题：不使用交换律，验证第三条关系如何由前两条得到。"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.trefoilAbelianEquiv",
+      "KnotLab.Surgery.trefoil_abelian_relation",
+      "KnotLab.Surgery.trefoil_noncommuting_permutations",
+      "KnotLab.Surgery.trefoil_third_relation",
+      "KnotLab.Surgery.trefoil_wirtinger_iff",
+      "KnotLab.Surgery.wirtinger_abelianizes"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "wirtinger-trefoil",
+    "nodeId": "trefoil-group",
+    "locators": [
+      "§2.5，Example 2.11，pp.21–22"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "trefoil-group",
+      "wirtinger-presentation"
+    ],
+    "definitionSections": [
+      "wirtinger-arcs"
+    ],
+    "theoremSections": [
+      "wirtinger-theorem"
+    ],
+    "proofSections": [
+      "trefoil-elimination"
+    ],
+    "experiment": "wirtinger",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在 $C_{1}$，哪条弧承担共轭生成元？",
+      "基础题：为什么原来的六个 PD 短弧只对应三个 Wirtinger 生成元？",
+      "基础题：不使用交换律，验证第三条关系如何由前两条得到。"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.trefoil_third_relation",
+      "KnotLab.Surgery.trefoil_wirtinger_iff"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "wirtinger-trefoil",
+    "nodeId": "trefoil-group",
+    "locators": [
+      "§2.A，Theorem 2A.1 及证明，pp.166–168"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "trefoil-abelianization"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "trefoil-abelianization"
+    ],
+    "experiment": "wirtinger",
+    "experimentHref": "#draw?example=trefoil",
+    "exerciseQuestions": [
+      "基础题：在 $C_{1}$，哪条弧承担共轭生成元？",
+      "基础题：为什么原来的六个 PD 短弧只对应三个 Wirtinger 生成元？",
+      "基础题：不使用交换律，验证第三条关系如何由前两条得到。"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.trefoilAbelianEquiv",
+      "KnotLab.Surgery.trefoil_abelian_relation",
+      "KnotLab.Surgery.wirtinger_abelianizes"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "primitive-slopes",
+    "nodeId": "primitive-slope",
+    "locators": [
+      "§2.4，pp.17–18"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "primitive-slope",
+      "primitive-torus-embedding"
+    ],
+    "definitionSections": [
+      "slope-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "bezout-proof",
+      "completion"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：给 (3,2) 找一组 $r$、$s$，使 $ps-qr=1$。",
+      "基础题：在 (2,4) 曲线中首次返回起点是什么时刻？",
+      "基础题：为什么 (0,0) 不是零手术？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.Primitive",
+      "KnotLab.Surgery.bezout_completion",
+      "KnotLab.Surgery.nonprimitive_two_four",
+      "KnotLab.Surgery.primitive_five_two",
+      "KnotLab.Surgery.primitive_neg_iff",
+      "KnotLab.Surgery.slope_neg_relation"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-floer-2023",
+    "lessonId": "primitive-slopes",
+    "nodeId": "primitive-slope",
+    "locators": [
+      "§1.1.1–1.1.3，pp.1–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "primitive-torus-embedding"
+    ],
+    "definitionSections": [
+      "slope-definition"
+    ],
+    "theoremSections": [
+      "primitive-theorem"
+    ],
+    "proofSections": [],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：给 (3,2) 找一组 $r$、$s$，使 $ps-qr=1$。",
+      "基础题：在 (2,4) 曲线中首次返回起点是什么时刻？",
+      "基础题：为什么 (0,0) 不是零手术？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.Primitive",
+      "KnotLab.Surgery.primitive_neg_iff",
+      "KnotLab.Surgery.slope_neg_relation"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "dehn-filling-group",
+    "nodeId": "surgery-group",
+    "locators": [
+      "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "surgery-group"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "surgery-group-theorem"
+    ],
+    "proofSections": [
+      "group-proof"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：整数 $-2$ 手术杀死哪个群元素？",
+      "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+      "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+      "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+      "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+      "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+      "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "martelli-geometric-topology-2025",
+    "lessonId": "dehn-filling-group",
+    "nodeId": "surgery-group",
+    "locators": [
+      "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+      "§11.3.3，Proposition 11.3.6，p.357",
+      "§11.3.3，Proposition 11.3.9 及证明，pp.357–358"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "meridian-filling-sphere",
+      "surgery-group"
+    ],
+    "definitionSections": [
+      "filling-definition"
+    ],
+    "theoremSections": [
+      "surgery-group-theorem"
+    ],
+    "proofSections": [
+      "infinity-proof"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：整数 $-2$ 手术杀死哪个群元素？",
+      "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+      "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+      "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+      "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+      "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+      "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.filling_kills_iff"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "dehn-filling-group",
+    "nodeId": "surgery-group",
+    "locators": [
+      "§2.4，pp.17–18"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "surgery-group"
+    ],
+    "definitionSections": [
+      "filling-definition"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "group-proof",
+      "slope-orientation"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：整数 $-2$ 手术杀死哪个群元素？",
+      "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+      "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+      "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+      "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+      "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+      "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.peripheral_slope_inverse"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-floer-2023",
+    "lessonId": "dehn-filling-group",
+    "nodeId": "surgery-group",
+    "locators": [
+      "§1.1.1–1.1.3，pp.1–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：整数 $-2$ 手术杀死哪个群元素？",
+      "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+      "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+      "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+      "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+      "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+      "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.filling_kills_iff"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "martelli-geometric-topology-2025",
+    "lessonId": "dehn-homology-examples",
+    "nodeId": "surgery-homology",
+    "locators": [
+      "§11.3.3，Proposition 11.3.9 及证明，pp.357–358"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "dehn-surgery-homology"
+    ],
+    "definitionSections": [
+      "hypotheses"
+    ],
+    "theoremSections": [
+      "homology-theorem"
+    ],
+    "proofSections": [
+      "homology-proof"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+      "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+      "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.fillingQuotientEquiv",
+      "KnotLab.Surgery.filling_class_zero_iff",
+      "KnotLab.Surgery.filling_kills_iff",
+      "KnotLab.Surgery.filling_relation",
+      "KnotLab.Surgery.filling_relations_neg",
+      "KnotLab.Surgery.unit_filling_trivial",
+      "KnotLab.Surgery.zeroFillingEquiv"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "hatcher-algebraic-topology-2002",
+    "lessonId": "dehn-homology-examples",
+    "nodeId": "surgery-homology",
+    "locators": [
+      "§2.A，Theorem 2A.1 及证明，pp.166–168"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "dehn-surgery-homology"
+    ],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [
+      "homology-proof"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+      "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+      "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.fillingQuotientEquiv",
+      "KnotLab.Surgery.filling_class_zero_iff",
+      "KnotLab.Surgery.filling_kills_iff",
+      "KnotLab.Surgery.filling_relation"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-three-manifolds-ch0-2024",
+    "lessonId": "dehn-homology-examples",
+    "nodeId": "surgery-homology",
+    "locators": [
+      "§2.4，Examples 2.5–2.6，pp.18–19"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [],
+    "definitionSections": [],
+    "theoremSections": [],
+    "proofSections": [],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+      "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+      "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-floer-2023",
+    "lessonId": "dehn-homology-examples",
+    "nodeId": "surgery-homology",
+    "locators": [
+      "§1.1.3，Examples 1.2–1.3，p.3",
+      "§1.1.1–1.1.3，pp.1–3"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "unknot-zero-surgery"
+    ],
+    "definitionSections": [
+      "hypotheses"
+    ],
+    "theoremSections": [],
+    "proofSections": [
+      "unknot-zero"
+    ],
+    "experiment": "dehn",
+    "experimentHref": "#surgery/dehn?p=5&q=2",
+    "exerciseQuestions": [
+      "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+      "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+      "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "calegari-floer-2023",
+    "lessonId": "framed-link-homology",
+    "nodeId": "linking-matrix",
+    "locators": [
+      "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+      "§1.1.5，p.4"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "linking-matrix",
+      "surgery-trace"
+    ],
+    "definitionSections": [
+      "framing-definition"
+    ],
+    "theoremSections": [
+      "linking-matrix-theorem",
+      "trace-intersection"
+    ],
+    "proofSections": [
+      "cokernel-proof",
+      "intersection-proof"
+    ],
+    "experiment": "surgery-matrix",
+    "experimentHref": "#surgery/surgery-matrix?preset=hopf&f=2,2",
+    "exerciseQuestions": [
+      "计算题：整数标架为0的单个平凡结，其矩阵与 $H_{1}$ 是什么？",
+      "基础题：$A=\\operatorname{diag}(2,2)$ 与 $\\operatorname{diag}(1,4)$ 的余核是否同构？",
+      "基础题：对 $\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 做 $e_{2}\\mapsto e_{1}+e_{2}$，为什么第二个新自交数是 $a+2b+c$？",
+      "基础题：两个 Kirby 图有相同 Smith 因子，能否直接判它们表示同一三维流形？"
+    ],
+    "formalDeclarations": [
+      "KnotLab.Surgery.slide_congruence",
+      "KnotLab.Surgery.slide_inverse"
+    ],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "martelli-geometric-topology-2025",
+    "lessonId": "framed-link-homology",
+    "nodeId": "linking-matrix",
+    "locators": [
+      "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+      "§11.3.5，Theorem 11.3.15 及证明，pp.359–360"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "linking-matrix"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "linking-matrix-theorem"
+    ],
+    "proofSections": [
+      "cokernel-proof"
+    ],
+    "experiment": "surgery-matrix",
+    "experimentHref": "#surgery/surgery-matrix?preset=hopf&f=2,2",
+    "exerciseQuestions": [
+      "计算题：整数标架为0的单个平凡结，其矩阵与 $H_{1}$ 是什么？",
+      "基础题：$A=\\operatorname{diag}(2,2)$ 与 $\\operatorname{diag}(1,4)$ 的余核是否同构？",
+      "基础题：对 $\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 做 $e_{2}\\mapsto e_{1}+e_{2}$，为什么第二个新自交数是 $a+2b+c$？",
+      "基础题：两个 Kirby 图有相同 Smith 因子，能否直接判它们表示同一三维流形？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  },
+  {
+    "type": "supported-by-source",
+    "sourceId": "sage-matrices-smith-reference",
+    "lessonId": "framed-link-homology",
+    "nodeId": "linking-matrix",
+    "locators": [
+      "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例"
+    ],
+    "workedExampleSteps": [],
+    "theoremIds": [
+      "smith-cokernel-decomposition"
+    ],
+    "definitionSections": [],
+    "theoremSections": [
+      "smith-theorem"
+    ],
+    "proofSections": [],
+    "experiment": "surgery-matrix",
+    "experimentHref": "#surgery/surgery-matrix?preset=hopf&f=2,2",
+    "exerciseQuestions": [
+      "计算题：整数标架为0的单个平凡结，其矩阵与 $H_{1}$ 是什么？",
+      "基础题：$A=\\operatorname{diag}(2,2)$ 与 $\\operatorname{diag}(1,4)$ 的余核是否同构？",
+      "基础题：对 $\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 做 $e_{2}\\mapsto e_{1}+e_{2}$，为什么第二个新自交数是 $a+2b+c$？",
+      "基础题：两个 Kirby 图有相同 Smith 因子，能否直接判它们表示同一三维流形？"
+    ],
+    "formalDeclarations": [],
+    "supportScope": "只记录逐段实际引用。学习实验与练习为原创组织，Lean列表只覆盖各声明类型；文献支持不等于形式化依赖。"
+  }
+]

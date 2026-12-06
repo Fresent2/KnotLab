@@ -1,0 +1,4 @@
+{"label": "production-e2e", "exitCode": 0, "seconds": 583.656}
+{"label": "static", "exitCode": 0, "seconds": 55.29}
+{"label": "firefox", "exitCode": 0, "seconds": 16.301}
+{"label": "freeze-after-browser", "exitCode": 0, "seconds": 0.183}

@@ -1,0 +1,9 @@
+{
+  "recordedUtc": "2026-12-05T16:15:39.819976+00:00",
+  "candidateSha256": "91b5b2debee5ada2d1223fddfb9018ea3f2ad91dce953ddee0cd391e37f61951",
+  "reason": "Post-deployment CUA inspection of the history relation panel found current cofactor state still described as D by an inherited08 data import. Actual theorem registry/proof is C. Runtime reference and a regression assertion will be corrected.",
+  "independentBuild": "passed; complete source/dist comparison succeeded before the UI wording issue was discovered.",
+  "independentBrowser": "interrupted intentionally with control-C; command session exit code130; no complete browser pass claimed. Partial raw log and incomplete gate record are retained unchanged.",
+  "finalStatus": "superseded; not final release evidence",
+  "preservedHistoricalInput": "Immutable08 source and main09 old history evidence were not modified by the interrupted independent-tree run."
+}

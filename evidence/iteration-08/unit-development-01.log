@@ -1,0 +1,66 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08
+
+ ❯ tests/unit/proof-traces-iteration08.test.ts (4 tests | 2 failed) 78ms
+   ❯ Iteration08 proof scope and actual evidence preservation (4)
+     × all five dossiers resolve their definitions, numbered steps and actual proof source bodies 7ms
+     × does not turn checker acceptance or local curl laws into an unconditional topology claim 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/proof-traces-iteration08.test.ts > Iteration08 proof scope and actual evidence preservation > all five dossiers resolve their definitions, numbered steps and actual proof source bodies
+AssertionError: KnotLab.FoxCheck.check_arc_owner: expected 'theorem check_arc_owner (c : Claim) (…' to contain ':= by'
+
+- Expected
++ Received
+
+- := by
++ theorem check_arc_owner (c : Claim) (h : check c = true) (a : Nat)
++     (ha : a < c.diagram.arcs.length) :
++     ∃! g : Nat, (a,g) ∈ FoxDiagram.arcAssignments c.presentation :=
++   FoxDiagram.presentation_arc_owner _ _ (check_presentation c h) a ha
+
+ ❯ tests/unit/proof-traces-iteration08.test.ts:44:36
+     42|         expect(formal.type).toBe(actual.type);
+     43|         const body=readFileSync(formal.file,'utf8').split(/\r?\n/).sli…
+     44|         expect(body,contract.name).toContain(':= by');
+       |                                    ^
+     45|         expect(actual.axioms.every(a=>['propext','Classical.choice','Q…
+     46|         expect(contract.stepIds.every(id=>theorem.proofSteps.some(s=>s…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/proof-traces-iteration08.test.ts > Iteration08 proof scope and actual evidence preservation > does not turn checker acceptance or local curl laws into an unconditional topology claim
+AssertionError: expected '∀ {R : Type u_1} [inst : CommRing R] …' to contain '(curl : curled ='
+
+- Expected
++ Received
+
+- (curl : curled =
++ ∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) (w : ℤ) (base curled : R),
++   curled = ↑a * base → KnotLab.Kauffman.normalize a (w + 1) curled = KnotLab.Kauffman.normalize a w base
+
+ ❯ tests/unit/proof-traces-iteration08.test.ts:59:28
+     57|       expect(theorem.type).toContain('[inst : CommRing R]');
+     58|       expect(theorem.type).toContain('(a : Rˣ)');
+     59|       expect(theorem.type).toContain('(curl : curled =');
+       |                            ^
+     60|       expect(theorem.type).not.toContain('SumSkein');
+     61|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 27 passed (28)
+      Tests  2 failed | 378 passed (380)
+   Start at  15:02:38
+   Duration  4.29s (tests 62%, transform 20%, import 17%, worker 1%)
+
+    Isolate  28 workers spawned · ~204ms startup each (spawn + environment, per file)
+             at least ~510ms faster with isolate: false — reuses workers across files instead of one per file
+

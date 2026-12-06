@@ -1,0 +1,325 @@
+{
+  "roberts-knotes-2015": {
+    "locators": [
+      "§8.3，Exercises8.3.15–8.3.16，p.124",
+      "§8.4，Theorem8.4.4及证明，pp.125–126；Exercise8.4.25，p.129"
+    ],
+    "supports": [
+      "本轮补读：Wirtinger 群表示及交换化"
+    ],
+    "lessonIds": [
+      "abelianization-homology",
+      "read-diagram",
+      "follow-components",
+      "crossing-arrows",
+      "local-moves",
+      "braid-ports",
+      "invariant-test",
+      "ab-smoothing",
+      "whole-state",
+      "state-sum",
+      "oriented-sign",
+      "writhe-sum",
+      "curl-correction",
+      "wirtinger-trefoil"
+    ],
+    "nodeIds": [
+      "knot-link-components",
+      "pd-relabeling",
+      "projection-degeneracy",
+      "state-expansion-order",
+      "trefoil-eight-states",
+      "smoothing-circle-change",
+      "crossing-sign-reversal",
+      "curl-normalization",
+      "abelianization-h-one",
+      "wirtinger-presentation",
+      "trefoil-group",
+      "trefoil-abelianization"
+    ],
+    "readNoteAppend": "Iteration03 实际补读作者2015稿§8.3–8.4指定段落；web PDF读取成功，单独下载一度返回503。仅新增核读范围，不重复计为另一作品。"
+  },
+  "sage-knots-reference": {
+    "lessonIds": [
+      "jones-variable",
+      "row-column",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": []
+  },
+  "lackenby-elementary-2017": {
+    "lessonIds": [
+      "local-moves",
+      "invariant-test"
+    ],
+    "nodeIds": []
+  },
+  "eliahou-kauffman-thistlethwaite-2003": {
+    "lessonIds": [
+      "invariant-test"
+    ],
+    "nodeIds": []
+  },
+  "spherogram-reference": {
+    "lessonIds": [
+      "braid-ports",
+      "cut-braid",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "seifert-matrix-check"
+    ]
+  },
+  "jones-survey-2005": {
+    "lessonIds": [
+      "jones-normalize",
+      "jones-variable"
+    ],
+    "nodeIds": [
+      "jones-term-trace"
+    ]
+  },
+  "calegari-knot-theory-2025": {
+    "lessonIds": [
+      "read-diagram",
+      "four-ports",
+      "loop-weight",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "knot-link-components",
+      "projection-degeneracy",
+      "state-expansion-order",
+      "extra-loop-normalization"
+    ]
+  },
+  "cimasoni-seifert-2004": {
+    "lessonIds": [
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization"
+    ]
+  },
+  "ramadevi-chirality-1994": {
+    "lessonIds": [
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ]
+  },
+  "henrich-kauffman-unknotting-2014": {
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": []
+  },
+  "przytycki-elementary-1998": {
+    "lessonIds": [
+      "follow-components",
+      "crossing-arrows",
+      "invariant-test"
+    ],
+    "nodeIds": [
+      "knot-link-components",
+      "braid-permutation-count"
+    ]
+  },
+  "rolfsen-braids-2010": {
+    "lessonIds": [
+      "cut-braid",
+      "generator-block",
+      "row-column",
+      "burau-product"
+    ],
+    "nodeIds": [
+      "burau-inverse-block"
+    ]
+  },
+  "kauffman-tl-notes": {
+    "lessonIds": [
+      "four-ports",
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ]
+  },
+  "birman-brendle-braids-2005": {
+    "lessonIds": [
+      "read-diagram",
+      "follow-components",
+      "cut-braid",
+      "generator-block",
+      "burau-product",
+      "alex-minor"
+    ],
+    "nodeIds": [
+      "braid-permutation-count",
+      "alexander-fixed-vector"
+    ]
+  },
+  "jones-hecke-1987": {
+    "lessonIds": [
+      "jones-normalize",
+      "cut-braid"
+    ],
+    "nodeIds": []
+  },
+  "bar-natan-topics-2020": {
+    "lessonIds": [
+      "braid-ports",
+      "whole-state"
+    ],
+    "nodeIds": [
+      "pd-relabeling"
+    ]
+  },
+  "kauffman-new-invariants-1988": {
+    "lessonIds": [
+      "loop-weight"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization"
+    ]
+  },
+  "gardner-seifert-notes": {
+    "lessonIds": [
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization",
+      "seifert-matrix-check"
+    ]
+  },
+  "kauffman-knots-essay": {
+    "lessonIds": [
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ]
+  },
+  "bae-morton-extreme-2003": {
+    "lessonIds": [
+      "ab-smoothing",
+      "whole-state",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "trefoil-eight-states",
+      "smoothing-circle-change"
+    ]
+  },
+  "kauffman-regular-isotopy-1990": {
+    "lessonIds": [
+      "regular-isotopy"
+    ],
+    "nodeIds": []
+  },
+  "jones-original-1985": {
+    "lessonIds": [
+      "jones-variable",
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ]
+  },
+  "kauffman-diagrammatics-2004": {
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": []
+  },
+  "polyak-reidemeister-2010": {
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": []
+  },
+  "bnv-polynomial-time-2019": {
+    "lessonIds": [
+      "generator-block",
+      "row-column",
+      "burau-product",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "burau-inverse-block",
+      "alexander-fixed-vector",
+      "alexander-unit-normalization"
+    ]
+  },
+  "akveld-eth-2019": {
+    "lessonIds": [
+      "curl-correction",
+      "mirror-jones"
+    ],
+    "nodeIds": []
+  },
+  "alexander-invariants-1928": {
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": []
+  },
+  "kauffman-state-models-1987": {
+    "lessonIds": [
+      "four-ports",
+      "ab-smoothing",
+      "loop-weight",
+      "state-sum",
+      "regular-isotopy",
+      "curl-correction",
+      "jones-normalize"
+    ],
+    "nodeIds": [
+      "r2-bracket",
+      "state-expansion-order",
+      "extra-loop-normalization",
+      "trefoil-eight-states",
+      "curl-normalization",
+      "jones-term-trace"
+    ]
+  },
+  "watson-ubc-2023": {
+    "lessonIds": [
+      "writhe-sum",
+      "mirror-jones",
+      "alex-unit"
+    ],
+    "nodeIds": []
+  },
+  "radko-knot-course-2005": {
+    "lessonIds": [
+      "read-diagram",
+      "crossing-arrows",
+      "regular-isotopy"
+    ],
+    "nodeIds": []
+  },
+  "collins-seifert-2007": {
+    "lessonIds": [
+      "oriented-sign",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "crossing-sign-reversal",
+      "seifert-matrix-check"
+    ]
+  },
+  "morton-alexander-1998": {
+    "lessonIds": [
+      "alex-minor"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "capturedAtUtc": "2026-12-05T15:37:06.117093+00:00",
+  "originalOutput": "evidence/iteration-05/latex/course-dom-audit.json",
+  "run": "pre-freeze production full196test suite",
+  "issue": "Two new exercise prompts with raw Unicode subscripts; all KaTeX error counts0. Exact existing test retained."
+}

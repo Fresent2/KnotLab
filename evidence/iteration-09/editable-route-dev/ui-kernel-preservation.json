@@ -1,0 +1,78 @@
+{
+  "observedAt": "2026-12-05T15:17:14.801983+00:00",
+  "baseline": "/workspace/scratch/5b2ca3ecb71a/iteration09-baseline/KnotLab-Iteration-08",
+  "scope": "Limited byte preservation check for this UI track, not the whole release audit.",
+  "files": [
+    {
+      "path": "packages/geometry-engine/drawing.ts",
+      "unchanged": true,
+      "baselineSha256": "90b2900152a6dbbb5d43ce747a7d1c89b9552f9a37d4e1d6b05e0043e9f321d6",
+      "currentSha256": "90b2900152a6dbbb5d43ce747a7d1c89b9552f9a37d4e1d6b05e0043e9f321d6"
+    },
+    {
+      "path": "packages/geometry-engine/drawing-examples.ts",
+      "unchanged": true,
+      "baselineSha256": "6cc617ba42a97a6e79591550334d234396e781b15818452c9f4dc7935a917d3e",
+      "currentSha256": "6cc617ba42a97a6e79591550334d234396e781b15818452c9f4dc7935a917d3e"
+    },
+    {
+      "path": "packages/diagram-engine/diagram.ts",
+      "unchanged": true,
+      "baselineSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213",
+      "currentSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213"
+    },
+    {
+      "path": "packages/polynomial-engine/drawing-calculation.ts",
+      "unchanged": true,
+      "baselineSha256": "38d3e31a18286e4b368f3c9c7688710df3208194c567de0a916331800ac414d8",
+      "currentSha256": "38d3e31a18286e4b368f3c9c7688710df3208194c567de0a916331800ac414d8"
+    },
+    {
+      "path": "packages/polynomial-engine/bracket.ts",
+      "unchanged": true,
+      "baselineSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+      "currentSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d"
+    },
+    {
+      "path": "packages/polynomial-engine/fox-alexander.ts",
+      "unchanged": true,
+      "baselineSha256": "24659835a372831c1327c81fac067004cc71b8584e3c5d881fddd49d6ac9834f",
+      "currentSha256": "24659835a372831c1327c81fac067004cc71b8584e3c5d881fddd49d6ac9834f"
+    },
+    {
+      "path": "packages/surgery-engine/diagram-wirtinger.ts",
+      "unchanged": true,
+      "baselineSha256": "96255dd5603edfc2060e0686eb747c0f9829b0d98be13f972ccb2dc78fa434dc",
+      "currentSha256": "96255dd5603edfc2060e0686eb747c0f9829b0d98be13f972ccb2dc78fa434dc"
+    },
+    {
+      "path": "packages/certificate-engine/fox.ts",
+      "unchanged": true,
+      "baselineSha256": "c113eef3aea4634b1db01a6747be973b8cace40c3caf40c5ce45246971d7474b",
+      "currentSha256": "c113eef3aea4634b1db01a6747be973b8cace40c3caf40c5ce45246971d7474b"
+    },
+    {
+      "path": "apps/web/src/components/DiagramView.tsx",
+      "unchanged": true,
+      "baselineSha256": "5f52ba1def78afbd82b62480aeb7e61c8f6e5c76764f9fcded9f4539aec3d058",
+      "currentSha256": "5f52ba1def78afbd82b62480aeb7e61c8f6e5c76764f9fcded9f4539aec3d058"
+    },
+    {
+      "path": "apps/web/src/use-drawing-fox-certificate.ts",
+      "unchanged": true,
+      "baselineSha256": "8f985a1eb38b8fdb1043e18d975cc0226bb86510e0baef73a33caa2ff74b68a6",
+      "currentSha256": "8f985a1eb38b8fdb1043e18d975cc0226bb86510e0baef73a33caa2ff74b68a6"
+    },
+    {
+      "path": "apps/web/src/components/FoxCoefficientExperiment.tsx",
+      "unchanged": true,
+      "baselineSha256": "dd277218fbd2f3e46594f243f8b077d08184bdf9db5569a5708734645b85abc4",
+      "currentSha256": "dd277218fbd2f3e46594f243f8b077d08184bdf9db5569a5708734645b85abc4"
+    }
+  ],
+  "kauffmanLocalFigure": {
+    "unchanged": true,
+    "baselineSha256": "6561425f725a92760029459ab2c1de8598a7dbdaa10fc150ef0844ecbb0064ab",
+    "currentSha256": "6561425f725a92760029459ab2c1de8598a7dbdaa10fc150ef0844ecbb0064ab"
+  }
+}

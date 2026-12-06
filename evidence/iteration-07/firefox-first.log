@@ -1,0 +1,215 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:firefox
+> playwright test --config playwright.firefox.config.ts --reporter=line
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+[WebServer]   - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+[WebServer]   - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+[WebServer]   - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+[WebServer]   - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+[WebServer]   - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+[WebServer]   - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+[WebServer] Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+
+Running 5 tests using 1 worker
+
+(node:84) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/5] tests/firefox/spatial-and-reading.spec.ts:5:1 › real Firefox reports its actual WebGL capability and still calculates current xyz and projection
+  1) tests/firefox/spatial-and-reading.spec.ts:5:1 › real Firefox reports its actual WebGL capability and still calculates current xyz and projection 
+
+    Error: page.goto: Navigation to "http://127.0.0.1:4190/#spatial?example=trefoil" is interrupted by another navigation to "http://127.0.0.1:4190/#spatial?example=trefoil"
+    Call log:
+      - navigating to "http://127.0.0.1:4190/#spatial?example=trefoil", waiting until "load"
+
+
+      4 |
+      5 | test('real Firefox reports its actual WebGL capability and still calculates current xyz and projection', async ({ page, browser }) => {
+    > 6 |   await page.goto('/#spatial?example=trefoil'); const studio = spatialStudio(page);
+        |              ^
+      7 |   const webgl2 = await page.evaluate(() => !!document.createElement('canvas').getContext('webgl2'));
+      8 |   await fs.mkdir('evidence/iteration-07/firefox', { recursive: true });
+      9 |   await fs.writeFile('evidence/iteration-07/firefox/runtime.json', JSON.stringify({ browser: 'Firefox', version: browser.version(), webgl2,
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/firefox/spatial-and-reading.spec.ts:6:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-real-F-aec1d--current-xyz-and-projection/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/firefox/spatial-and-reading-real-F-aec1d--current-xyz-and-projection/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-real-F-aec1d--current-xyz-and-projection/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/firefox/spatial-and-reading-real-F-aec1d--current-xyz-and-projection/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:296) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[2/5] tests/firefox/spatial-and-reading.spec.ts:21:1 › Firefox exact motion Worker distinguishes safe, blocked and uncertain and keeps undo history
+  2) tests/firefox/spatial-and-reading.spec.ts:21:1 › Firefox exact motion Worker distinguishes safe, blocked and uncertain and keeps undo history 
+
+    Error: page.goto: Navigation to "http://127.0.0.1:4190/#spatial" is interrupted by another navigation to "http://127.0.0.1:4190/#spatial"
+    Call log:
+      - navigating to "http://127.0.0.1:4190/#spatial", waiting until "load"
+
+
+      20 |
+      21 | test('Firefox exact motion Worker distinguishes safe, blocked and uncertain and keeps undo history', async ({ page }) => {
+    > 22 |   await page.goto('/#spatial'); const studio = spatialStudio(page);
+         |              ^
+      23 |   await studio.getByRole('button', { name: '验证局部变形', exact: true }).click();
+      24 |   for (const [id, expected] of [['safe', 'certified'], ['blocked', 'blocked'], ['uncertain', 'uncertain']] as const) {
+      25 |     await studio.getByLabel('局部变形实验', { exact: true }).selectOption(id);
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/firefox/spatial-and-reading.spec.ts:22:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-3c5f1-tain-and-keeps-undo-history/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/firefox/spatial-and-reading-Firefo-3c5f1-tain-and-keeps-undo-history/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-3c5f1-tain-and-keeps-undo-history/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/firefox/spatial-and-reading-Firefo-3c5f1-tain-and-keeps-undo-history/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:519) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[3/5] tests/firefox/spatial-and-reading.spec.ts:41:1 › Firefox independently enumerates and rechecks exported projection evidence
+  3) tests/firefox/spatial-and-reading.spec.ts:41:1 › Firefox independently enumerates and rechecks exported projection evidence 
+
+    Error: page.goto: Navigation to "http://127.0.0.1:4190/#spatial?example=trefoil" is interrupted by another navigation to "http://127.0.0.1:4190/#spatial?example=trefoil"
+    Call log:
+      - navigating to "http://127.0.0.1:4190/#spatial?example=trefoil", waiting until "load"
+
+
+      40 |
+      41 | test('Firefox independently enumerates and rechecks exported projection evidence', async ({ page }) => {
+    > 42 |   await page.goto('/#spatial?example=trefoil'); const studio = spatialStudio(page);
+         |              ^
+      43 |   await studio.getByRole('button', { name: '投影证据', exact: true }).click();
+      44 |   await studio.getByRole('button', { name: '重新生成并复核投影证据', exact: true }).click();
+      45 |   await expect(studio.getByTestId('projection-evidence-decision')).toHaveAttribute('data-status', 'verified');
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/firefox/spatial-and-reading.spec.ts:42:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-ca073-xported-projection-evidence/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/firefox/spatial-and-reading-Firefo-ca073-xported-projection-evidence/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-ca073-xported-projection-evidence/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/firefox/spatial-and-reading-Firefo-ca073-xported-projection-evidence/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:721) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[4/5] tests/firefox/spatial-and-reading.spec.ts:53:1 › Firefox keeps old exact surgery controls and course deep links functional
+  4) tests/firefox/spatial-and-reading.spec.ts:53:1 › Firefox keeps old exact surgery controls and course deep links functional 
+
+    Error: page.goto: Navigation to "http://127.0.0.1:4190/#surgery/dehn?p=5&q=2" is interrupted by another navigation to "http://127.0.0.1:4190/#surgery/dehn?p=5&q=2"
+    Call log:
+      - navigating to "http://127.0.0.1:4190/#surgery/dehn?p=5&q=2", waiting until "load"
+
+
+      52 |
+      53 | test('Firefox keeps old exact surgery controls and course deep links functional', async ({ page }) => {
+    > 54 |   await page.goto('/#surgery/dehn?p=5&q=2');
+         |              ^
+      55 |   const lab = page.getByRole('region', { name: 'Dehn 斜率实验', exact: true });
+      56 |   await expect(lab.getByTestId('dehn-homology').locator('annotation')).toContainText(['H_1(M_{p/q}(K);\\mathbb Z)\\cong \\mathbb Z/5\\mathbb Z']);
+      57 |   await lab.getByRole('button', { name: '2/4 · 检查本原性', exact: true }).click();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/firefox/spatial-and-reading.spec.ts:54:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-c6fcd-ourse-deep-links-functional/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/firefox/spatial-and-reading-Firefo-c6fcd-ourse-deep-links-functional/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-c6fcd-ourse-deep-links-functional/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/firefox/spatial-and-reading-Firefo-c6fcd-ourse-deep-links-functional/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:942) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/5] tests/firefox/spatial-and-reading.spec.ts:64:1 › Firefox at 390px in dark mode preserves new mathematical figures and evidence without page overflow
+  5) tests/firefox/spatial-and-reading.spec.ts:64:1 › Firefox at 390px in dark mode preserves new mathematical figures and evidence without page overflow 
+
+    Error: page.goto: Navigation to "http://127.0.0.1:4190/#course/local-moves" is interrupted by another navigation to "http://127.0.0.1:4190/#course/local-moves"
+    Call log:
+      - navigating to "http://127.0.0.1:4190/#course/local-moves", waiting until "load"
+
+
+      64 | test('Firefox at 390px in dark mode preserves new mathematical figures and evidence without page overflow', async ({ page }) => {
+      65 |   await page.setViewportSize({ width: 390, height: 844 }); await page.addInitScript(() => localStorage.setItem('knotlab-theme', 'dark'));
+    > 66 |   await page.goto('/#course/local-moves'); await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+         |              ^
+      67 |   await expect(page.locator('.course-article .katex-error')).toHaveCount(0);
+      68 |   await expect(page.locator('.course-article img[src*="motion-safe-sweep"]')).toBeVisible();
+      69 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/firefox/spatial-and-reading.spec.ts:66:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-8b336-dence-without-page-overflow/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/firefox/spatial-and-reading-Firefo-8b336-dence-without-page-overflow/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/firefox/spatial-and-reading-Firefo-8b336-dence-without-page-overflow/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/firefox/spatial-and-reading-Firefo-8b336-dence-without-page-overflow/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  5 failed
+    tests/firefox/spatial-and-reading.spec.ts:5:1 › real Firefox reports its actual WebGL capability and still calculates current xyz and projection 
+    tests/firefox/spatial-and-reading.spec.ts:21:1 › Firefox exact motion Worker distinguishes safe, blocked and uncertain and keeps undo history 
+    tests/firefox/spatial-and-reading.spec.ts:41:1 › Firefox independently enumerates and rechecks exported projection evidence 
+    tests/firefox/spatial-and-reading.spec.ts:53:1 › Firefox keeps old exact surgery controls and course deep links functional 
+    tests/firefox/spatial-and-reading.spec.ts:64:1 › Firefox at 390px in dark mode preserves new mathematical figures and evidence without page overflow 

@@ -1,0 +1,121 @@
+{
+  "implementation": "independent Python integers/Fraction, no production imports",
+  "scope": "Twelve finite arithmetic checks; not a general invariant algorithm or topology proof.",
+  "passed": true,
+  "count": 12,
+  "checks": [
+    {
+      "name": "positive and negative curled unknot normalization",
+      "passed": true,
+      "result": {
+        "unknot": "1",
+        "positive": "a^-1*a=1",
+        "negative": "a*a^-1=1"
+      }
+    },
+    {
+      "name": "sum-skein loop factor",
+      "passed": true,
+      "result": "z*(delta+1)=a+a^-1, delta=(a+a^-1)/z-1"
+    },
+    {
+      "name": "four local pictures share one outside closure",
+      "passed": true,
+      "result": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "local directed crossing sign",
+      "passed": true,
+      "result": {
+        "over": [
+          2,
+          2
+        ],
+        "under": [
+          -2,
+          2
+        ],
+        "determinant": 8
+      }
+    },
+    {
+      "name": "source trefoil raw versus normalized",
+      "passed": true,
+      "result": "Lambda=a^3*F, w=3"
+    },
+    {
+      "name": "source trefoil F specialization",
+      "passed": true,
+      "result": {
+        "A_terms": [
+          [
+            -16,
+            -1
+          ],
+          [
+            -12,
+            1
+          ],
+          [
+            -4,
+            1
+          ]
+        ],
+        "Jones": "t+t^3-t^4"
+      }
+    },
+    {
+      "name": "source trefoil Lambda specialization",
+      "passed": true,
+      "result": [
+        [
+          -7,
+          1
+        ],
+        [
+          -3,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "mirror specialization",
+      "passed": true,
+      "result": "a inversion agrees with A inversion for this explicit trefoil polynomial"
+    },
+    {
+      "name": "loop specialization without illegal Laurent inversion",
+      "passed": true,
+      "result": "(A+A^-1)*(delta_A+1)=-A^3-A^-3"
+    },
+    {
+      "name": "rational numerical specialization",
+      "passed": true,
+      "result": "4111/65536"
+    },
+    {
+      "name": "Alexander 1928 equation 4.7 two region minors",
+      "passed": true,
+      "result": {
+        "deleteLastTwoColumns": "-x*(1-x+x^2)",
+        "deleteFirstTwoColumns": "-(1-x+x^2)",
+        "historicalRepresentative": "1-x+x^2",
+        "centeredRepresentative": "x^-1-1+x"
+      }
+    },
+    {
+      "name": "Dubrovnik conversion on the two-component unlink",
+      "passed": true,
+      "result": "-Lambda_unlink(ia,-iz)=1+(a-a^-1)/z"
+    }
+  ]
+}

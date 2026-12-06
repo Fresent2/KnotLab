@@ -1,0 +1,751 @@
+[
+  {
+    "id": "mirror",
+    "status": "C",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-algebra",
+    "status": "A",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-bracket",
+    "status": "A",
+    "mathFragments": 19,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "certificate-splice",
+    "status": "A",
+    "mathFragments": 8,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "certificate-sound",
+    "status": "A",
+    "mathFragments": 4,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand-bracket",
+    "status": "A",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand-jones",
+    "status": "A",
+    "mathFragments": 7,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand",
+    "status": "A",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-exterior-closure",
+    "status": "A",
+    "mathFragments": 0,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-component-count",
+    "status": "A",
+    "mathFragments": 34,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-boundary-partner",
+    "status": "A",
+    "mathFragments": 16,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-planarity",
+    "status": "A",
+    "mathFragments": 21,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-bracket-weight",
+    "status": "A",
+    "mathFragments": 44,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-associativity",
+    "status": "A",
+    "mathFragments": 9,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-layer-loops",
+    "status": "A",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-turnback-square",
+    "status": "A",
+    "mathFragments": 4,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "state-product-expansion",
+    "status": "A",
+    "mathFragments": 10,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-universal-expansion",
+    "status": "A",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "matching-algebra",
+    "status": "A",
+    "mathFragments": 42,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "annular-state-sum",
+    "status": "A",
+    "mathFragments": 25,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-local-smoothing",
+    "status": "A",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-circle-count",
+    "status": "A",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-annular-count",
+    "status": "A",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smoothing-state-check",
+    "status": "A",
+    "mathFragments": 9,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-annular",
+    "status": "A",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-r3",
+    "status": "C",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-permutation-count",
+    "status": "C",
+    "mathFragments": 21,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "pd-relabeling",
+    "status": "C",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "state-expansion-order",
+    "status": "C",
+    "mathFragments": 25,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "extra-loop-normalization",
+    "status": "C",
+    "mathFragments": 38,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smoothing-circle-change",
+    "status": "C",
+    "mathFragments": 21,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "crossing-sign-reversal",
+    "status": "B",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "curl-normalization",
+    "status": "B",
+    "mathFragments": 42,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "jones-chirality-test",
+    "status": "C",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "burau-inverse-block",
+    "status": "B",
+    "mathFragments": 23,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-fixed-vector",
+    "status": "C",
+    "mathFragments": 28,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-unit-normalization",
+    "status": "C",
+    "mathFragments": 39,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "van-kampen",
+    "status": "C",
+    "mathFragments": 39,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianization-h-one",
+    "status": "C",
+    "mathFragments": 46,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "meridian-longitude",
+    "status": "B",
+    "mathFragments": 55,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "wirtinger-presentation",
+    "status": "C",
+    "mathFragments": 100,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-group",
+    "status": "B",
+    "mathFragments": 44,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-abelianization",
+    "status": "A",
+    "mathFragments": 28,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "primitive-slope",
+    "status": "A",
+    "mathFragments": 59,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "surgery-group",
+    "status": "C",
+    "mathFragments": 42,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "surgery-homology",
+    "status": "A",
+    "mathFragments": 66,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "linking-matrix",
+    "status": "C",
+    "mathFragments": 55,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "surgery-trace",
+    "status": "D",
+    "mathFragments": 35,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "handle-slide",
+    "status": "A",
+    "mathFragments": 35,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-product-rule",
+    "status": "B",
+    "mathFragments": 38,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-fundamental-identity",
+    "status": "B",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-wirtinger-row",
+    "status": "A",
+    "mathFragments": 51,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-cofactor-theorem",
+    "status": "C",
+    "mathFragments": 256,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianized-fox-generator-rules",
+    "status": "A",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianized-fox-product-rule",
+    "status": "A",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianized-fox-free-cancellation",
+    "status": "A",
+    "mathFragments": 25,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-free-group-descent",
+    "status": "A",
+    "mathFragments": 17,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianized-fox-inverse-rule",
+    "status": "A",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianized-fox-fundamental-identity",
+    "status": "A",
+    "mathFragments": 26,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-row-sum-zero",
+    "status": "A",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smoothing-state-count",
+    "status": "A",
+    "mathFragments": 15,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "opposite-port-involution",
+    "status": "A",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "crossing-determinant-identity",
+    "status": "A",
+    "mathFragments": 16,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "ri-normalization-compensation",
+    "status": "A",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "burau-braid-relation",
+    "status": "A",
+    "mathFragments": 10,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seifert-determinant-reciprocity",
+    "status": "A",
+    "mathFragments": 18,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-free-cancellation",
+    "status": "B",
+    "mathFragments": 8,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "reidemeister-theorem",
+    "status": "D",
+    "mathFragments": 0,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "jones-topological-invariance",
+    "status": "B",
+    "mathFragments": 17,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "bracket-r3-invariance",
+    "status": "B",
+    "mathFragments": 56,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "burau-alexander-closure",
+    "status": "D",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seifert-alexander-formula",
+    "status": "D",
+    "mathFragments": 16,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-knot-symmetry",
+    "status": "D",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smith-cokernel-decomposition",
+    "status": "C",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "integer-presentation-abelianization",
+    "status": "C",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "primitive-torus-embedding",
+    "status": "B",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "torus-fundamental-group",
+    "status": "C",
+    "mathFragments": 16,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "solid-torus-fundamental-group",
+    "status": "C",
+    "mathFragments": 11,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "wirtinger-redundant-relation",
+    "status": "C",
+    "mathFragments": 45,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "jones-knot-exponent-integrality",
+    "status": "C",
+    "mathFragments": 35,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "invariant-separation",
+    "status": "A",
+    "mathFragments": 9,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "dehn-surgery-homology",
+    "status": "B",
+    "mathFragments": 13,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-fox-cofactor",
+    "status": "E",
+    "mathFragments": 11,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "figure-eight-fox-cofactor",
+    "status": "E",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "meridian-filling-sphere",
+    "status": "C",
+    "mathFragments": 19,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "unknot-zero-surgery",
+    "status": "C",
+    "mathFragments": 18,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "mayer-vietoris-sequence",
+    "status": "C",
+    "mathFragments": 73,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "covering-space-classification",
+    "status": "C",
+    "mathFragments": 92,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "regular-cover-deck-group",
+    "status": "C",
+    "mathFragments": 64,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-bracket-instance",
+    "status": "E",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-jones-instance",
+    "status": "E",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-alexander-instance",
+    "status": "E",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "hopf-smith-instance",
+    "status": "E",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seifert-circle-band-euler",
+    "status": "C",
+    "mathFragments": 54,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-certificate-soundness",
+    "status": "A",
+    "mathFragments": 62,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-presentation-equivalence",
+    "status": "A",
+    "mathFragments": 50,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "kauffman-ri-normalization",
+    "status": "A",
+    "mathFragments": 62,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "free-word-normal-form",
+    "status": "A",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "free-group-universal-property",
+    "status": "A",
+    "mathFragments": 11,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "presentation-universal-property",
+    "status": "A",
+    "mathFragments": 18,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "ambient-isotopy-complement-homeomorphism",
+    "status": "C",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "writhe-regular-isotopy",
+    "status": "C",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-cover-chain-model",
+    "status": "C",
+    "mathFragments": 128,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-boundary-kernel-basis",
+    "status": "C",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-relator-consequence",
+    "status": "C",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "laurent-integer-units",
+    "status": "C",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "wirtinger-abelianization",
+    "status": "B",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  }
+]

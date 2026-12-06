@@ -1,0 +1,2015 @@
+{
+  "schemaVersion": 1,
+  "iteration": "04",
+  "freezeRecordedUtc": "2026-12-04T12:24:17.154758+00:00",
+  "phase": "Tested runtime, mathematical data, Lean source, test source and built site frozen; documents and evidence may be completed.",
+  "selection": {
+    "runtimeTrees": [
+      "apps",
+      "packages",
+      "data",
+      "scripts",
+      "tests",
+      ".github"
+    ],
+    "formalization": "All .lean source files, lakefile.toml, lake-manifest.json and lean-toolchain; no compiled .lake artifacts.",
+    "rootConfiguration": "Package/lock files, TypeScript and test/build configuration, launch/build configuration and LICENSE.",
+    "distTree": "apps/web/dist",
+    "excludedTopLevelTrees": [
+      "docs",
+      "evidence"
+    ],
+    "excludedDirectoryNames": [
+      ".cache",
+      ".git",
+      ".lake",
+      ".pytest_cache",
+      ".vite",
+      "__pycache__",
+      "coverage",
+      "node_modules",
+      "playwright-report",
+      "temp",
+      "test-results",
+      "tmp"
+    ],
+    "excludedSuffixes": [
+      ".bak",
+      ".pid",
+      ".pyc",
+      ".pyo",
+      ".tmp",
+      ".zip"
+    ],
+    "publicAssets": "Included, including generated downloadable mathematical data and Lean sources."
+  },
+  "runtime": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 1116,
+      "sha256": "a2522cc571a685e01888ea08cb989793ff3c22eafaef622ed27e80f6886f4bd7"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 89,
+      "sha256": "3701d3740864fca73cfdbf6e7acf2c8554a5948f88c12efe2f70e405a8050187"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "sha256": "f05c584961c71dbf299c7e20f4b0ac2d9b37c75d6b228ff85af72f8536dcd955"
+    },
+    {
+      "path": "apps/web/index.html",
+      "bytes": 463,
+      "sha256": "a17acef078d73fb522367da8918d84bdc27981ca4978f2647381a247918b90ab"
+    },
+    {
+      "path": "apps/web/package.json",
+      "bytes": 90,
+      "sha256": "51a9a2f579192ead04a1d014c1d069d3bb7a469f2f592723306aae6cb96516c9"
+    },
+    {
+      "path": "apps/web/public/LICENSE.txt",
+      "bytes": 1077,
+      "sha256": "f05c584961c71dbf299c7e20f4b0ac2d9b37c75d6b228ff85af72f8536dcd955"
+    },
+    {
+      "path": "apps/web/public/THIRD_PARTY_NOTICES.md",
+      "bytes": 28105,
+      "sha256": "f79d97f8fd77d162ccc262c215c28b432b6445ce573c53477b4f02a3b3f77145"
+    },
+    {
+      "path": "apps/web/server/lean-bridge.ts",
+      "bytes": 5282,
+      "sha256": "9d31b7c15df24860f2de03bfad2cd94fe3f95aaeac3cdfa1ffe214cdebe007c1"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 63172,
+      "sha256": "b1bc1a30891004a271c9388277c5750a7d7910223363ac8770a7d178119af42a"
+    },
+    {
+      "path": "apps/web/src/components/AlexanderLab.tsx",
+      "bytes": 10334,
+      "sha256": "9befc4547c6c7b0f7e9fe211a03dc6a6a1471af92c43e0e84701edb967ff941a"
+    },
+    {
+      "path": "apps/web/src/components/AlgebraLab.tsx",
+      "bytes": 10074,
+      "sha256": "e12af81b0fcca53a4bc0a573419f6c62b832ab596a5c71baf7f7dd615e78bb04"
+    },
+    {
+      "path": "apps/web/src/components/BracketDerivation.tsx",
+      "bytes": 13698,
+      "sha256": "0e4ccd3a27569b3a8511f8f733ea573087dae8e0b39d6aa21b64624dd8bb887e"
+    },
+    {
+      "path": "apps/web/src/components/BraidLayers.tsx",
+      "bytes": 2796,
+      "sha256": "ed09bf03a24f0e3b3e2212b5fdef71daa269733be56b203594385ec5600a1f25"
+    },
+    {
+      "path": "apps/web/src/components/CertificateReceipt.tsx",
+      "bytes": 1086,
+      "sha256": "6ae4d3b6650a4a76c21eaf1aa957d65c9753aef990ea27337446ea916fcb716a"
+    },
+    {
+      "path": "apps/web/src/components/CourseLab.tsx",
+      "bytes": 17575,
+      "sha256": "d4ff54b8d4ffceac3f8799ea53415f87504605c06c578313e373239a291f8fe9"
+    },
+    {
+      "path": "apps/web/src/components/CourseLecture.tsx",
+      "bytes": 5945,
+      "sha256": "b7ae4f24a04bbce10df369c40ff95c0ac0487e3edc3c7a4b934b88a3bcd9d6e8"
+    },
+    {
+      "path": "apps/web/src/components/CoursePractice.tsx",
+      "bytes": 4766,
+      "sha256": "4b9e947bc21f251033a615b6b8a19e2a8ae910570c01cbdd5be1011a9c29ccdb"
+    },
+    {
+      "path": "apps/web/src/components/CourseReading.tsx",
+      "bytes": 3606,
+      "sha256": "7858a84b18a4211ad74ff1f585d28a5a1f2477cb0f095e2ba74a3dc85d1d2dd1"
+    },
+    {
+      "path": "apps/web/src/components/DiagramView.tsx",
+      "bytes": 27324,
+      "sha256": "2f3627086c2f4a9ea2497806f1ecfe572f45eb7514fdd466efc58e94b39357d7"
+    },
+    {
+      "path": "apps/web/src/components/DrawingLedgers.tsx",
+      "bytes": 16850,
+      "sha256": "32cac43880fda386a5bdc10bab739638bcf7fbf8520b5728adfd3f99d172287f"
+    },
+    {
+      "path": "apps/web/src/components/DrawingWorkbench.tsx",
+      "bytes": 27388,
+      "sha256": "801e3f41db063c4d315295a91e2c949cd94533b555bd878cc4bb5a682747475a"
+    },
+    {
+      "path": "apps/web/src/components/FormalProofPanel.tsx",
+      "bytes": 786,
+      "sha256": "a2a129a1fc5aec8d6dd1d574c82ad596564b9d1335c64178e4a1bd9edec3df2d"
+    },
+    {
+      "path": "apps/web/src/components/GeometryView.tsx",
+      "bytes": 8133,
+      "sha256": "187244f366ad158c6fe84886e73b8d78f55bb64521e0ec3da7d3a5322d60297b"
+    },
+    {
+      "path": "apps/web/src/components/Inspector.tsx",
+      "bytes": 3976,
+      "sha256": "89ef3f670a53b4b7c74a2b28d9f697394c16ac26c2d1f97bf28bbaa83f2e5438"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeFigures.tsx",
+      "bytes": 16147,
+      "sha256": "313090cc566724318d570b56eb900aa53d0e2f91a33558ad9f35ae85e024451d"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeLab.tsx",
+      "bytes": 14531,
+      "sha256": "02fb224646f94d4af3f39d7fbe64a287760a50f5bc7392e73d282308750910ff"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeReader.tsx",
+      "bytes": 19114,
+      "sha256": "8317a0f10a7db2d8f3f9cc365f2182d61c271ab2075777c4c5e4286e734e8ed8"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeTeaching.tsx",
+      "bytes": 3473,
+      "sha256": "608af748b837ed39d1ee815c4e930e273e433f22e2517651c60ca21e6c55394a"
+    },
+    {
+      "path": "apps/web/src/components/LeanHelp.tsx",
+      "bytes": 649,
+      "sha256": "91a50c2b6cf92968b39e53172cc4f3a2d5d3071afd4669bddc5da0e41e433267"
+    },
+    {
+      "path": "apps/web/src/components/LeanSource.tsx",
+      "bytes": 2432,
+      "sha256": "cd5b8af1c35d762933403e334eab0f71ea927e53b84b0a15a1a477868777dc71"
+    },
+    {
+      "path": "apps/web/src/components/LearningRoadmap.tsx",
+      "bytes": 10660,
+      "sha256": "9bb8ff168b265e41796483a485e54c93c8cc3fb497294c616dc24821d2f08452"
+    },
+    {
+      "path": "apps/web/src/components/LessonStudyGuide.tsx",
+      "bytes": 3322,
+      "sha256": "4787cee06bf4376e19e348339d1437011925a9420fb5b5ae5bd0688051c37181"
+    },
+    {
+      "path": "apps/web/src/components/LocalKnowledgeGraph.tsx",
+      "bytes": 7790,
+      "sha256": "ba8697fbb094d685b0f016c78bfef7ca0f5bf2c163537e96d7fb00dd75c854b0"
+    },
+    {
+      "path": "apps/web/src/components/MathText.tsx",
+      "bytes": 792,
+      "sha256": "adabc1e2745ab7207bbcdcd8c14c0a32491aabea0acb1088c078c6bff2062559"
+    },
+    {
+      "path": "apps/web/src/components/ReadingDetails.tsx",
+      "bytes": 1591,
+      "sha256": "44200ea1bdef1d534b9571736fe37f0d022236fbf59952383767dd442db59ab6"
+    },
+    {
+      "path": "apps/web/src/components/ReadingText.tsx",
+      "bytes": 460,
+      "sha256": "a987a7ee6336a54764b4cde408a2b2d656361bc56094de361cd36ffc6aedb0a8"
+    },
+    {
+      "path": "apps/web/src/components/RiiCertificatePanel.tsx",
+      "bytes": 6890,
+      "sha256": "21eef4a1d69565e3929abafd233ac74e07b518406c9d18744258cf0803ed9e40"
+    },
+    {
+      "path": "apps/web/src/components/RiiPlayback.tsx",
+      "bytes": 5017,
+      "sha256": "33a1f7eb2571b736c17d038507541dc3d0e7fe600fabf9d77335cdb7fac12b5b"
+    },
+    {
+      "path": "apps/web/src/components/SmoothingReceipt.tsx",
+      "bytes": 3549,
+      "sha256": "53d7ace7bf294d028a98ed7bdda5b497a73f97f444f7c336833df476be091df8"
+    },
+    {
+      "path": "apps/web/src/components/SourceCatalog.tsx",
+      "bytes": 5350,
+      "sha256": "7b09d9ef02aff31099f118b14683486439155c180ddbccbef897b0cae55e059a"
+    },
+    {
+      "path": "apps/web/src/components/SourceReferences.tsx",
+      "bytes": 1341,
+      "sha256": "e866c737ce1d2f683b49a18e2afb1464f2455ff4cc8183b69c34b3463761c9a3"
+    },
+    {
+      "path": "apps/web/src/components/SurgeryLab.tsx",
+      "bytes": 26975,
+      "sha256": "4c5d34cdff5e1e33509386ebba3a9c4003225c9cfb4509fbc000923761755ea9"
+    },
+    {
+      "path": "apps/web/src/components/TheoremRegistryView.tsx",
+      "bytes": 12896,
+      "sha256": "08345460af21956662be316a372f47fc9a7eeddd91bb530f3256e133a33321ba"
+    },
+    {
+      "path": "apps/web/src/components/WirtingerExperiment.tsx",
+      "bytes": 8559,
+      "sha256": "105e540ad664d75ce0e593ecb1da36a97434cc49a9d18ca11e910e429864f179"
+    },
+    {
+      "path": "apps/web/src/components/WorkbenchSearch.tsx",
+      "bytes": 1046,
+      "sha256": "35d4de7c9ba8030e8142e2f4928926e2f813f8bea8252d60addb5f6f3ba7030d"
+    },
+    {
+      "path": "apps/web/src/components/academy.css",
+      "bytes": 6645,
+      "sha256": "69c6afad47d6af47543c6d2218b4ed90f91001d506a7282d3bd99868980d6f03"
+    },
+    {
+      "path": "apps/web/src/components/alexander-lab.css",
+      "bytes": 1832,
+      "sha256": "04ae4bb6ecdc6a1818426ea8ddfe4c444d5caa9551ec9aa976eb47f38f26ce0d"
+    },
+    {
+      "path": "apps/web/src/components/algebra-lab.css",
+      "bytes": 2769,
+      "sha256": "011af9f71391db4461f617f952861d8a546fc9e7050812e7fdb8ff2274ed66a4"
+    },
+    {
+      "path": "apps/web/src/components/course.css",
+      "bytes": 6783,
+      "sha256": "dab74629e75d7599d3c760218e82a1e3e76405b5c16e87611cd684cff1f0ef5c"
+    },
+    {
+      "path": "apps/web/src/components/drawing.css",
+      "bytes": 11065,
+      "sha256": "6d0a243ff5de0783143004d509e064f2709291b319477e71d9c20802cc632b1f"
+    },
+    {
+      "path": "apps/web/src/components/knowledge-reader.css",
+      "bytes": 13642,
+      "sha256": "f1f8512e114dfda90a1a301d658f4a497a41e8235ff7321a7aaeb8f332aced9f"
+    },
+    {
+      "path": "apps/web/src/components/knowledge.css",
+      "bytes": 6254,
+      "sha256": "9271f4408871b9742c25078196d53c376d4bfca55ab863b9af281e120ee93ef3"
+    },
+    {
+      "path": "apps/web/src/components/learning-roadmap.css",
+      "bytes": 6527,
+      "sha256": "a71ae3194c16d7571c94233f85b7d5d4e237b8e72351112dc8ec11c4c0ea8c10"
+    },
+    {
+      "path": "apps/web/src/components/proof-registry.css",
+      "bytes": 8217,
+      "sha256": "ca2534a261fd95d260e8655521056f7edf0989fe904c61fb994563626deeaaa9"
+    },
+    {
+      "path": "apps/web/src/components/reader-integration.css",
+      "bytes": 3884,
+      "sha256": "1278d48d930a7a5bd568fc9b1a15b6d6fa0943e85a4613bfd382a1801a3062c7"
+    },
+    {
+      "path": "apps/web/src/components/reading-scroll.ts",
+      "bytes": 652,
+      "sha256": "65539515f5bb2da961b97b9f722dabd146c18a174f2ca70ce58aec6cd73e5fbc"
+    },
+    {
+      "path": "apps/web/src/components/reading.css",
+      "bytes": 9068,
+      "sha256": "2cca8394af2b3eacc23fadd8ac796fd90b054dfdaf072fb4b06a1fa906c824ed"
+    },
+    {
+      "path": "apps/web/src/components/surgery.css",
+      "bytes": 9679,
+      "sha256": "acd01955caf6c5526d05bdfb6382cba9f837016a2ffc4c7ec3d853eb93211d88"
+    },
+    {
+      "path": "apps/web/src/drawing.worker.ts",
+      "bytes": 1100,
+      "sha256": "a5fd696300ce6e4b89f80a98bd8b1d485167a2ceff4540d3d1cda025337d0beb"
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "bytes": 192,
+      "sha256": "dfd837f660a6dffa83e87b20a5d97285a15ea4fd847dd81d71c39ac39d471a6b"
+    },
+    {
+      "path": "apps/web/src/math.worker.ts",
+      "bytes": 581,
+      "sha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f"
+    },
+    {
+      "path": "apps/web/src/style.css",
+      "bytes": 32212,
+      "sha256": "14f677df08820646ebdb944dbd76db80a107c7ef43a42a31f57c8427f674bc04"
+    },
+    {
+      "path": "apps/web/src/surgery.worker.ts",
+      "bytes": 2465,
+      "sha256": "b89e6d56476894a8c4040741fd45c3e3fe622eb81bb46f70bdfba4a56631e033"
+    },
+    {
+      "path": "apps/web/src/use-calculation.ts",
+      "bytes": 3290,
+      "sha256": "01380793948f6d1d38ac9da038a041b578abd9020d05c2f14a0773282106deb7"
+    },
+    {
+      "path": "apps/web/src/use-certificate-verification.ts",
+      "bytes": 2114,
+      "sha256": "8febb6c03a23710a586909368f8b1616ae7a6d7ff1b49416265e29ddb25d904e"
+    },
+    {
+      "path": "apps/web/src/use-drawing-calculation.ts",
+      "bytes": 2980,
+      "sha256": "ed611baa238d5d794c502228493cae42454c109b33b6bc959936271e2a5766ad"
+    },
+    {
+      "path": "apps/web/src/use-narrow-screen.ts",
+      "bytes": 519,
+      "sha256": "0fec79ba2079ec45ce7ff112c24e5e15c2828e922134d8dcb8c8e37f04350ce1"
+    },
+    {
+      "path": "apps/web/src/use-rii-playback.ts",
+      "bytes": 1656,
+      "sha256": "effbba5adb44053c6a83a90cb69a8ace8963ecab82542fb21a41a23bd1719d5f"
+    },
+    {
+      "path": "apps/web/src/use-surgery-calculation.ts",
+      "bytes": 4172,
+      "sha256": "a66f0645330c17dee823694f54fbd74ed5c6da5c052d3dba470c9475fcf2f888"
+    },
+    {
+      "path": "apps/web/src/view-settings.ts",
+      "bytes": 322,
+      "sha256": "8eed57b51c5dc2162ac99b3561f7bc520c8862d3e8e966dae12b574f39ecfb17"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "bytes": 258,
+      "sha256": "09c21ad9be1de09762003923b7dda5155c528b9190d13c4459382d16137d8639"
+    },
+    {
+      "path": "data/drawings/calculation-casebook.json",
+      "bytes": 337316,
+      "sha256": "0dfbfa6de615b4e1636bec3c8df2d6f7a767d5b511166c7f1db3e9e40226b53c"
+    },
+    {
+      "path": "data/drawings/cinquefoil.json",
+      "bytes": 38820,
+      "sha256": "7d726b4be2e5ce943c80b98c06b180d0176187440bf4d005a9b7066c50c0adcf"
+    },
+    {
+      "path": "data/drawings/figure-eight.json",
+      "bytes": 46158,
+      "sha256": "9dcc7b1a2984b2afa4a6b032d503a71f5b96d6be6168bdcef0122fdd21a84da0"
+    },
+    {
+      "path": "data/drawings/hopf.json",
+      "bytes": 16149,
+      "sha256": "102d92f23f8c7fb5893772ae8257c9a63db601e3f188bdc6deb26ad57a598480"
+    },
+    {
+      "path": "data/drawings/mirror-trefoil.json",
+      "bytes": 2469,
+      "sha256": "df5e745da3359d5a76274a86f3102c44bfa8edab485ac62b1010db174957f704"
+    },
+    {
+      "path": "data/drawings/ri-unknot.json",
+      "bytes": 8679,
+      "sha256": "ee50cf32821554139a5dcabd0712d32a64ffd3ee630bb63ce73843ebac7cd385"
+    },
+    {
+      "path": "data/drawings/trefoil.json",
+      "bytes": 2484,
+      "sha256": "08caa959f723ba01efdd27ef5ab2699efd44e1e2ae20b52c5407b598e9c50e65"
+    },
+    {
+      "path": "data/drawings/unknot.json",
+      "bytes": 2008,
+      "sha256": "c337012e1420dccf3bb1647f7b85ebfa2d622abcf68f42b4ab3d183bf4a96593"
+    },
+    {
+      "path": "data/drawings/unlink.json",
+      "bytes": 14098,
+      "sha256": "8619aec8e35a4c601fa710ee96eb1967d217e9eab2c57095508795567f9791b4"
+    },
+    {
+      "path": "data/experiments/labs.json",
+      "bytes": 4843,
+      "sha256": "0cf1635bed749339adb864192a838cb308d19ca9e9f8eaec735776599d2970c3"
+    },
+    {
+      "path": "data/knots/README.md",
+      "bytes": 738,
+      "sha256": "c40430064e5037b1a44f5daab14a00483c407e4c52991db1efbb24ccc437ca0d"
+    },
+    {
+      "path": "data/knots/library.json",
+      "bytes": 2893,
+      "sha256": "d2691dc434b8cf9b801344080260d8ea45ba73dcbe7db63bbccc28f2df952e94"
+    },
+    {
+      "path": "data/knots/references.json",
+      "bytes": 2131,
+      "sha256": "1910ea918e0c0d83b9ae5dce69455f048a7ad339cec798a800ce11f78e11e8f9"
+    },
+    {
+      "path": "data/knowledge/case-studies.json",
+      "bytes": 115762,
+      "sha256": "8ed12b6381797f6a704e7c913d233f3576174a10e72ad3cd99efe09c60032a44"
+    },
+    {
+      "path": "data/knowledge/course-study.json",
+      "bytes": 99971,
+      "sha256": "cc33a9814d8725a0e082f8efc9a742c1888fa3984f4e61fc1eb7d3a7ea57b28a"
+    },
+    {
+      "path": "data/knowledge/curriculum.json",
+      "bytes": 491964,
+      "sha256": "b26676a6251a9e31850881a7cd3c59ec3ede85ebc0f328a0c80cdb981179ee8c"
+    },
+    {
+      "path": "data/knowledge/declaration-index.json",
+      "bytes": 38265,
+      "sha256": "b7c09d7fa9c2a5bb9628d6fd9a4c12c7f1602a8c47e504fbdcdb69706bb05d04"
+    },
+    {
+      "path": "data/knowledge/entry-search.json",
+      "bytes": 34619,
+      "sha256": "94c55cd1d529d018d0e6e677c995249f8e74763ae649fde386b9d916ed2852a2"
+    },
+    {
+      "path": "data/knowledge/graph.json",
+      "bytes": 967211,
+      "sha256": "9ce22f1f7f98998c8ce710a21e99c395b77bd84a5136886a76d62439b3965b93"
+    },
+    {
+      "path": "data/knowledge/iteration-01/chapters12.json",
+      "bytes": 97001,
+      "sha256": "60230aa97d43213f44056340d261d6f7c496900ee71733523690526959a20a5c"
+    },
+    {
+      "path": "data/knowledge/iteration-01/chapters34.json",
+      "bytes": 87390,
+      "sha256": "aea5aa5fa0bea7cdd02bbbd82511565b612fd02d82843321296a1caea0f99639"
+    },
+    {
+      "path": "data/knowledge/iteration-01/sources12.json",
+      "bytes": 18353,
+      "sha256": "b93207335a5a2fc90bbe476374253bd7354eea6f4691b7e00f3fc4ceb6f00de4"
+    },
+    {
+      "path": "data/knowledge/iteration-01/sources34.json",
+      "bytes": 18681,
+      "sha256": "2caea9c0c221923de39f391b90a77c9a599185ccf55a5149e9d8976b312278c4"
+    },
+    {
+      "path": "data/knowledge/iteration-03/author-content.py",
+      "bytes": 55831,
+      "sha256": "b880c1cde097ebd9996c6cb7aa619b8c119855ae8bca342f491da1d888c1f44f"
+    },
+    {
+      "path": "data/knowledge/iteration-03/author-knowledge.py",
+      "bytes": 51064,
+      "sha256": "af3f824473764376d0f97c25a1a72bdbc3b263e56823a5473b8162c6923c1d27"
+    },
+    {
+      "path": "data/knowledge/iteration-03/author-original-patches.py",
+      "bytes": 17711,
+      "sha256": "b43a3d93e92ab0588f0f7e502f8b379f1e6051b14be6238cb4a51e58fbcb459f"
+    },
+    {
+      "path": "data/knowledge/iteration-03/chapters.json",
+      "bytes": 102996,
+      "sha256": "7cf094d840d5063f2f55371d56bc282d23cdbe61e92678fac257c2f34106b653"
+    },
+    {
+      "path": "data/knowledge/iteration-03/formal-map.json",
+      "bytes": 2383,
+      "sha256": "d574613aedb0271f74d641f46b1f2b467161d84d4b5aa5c8cd999b31f7bf8641"
+    },
+    {
+      "path": "data/knowledge/iteration-03/labs.json",
+      "bytes": 1928,
+      "sha256": "d05d42496d47d71614607803e1242bc2c7dc801123c230a3cfa261453e85c457"
+    },
+    {
+      "path": "data/knowledge/iteration-03/nodes.json",
+      "bytes": 18735,
+      "sha256": "203239457be2b3cf0dbf47d2b9187e03db7a3d64adf6ebf66e5049e5fe3e1e37"
+    },
+    {
+      "path": "data/knowledge/iteration-03/original-course-patches.json",
+      "bytes": 21904,
+      "sha256": "50a628c46ecac26b10761c3095c90ec98c33350b0d92d8cc1fde8ebe0c2685db"
+    },
+    {
+      "path": "data/knowledge/iteration-03/relation-removals.json",
+      "bytes": 794,
+      "sha256": "55ddabbefbe1a1c724d818bbd72c5b252e97bed38591522d7e31ccbd60de578a"
+    },
+    {
+      "path": "data/knowledge/iteration-03/relations.json",
+      "bytes": 10850,
+      "sha256": "f8ca4bd1620625dbb3677654300da3402195dbbeaa4d7b676c33886722c2a687"
+    },
+    {
+      "path": "data/knowledge/iteration-03/source-map.json",
+      "bytes": 29918,
+      "sha256": "201a462f3c4d5843030ab7e0194c3090de08f832cd6c973b54be4f9d7540b481"
+    },
+    {
+      "path": "data/knowledge/iteration-03/source-updates.json",
+      "bytes": 6374,
+      "sha256": "2c4c86a44d7543d0f1ab2785add3154582d027baff63400c0cd72dd53ff159d0"
+    },
+    {
+      "path": "data/knowledge/iteration-03/sources.json",
+      "bytes": 6825,
+      "sha256": "b2660debbed3b3171c02776bc27549d983a69b244f3471017d37d0b4b9b2a6d6"
+    },
+    {
+      "path": "data/knowledge/iteration-03/teaching.json",
+      "bytes": 76720,
+      "sha256": "1ac1ff7ce3f7b4037988f84e293e08475cd1fb0512f04cd57fdc529fee9f767c"
+    },
+    {
+      "path": "data/knowledge/iteration-04/author-course.py",
+      "bytes": 91575,
+      "sha256": "620d18de6e7dac4e70c57bb74deedc2fe0407f817e3df9c3ce8a563e57e3ca68"
+    },
+    {
+      "path": "data/knowledge/iteration-04/author-paths.py",
+      "bytes": 13556,
+      "sha256": "ada00766ff53eff2a5cbab630ba639f53be1c0afc6edac032cda7c1013ddf1aa"
+    },
+    {
+      "path": "data/knowledge/iteration-04/baseline-course-audit.json",
+      "bytes": 13864,
+      "sha256": "a251927dcbff11eb4d4fe66b29f7fe26b171ee8199a25b2c6603827d71b70724"
+    },
+    {
+      "path": "data/knowledge/iteration-04/baseline-node-ids.json",
+      "bytes": 1932,
+      "sha256": "251c456ad6c1253517e968bfb14d07b69fa62ee597500dd4d3b37db880498804"
+    },
+    {
+      "path": "data/knowledge/iteration-04/course-completion.json",
+      "bytes": 49477,
+      "sha256": "7abe272a02531104205e8c9b7de24d7af00fd02f185d43099d310f02aba7b384"
+    },
+    {
+      "path": "data/knowledge/iteration-04/course-gap-audit.json",
+      "bytes": 22566,
+      "sha256": "e56c39c941af574b9bafa93d82c6f90db15b6b6e4807419fa9fa75c3e04a887b"
+    },
+    {
+      "path": "data/knowledge/iteration-04/course-proof-index.json",
+      "bytes": 91209,
+      "sha256": "81b7ea6aab2f98e70c80f36bbfadfa3b8c6f49ac63b22f6f16274c6aea2c3bd8"
+    },
+    {
+      "path": "data/knowledge/iteration-04/course-statistics.json",
+      "bytes": 245,
+      "sha256": "c80cf9f0d071503bc94ed1bfde282c3261f3dec8d05001c4fc32b2196ba0cade"
+    },
+    {
+      "path": "data/knowledge/iteration-04/deepen-burau.py",
+      "bytes": 18271,
+      "sha256": "43e6f0d52124df58023b3280ffbc7f4f0067eb5a32933be917c66677e70f615f"
+    },
+    {
+      "path": "data/knowledge/iteration-04/deepen-foundations.py",
+      "bytes": 45404,
+      "sha256": "4cc43f660e48e48ad136b677ed8073de2983eb96e353ae52c45dfa70246030c4"
+    },
+    {
+      "path": "data/knowledge/iteration-04/finalize-course.py",
+      "bytes": 7826,
+      "sha256": "414e9b1a7451c9307356456987856a1b2df6f4167895d5c6263892fc8f19a520"
+    },
+    {
+      "path": "data/knowledge/iteration-04/theorem-review.json",
+      "bytes": 98537,
+      "sha256": "804833f482dc6933f9fc5ff484ef36e9a29aeaa334e40798ebbf1b8f0a0a27ef"
+    },
+    {
+      "path": "data/knowledge/lean-audit.json",
+      "bytes": 2203313,
+      "sha256": "6a34399ea41ce93d492c76493c1ccf24f60f8feb7eb97a0214d7b34d14292ebe"
+    },
+    {
+      "path": "data/knowledge/learning-paths.json",
+      "bytes": 6495,
+      "sha256": "9c95070c7a42bace4375c4a4987d8a165ba988162f98fb60461a57e492c793ca"
+    },
+    {
+      "path": "data/knowledge/nodes.json",
+      "bytes": 77198,
+      "sha256": "f72fd16f5af6f3511e2be8d80b08520adf44cb9e339cff60f87c30d741c0b36f"
+    },
+    {
+      "path": "data/knowledge/relations.json",
+      "bytes": 13666,
+      "sha256": "9c6cbefc23e0bed120b65b6724428e41918b29a4e56ff7ba88c187ebd0ba4bbd"
+    },
+    {
+      "path": "data/knowledge/source-map.json",
+      "bytes": 137273,
+      "sha256": "7563c09f5f753ec0107a62439011df53d0358371c32ee3e57f88373e2014b63e"
+    },
+    {
+      "path": "data/knowledge/sources.json",
+      "bytes": 50859,
+      "sha256": "8a803d1855e944c4bea1feeb584ddd237ec85bef302ca62ee3191c7acd75d274"
+    },
+    {
+      "path": "data/knowledge/teaching.json",
+      "bytes": 249071,
+      "sha256": "154d0ffd15e3507748564cd9b981b0ae1aee90e7356f9df5077a6d0ccf229835"
+    },
+    {
+      "path": "data/knowledge/theorems.json",
+      "bytes": 692326,
+      "sha256": "30bdf3e0a949dea87118a1a1f434c93c85c422304f9d60c01295699eeccbb89d"
+    },
+    {
+      "path": "data/schemas/braid.schema.json",
+      "bytes": 460,
+      "sha256": "fbe90cd0f01e3ee09ea5e2d9c3f15dd23116d1fcc0b6f9c8157a8d91f8fbdc09"
+    },
+    {
+      "path": "data/schemas/certificate.schema.json",
+      "bytes": 1247,
+      "sha256": "7357d15576e8230ac08dfbde12687dfa54ed704538674f40fac4fd21c57436bc"
+    },
+    {
+      "path": "data/schemas/curriculum.schema.json",
+      "bytes": 6812,
+      "sha256": "bf0fdd6d81d66915571a53455aa237a1b1765b9c77fd4c4aef6f9b7272d05578"
+    },
+    {
+      "path": "data/schemas/figure-panel.schema.json",
+      "bytes": 1240,
+      "sha256": "255ef46cc07dde69b8054bd0714a271b89a66986c0f0961434dcee344920c8f7"
+    },
+    {
+      "path": "data/schemas/knot-drawing.schema.json",
+      "bytes": 3100,
+      "sha256": "f43b7e5146cbe7443def9e8409a388558bc99f4b8708cff833dbe37a474d5d18"
+    },
+    {
+      "path": "data/schemas/knowledge-graph.schema.json",
+      "bytes": 8356,
+      "sha256": "8cbea77744de20bf73f67bbeeac7c57ed3d9a4d423f1178823c9519ff618ab7f"
+    },
+    {
+      "path": "data/schemas/lean-audit.schema.json",
+      "bytes": 2046,
+      "sha256": "d5792e36fb5acf955847ef5b9de29f671bca1a2f2534f5639c614e3f99557e5c"
+    },
+    {
+      "path": "data/schemas/smoothing-state.schema.json",
+      "bytes": 2047,
+      "sha256": "d5494291aaa4b0e9de612d4577961517e96ef2c5248bcd78f2a7c08ed5da7512"
+    },
+    {
+      "path": "data/schemas/sources.schema.json",
+      "bytes": 6205,
+      "sha256": "6aeacbdf286e66da2674a04fe4f066e12436c41ec7ca0f43c65f1e2095ac07d8"
+    },
+    {
+      "path": "formalization/Audit.lean",
+      "bytes": 19232,
+      "sha256": "ecea71f5d9a1327320b4c25acb6599e4c5b70344f7da2690b6ac097922fb4b50"
+    },
+    {
+      "path": "formalization/KnotLab.lean",
+      "bytes": 614,
+      "sha256": "2ddbfd21422b0486e6a790fdb62b96694f178618febc12a173b94dd5e559470e"
+    },
+    {
+      "path": "formalization/KnotLab/AnnularBraid.lean",
+      "bytes": 7236,
+      "sha256": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e"
+    },
+    {
+      "path": "formalization/KnotLab/AnnularStateSum.lean",
+      "bytes": 6677,
+      "sha256": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337"
+    },
+    {
+      "path": "formalization/KnotLab/Braid.lean",
+      "bytes": 1965,
+      "sha256": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3"
+    },
+    {
+      "path": "formalization/KnotLab/BraidGluing.lean",
+      "bytes": 21506,
+      "sha256": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4"
+    },
+    {
+      "path": "formalization/KnotLab/BraidMatching.lean",
+      "bytes": 13354,
+      "sha256": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff"
+    },
+    {
+      "path": "formalization/KnotLab/BraidState.lean",
+      "bytes": 14377,
+      "sha256": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277"
+    },
+    {
+      "path": "formalization/KnotLab/Certificates.lean",
+      "bytes": 3223,
+      "sha256": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b"
+    },
+    {
+      "path": "formalization/KnotLab/ClassicalCourse.lean",
+      "bytes": 5139,
+      "sha256": "86adedea2743b98fa602ee8c2fd1447cd508937787bedd1f2d92bcf9b93b4803"
+    },
+    {
+      "path": "formalization/KnotLab/FiniteConnectivity.lean",
+      "bytes": 9624,
+      "sha256": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04"
+    },
+    {
+      "path": "formalization/KnotLab/FoxAlexanderExamples.lean",
+      "bytes": 1897,
+      "sha256": "88e00b617fbbda535bcb60b768aa4b286d1be21a8a439d9d58b4d2f28115e135"
+    },
+    {
+      "path": "formalization/KnotLab/FoxDerivative.lean",
+      "bytes": 9940,
+      "sha256": "9ad9a735396f5c6430c1ea6aea65ebc9bb99bee8b1757564003275f9c1d72efe"
+    },
+    {
+      "path": "formalization/KnotLab/Gluing.lean",
+      "bytes": 17346,
+      "sha256": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74"
+    },
+    {
+      "path": "formalization/KnotLab/GluingAssociativity.lean",
+      "bytes": 32125,
+      "sha256": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4"
+    },
+    {
+      "path": "formalization/KnotLab/GluingClosure.lean",
+      "bytes": 6377,
+      "sha256": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d"
+    },
+    {
+      "path": "formalization/KnotLab/GluingIdentity.lean",
+      "bytes": 6846,
+      "sha256": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8"
+    },
+    {
+      "path": "formalization/KnotLab/GluingPaths.lean",
+      "bytes": 11210,
+      "sha256": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc"
+    },
+    {
+      "path": "formalization/KnotLab/GluingPlanarity.lean",
+      "bytes": 17959,
+      "sha256": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223"
+    },
+    {
+      "path": "formalization/KnotLab/GroupCourse.lean",
+      "bytes": 2700,
+      "sha256": "bc76f15dd42236523b78e38fb683f6c48b53cb623af5df6d0eba7655ab57a51f"
+    },
+    {
+      "path": "formalization/KnotLab/LessonExamples.lean",
+      "bytes": 4031,
+      "sha256": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingAlgebra.lean",
+      "bytes": 7722,
+      "sha256": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingConnectivity.lean",
+      "bytes": 3331,
+      "sha256": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingStates.lean",
+      "bytes": 8044,
+      "sha256": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingSurgery.lean",
+      "bytes": 15402,
+      "sha256": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e"
+    },
+    {
+      "path": "formalization/KnotLab/PeripheralAlgebra.lean",
+      "bytes": 2340,
+      "sha256": "255ce8537471fb3f532dabfe8bb42d0501436beeaad8dd85e9ada19bf89c0061"
+    },
+    {
+      "path": "formalization/KnotLab/PortDiagram.lean",
+      "bytes": 34693,
+      "sha256": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b"
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingCheck.lean",
+      "bytes": 11903,
+      "sha256": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9"
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingWeight.lean",
+      "bytes": 3274,
+      "sha256": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119"
+    },
+    {
+      "path": "formalization/KnotLab/StateWiring.lean",
+      "bytes": 6246,
+      "sha256": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98"
+    },
+    {
+      "path": "formalization/KnotLab/Surgery.lean",
+      "bytes": 13813,
+      "sha256": "95845725975e98aa2166ab37d5287ff4f5b15437041c68d8c4c04ddd26d9802e"
+    },
+    {
+      "path": "formalization/KnotLab/Tangle.lean",
+      "bytes": 15836,
+      "sha256": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50"
+    },
+    {
+      "path": "formalization/KnotLab/TemperleyLieb.lean",
+      "bytes": 3106,
+      "sha256": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53"
+    },
+    {
+      "path": "formalization/KnotLab/TwoStrand.lean",
+      "bytes": 8470,
+      "sha256": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e"
+    },
+    {
+      "path": "formalization/KnotLab/VerticalStack.lean",
+      "bytes": 4255,
+      "sha256": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b"
+    },
+    {
+      "path": "formalization/KnotLab/VerticalUnit.lean",
+      "bytes": 11305,
+      "sha256": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736"
+    },
+    {
+      "path": "formalization/Main.lean",
+      "bytes": 4764,
+      "sha256": "ead2ea0121486e7071aa1585e96f0da297b08c13e5f8a780da05d94dad4206b7"
+    },
+    {
+      "path": "formalization/lake-manifest.json",
+      "bytes": 3099,
+      "sha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d"
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "bytes": 262,
+      "sha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d"
+    },
+    {
+      "path": "formalization/lean-toolchain",
+      "bytes": 25,
+      "sha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 49750,
+      "sha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1804,
+      "sha256": "e913f36dd3931f8af105f5085913a480d53f88ad7aeef3a7923793bafe663d24"
+    },
+    {
+      "path": "packages/certificate-engine/r2.ts",
+      "bytes": 4138,
+      "sha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909"
+    },
+    {
+      "path": "packages/certificate-engine/smoothing.ts",
+      "bytes": 520,
+      "sha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066"
+    },
+    {
+      "path": "packages/diagram-engine/diagram.ts",
+      "bytes": 6663,
+      "sha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213"
+    },
+    {
+      "path": "packages/diagram-engine/tangle.ts",
+      "bytes": 4793,
+      "sha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f"
+    },
+    {
+      "path": "packages/geometry-engine/crossing-neighborhood.ts",
+      "bytes": 2734,
+      "sha256": "e62fa2a70fe8cbe9269b935680b6aa9b5c21fe9c8fea75bf8ae63217d1db3fa6"
+    },
+    {
+      "path": "packages/geometry-engine/drawing-examples.ts",
+      "bytes": 3710,
+      "sha256": "6cc617ba42a97a6e79591550334d234396e781b15818452c9f4dc7935a917d3e"
+    },
+    {
+      "path": "packages/geometry-engine/drawing.ts",
+      "bytes": 16598,
+      "sha256": "90b2900152a6dbbb5d43ce747a7d1c89b9552f9a37d4e1d6b05e0043e9f321d6"
+    },
+    {
+      "path": "packages/geometry-engine/embedding.ts",
+      "bytes": 6796,
+      "sha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a"
+    },
+    {
+      "path": "packages/geometry-engine/projection.ts",
+      "bytes": 7319,
+      "sha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1"
+    },
+    {
+      "path": "packages/geometry-engine/rii.ts",
+      "bytes": 11418,
+      "sha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0"
+    },
+    {
+      "path": "packages/knot-model/braid.ts",
+      "bytes": 2911,
+      "sha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e"
+    },
+    {
+      "path": "packages/knot-model/diagram.ts",
+      "bytes": 1402,
+      "sha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa"
+    },
+    {
+      "path": "packages/knowledge-engine/curriculum.ts",
+      "bytes": 2372,
+      "sha256": "b85e930f664252da75a84bb2438389844f47dcd284719fb3e30ee20347b0aeb1"
+    },
+    {
+      "path": "packages/knowledge-engine/knowledge.ts",
+      "bytes": 7111,
+      "sha256": "9c4244e6e0fc008f3ff13c0cf1b39d469a02daf4e485c8b45b00ff42e450360a"
+    },
+    {
+      "path": "packages/knowledge-engine/search.ts",
+      "bytes": 1906,
+      "sha256": "712eede06932f6f2bf2757d0ef6db491159a48e54b4130e556c63b53c7eaa17f"
+    },
+    {
+      "path": "packages/knowledge-engine/sources.ts",
+      "bytes": 1711,
+      "sha256": "c5a2685f07eb9739fd63aca32d999235b1aec227f74317cdc2d9f365cd71d876"
+    },
+    {
+      "path": "packages/knowledge-engine/theorems.ts",
+      "bytes": 2204,
+      "sha256": "6cdb3af56d4607891f059192211dabb6cf05745b4fc84d01971874b50ba976b2"
+    },
+    {
+      "path": "packages/math-core/disjoint-set.ts",
+      "bytes": 613,
+      "sha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95"
+    },
+    {
+      "path": "packages/math-core/laurent.ts",
+      "bytes": 4224,
+      "sha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b"
+    },
+    {
+      "path": "packages/polynomial-engine/alexander.ts",
+      "bytes": 4648,
+      "sha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d"
+    },
+    {
+      "path": "packages/polynomial-engine/bracket.ts",
+      "bytes": 4013,
+      "sha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d"
+    },
+    {
+      "path": "packages/polynomial-engine/calculation.ts",
+      "bytes": 3034,
+      "sha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8"
+    },
+    {
+      "path": "packages/polynomial-engine/drawing-calculation.ts",
+      "bytes": 2898,
+      "sha256": "38d3e31a18286e4b368f3c9c7688710df3208194c567de0a916331800ac414d8"
+    },
+    {
+      "path": "packages/polynomial-engine/fox-alexander.ts",
+      "bytes": 9858,
+      "sha256": "e29a8557fe82e768f653f6dc09036449bab896e826622c2f9533ee444cf6f447"
+    },
+    {
+      "path": "packages/polynomial-engine/tangle-bracket.ts",
+      "bytes": 3740,
+      "sha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c"
+    },
+    {
+      "path": "packages/surgery-engine/diagram-wirtinger.ts",
+      "bytes": 7708,
+      "sha256": "96255dd5603edfc2060e0686eb747c0f9829b0d98be13f972ccb2dc78fa434dc"
+    },
+    {
+      "path": "packages/surgery-engine/index.ts",
+      "bytes": 107,
+      "sha256": "2e22ca10d24d49cbc389e760492e183c5b959cd47e3634eea95bf666fdc7d3e4"
+    },
+    {
+      "path": "packages/surgery-engine/integer.ts",
+      "bytes": 3361,
+      "sha256": "5b498ebe92f16a2ed5de5d26e17c21ee16aaa610fd80d262e9d79847e0ce4c1c"
+    },
+    {
+      "path": "packages/surgery-engine/slopes.ts",
+      "bytes": 2320,
+      "sha256": "2f67b0b2785888486abb779e5f9d348ef022b8ef8bb39c52b792433e55da4de3"
+    },
+    {
+      "path": "packages/surgery-engine/smith.ts",
+      "bytes": 8090,
+      "sha256": "39563dfa69121cf947a234a9f2ff5d3d4243760e8321b673efc33933ec1bcfb9"
+    },
+    {
+      "path": "packages/surgery-engine/wirtinger.ts",
+      "bytes": 7091,
+      "sha256": "46d8b9846f3a3384a53089f70bd4ae691a3f95383ecf87cf197f7111dc4820f1"
+    },
+    {
+      "path": "playwright.config.ts",
+      "bytes": 877,
+      "sha256": "b013854a39710a67ee9ba7efe8d30fb6482eec67e098a1c24bc66d95c4306e2d"
+    },
+    {
+      "path": "playwright.static.config.ts",
+      "bytes": 1012,
+      "sha256": "c36b22bce3d63f7f34c8e13c82753f63f6aa18ead44fb9cbb71102f0393ee15c"
+    },
+    {
+      "path": "scripts/Install-KnotLabShortcuts.ps1",
+      "bytes": 1515,
+      "sha256": "5a6da616f6b118680581daf83180849291e1ad53fd5ecc3146b68315b1e16eb0"
+    },
+    {
+      "path": "scripts/Start-KnotLab.ps1",
+      "bytes": 2881,
+      "sha256": "32911bbe0278b9b014062cbd0b5d5126040725095126762970a216ad36efd656"
+    },
+    {
+      "path": "scripts/author-theorem-reviews.py",
+      "bytes": 55613,
+      "sha256": "04985d4b868bf7bd1c1c3ede22f7bb4548791e15554be63feb33182eb3c83dda"
+    },
+    {
+      "path": "scripts/build-theorem-registry.mjs",
+      "bytes": 16173,
+      "sha256": "d2d9301e436192765eca7936bb2f40bcb2d7f13bb8c0d5053c194b5dfad4a4aa"
+    },
+    {
+      "path": "scripts/capture-evidence.mjs",
+      "bytes": 5587,
+      "sha256": "0a6817cf14b204e328d028c7474edb9da15c64c9ef0ed3c8db0cba3ddfa0e586"
+    },
+    {
+      "path": "scripts/capture-iteration03.mjs",
+      "bytes": 4514,
+      "sha256": "f2358c914bc59d9d436e7ff1590a28d421302717af4f7ebbe85ec265698cab5d"
+    },
+    {
+      "path": "scripts/capture-iteration04.mjs",
+      "bytes": 8434,
+      "sha256": "9ff00ce98eca9ff285e71da014b97d8c69c9530b4b677082b616c4c4f4c74cd5"
+    },
+    {
+      "path": "scripts/capture-reader-baseline.mjs",
+      "bytes": 11358,
+      "sha256": "4dd52b1be0ef7d3e4495eaa133321c6d40c094ebb3a08a67b14f767724505363"
+    },
+    {
+      "path": "scripts/capture-reader-release.mjs",
+      "bytes": 25118,
+      "sha256": "2d84e961248e782cec2bcbb71b3f6036ce7335c9ec2ff200bb92a845daccb217"
+    },
+    {
+      "path": "scripts/capture-release-details.mjs",
+      "bytes": 6187,
+      "sha256": "72c4fd504c5299eff8204b993b848bbcc144c53bbd49524ad49f1ea414f9f865"
+    },
+    {
+      "path": "scripts/check-package.py",
+      "bytes": 1021,
+      "sha256": "0c8cf140a7e41a26b93ad444b7ad95d895671ddd856bfa7adaf4df104ef22f1a"
+    },
+    {
+      "path": "scripts/check-release-freeze.py",
+      "bytes": 1637,
+      "sha256": "80fcf9ced9d441a7de85a80ae3e3e593070a1400fc2c45503a1fe1becb5004ee"
+    },
+    {
+      "path": "scripts/export-course-cases.mjs",
+      "bytes": 5394,
+      "sha256": "58fc5e85956d4b19dd08bff63b2273ecd279c9b0228c22ef6123ab2c9a62b4fe"
+    },
+    {
+      "path": "scripts/export-drawing-casebook.mjs",
+      "bytes": 14417,
+      "sha256": "3b8a30fdc0da85ace857ce6ce6a14e63ca2e0b4d4b3222a8865e616336323921"
+    },
+    {
+      "path": "scripts/export-drawing-examples.mjs",
+      "bytes": 920,
+      "sha256": "15baa1b67f115c7f8b7efda7b09376245935f4d473bd675f8234d31a1953893c"
+    },
+    {
+      "path": "scripts/formal-sources.mjs",
+      "bytes": 1373,
+      "sha256": "0157a7a0f989e74553d314398b3afcbb9fcfd6c2e9f774bd186d00f999567bf5"
+    },
+    {
+      "path": "scripts/formalize.mjs",
+      "bytes": 8344,
+      "sha256": "2064a06e9a587d02d3b5cef052452825f7d47347a6a7812092391bc5badb7840"
+    },
+    {
+      "path": "scripts/freeze-release.py",
+      "bytes": 7076,
+      "sha256": "f0949f9916c1ffe9ac31a09cf84938f9554a51e8c0b5bbc394971a78338982b4"
+    },
+    {
+      "path": "scripts/lean-declaration-index.mjs",
+      "bytes": 2232,
+      "sha256": "b7d089bde086de11fc83268875d6347f04c4932da4871878d88e033f42dcbed7"
+    },
+    {
+      "path": "scripts/merge-iteration01.mjs",
+      "bytes": 3549,
+      "sha256": "938a09d5363251f0c816d914a2b6efb3ad577217dde59405e79411de6d0c8a4d"
+    },
+    {
+      "path": "scripts/merge-iteration03.mjs",
+      "bytes": 4968,
+      "sha256": "172105325caf4efda8a3917d8dc405480b6a639bbe4a89925e7377c0ebdd87fc"
+    },
+    {
+      "path": "scripts/package-release.py",
+      "bytes": 5063,
+      "sha256": "9de121a8f6f2ade279bc7bb1693e74ddc1bc8f6d1b4ac40e587a2430c5b980c3"
+    },
+    {
+      "path": "scripts/release-inventory.py",
+      "bytes": 3619,
+      "sha256": "919f27fe57ce9f477dce5c69a529177d7b5ddd7ecb687aa95d2c115f21efcc14"
+    },
+    {
+      "path": "scripts/serve-static.mjs",
+      "bytes": 2918,
+      "sha256": "5181cca7eb4356bd1b6d1c7b078831e7a145b8b44167b691d4bf94869e07953c"
+    },
+    {
+      "path": "scripts/validate-data.mjs",
+      "bytes": 11407,
+      "sha256": "fa4e7106379a689b2435d24faba4ec3fed04e1457798b2a02e5faee580aba136"
+    },
+    {
+      "path": "scripts/validate-drawings.mjs",
+      "bytes": 2262,
+      "sha256": "fefeb78e46ccc31e43b14b6bd77f2a1f413866dbb6b596b32669756eef1fe7b5"
+    },
+    {
+      "path": "scripts/validate-theorems.mjs",
+      "bytes": 5216,
+      "sha256": "0563c96719b10848075d0f18bc00414bcf2f95259212fee19b099fd73045d8c1"
+    },
+    {
+      "path": "scripts/verify-archive.py",
+      "bytes": 11207,
+      "sha256": "59946fe57dc3b698e4fb238534104da26907bdf65c73b215a4e805a06772a064"
+    },
+    {
+      "path": "scripts/write-theorem-report.mjs",
+      "bytes": 13234,
+      "sha256": "1c77b3a266bb13aab84e8fd95ecdd78f59460c573ae9580c58be35e9bc9f649a"
+    },
+    {
+      "path": "tests/benchmarks/kernel.benchmark.test.ts",
+      "bytes": 3280,
+      "sha256": "b2a927aff4c141732b6f538da4a8cf0c618063fbc9c5d03ef4d2728fd53ca0f0"
+    },
+    {
+      "path": "tests/benchmarks/legacy-bracket.ts",
+      "bytes": 2389,
+      "sha256": "f1df90d4f2fffe6e9a564ca7f0a165492d842e831e19b1a8ff6958da26e8da69"
+    },
+    {
+      "path": "tests/e2e/academy.spec.ts",
+      "bytes": 9549,
+      "sha256": "55195de7b6934ff7ee8527bc11421d2fca5df93cc7ba563e7af12ffda327007c"
+    },
+    {
+      "path": "tests/e2e/course.spec.ts",
+      "bytes": 21702,
+      "sha256": "e4d5086d2e283e5b8a1db494c66718cdbd7406e6b869c90160bc6c0c2cee3a6e"
+    },
+    {
+      "path": "tests/e2e/drawing-navigation.spec.ts",
+      "bytes": 2601,
+      "sha256": "6aee16cadc4a27820b370299bdb53840de7f57817ab36228749a63a78de6abc8"
+    },
+    {
+      "path": "tests/e2e/drawing-reliability.spec.ts",
+      "bytes": 9928,
+      "sha256": "262ee6e9b96310bc6eb33f096a737fda761919b66aaf949d65a765d4041a51ca"
+    },
+    {
+      "path": "tests/e2e/drawing-support.ts",
+      "bytes": 2854,
+      "sha256": "08be265827ea7e13dbe3fd767f12bb6564958215df892decb7a8df237b2f98a2"
+    },
+    {
+      "path": "tests/e2e/drawing-worker.spec.ts",
+      "bytes": 6697,
+      "sha256": "fcc335111504cccdee7d347bdd10a92d9e6a02caa90720e580a9d4254be8e83a"
+    },
+    {
+      "path": "tests/e2e/drawing.spec.ts",
+      "bytes": 12608,
+      "sha256": "b0ca77093a4f4165de4cbf022968b01ccae01575088affc67ab20f7f8270a5e0"
+    },
+    {
+      "path": "tests/e2e/kernel.spec.ts",
+      "bytes": 6524,
+      "sha256": "176dd1b321c48674e037c71fcf334c6f5416fb55c5f6034a69130a14353b288a"
+    },
+    {
+      "path": "tests/e2e/knowledge-workbench.spec.ts",
+      "bytes": 10050,
+      "sha256": "40d4340e1459e361246f2388a4d7043aba56f7f17fd557073eb17908cbf867d0"
+    },
+    {
+      "path": "tests/e2e/lab.spec.ts",
+      "bytes": 32035,
+      "sha256": "883706c81ab615997bc8320baf854ad83c1c28d5f1e161e2c12e39b5b26d8cf8"
+    },
+    {
+      "path": "tests/e2e/learning-paths.spec.ts",
+      "bytes": 7916,
+      "sha256": "0ad836dcc543f5b57567c13b6a84eaef02a806aa7c2aa60d35454d133e1f0eb5"
+    },
+    {
+      "path": "tests/e2e/proof-registry.spec.ts",
+      "bytes": 5278,
+      "sha256": "539f37f5c3e8c3e339ae174371c64c825d5d3ce27b4d1d35bb5c20edd6154ba2"
+    },
+    {
+      "path": "tests/e2e/reader-scroll.spec.ts",
+      "bytes": 18234,
+      "sha256": "c424c695178b428d862dad3de494cab1246eb3413e9d0e41b58c6b03320101e5"
+    },
+    {
+      "path": "tests/e2e/reading-release.spec.ts",
+      "bytes": 7725,
+      "sha256": "0f3f240f3ddb5d119eaaf9d7bc60bc411b034cdcbb0b3cba21355a2abf8545fc"
+    },
+    {
+      "path": "tests/e2e/real-lean.spec.ts",
+      "bytes": 8561,
+      "sha256": "2ccea032872d40bab32e5a2a095e45dd8d98e340fa651d89c358919a9c760710"
+    },
+    {
+      "path": "tests/e2e/support.ts",
+      "bytes": 1033,
+      "sha256": "66d7d393d9885813c5e575991b76b72c20c65f15c48aaf2889fdcb438e1706d0"
+    },
+    {
+      "path": "tests/e2e/surgery-worker.spec.ts",
+      "bytes": 7251,
+      "sha256": "af0e21dbafe127cdd20c5ef8c32dd51cf23b304a4889ef9cde8cf94077cc6cc4"
+    },
+    {
+      "path": "tests/e2e/surgery.spec.ts",
+      "bytes": 16773,
+      "sha256": "510596b31cc8f20b8f212f06998cd68dd957bfc9c1ca272acdd9a665dd788439"
+    },
+    {
+      "path": "tests/e2e/wirtinger.spec.ts",
+      "bytes": 5094,
+      "sha256": "eefe5c443c006d1ed230c60cbcb0f9a23b6ecb4334f0b680950d6b0ff8b2c53c"
+    },
+    {
+      "path": "tests/fixtures/r2-cases.json",
+      "bytes": 2124,
+      "sha256": "e47f8d0b9a83eb3faf5c43fb0ad1ca8053dc01a6a069a3b6a9a61c4ed91ea694"
+    },
+    {
+      "path": "tests/fixtures/smoothing-cases.json",
+      "bytes": 4830,
+      "sha256": "fa75ad598f593501663569af49d196606f2c6a7587e0e71c186ca5f3093a19e4"
+    },
+    {
+      "path": "tests/fixtures/twelve-crossing-drawing.ts",
+      "bytes": 2242,
+      "sha256": "51f00b142744ff57539e34fff623ef21feee277f4046469ed66d99a3d3bfa902"
+    },
+    {
+      "path": "tests/static/academy-proofs.spec.ts",
+      "bytes": 1873,
+      "sha256": "c49028fd4abd724979a59ad20728ad5f411466aff979dbd56f8d5728c83e8c80"
+    },
+    {
+      "path": "tests/static/drawing.spec.ts",
+      "bytes": 3249,
+      "sha256": "eba7addf19755b978506ef82cae45dc0141fb29c4d391e222c44a76cc64f3fad"
+    },
+    {
+      "path": "tests/static/site.spec.ts",
+      "bytes": 7562,
+      "sha256": "6856b152b7290c37db0375eaf15802a5b660cb8ca386bdf64a060d7dfc74e7a1"
+    },
+    {
+      "path": "tests/static/surgery.spec.ts",
+      "bytes": 3848,
+      "sha256": "5b6521c474928016536579ec0c8470a41156158846c8e93caf017bd7ec0cdbb2"
+    },
+    {
+      "path": "tests/unit/alexander.test.ts",
+      "bytes": 2983,
+      "sha256": "f0fc671d4a35f30678455b4904055969e4891cf97d7e445e9025fabcfcb5ed4b"
+    },
+    {
+      "path": "tests/unit/calculation.test.ts",
+      "bytes": 7054,
+      "sha256": "f07b7dec1a64671b329f55f760c39f8dc69dc4dda3020ec57faa7a3268512aeb"
+    },
+    {
+      "path": "tests/unit/drawing-alexander.test.ts",
+      "bytes": 8062,
+      "sha256": "b144656a53147d76d0161cd063a92d01095cb54f4c687ec8f681cd671cd7b1cb"
+    },
+    {
+      "path": "tests/unit/drawing-calculation.test.ts",
+      "bytes": 2174,
+      "sha256": "36aa4fc93dc7745b73f76772a12337fb56fb5ad643008ccec9fb25ee561ba8cf"
+    },
+    {
+      "path": "tests/unit/drawing-reliability.test.ts",
+      "bytes": 6795,
+      "sha256": "51e763deb9775aa9f00271d54abe85b9283fd2f1e069b0903b84b35733180e75"
+    },
+    {
+      "path": "tests/unit/drawing.test.ts",
+      "bytes": 4214,
+      "sha256": "e0edde689006b25a34ba461cbeacf04f5bece636a8bfea0fc95a9f13758fe373"
+    },
+    {
+      "path": "tests/unit/fox-alexander.test.ts",
+      "bytes": 16995,
+      "sha256": "2480cbfa46c76e927b8386c94634afdf4cd4906c2c8d0e7b8740c966dcb2529c"
+    },
+    {
+      "path": "tests/unit/knowledge.test.ts",
+      "bytes": 7253,
+      "sha256": "80ad89e736dae946d95f92f86e9ca0f3761034a292083dfb0668f9fa003baa93"
+    },
+    {
+      "path": "tests/unit/learning-paths.test.ts",
+      "bytes": 10151,
+      "sha256": "5010a47465eaa6dc1008c4040b2015933cd27b115a1e664e4dde25ef48957c04"
+    },
+    {
+      "path": "tests/unit/mathematics.test.ts",
+      "bytes": 7861,
+      "sha256": "3e0fde6f18158cc9d2967c281a3395d36346bc2c0544d8d59e7b6dc076622bbf"
+    },
+    {
+      "path": "tests/unit/rii-geometry.test.ts",
+      "bytes": 5796,
+      "sha256": "6f474b432045d6028a4db758c2c9ba94c5469c7f5c3bbb216d5fc362ae288649"
+    },
+    {
+      "path": "tests/unit/smoothing-view.test.ts",
+      "bytes": 3253,
+      "sha256": "005416203984a191d9c31bc2e49d9897b53338be1dd8295c438841be8f2438d5"
+    },
+    {
+      "path": "tests/unit/surgery.test.ts",
+      "bytes": 10738,
+      "sha256": "62835295f307c3a99e9cf7d43976340aa0a6b2f0445d989b5c5842afe1e56174"
+    },
+    {
+      "path": "tests/unit/tangle.test.ts",
+      "bytes": 10975,
+      "sha256": "1808c4c47deb05b365f20c44f45025d209ce38cd55fc647a0125021189c34223"
+    },
+    {
+      "path": "tests/unit/theorem-registry.test.ts",
+      "bytes": 4161,
+      "sha256": "706b1f6b7b16972bdc4b66b23aca424436300aec23210c44f7794785cabfb1b1"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 464,
+      "sha256": "33884eafb12fcd92a0a271b77af49b86ccdb50c1b855bb4d5d6e5b4bb5592890"
+    }
+  ],
+  "dist": [
+    {
+      "path": "apps/web/dist/LICENSE.txt",
+      "bytes": 1077,
+      "sha256": "f05c584961c71dbf299c7e20f4b0ac2d9b37c75d6b228ff85af72f8536dcd955"
+    },
+    {
+      "path": "apps/web/dist/THIRD_PARTY_NOTICES.md",
+      "bytes": 28105,
+      "sha256": "f79d97f8fd77d162ccc262c215c28b432b6445ce573c53477b4f02a3b3f77145"
+    },
+    {
+      "path": "apps/web/dist/assets/AnnularBraid-Cxb1ZVSJ.js",
+      "bytes": 7274,
+      "sha256": "ec9d5a0869d5d6bf6f74351720129e6231777d8b28ab2e012975293e3f05ab7b"
+    },
+    {
+      "path": "apps/web/dist/assets/AnnularStateSum-CFtvsJTV.js",
+      "bytes": 6707,
+      "sha256": "146da7a696e5b7dd7d7567bb8c3b9f196041fc89dd7308e0ab546a01f5d58c6b"
+    },
+    {
+      "path": "apps/web/dist/assets/Braid-BYF__HwZ.js",
+      "bytes": 2001,
+      "sha256": "a46d40d8fe7df642407d7286741e7dcfe45a4bc5ae3794c634c836ed5c1fbab4"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidGluing-D_gckPjh.js",
+      "bytes": 21538,
+      "sha256": "bbe5d8dfb386caca2db771feea63870e87b6f5d1190acc62a9def0824571a82c"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidMatching-DnNjHkEx.js",
+      "bytes": 13400,
+      "sha256": "741807874b30ad2e3dc80a028f68c4a9fd5f073d9f1a754bd9118e7403c51fb5"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidState-lZs8a0Iz.js",
+      "bytes": 14407,
+      "sha256": "bd3e5ed66b71c8b9d13df9e7b5c6ae6668496ab27c8cec26d6c2b9043b186907"
+    },
+    {
+      "path": "apps/web/dist/assets/Certificates-DMqWdP3R.js",
+      "bytes": 3255,
+      "sha256": "5d6f65ee7dff4f8a13e333f6258a42f3fcfe56f211bc353165155cf25cd11bfa"
+    },
+    {
+      "path": "apps/web/dist/assets/ClassicalCourse-Do0SHjQ2.js",
+      "bytes": 5169,
+      "sha256": "40b62493e3021f199b25c7fb25aa6642091531e520b58dbee34902f61720eab1"
+    },
+    {
+      "path": "apps/web/dist/assets/DrawingWorkbench-D_L5oFpd.js",
+      "bytes": 51310,
+      "sha256": "552415f93663ea58a077ab3aff2055ea33041f89747aabd472e38edfd3676186"
+    },
+    {
+      "path": "apps/web/dist/assets/DrawingWorkbench-XJQQYL9n.css",
+      "bytes": 10221,
+      "sha256": "cd765af58ecc4c04a76adf37f395d5f82c8e87f56485d9d14564ee959a51fd23"
+    },
+    {
+      "path": "apps/web/dist/assets/FiniteConnectivity-BH2YPJNS.js",
+      "bytes": 9656,
+      "sha256": "2ccf541004caaf7af7757b181f4dc83e191a3499ff5ab2e37985cec8811aedfa"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxAlexanderExamples-D4LJaecc.js",
+      "bytes": 1927,
+      "sha256": "42cdb3e46675c0923beb3f2689855ef6047b7f21fe8df04373337047b5142ba7"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxDerivative-BEhTiNWN.js",
+      "bytes": 9986,
+      "sha256": "9091faf5fbb6b0947182b214491289c3cc1ca6b89faa66d6bd9c1c7fd5a1b03f"
+    },
+    {
+      "path": "apps/web/dist/assets/GeometryView-Bhsj4dUF.js",
+      "bytes": 543207,
+      "sha256": "4eaba0a3bcdd0e7d1abba73f3d7d14dd319ef868d10c295208afe6e39c59d249"
+    },
+    {
+      "path": "apps/web/dist/assets/Gluing-75aI7Ko9.js",
+      "bytes": 17386,
+      "sha256": "43d42f5c1b8b64182c1d006e5ffb97ad8ad6b16f2ee2f33d5b96a8076cfe87af"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingAssociativity-CQEdOIUu.js",
+      "bytes": 32155,
+      "sha256": "6c97f789f47ce59c54f63a8370eaef9759f5cd2a165582481ed29ef9c657d0fb"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingClosure-BTD3hbkz.js",
+      "bytes": 6409,
+      "sha256": "6d25a228fe8cb7afb4962da1a4054e0b03d2986b741db59175d36000a19f4269"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingIdentity-CmjXISIl.js",
+      "bytes": 6876,
+      "sha256": "5e0a1420142fc16822b9b0a5767c5fdaaec5fb344284e6432822ac4bd89c3e04"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingPaths-DQ8WJcJn.js",
+      "bytes": 11242,
+      "sha256": "e569dbcc534dc2464aeac942d53836774d5f91bd5a6e273e3b5c788fcefbd61f"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingPlanarity-QGIZocJm.js",
+      "bytes": 17991,
+      "sha256": "d13686fb7bcafd8c42e95737e4ced32b24952dbb5b8a7e47da6288d588c6fa51"
+    },
+    {
+      "path": "apps/web/dist/assets/GroupCourse-Cxlpj1tU.js",
+      "bytes": 2730,
+      "sha256": "215f2d92c80995fc89a1dd10459b1fcda8c4fdad4d1172b7124ef0365336292d"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+      "bytes": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+      "bytes": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+      "bytes": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+      "bytes": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+      "bytes": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+      "bytes": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+      "bytes": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+      "bytes": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+      "bytes": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+      "bytes": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+      "bytes": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+      "bytes": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+      "bytes": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+      "bytes": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+      "bytes": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+      "bytes": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+      "bytes": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+      "bytes": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+      "bytes": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+      "bytes": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+      "bytes": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+      "bytes": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+      "bytes": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+      "bytes": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "bytes": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+      "bytes": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+      "bytes": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+      "bytes": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+      "bytes": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+      "bytes": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+      "bytes": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+      "bytes": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "bytes": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+      "bytes": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+      "bytes": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+      "bytes": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+      "bytes": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+      "bytes": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+      "bytes": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+      "bytes": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+      "bytes": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+      "bytes": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+      "bytes": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+      "bytes": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-D5yQViql.woff",
+      "bytes": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-C195tn64.woff",
+      "bytes": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+      "bytes": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "bytes": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+      "bytes": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+      "bytes": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+      "bytes": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+      "bytes": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+      "bytes": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+      "bytes": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+      "bytes": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+      "bytes": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+      "bytes": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+      "bytes": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+      "bytes": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    {
+      "path": "apps/web/dist/assets/KnowledgeTeaching-BIHEAGpm.js",
+      "bytes": 196269,
+      "sha256": "1b3676fe4c213621ed28671f7622d5bd05296dfa2e0bda2dd05ad7116937f96e"
+    },
+    {
+      "path": "apps/web/dist/assets/LearningRoadmap-CTEiaGCe.js",
+      "bytes": 49652,
+      "sha256": "f045e7a097f6f6cb379f465393bd88235661848c83d50c355feb1e293f006b14"
+    },
+    {
+      "path": "apps/web/dist/assets/LessonExamples-C40b1k3m.js",
+      "bytes": 4061,
+      "sha256": "03c35d03fc2350f528af368e5d648ce3a2785174a7a63908a3273261d96e4d2a"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingAlgebra-D3W4Y3Wo.js",
+      "bytes": 7758,
+      "sha256": "4a1a3099e77aa20555c63785c6ef13f8c70c2d9cb01f1457faa35c42dc4623c9"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingConnectivity-CeEtvkWs.js",
+      "bytes": 3369,
+      "sha256": "b7447f67960a9087a1b01e324d3d1065b50261d42c3cc37e07ca724ae02b2191"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingStates-DUIJu7qL.js",
+      "bytes": 8086,
+      "sha256": "f4365ee9c81120c8b7aac082315149f876cab211c6ad205d9279298a8f24d0c1"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingSurgery-vE6XEUHm.js",
+      "bytes": 15432,
+      "sha256": "a8081b68528207c72430fa7e1cae2859ecaaf1017dadae6b0ccc53e323713153"
+    },
+    {
+      "path": "apps/web/dist/assets/PeripheralAlgebra-tlhrc8Wb.js",
+      "bytes": 2370,
+      "sha256": "2ba4f708fac85eb15dfb4516d1706a9bcf1c0d9ad055a9945be10a32617cafa6"
+    },
+    {
+      "path": "apps/web/dist/assets/PortDiagram-D7BpajG4.js",
+      "bytes": 34723,
+      "sha256": "3013cc8e3152a0fbb45b01dfb012d7cb8d18931d2b791520df2a9dc103d92503"
+    },
+    {
+      "path": "apps/web/dist/assets/SmoothingCheck--4TBA_6l.js",
+      "bytes": 11933,
+      "sha256": "5e425e9cb809190f1a441994c136a0342f9df18ccccefa8c02edd57fb3cd5730"
+    },
+    {
+      "path": "apps/web/dist/assets/SmoothingWeight-BTPk5cLj.js",
+      "bytes": 3304,
+      "sha256": "9f5800b45936232b554280876caa74d4543e521d510a0717da22ee8c62da2c6f"
+    },
+    {
+      "path": "apps/web/dist/assets/StateWiring--DT5fY97.js",
+      "bytes": 6278,
+      "sha256": "02ce7a371cf5520815733be1486762253e6011b6e8814107148283e2c14dd4dc"
+    },
+    {
+      "path": "apps/web/dist/assets/Surgery-Bnx8PJiu.js",
+      "bytes": 13845,
+      "sha256": "64be8e66b0b5c6fa5daad3558f9287b51d72f6ce945bdba2d2960bff9a78af34"
+    },
+    {
+      "path": "apps/web/dist/assets/Tangle-mZYcI33t.js",
+      "bytes": 15876,
+      "sha256": "1f056f209d81ed98cbb7e0d90070c5620ae5cce804e0543b271186e15e61e554"
+    },
+    {
+      "path": "apps/web/dist/assets/TemperleyLieb-CVDBDfS5.js",
+      "bytes": 3150,
+      "sha256": "256500e0b5dbb5b180ed87196eeb0d4d36de43c12d9335e1bd1660350a8e389b"
+    },
+    {
+      "path": "apps/web/dist/assets/TheoremRegistryView-BiHEMY7d.css",
+      "bytes": 8062,
+      "sha256": "68f0afb4810ea23490ac76a12143c371a4d84d4b345d8ac94c1a708c1bf20efd"
+    },
+    {
+      "path": "apps/web/dist/assets/TheoremRegistryView-DzdhcLH4.js",
+      "bytes": 13098,
+      "sha256": "db0dfaa2fb3be23ae251457b909e310e116c58c46afadb0db87377f322422866"
+    },
+    {
+      "path": "apps/web/dist/assets/TwoStrand-nW2DGXkH.js",
+      "bytes": 8501,
+      "sha256": "f3ad1326e14d0cb29c67c521050b819d2a54fd00029c8dc92bd52583f79caf9b"
+    },
+    {
+      "path": "apps/web/dist/assets/VerticalStack-CPfv7J0U.js",
+      "bytes": 4285,
+      "sha256": "19dd7a4d1688dec572e1944eb0e288ab9dbcca4036e0aedf2c697fdd3759ad27"
+    },
+    {
+      "path": "apps/web/dist/assets/VerticalUnit-B1kfEQW5.js",
+      "bytes": 11341,
+      "sha256": "e1979df1023a9f8754fdd877c69686d20ecdade71b8d346990483971dd10e248"
+    },
+    {
+      "path": "apps/web/dist/assets/drawing.worker-CjZOqccc.js",
+      "bytes": 32151,
+      "sha256": "0b649d0a603605c9e09ff4f9733cf89936583b506e4019bd5c73a90637da8d7f"
+    },
+    {
+      "path": "apps/web/dist/assets/index-CFSShlgY.css",
+      "bytes": 117485,
+      "sha256": "e255b09014e51e4d9f2fe9a209a15db67e48ff4d994f736fff9c1a5356f1eb60"
+    },
+    {
+      "path": "apps/web/dist/assets/index-CPIQ3nNv.js",
+      "bytes": 3261723,
+      "sha256": "c05ca392b248486024f2572d9005e958324e586183cc8d130d80c579f93e1c25"
+    },
+    {
+      "path": "apps/web/dist/assets/math.worker-0sSrA2o-.js",
+      "bytes": 12355,
+      "sha256": "38ec4445c7fb2527f9ee46679c3ddcb548db6003dc40575ca8d73ded4108ace3"
+    },
+    {
+      "path": "apps/web/dist/assets/surgery.worker-DL5TEa9X.js",
+      "bytes": 4876,
+      "sha256": "aae2ceeb646fd3bed9d2f33cf452881ad0d7fc11879e219d429c9718370a9ad7"
+    },
+    {
+      "path": "apps/web/dist/index.html",
+      "bytes": 563,
+      "sha256": "60c56a739df45835cd2af6d3da7cd258bf50cd906f36633ca9c7cd8933a1b256"
+    }
+  ]
+}

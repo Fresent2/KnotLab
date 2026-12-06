@@ -1,0 +1,14 @@
+{
+  "mode": "zip",
+  "archive": "KnotLab-Iteration-10-candidate-01.zip",
+  "archiveBytes": 345694592,
+  "archiveSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "externalHashChecked": true,
+  "archiveRoot": "KnotLab-Iteration-10",
+  "manifestRecords": 6311,
+  "checkedFiles": 6311,
+  "checkedBytes": 461544200,
+  "failures": [],
+  "checkedAt": "2026-12-06T06:42:55.634439+00:00",
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "python3",
+    "scripts/verify-archive.py",
+    "--root",
+    "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09"
+  ],
+  "startedUtc": "2026-12-06T06:37:20.194197+00:00",
+  "endedUtc": "2026-12-06T06:37:23.081514+00:00",
+  "exitCode": 0,
+  "log": "evidence/iteration-10/baseline/original09-still-untouched.json",
+  "stderr": ""
+}

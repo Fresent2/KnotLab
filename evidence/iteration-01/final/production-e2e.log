@@ -1,0 +1,56 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 38 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/course.spec.ts:41:33 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources (6.0s)
+  ✓   2 tests/e2e/course.spec.ts:41:33 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources (5.6s)
+  ✓   3 tests/e2e/course.spec.ts:41:33 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources (5.4s)
+  ✓   4 tests/e2e/course.spec.ts:41:33 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources (5.4s)
+  ✓   5 tests/e2e/course.spec.ts:82:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces (4.1s)
+  ✓   6 tests/e2e/course.spec.ts:126:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return (2.6s)
+  ✓   7 tests/e2e/course.spec.ts:158:1 › follows a research node back to its course and opens the selected RII window on the same knot (2.5s)
+  ✓   8 tests/e2e/course.spec.ts:177:1 › returns to the exact external Jones step and Burau cell that opened a lesson (2.6s)
+  ✓   9 tests/e2e/course.spec.ts:202:1 › uses the current projection and distinguishes independent links and the empty braid on mobile (2.1s)
+  ✓  10 tests/e2e/course.spec.ts:235:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt (2.6s)
+  ✓  11 tests/e2e/course.spec.ts:257:1 › highlights a real loop and binds the Lean receipt to one exact bracket state (3.6s)
+  ✓  12 tests/e2e/kernel.spec.ts:43:1 › reuses an idle math worker across projections and recalculates the current diagram (2.1s)
+  ✓  13 tests/e2e/kernel.spec.ts:70:1 › ignores a queued old worker message after cancellation and then resumes on the current input (9.5s)
+  ✓  14 tests/e2e/kernel.spec.ts:89:1 › aborts an obsolete RII verification request and never restores its old receipt (4.3s)
+  ✓  15 tests/e2e/knowledge-workbench.spec.ts:8:1 › searches the local knot library by name, notation, family and mirror mark without loading on input (3.1s)
+  ✓  16 tests/e2e/knowledge-workbench.spec.ts:33:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source (3.5s)
+  ✓  17 tests/e2e/knowledge-workbench.spec.ts:74:1 › gives every published knowledge node a figure, reasoning and application (9.6s)
+  ✓  18 tests/e2e/knowledge-workbench.spec.ts:99:1 › traces the current knot through a state-row selection, Jones terms and a checked Burau layer (3.2s)
+  ✓  19 tests/e2e/lab.spec.ts:10:1 › rotates actual Three.js geometry, selects a numerical crossing and inspects state contributions (1.7s)
+  ✓  20 tests/e2e/lab.spec.ts:47:1 › follows C2 smoothing through all eight bracket sums and computes Jones beside the original diagram (3.7s)
+  ✓  21 tests/e2e/lab.spec.ts:158:1 › keeps the original diagram and smoothing controls in view on a narrow screen (921ms)
+  ✓  22 tests/e2e/lab.spec.ts:182:1 › keeps every trefoil curve and crossing label inside its plot through all five lessons (2.5s)
+  ✓  23 tests/e2e/lab.spec.ts:244:1 › drags the actual RII window, verifies its certificate in place and replays the move (10.8s)
+  ✓  24 tests/e2e/lab.spec.ts:316:1 › shows each Burau layer and distinguishes knot normalization from the Hopf unit class (1.5s)
+  ✓  25 tests/e2e/lab.spec.ts:353:1 › applies, undoes and redoes RII, exports the certificate and navigates to audited math (8.0s)
+  ✓  26 tests/e2e/lab.spec.ts:410:1 › handles valid and invalid import, a corrupted certificate and a degenerate projection (4.0s)
+  ✓  27 tests/e2e/lab.spec.ts:466:1 › fits a narrow viewport and preserves independent view and theme controls (915ms)
+  ✓  28 tests/e2e/reading-release.spec.ts:10:25 › reads the complete read-diagram example, checks an exercise, loads its input and returns from practice (1.5s)
+  ✓  29 tests/e2e/reading-release.spec.ts:10:25 › reads the complete state-sum example, checks an exercise, loads its input and returns from practice (1.6s)
+  ✓  30 tests/e2e/reading-release.spec.ts:10:25 › reads the complete jones-normalize example, checks an exercise, loads its input and returns from practice (1.4s)
+  ✓  31 tests/e2e/reading-release.spec.ts:10:25 › reads the complete alex-minor example, checks an exercise, loads its input and returns from practice (1.7s)
+  ✓  32 tests/e2e/reading-release.spec.ts:38:1 › preserves source filters through page history and returns to the real geometry home (1.6s)
+  ✓  33 tests/e2e/reading-release.spec.ts:64:1 › resets another lesson’s exercise disclosures and scrolls its title into view (638ms)
+  ✓  34 tests/e2e/reading-release.spec.ts:77:1 › moves keyboard focus with the mobile library and inspector instead of losing it to the page body (803ms)
+  ✓  35 tests/e2e/reading-release.spec.ts:97:3 › touch input at 390 CSS pixels › selects C2, changes its smoothing and loads another knot using touch events (863ms)
+Actual Lean HTTP: 11 accepted, 9 rejected; production preview: true; no mocks.
+  ✓  36 tests/e2e/real-lean.spec.ts:24:3 › actual local Lean bridge › accepts and rejects actual RII and smoothing claims over HTTP (4.5s)
+  ✓  37 tests/e2e/real-lean.spec.ts:72:3 › actual local Lean bridge › shows an RII receipt only after the real local checker accepts this operation (4.0s)
+  ✓  38 tests/e2e/real-lean.spec.ts:93:3 › actual local Lean bridge › binds real AAA and ABA receipts to the selected state and withdraws the option on a tilted projection (1.9s)
+
+  38 passed (2.2m)

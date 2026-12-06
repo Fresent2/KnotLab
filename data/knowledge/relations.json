@@ -1,0 +1,413 @@
+[
+  {
+    "from": "braid",
+    "to": "projection",
+    "type": "construction"
+  },
+  {
+    "from": "projection",
+    "to": "pd",
+    "type": "construction"
+  },
+  {
+    "from": "smoothing",
+    "to": "bracket",
+    "type": "construction"
+  },
+  {
+    "from": "jones",
+    "to": "bracket",
+    "type": "construction"
+  },
+  {
+    "from": "r2-bracket",
+    "to": "r2-algebra",
+    "type": "specialization"
+  },
+  {
+    "from": "r2-bracket",
+    "to": "tl",
+    "type": "application"
+  },
+  {
+    "from": "mirror",
+    "to": "jones",
+    "type": "application"
+  },
+  {
+    "from": "alexander",
+    "to": "braid",
+    "type": "application"
+  },
+  {
+    "from": "certificate",
+    "to": "r2-step",
+    "type": "application"
+  },
+  {
+    "from": "braid-r3",
+    "to": "tl",
+    "type": "analogy"
+  },
+  {
+    "from": "based-loops",
+    "to": "van-kampen",
+    "type": "prerequisite",
+    "description": "粘合定理的输入是两部分及交集的基点基本群，先需要理解闭路及端点固定同伦。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+        "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+      }
+    ]
+  },
+  {
+    "from": "van-kampen",
+    "to": "torus-boundary",
+    "type": "used-in-proof",
+    "description": "将正方形的二维内部沿交换子附加，得到环面基本群的表示。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+        "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+      }
+    ]
+  },
+  {
+    "from": "torus-boundary",
+    "to": "primitive-slope",
+    "type": "applied-in",
+    "description": "$H_{1}(T^{2})=\\mathbb{Z}^{2}$ 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。",
+    "references": [
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.4，pp.17–18",
+        "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+      }
+    ]
+  },
+  {
+    "from": "van-kampen",
+    "to": "wirtinger-presentation",
+    "type": "used-in-proof",
+    "description": "用桥弧补空间的自由生成元和下穿通道的二维关系组织交叉共轭。",
+    "references": [
+      {
+        "sourceId": "roberts-knotes-2015",
+        "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+        "supports": "从弧与交叉构造群表示，以及交换化练习"
+      }
+    ]
+  },
+  {
+    "from": "abelianization-h-one",
+    "to": "trefoil-abelianization",
+    "type": "used-in-proof",
+    "description": "第一维 Hurewicz 将几何 $H_{1}$ 问题转成已经明确的群表示交换化。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      }
+    ]
+  },
+  {
+    "from": "meridian-longitude",
+    "to": "primitive-slope",
+    "type": "prerequisite",
+    "description": "只有选定首选经纬基后，数字 $p/q$ 才有确定含义；改纬线会改变参数。",
+    "references": [
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.4，pp.17–18",
+        "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+      }
+    ]
+  },
+  {
+    "from": "primitive-slope",
+    "to": "dehn-filling",
+    "type": "prerequisite",
+    "description": "新实心环面的经线须映为本原简单曲线；非本原向量不能成为同胚矩阵的一列。",
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.1–1.1.3，pp.1–3",
+        "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+      }
+    ]
+  },
+  {
+    "from": "dehn-filling",
+    "to": "surgery-group",
+    "type": "implies",
+    "description": "借助 van Kampen 和补基，新核心生成元可消去，只剩斜率的正规闭包关系。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+        "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+      },
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+        "supports": "Dehn 填充由被杀死的本原斜率确定"
+      }
+    ]
+  },
+  {
+    "from": "meridian-longitude",
+    "to": "surgery-homology",
+    "type": "used-in-proof",
+    "description": "经线生成外部 $H_{1}$、首选纬线像为零，使填充关系简化成 $p[\\mu ]=0$。",
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+        "supports": "单结 p/q 手术后第一同调的推导"
+      }
+    ]
+  },
+  {
+    "from": "linking-matrix",
+    "to": "smith-normal-form",
+    "type": "computed-by",
+    "description": "链接矩阵的余核由 Smith 标准形计算，需要读取完整整数标准因子、自由秩和挠部分。",
+    "references": [
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ]
+  },
+  {
+    "from": "linking-matrix",
+    "to": "surgery-trace",
+    "type": "applied-in",
+    "description": "从 $B^{4}$ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。",
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      }
+    ]
+  },
+  {
+    "from": "surgery-trace",
+    "to": "handle-slide",
+    "type": "applied-in",
+    "description": "实际柄滑动引起二阶同调自然基变化，矩阵因此按 $P^{T}AP$ 变化。",
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.5，p.4",
+        "supports": "柄滑动的标架变化和链接矩阵的行列变化"
+      }
+    ]
+  },
+  {
+    "from": "seifert-matrix-check",
+    "to": "meridian-longitude",
+    "type": "applied-in",
+    "description": "Seifert 曲面截去领圈后的边界给出首选零链接纬线，不是任意管道平行线。",
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.3.2，Proposition 11.3.4，p.356",
+        "supports": "Seifert 曲面与首选纬线"
+      }
+    ]
+  },
+  {
+    "from": "trefoil-eight-states",
+    "to": "trefoil-group",
+    "type": "analogy",
+    "description": "同一标准三叶图既支持态和，也支持弧生成元；两种计算保留的信息不同，不能互相代替证明。"
+  },
+  {
+    "from": "jones-chirality-test",
+    "to": "surgery-homology",
+    "type": "analogy",
+    "description": "两个不变量相同都不足以推出对象等价；Jones 和 $H_{1}$ 各自只有已说明的区分能力。"
+  },
+  {
+    "from": "knot-exterior",
+    "to": "meridian-longitude",
+    "type": "prerequisite",
+    "description": "经线与纬线属于纽结外部的公共边界环面，进入外部的同调像决定首选零标架。",
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+        "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+      }
+    ]
+  },
+  {
+    "from": "trefoil-group",
+    "to": "wirtinger-presentation",
+    "type": "example-of",
+    "description": "三叶结是 Wirtinger 表示的具体算例：固定 $\\sigma _{1}^{3}$ 三个交叉读出三元表示，再作可逆消元。",
+    "references": [
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.5，Example 2.11，pp.21–22",
+        "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+      }
+    ]
+  },
+  {
+    "from": "trefoil-abelianization",
+    "to": "trefoil-group",
+    "type": "computed-by",
+    "description": "三叶交换化可由其群表示计算：对 $xyx=yxy$ 取指数和得到关系向量 $(1,-1)$，再精确求整数商。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      }
+    ]
+  },
+  {
+    "from": "surgery-homology",
+    "to": "surgery-group",
+    "type": "computed-by",
+    "description": "手术后第一同调可由手术群计算：对正规商交换化，得到对斜率指数向量的整数商；不能在非交换群里提前删去 $\\lambda$。",
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      },
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+        "supports": "单结 p/q 手术后第一同调的推导"
+      }
+    ]
+  },
+  {
+    "from": "linking-matrix",
+    "to": "surgery-homology",
+    "type": "generalizes",
+    "description": "在整数手术范围内，链接矩阵把单结的一阶关系 $[p]$ 推广到多分支，并增加链接数给出的非对角项；一般有理多分支手术仍需另行处理。",
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      }
+    ]
+  },
+  {
+    "from": "hopf-surgery-homology",
+    "to": "smith-normal-form",
+    "type": "example-of",
+    "description": "Hopf (2,2) 是 Smith 余核计算的具体算例：$UAV=\\operatorname{diag}(1,3)$，再给出到 ZMod3 的完整商群同构。",
+    "references": [
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ]
+  },
+  {
+    "from": "singular-surgery-homology",
+    "to": "smith-normal-form",
+    "type": "example-of",
+    "description": "Hopf (1,1) 是奇异标准形的算例：零标准因子保留一个自由 $\\mathbb{Z}$，而非返回有限阶0。",
+    "references": [
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ]
+  },
+  {
+    "from": "hopf-surgery-homology",
+    "to": "handle-slide",
+    "type": "example-of",
+    "description": "Hopf (2,2) 是柄滑动代数效果的算例：基变换得到 $\\begin{pmatrix}2&3\\\\3&6\\end{pmatrix}$，其余核仍为 $\\mathbb{Z}/3$；这并未验证几何滑动带。",
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.5，p.4",
+        "supports": "柄滑动的标架变化和链接矩阵的行列变化"
+      }
+    ]
+  },
+  {
+    "from": "free-group",
+    "to": "group-presentation",
+    "type": "prerequisite",
+    "description": "先有自由字和泛性质，再给关系的正规闭包。"
+  },
+  {
+    "from": "group-presentation",
+    "to": "wirtinger-presentation",
+    "type": "prerequisite",
+    "description": "交叉关系只有在群呈示定义下才确定一个商群。"
+  },
+  {
+    "from": "group-ring",
+    "to": "fox-derivative",
+    "type": "prerequisite",
+    "description": "Fox导数的值位于群环，随后才交换化。"
+  },
+  {
+    "from": "fox-product-rule",
+    "to": "fox-fundamental-identity",
+    "type": "used-in-proof",
+    "description": "前缀展开使基本公式成为望远镜求和。"
+  },
+  {
+    "from": "fox-fundamental-identity",
+    "to": "alexander-matrix",
+    "type": "used-in-proof",
+    "description": "交换化基本公式说明关系行落入一维边界核。"
+  },
+  {
+    "from": "alexander-matrix",
+    "to": "fox-wirtinger-row",
+    "type": "computed-by",
+    "description": "Alexander矩阵由逐交叉的真实局部行组装。"
+  },
+  {
+    "from": "wirtinger-presentation",
+    "to": "alexander-module",
+    "type": "used-in-proof",
+    "description": "呈示群识别与经线映射确定覆盖的基本群。"
+  },
+  {
+    "from": "alexander-module",
+    "to": "alexander-cofactor-theorem",
+    "type": "used-in-proof",
+    "description": "边界核的差基解释删列，模的方阵呈示解释行列式。"
+  },
+  {
+    "from": "alexander-cofactor-theorem",
+    "to": "alexander-unit-normalization",
+    "type": "prerequisite",
+    "description": "先得到正确单位类，才有意义选择规范代表。"
+  },
+  {
+    "from": "alexander-module",
+    "to": "meridian-longitude",
+    "type": "applied-in",
+    "description": "共同经线方向和Seifert曲面把覆盖学习连接到外围结构。"
+  },
+  {
+    "from": "van-kampen",
+    "to": "surgery-group",
+    "type": "used-in-proof",
+    "description": "填充粘合将边界斜率加入正规关系。"
+  }
+]

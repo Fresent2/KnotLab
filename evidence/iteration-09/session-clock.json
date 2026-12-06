@@ -1,0 +1,7 @@
+{
+  "authoritativeUtc": "2026-12-05T15:00:34+00:00",
+  "rawHostUtc": "2026-12-05T15:00:34.234854+00:00",
+  "offsetSeconds": -0.234854,
+  "source": "clock.curr_time sampled immediately before this process; host readings remain in raw logs",
+  "precisionNote": "Authoritative service has whole-second resolution; process start adds subsecond uncertainty."
+}

@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "iteration": 9,
+  "readDate": "2026-12-05",
+  "method": "Actual web retrieval of primary PDF extracted text and official HTML, with printed/PDF page mapping checked. Root independently reopened the cited primary passages. No copyrighted source PDF is packaged.",
+  "works": [
+    {
+      "sourceId": "fox-free-differential-calculus-ii-1954",
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/fox2.pdf",
+      "title": "Free Differential Calculus. II. The Isomorphism Problem of Groups",
+      "author": "Ralph H. Fox",
+      "year": 1954,
+      "printedPages": "196–210",
+      "retrievalRefs": [
+        "turn407596892view0",
+        "turn761887058view0"
+      ],
+      "passages": [
+        {
+          "locator": "§1 pp.197–198; Theorem (1.1)",
+          "zeroBasedPdfPages": [
+            2,
+            3
+          ],
+          "use": "Tietze operations and group presentation context."
+        },
+        {
+          "locator": "§2 pp.199–202; Theorem (2.1)",
+          "zeroBasedPdfPages": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "use": "Normal consequences, a defining generator relation, and the actual Jacobian matrix operations."
+        },
+        {
+          "locator": "§4 pp.204–205; equation (4.1)",
+          "zeroBasedPdfPages": [
+            9,
+            10
+          ],
+          "use": "Elementary ideal definition and matrix invariance. Local finite proof supplied independently."
+        }
+      ],
+      "boundary": "Read the original text through retrieval. Screenshot calls did not yield a viewable image here; no claim of independent visual PDF reading."
+    },
+    {
+      "sourceId": "stacks-fitting-ideals",
+      "url": "https://stacks.math.columbia.edu/tag/07Z8",
+      "sectionUrl": "https://stacks.math.columbia.edu/tag/07Z6",
+      "title": "The Stacks Project, Fitting ideals",
+      "retrievalRefs": [
+        "turn407596892view1",
+        "turn761887058view1"
+      ],
+      "passages": [
+        {
+          "locator": "Lemma 15.8.1 and Lemma 15.8.2 (Tag 07Z8)",
+          "use": "Minor conventions and invariance under changing a presentation."
+        },
+        {
+          "locator": "Definition 15.8.3; Lemma 15.8.4(6)",
+          "use": "Fitting ideal definition and adjugate annihilation context."
+        }
+      ],
+      "boundary": "Official HTML has stable tags, not printed page numbers. The project writes the finite common-generator and kernel argument in full."
+    },
+    {
+      "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+      "url": "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf",
+      "title": "Grid Homology for Knots and Links, author-hosted manuscript",
+      "retrievalRefs": [
+        "turn356303554view0",
+        "turn568045907view0",
+        "turn568045907view2"
+      ],
+      "passages": [
+        {
+          "locator": "§11.5 pp.199–201; Remark 11.5.1, Proposition 11.5.2",
+          "zeroBasedPdfPages": [
+            203,
+            204,
+            205
+          ],
+          "use": "Order as gcd in the Laurent UFD; distinction between module order and the entire Fitting ideal."
+        },
+        {
+          "locator": "§11.5.1, Theorem 11.5.5 and Corollary 11.5.6",
+          "zeroBasedPdfPages": [
+            205
+          ],
+          "use": "Relative Fox presentation and elementary-ideal indexing dictionary."
+        }
+      ],
+      "boundary": "The cited theorem is not proved in that passage. Its citation is not counted as a local proof; the book’s Seifert identification is not used to close the separate Seifert theorem."
+    }
+  ],
+  "independentReview": "evidence/iteration-09/research/root-cofactor-review.json",
+  "secondProjectReview": "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+  "proofPath": "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+  "proofSha256": "8e2eb4a196c3d51406767ec7010e13feb3361fb9ee5d9405ac82e13297050330",
+  "humanReviewers": 0
+}

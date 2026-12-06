@@ -1,0 +1,132 @@
+{
+  "startedUtc": "2026-12-06T05:48:04.271187+00:00",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+  "commands": [
+    {
+      "label": "lean-version",
+      "argv": [
+        "lean",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:48:04.271209+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/lean-version.log",
+      "exitCode": 0,
+      "seconds": 0.052,
+      "endedUtc": "2026-12-06T05:48:04.323612+00:00"
+    },
+    {
+      "label": "lake-version",
+      "argv": [
+        "lake",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:48:04.324021+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/lake-version.log",
+      "exitCode": 0,
+      "seconds": 0.041,
+      "endedUtc": "2026-12-06T05:48:04.365336+00:00"
+    },
+    {
+      "label": "formal-prepare",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "formal:prepare"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:48:04.365605+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/formal-prepare.log",
+      "exitCode": 0,
+      "seconds": 122.628,
+      "endedUtc": "2026-12-06T05:50:06.993988+00:00"
+    },
+    {
+      "label": "formal-verify",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "formal:verify"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:50:06.994504+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/formal-verify.log",
+      "exitCode": 0,
+      "seconds": 565.252,
+      "endedUtc": "2026-12-06T05:59:32.247246+00:00"
+    }
+  ],
+  "passed": true,
+  "thirdPartyCacheInitiallyPresent": false,
+  "endedUtc": "2026-12-06T05:59:32.281171+00:00",
+  "declarations": 497,
+  "theorems": 299,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceHash": "ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896",
+  "dependencyPins": [
+    {
+      "name": "mathlib",
+      "lockedCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "actualCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+    },
+    {
+      "name": "plausible",
+      "lockedCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "actualCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805"
+    },
+    {
+      "name": "LeanSearchClient",
+      "lockedCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "actualCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98"
+    },
+    {
+      "name": "importGraph",
+      "lockedCommit": "d768126816be17600904726ca7976b185786e6b9",
+      "actualCommit": "d768126816be17600904726ca7976b185786e6b9"
+    },
+    {
+      "name": "proofwidgets",
+      "lockedCommit": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "actualCommit": "556caed0eadb7901e068131d1be208dd907d07a2"
+    },
+    {
+      "name": "aesop",
+      "lockedCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "actualCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50"
+    },
+    {
+      "name": "Qq",
+      "lockedCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "actualCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c"
+    },
+    {
+      "name": "batteries",
+      "lockedCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "actualCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee"
+    },
+    {
+      "name": "Cli",
+      "lockedCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "actualCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+    }
+  ],
+  "rebuiltChecker": {
+    "bytes": 224322200,
+    "sha256": "f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be"
+  }
+}

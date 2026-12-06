@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/figure-panel/v1",
+  "type": "array",
+  "minItems": 3,
+  "maxItems": 3,
+  "additionalItems": false,
+  "items": [
+    {
+      "type": "string",
+      "minLength": 1
+    },
+    {
+      "enum": [
+        "math",
+        "depth",
+        "degenerate",
+        "pd",
+        "cross-positive",
+        "cross-negative",
+        "through",
+        "turn",
+        "loop",
+        "two-loops",
+        "braid",
+        "swap",
+        "trefoil-signs",
+        "trefoil-aaa",
+        "trefoil-aba",
+        "inverse-braid",
+        "word-cut",
+        "r3-left",
+        "r3-meet",
+        "r3-right",
+        "planar",
+        "alternating",
+        "stack-ii",
+        "stack-ie",
+        "stack-ei",
+        "stack-loop",
+        "seam-path",
+        "compressed",
+        "closed-through",
+        "closed-turn",
+        "three-stack",
+        "three-stack-alt",
+        "three-turn",
+        "closed-three-turn",
+        "state-tree",
+        "state-tree-three",
+        "wiring",
+        "minor",
+        "minor-three",
+        "seifert-bands",
+        "curl-positive"
+      ]
+    },
+    {
+      "type": "string",
+      "minLength": 1
+    }
+  ]
+}

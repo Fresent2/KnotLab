@@ -1,0 +1,44 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 formal:prepare
+> node scripts/formalize.mjs prepare
+
+✔ [2/20] Built Cache.Lean (356ms)
+✔ [3/20] Built Cache.Lean:c.o (143ms)
+✔ [4/20] Built Cache.IO (1.4s)
+✔ [5/20] Built Cache.Hashing (877ms)
+✔ [6/20] Built Cache.Hashing:c.o (702ms)
+✔ [7/20] Built Cache.IO:c.o (2.1s)
+✔ [13/20] Built Batteries.Data.String.Basic:c.o (102ms)
+✔ [14/20] Built Batteries.Data.String.Matcher:c.o (224ms)
+✔ [15/20] Built Batteries.Data.Array.Match:c.o (249ms)
+✔ [16/20] Built Cache.Requests (1.7s)
+✔ [17/20] Built Cache.Main (767ms)
+✔ [18/20] Built Cache.Main:c.o (625ms)
+✔ [19/20] Built Cache.Requests:c.o (1.7s)
+✔ [20/20] Built cache:exe (996ms)
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0100 1075k  100 1075k    0     0  90650      0  0:00:12  0:00:12 --:--:--  368k
+
+lake stdout:
+error: build failed
+lake stderr:
+error: build failed
+installing leantar 0.1.15
+Fetching ProofWidgets cloud release...
+uncaught exception: Failed to fetch ProofWidgets cloud release: lake failed with error code 1
+file://<PROJECT_ROOT>/scripts/formalize.mjs:18
+  if (result.status !== 0) throw new Error(`lake ${args.join(' ')} exited with status ${result.status}\n${result.stdout ?? ''}`);
+                                 ^
+
+Error: lake exe cache get Mathlib.Algebra.Polynomial.Laurent Mathlib.Tactic.Ring Mathlib.Data.Fintype.Card Mathlib.LinearAlgebra.Finsupp.LSum Mathlib.Tactic.FinCases Mathlib.SetTheory.Cardinal.Finite Mathlib.Algebra.BigOperators.Ring.List Mathlib.Algebra.FreeAlgebra Mathlib.Algebra.RingQuot Mathlib.Combinatorics.SimpleGraph.Acyclic Mathlib.Combinatorics.SimpleGraph.DegreeSum Mathlib.Data.Finite.Sum Mathlib.Logic.Equiv.Sum exited with status 1
+
+    at runLake (file://<PROJECT_ROOT>/scripts/formalize.mjs:18:34)
+    at file://<PROJECT_ROOT>/scripts/formalize.mjs:87:3
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

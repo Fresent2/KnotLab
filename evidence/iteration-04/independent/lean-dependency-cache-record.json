@@ -1,0 +1,66 @@
+{
+  "preparedAt": "2026-12-04",
+  "sourceRange": "Only formalization/.lake/packages; excludes original formalization/.lake/build and project .olean/.c objects",
+  "copyCommand": "cp -a --reflink=auto SOURCE/packages/. DESTINATION/",
+  "destination": "<WORKSPACE>/verify-iteration-04/lean-dependency-cache",
+  "fileCount": 23864,
+  "totalFileBytes": 2327964834,
+  "hardLinksToOriginal": [],
+  "symlinks": [
+    {
+      "path": "batteries/docs/README.md",
+      "target": "../README.md",
+      "insideCopiedCache": true
+    }
+  ],
+  "packages": [
+    {
+      "name": "mathlib",
+      "revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    {
+      "name": "plausible",
+      "revision": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "revision": "d768126816be17600904726ca7976b185786e6b9",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "name": "aesop",
+      "revision": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "name": "Qq",
+      "revision": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "name": "batteries",
+      "revision": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "name": "Cli",
+      "revision": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "url": "https://github.com/leanprover/lean4-cli"
+    }
+  ],
+  "mathlibPin": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "lakeManifestSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+  "scope": "Reuses external dependency caches only. Fresh extracted KnotLab project modules and checker must be built from source; this is not a cache-free rebuild of Mathlib."
+}

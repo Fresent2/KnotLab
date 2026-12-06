@@ -1,0 +1,22 @@
+{
+  "recordedUtc": "2026-12-06T05:46:43.167107+00:00",
+  "probes": [
+    {
+      "url": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst",
+      "status": 200,
+      "length": "459625674",
+      "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/129571436/eb0060f7-de1c-446f-b0e0-080e9852216d"
+    },
+    {
+      "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip",
+      "status": 200,
+      "length": "131851262",
+      "finalUrl": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip"
+    },
+    {
+      "url": "https://cdn.playwright.dev/dbazure/download/playwright/builds/firefox/1559/firefox-ubuntu-22.04.zip",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "probeScope": "Exploratory URL reachability probes; the Firefox1559 probe was not the selected browser. ActualFirefox was installed by fixedPlaywright from its browsers.json revision1572; seefirefox-install.json/log."
+}

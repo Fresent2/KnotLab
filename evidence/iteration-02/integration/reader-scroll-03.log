@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/reader-scroll.spec.ts --output test-results/reader-integration-03
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 11 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/e2e/reader-scroll.spec.ts:72:35 › scrolls the knowledge entry with a real wheel while the application header stays visible (2.4s)
+  ✓   2 tests/e2e/reader-scroll.spec.ts:72:35 › scrolls the course lesson with a real wheel while the application header stays visible (1.8s)
+  ✓   3 tests/e2e/reader-scroll.spec.ts:72:35 › scrolls the source catalog with a real wheel while the application header stays visible (1.5s)
+  ✓   4 tests/e2e/reader-scroll.spec.ts:90:1 › lets vertical wheel input over long Lean source continue through the main reader (1.4s)
+  ✓   5 tests/e2e/reader-scroll.spec.ts:106:1 › jumps to the same proof again after the reader has scrolled back to its paragraph links (1.1s)
+  ✓   6 tests/e2e/reader-scroll.spec.ts:126:1 › restores the source filters and the actual reading position after a course visit (1.3s)
+  ✓   7 tests/e2e/reader-scroll.spec.ts:154:1 › keeps independent article and course reading positions through back and forward navigation (1.9s)
+  ✓   8 tests/e2e/reader-scroll.spec.ts:183:1 › supports native PageDown when the main reading area has keyboard focus (1.2s)
+  ✓   9 tests/e2e/reader-scroll.spec.ts:197:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader (1.6s)
+  ✓  10 tests/e2e/reader-scroll.spec.ts:233:1 › keeps the 390px directory open while typing a theorem search and closes it after Enter selects the result (2.5s)
+  ✓  11 tests/e2e/reader-scroll.spec.ts:263:1 › returns to the latest workbench and its actual scroll position after reading a proof or lesson (3.0s)
+
+  11 passed (21.7s)

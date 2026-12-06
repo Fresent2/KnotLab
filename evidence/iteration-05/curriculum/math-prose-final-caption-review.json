@@ -1,0 +1,472 @@
+[
+  {
+    "path": "teaching.json.pd.figure.caption",
+    "before": "三叶结 C₂ 的四格来自同一处交叉。按按钮沿逆时针顺序读取各端口所在弧的编号。",
+    "after": "三叶结 $C_{2}$ 的四格来自同一处交叉。按按钮沿逆时针顺序读取各端口所在弧的编号。"
+  },
+  {
+    "path": "teaching.json.smoothing.figure.caption",
+    "before": "正交叉的 A 是贯通、B 是回接。负交叉时标签交换。",
+    "after": "正交叉的 $A$ 是贯通、$B$ 是回接。负交叉时标签交换。"
+  },
+  {
+    "path": "teaching.json.bracket.figure.caption",
+    "before": "正三叶结的两个完整状态。对选定态上的每个额外圆环乘一次 δ。",
+    "after": "正三叶结的两个完整状态。对选定态上的每个额外圆环乘一次 $\\delta$。"
+  },
+  {
+    "path": "teaching.json.bracket.figure.panels.0.2",
+    "before": "三个 A 的权重为 A³，额外一个圈乘 δ。",
+    "after": "三个 $A$ 的权重为 $A^{3}$，额外一个圈乘 $\\delta$。"
+  },
+  {
+    "path": "teaching.json.bracket.figure.panels.1.2",
+    "before": "两个 A、一个 B，权重为 A，圈因子为 1。",
+    "after": "两个 $A$、一个 $B$，权重为 $A$，圈因子为 1。"
+  },
+  {
+    "path": "teaching.json.jones.figure.panels.0.2",
+    "before": "w=3，校正因子为 −A⁻⁹。",
+    "after": "$w=3$，校正因子为 $-A^{-9}$。"
+  },
+  {
+    "path": "teaching.json.tl.figure.panels.2.2",
+    "before": "接缝的闭圈产生系数 δ，外侧还是 E。",
+    "after": "接缝的闭圈产生系数 $\\delta$，外侧还是 $E$。"
+  },
+  {
+    "path": "teaching.json.r2-algebra.figure.caption",
+    "before": "在任意交换系数环中展开两次。贯通权重为 ab，三个回接贡献可合并。",
+    "after": "在任意交换系数环中展开两次。贯通权重为 $ab$，三个回接贡献可合并。"
+  },
+  {
+    "path": "teaching.json.r2-algebra.figure.panels.0.2",
+    "before": "系数 ab。",
+    "after": "系数 $ab$。"
+  },
+  {
+    "path": "teaching.json.r2-algebra.figure.panels.1.2",
+    "before": "分别贡献 a²E 和 b²E。",
+    "after": "分别贡献 $a^{2}E$ 和 $b^{2}E$。"
+  },
+  {
+    "path": "teaching.json.r2-algebra.figure.panels.2.2",
+    "before": "系数 δba。",
+    "after": "系数 $\\delta ba$。"
+  },
+  {
+    "path": "teaching.json.r2-bracket.figure.caption",
+    "before": "先正交叉，后负交叉。两字母依次表示上、下层的 A/B 选择。只有 E·E 在接缝闭合出一圈。",
+    "after": "先正交叉，后负交叉。两字母依次表示上、下层的 A/B 选择。只有 $E\\cdot E$ 在接缝闭合出一圈。"
+  },
+  {
+    "path": "teaching.json.r2-bracket.figure.panels.0.2",
+    "before": "上层 A 与下层 B 的权重相乘，A·A⁻¹=1。",
+    "after": "上层 $A$ 与下层 $B$ 的权重相乘，$A\\cdot A^{-1}=1$。"
+  },
+  {
+    "path": "teaching.json.r2-bracket.figure.panels.1.2",
+    "before": "回接项 A²E。",
+    "after": "回接项 $A^{2}E$。"
+  },
+  {
+    "path": "teaching.json.r2-bracket.figure.panels.2.2",
+    "before": "回接项 A⁻²E。",
+    "after": "回接项 $A^{-2}E$。"
+  },
+  {
+    "path": "teaching.json.r2-bracket.figure.panels.3.2",
+    "before": "权重相乘为 1，独立圈留下 δE。",
+    "after": "权重相乘为 1，独立圈留下 $\\delta E$。"
+  },
+  {
+    "path": "teaching.json.certificate.figure.panels.1.2",
+    "before": "在保持的前后缀之间放入 g、−g。",
+    "after": "在保持的前后缀之间放入 $g$、$-g$。"
+  },
+  {
+    "path": "teaching.json.boundary-matching.figure.panels.0.2",
+    "before": "沿圆周 0、1、2、3，配 {0,1} 与 {2,3}。",
+    "after": "沿圆周 0、1、2、3，配 $\\{0,1\\}$ 与 $\\{2,3\\}$。"
+  },
+  {
+    "path": "teaching.json.boundary-matching.figure.panels.1.2",
+    "before": "配 {0,2} 与 {1,3}，任意圆盘内两弧必相交。",
+    "after": "配 $\\{0,2\\}$ 与 $\\{1,3\\}$，任意圆盘内两弧必相交。"
+  },
+  {
+    "path": "teaching.json.seam-bracket-weight.figure.panels.0.2",
+    "before": "先记录内部因子 δᵐ。",
+    "after": "先记录内部因子 $\\delta ^{m}$。"
+  },
+  {
+    "path": "teaching.json.seam-bracket-weight.figure.panels.1.2",
+    "before": "非空外露边界保证 k≥1。",
+    "after": "非空外露边界保证 $k\\ge 1$。"
+  },
+  {
+    "path": "teaching.json.r2-universal-expansion.figure.caption",
+    "before": "在固定前缀与后缀中，用同位 Eᵢ²=δEᵢ 消掉局部逆对。",
+    "after": "在固定前缀与后缀中，用同位 $E_{i}^{2}=\\delta E_{i}$ 消掉局部逆对。"
+  },
+  {
+    "path": "teaching.json.matching-algebra.figure.panels.0.2",
+    "before": "这一例的外露配对是 E，内部圈数为 1。",
+    "after": "这一例的外露配对是 $E$，内部圈数为 1。"
+  },
+  {
+    "path": "teaching.json.port-annular-count.figure.panels.1.2",
+    "before": "图示正交叉的 A 选项，按同侧连接。",
+    "after": "图示正交叉的 $A$ 选项，按同侧连接。"
+  },
+  {
+    "path": "teaching.json.alexander.figure.caption",
+    "before": "从三叶结展开辫图取矩阵块，逐层相乘，再从 I−B 中删去首行首列。",
+    "after": "从三叶结展开辫图取矩阵块，逐层相乘，再从 $I-B$ 中删去首行首列。"
+  },
+  {
+    "path": "teaching.json.kauffman-two.figure.caption",
+    "before": "四幅图只更换同一个局部窗口。左右两个交叉的和等于两种无交叉接法的和乘 z。",
+    "after": "四幅图只更换同一个局部窗口。左右两个交叉的和等于两种无交叉接法的和乘 $z$。"
+  },
+  {
+    "path": "teaching.json.kauffman-two.figure.panels.0.2",
+    "before": "局部图 Λ₊。",
+    "after": "局部图 $\\Lambda _{+}$。"
+  },
+  {
+    "path": "teaching.json.kauffman-two.figure.panels.1.2",
+    "before": "局部图 Λ₋。",
+    "after": "局部图 $\\Lambda _{-}$。"
+  },
+  {
+    "path": "teaching.json.kauffman-two.figure.panels.2.2",
+    "before": "局部图 Λ₀。",
+    "after": "局部图 $\\Lambda _{0}$。"
+  },
+  {
+    "path": "teaching.json.kauffman-two.figure.panels.3.2",
+    "before": "局部图 Λ∞。",
+    "after": "局部图 $\\Lambda \\infty$。"
+  },
+  {
+    "path": "teaching.json.braid-permutation-count.figure.panels.0.2",
+    "before": "沿1→2→1回到起点；正负单生成元给出相同的端点换位。",
+    "after": "沿$1\\to 2\\to 1$回到起点；正负单生成元给出相同的端点换位。"
+  },
+  {
+    "path": "teaching.json.extra-loop-normalization.figure.panels.1.2",
+    "before": "多一个圆，乘一次δ。",
+    "after": "多一个圆，乘一次$\\delta$。"
+  },
+  {
+    "path": "teaching.json.extra-loop-normalization.proofScope",
+    "before": "证明范围：本条给出上述有限定义域内的完整中文论证。证明仅使用本项目明确采用的非空链环规则。它不为δ添加逆元，也不把空图并入当前输入域；本条未新增Lean声明。",
+    "after": "证明范围：本条给出上述有限定义域内的完整中文论证。证明仅使用本项目明确采用的非空链环规则。它不为$\\delta$添加逆元，也不把空图并入当前输入域；本条未新增Lean声明。"
+  },
+  {
+    "path": "teaching.json.trefoil-eight-states.figure.panels.0.2",
+    "before": "AAA：两圈，项为−A⁵−A。",
+    "after": "AAA：两圈，项为$-A^{5}-A$。"
+  },
+  {
+    "path": "teaching.json.smoothing-circle-change.figure.caption",
+    "before": "同一C₂的局部改接，盘外曲线全部保持。",
+    "after": "同一$C_{2}$的局部改接，盘外曲线全部保持。"
+  },
+  {
+    "path": "teaching.json.smoothing-circle-change.figure.panels.0.2",
+    "before": "选中C₂前，两条状态圈分别闭合。",
+    "after": "选中$C_{2}$前，两条状态圈分别闭合。"
+  },
+  {
+    "path": "teaching.json.smoothing-circle-change.figure.panels.1.2",
+    "before": "改接C₂后，两圈接成一圈。",
+    "after": "改接$C_{2}$后，两圈接成一圈。"
+  },
+  {
+    "path": "teaching.json.crossing-sign-reversal.figure.panels.0.2",
+    "before": "有序列(v_over,v_under)。",
+    "after": "有序列(v_{\\mathrm{over}},v_{\\mathrm{under}})。"
+  },
+  {
+    "path": "teaching.json.curl-normalization.figure.caption",
+    "before": "原正卷曲和两态使用相同端口及盘外闭包；A态额外多一圈，B态保留一个圈。",
+    "after": "原正卷曲和两态使用相同端口及盘外闭包；$A$态额外多一圈，$B$态保留一个圈。"
+  },
+  {
+    "path": "teaching.json.curl-normalization.figure.panels.1.2",
+    "before": "两圈，权重Aδ。",
+    "after": "两圈，权重$A\\delta$。"
+  },
+  {
+    "path": "teaching.json.curl-normalization.figure.panels.2.2",
+    "before": "一圈，权重A⁻¹。",
+    "after": "一圈，权重$A^{-1}$。"
+  },
+  {
+    "path": "teaching.json.jones-term-trace.figure.panels.0.2",
+    "before": "三个正交叉给w=3。",
+    "after": "三个正交叉给$w=3$。"
+  },
+  {
+    "path": "teaching.json.jones-chirality-test.figure.caption",
+    "before": "镜像交换上下穿；比较的是同一个t指数位置的系数。",
+    "after": "镜像交换上下穿；比较的是同一个$t$指数位置的系数。"
+  },
+  {
+    "path": "teaching.json.jones-chirality-test.proofScope",
+    "before": "完整反证逻辑与三叶系数核算在正文给出；一般Jones不变性和9₄₂的手性来自明确文献，项目未形式化该反例。",
+    "after": "完整反证逻辑与三叶系数核算在正文给出；一般Jones不变性和$9_{42}$的手性来自明确文献，项目未形式化该反例。"
+  },
+  {
+    "path": "teaching.json.burau-inverse-block.proofScope",
+    "before": "Lean审计的是任意交换环中t·u=1条件下的正负行更新互逆。一般Burau辫关系和闭包Alexander不变性不由这个引理单独推出。",
+    "after": "Lean审计的是任意交换环中$t\\cdot u=1$条件下的正负行更新互逆。一般Burau辫关系和闭包Alexander不变性不由这个引理单独推出。"
+  },
+  {
+    "path": "teaching.json.alexander-fixed-vector.figure.caption",
+    "before": "先构造I−B，划去第1行第1列；矩阵标签标出删取方向。",
+    "after": "先构造$I-B$，划去第1行第1列；矩阵标签标出删取方向。"
+  },
+  {
+    "path": "teaching.json.alexander-unit-normalization.proofScope",
+    "before": "唯一性在给定经典对称性和P(1)=±1前提下完整证明；这些前提对所有纽结的拓扑证明引用文献。项目在运行时验证单结对称性和值，不把测试当作一般定理。",
+    "after": "唯一性在给定经典对称性和$P(1)=\\pm 1$前提下完整证明；这些前提对所有纽结的拓扑证明引用文献。项目在运行时验证单结对称性和值，不把测试当作一般定理。"
+  },
+  {
+    "path": "teaching.json.seifert-matrix-check.figure.caption",
+    "before": "原创两盘三带、基环及正法向n⁺示意；矩阵链接数依Collins§3.2–3.3的有向带计算。示意图不单独证明链接数，也不承担区分三叶两种手性的任务。",
+    "after": "原创两盘三带、基环及正法向$n^{+}$示意；矩阵链接数依Collins§3.2–3.3的有向带计算。示意图不单独证明链接数，也不承担区分三叶两种手性的任务。"
+  },
+  {
+    "path": "teaching.json.seifert-matrix-check.figure.panels.0.2",
+    "before": "α₁跨带1/2，α₂跨带2/3；箭头n⁺是推离方向，αⱼ⁺是推离后得到的整条闭环。",
+    "after": "$\\alpha _{1}$跨带1/2，$\\alpha _{2}$跨带2/3；箭头$n^{+}$是推离方向，$\\alpha _{j}^{+}$是推离后得到的整条闭环。"
+  },
+  {
+    "path": "teaching.json.trefoil-group.proofScope",
+    "before": "代数等价、第三关系冗余及具体 S₃ 换位关系与不交换性有实际 Lean 声明；从图识别群以及呈示群到 S₃ 的满同态构造按正文和文献论证。",
+    "after": "代数等价、第三关系冗余及具体 $S_{3}$ 换位关系与不交换性有实际 Lean 声明；从图识别群以及呈示群到 $S_{3}$ 的满同态构造按正文和文献论证。"
+  },
+  {
+    "path": "teaching.json.primitive-slope.proofScope",
+    "before": "Lean 覆盖本原性、共同变号及 Bézout 整数补基；曲线嵌入的参数证明在正文完成，未把整数定理扩大为所有环面曲线分类。",
+    "after": "Lean 覆盖本原性、共同变号及 $B$ézout 整数补基；曲线嵌入的参数证明在正文完成，未把整数定理扩大为所有环面曲线分类。"
+  },
+  {
+    "path": "teaching.json.surgery-homology.proofScope",
+    "before": "Lean 构造 ℤ 对 p 的整数倍子群取商与 ZMod |p| 的真实同构，包含零和负数；外部同调识别、填充和 Hurewicz 的拓扑桥接仍依文献。",
+    "after": "Lean 构造 $\\mathbb{Z}$ 对 $p$ 的整数倍子群取商与 ZMod $|p|$ 的真实同构，包含零和负数；外部同调识别、填充和 Hurewicz 的拓扑桥接仍依文献。"
+  },
+  {
+    "path": "teaching.json.hopf-surgery-homology.proofScope",
+    "before": "Lean 同时核验具体矩阵分解、U/V 的整数可逆性，以及这个列像商群到 ZMod3 的同构。几何边界同调等于该余核仍依前一条拓扑定理。",
+    "after": "Lean 同时核验具体矩阵分解、$U/V$ 的整数可逆性，以及这个列像商群到 ZMod3 的同构。几何边界同调等于该余核仍依前一条拓扑定理。"
+  },
+  {
+    "path": "teaching.json.singular-surgery-homology.proofScope",
+    "before": "Lean 构造奇异固定矩阵的列像余核与 ℤ 的加法同构；它不把该同调群当成边界流形分类。",
+    "after": "Lean 构造奇异固定矩阵的列像余核与 $\\mathbb{Z}$ 的加法同构；它不把该同调群当成边界流形分类。"
+  },
+  {
+    "path": "teaching.json.surgery-trace.proofScope",
+    "before": "交叉形式的几何证明为明确标注的证明思路，采用 Calegari Lemma1.5。只适用从 B⁴ 加二柄的情形；一般 Kirby 图与四维流形几何未自动构造。",
+    "after": "交叉形式的几何证明为明确标注的证明思路，采用 Calegari Lemma1.5。只适用从 $B^{4}$ 加二柄的情形；一般 Kirby 图与四维流形几何未自动构造。"
+  },
+  {
+    "path": "teaching.json.handle-slide.proofScope",
+    "before": "Lean 证明任意整数 a,b,c,k 的矩阵合同恒等式和显式逆。实际几何 handle slide 的存在与合法性没有被这个代数定理证明。",
+    "after": "Lean 证明任意整数 $a,b,c,k$ 的矩阵合同恒等式和显式逆。实际几何 handle slide 的存在与合法性没有被这个代数定理证明。"
+  },
+  {
+    "path": "curriculum.json.1.lessons.3.workedExample.figure.caption",
+    "before": "窗口内部可改变，窗外P、Q和边界方向保持相同。",
+    "after": "窗口内部可改变，窗外$P$、$Q$和边界方向保持相同。"
+  },
+  {
+    "path": "curriculum.json.1.lessons.3.workedExample.figure.panels.1.2",
+    "before": "同一位置的g与−g。",
+    "after": "同一位置的$g$与$-g$。"
+  },
+  {
+    "path": "curriculum.json.1.lessons.3.workedExample.figure.panels.2.2",
+    "before": "P、Q是同一份完整窗外辫词。",
+    "after": "$P$、$Q$是同一份完整窗外辫词。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.0.workedExample.figure.panels.1.2",
+    "before": "标准正层的A配对。",
+    "after": "标准正层的$A$配对。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.0.workedExample.figure.panels.2.2",
+    "before": "标准正层的B配对。",
+    "after": "标准正层的$B$配对。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.1.workedExample.figure.caption",
+    "before": "所有图均为项目原创几何：同一三叶结、同一C₂，其余交叉保持A。",
+    "after": "所有图均为项目原创几何：同一三叶结、同一$C_{2}$，其余交叉保持$A$。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.1.workedExample.figure.panels.0.2",
+    "before": "C₁、C₂、C₃均取A；沿圈号分别追踪。",
+    "after": "$C_{1}$、$C_{2}$、$C_{3}$均取$A$；沿圈号分别追踪。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.1.workedExample.figure.panels.1.2",
+    "before": "仅把C₂改成B，原来的两条回路被接通。",
+    "after": "仅把$C_{2}$改成$B$，原来的两条回路被接通。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.4.workedExample.figure.panels.0.2",
+    "before": "AAA：两圈，项为−A⁵−A。",
+    "after": "AAA：两圈，项为$-A^{5}-A$。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.5.workedExample.figure.caption",
+    "before": "字母顺序固定为上层、下层；只有BA对应E·E并产生内部圈。",
+    "after": "字母顺序固定为上层、下层；只有BA对应$E\\cdot E$并产生内部圈。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.5.workedExample.figure.panels.0.2",
+    "before": "权重1，留下I。",
+    "after": "权重1，留下$I$。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.5.workedExample.figure.panels.1.2",
+    "before": "权重A²，留下E。",
+    "after": "权重$A^{2}$，留下$E$。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.5.workedExample.figure.panels.2.2",
+    "before": "权重A⁻²，留下E。",
+    "after": "权重$A^{-2}$，留下$E$。"
+  },
+  {
+    "path": "curriculum.json.2.lessons.5.workedExample.figure.panels.3.2",
+    "before": "权重1，额外圈给δE。",
+    "after": "权重1，额外圈给$\\delta E$。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.2.workedExample.figure.caption",
+    "before": "同一个有向圆添正卷曲，四端口及盘外连接保持；A贯通闭成两圈，B回接闭成一圈。",
+    "after": "同一个有向圆添正卷曲，四端口及盘外连接保持；$A$贯通闭成两圈，$B$回接闭成一圈。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.2.workedExample.figure.panels.0.2",
+    "before": "按箭头读出一个正交叉，w=1。",
+    "after": "按箭头读出一个正交叉，$w=1$。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.2.workedExample.figure.panels.1.2",
+    "before": "A贯通接法与盘外连线组成两圈，贡献Aδ。",
+    "after": "$A$贯通接法与盘外连线组成两圈，贡献$A\\delta$。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.2.workedExample.figure.panels.2.2",
+    "before": "B回接接法闭成一圈，贡献A⁻¹。",
+    "after": "$B$回接接法闭成一圈，贡献$A^{-1}$。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.3.workedExample.figure.caption",
+    "before": "三幅图保持同一条正三叶结及w=3；公式追踪的是同一个原始项。",
+    "after": "三幅图保持同一条正三叶结及$w=3$；公式追踪的是同一个原始项。"
+  },
+  {
+    "path": "curriculum.json.3.lessons.3.workedExample.figure.panels.0.2",
+    "before": "C₁、C₂、C₃均为+1。",
+    "after": "$C_{1}$、$C_{2}$、$C_{3}$均为+1。"
+  },
+  {
+    "path": "curriculum.json.4.lessons.7.workedExample.figure.caption",
+    "before": "余子式先在I−B上删首行首列，图示中的保留区域不是直接从B读取。",
+    "after": "余子式先在$I-B$上删首行首列，图示中的保留区域不是直接从$B$读取。"
+  },
+  {
+    "path": "curriculum.json.4.lessons.7.workedExample.figure.panels.0.2",
+    "before": "从3×3的I−B删第1行和第1列，保留右下2×2。",
+    "after": "从$3\\times 3$的$I-B$删第1行和第1列，保留右下$2\\times 2$。"
+  },
+  {
+    "path": "curriculum.json.4.lessons.8.workedExample.figure.caption",
+    "before": "两盘三带、基环及正法向n⁺的原创示意；链接数取值依Collins§3.2–3.3，图像本身不构成链接数证明。",
+    "after": "两盘三带、基环及正法向$n^{+}$的原创示意；链接数取值依Collins§3.2–3.3，图像本身不构成链接数证明。"
+  },
+  {
+    "path": "curriculum.json.4.lessons.8.workedExample.figure.panels.0.2",
+    "before": "α₁跨带1/2，α₂跨带2/3；箭头n⁺表示推离方向，αⱼ⁺是推离后用来算链接数的整条闭环。",
+    "after": "$\\alpha _{1}$跨带1/2，$\\alpha _{2}$跨带2/3；箭头$n^{+}$表示推离方向，$\\alpha _{j}^{+}$是推离后用来算链接数的整条闭环。"
+  },
+  {
+    "path": "relations.12.description",
+    "before": "H₁(T²)=ℤ² 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。",
+    "after": "$H_{1}(T^{2})=\\mathbb{Z}^{2}$ 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。"
+  },
+  {
+    "path": "relations.14.description",
+    "before": "第一维 Hurewicz 将几何 H₁ 问题转成已经明确的群表示交换化。",
+    "after": "第一维 Hurewicz 将几何 $H_{1}$ 问题转成已经明确的群表示交换化。"
+  },
+  {
+    "path": "relations.15.description",
+    "before": "只有选定首选经纬基后，数字 p/q 才有确定含义；改纬线会改变参数。",
+    "after": "只有选定首选经纬基后，数字 $p/q$ 才有确定含义；改纬线会改变参数。"
+  },
+  {
+    "path": "relations.18.description",
+    "before": "经线生成外部 H₁、首选纬线像为零，使填充关系简化成 p[μ]=0。",
+    "after": "经线生成外部 $H_{1}$、首选纬线像为零，使填充关系简化成 $p[\\mu ]=0$。"
+  },
+  {
+    "path": "relations.20.description",
+    "before": "从 B⁴ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。",
+    "after": "从 $B^{4}$ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。"
+  },
+  {
+    "path": "relations.21.description",
+    "before": "实际柄滑动引起二阶同调自然基变化，矩阵因此按 PᵀAP 变化。",
+    "after": "实际柄滑动引起二阶同调自然基变化，矩阵因此按 $P^{T}AP$ 变化。"
+  },
+  {
+    "path": "relations.24.description",
+    "before": "两个不变量相同都不足以推出对象等价；Jones 和 H₁ 各自只有已说明的区分能力。",
+    "after": "两个不变量相同都不足以推出对象等价；Jones 和 $H_{1}$ 各自只有已说明的区分能力。"
+  },
+  {
+    "path": "relations.26.description",
+    "before": "三叶结是 Wirtinger 表示的具体算例：固定 σ₁³ 三个交叉读出三元表示，再作可逆消元。",
+    "after": "三叶结是 Wirtinger 表示的具体算例：固定 $\\sigma _{1}^{3}$ 三个交叉读出三元表示，再作可逆消元。"
+  },
+  {
+    "path": "relations.27.description",
+    "before": "三叶交换化可由其群表示计算：对 xyx=yxy 取指数和得到关系向量 (1,−1)，再精确求整数商。",
+    "after": "三叶交换化可由其群表示计算：对 $xyx=yxy$ 取指数和得到关系向量 $(1,-1)$，再精确求整数商。"
+  },
+  {
+    "path": "relations.28.description",
+    "before": "手术后第一同调可由手术群计算：对正规商交换化，得到对斜率指数向量的整数商；不能在非交换群里提前删去 λ。",
+    "after": "手术后第一同调可由手术群计算：对正规商交换化，得到对斜率指数向量的整数商；不能在非交换群里提前删去 $\\lambda$。"
+  },
+  {
+    "path": "relations.29.description",
+    "before": "在整数手术范围内，链接矩阵把单结的一阶关系 [p] 推广到多分支，并增加链接数给出的非对角项；一般有理多分支手术仍需另行处理。",
+    "after": "在整数手术范围内，链接矩阵把单结的一阶关系 $[p]$ 推广到多分支，并增加链接数给出的非对角项；一般有理多分支手术仍需另行处理。"
+  },
+  {
+    "path": "relations.30.description",
+    "before": "Hopf (2,2) 是 Smith 余核计算的具体算例：UAV=diag(1,3)，再给出到 ZMod3 的完整商群同构。",
+    "after": "Hopf (2,2) 是 Smith 余核计算的具体算例：$UAV=\\operatorname{diag}(1,3)$，再给出到 ZMod3 的完整商群同构。"
+  },
+  {
+    "path": "relations.31.description",
+    "before": "Hopf (1,1) 是奇异标准形的算例：零标准因子保留一个自由 ℤ，而非返回有限阶0。",
+    "after": "Hopf (1,1) 是奇异标准形的算例：零标准因子保留一个自由 $\\mathbb{Z}$，而非返回有限阶0。"
+  },
+  {
+    "path": "relations.32.description",
+    "before": "Hopf (2,2) 是柄滑动代数效果的算例：基变换得到 [[2,3],[3,6]]，其余核仍为 ℤ/3；这并未验证几何滑动带。",
+    "after": "Hopf (2,2) 是柄滑动代数效果的算例：基变换得到 $\\begin{pmatrix}2&3\\\\3&6\\end{pmatrix}$，其余核仍为 $\\mathbb{Z}/3$；这并未验证几何滑动带。"
+  }
+]

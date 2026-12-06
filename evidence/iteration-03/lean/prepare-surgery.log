@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 formal:prepare
+> node scripts/formalize.mjs prepare
+
+Invalid argument: non-existing module Mathlib.Data.Matrix.Notation
+Searching directory .lake/packages/mathlib/Mathlib/Data/Matrix/Notation for .lean files
+file://<PROJECT_ROOT>/scripts/formalize.mjs:18
+  if (result.status !== 0) throw new Error(`lake ${args.join(' ')} exited with status ${result.status}\n${result.stdout ?? ''}`);
+                                 ^
+
+Error: lake exe cache get Mathlib.Algebra.Polynomial.Laurent Mathlib.Tactic.Ring Mathlib.Data.Fintype.Card Mathlib.LinearAlgebra.Finsupp.LSum Mathlib.Tactic.FinCases Mathlib.SetTheory.Cardinal.Finite Mathlib.Algebra.BigOperators.Ring.List Mathlib.Algebra.FreeAlgebra Mathlib.Algebra.RingQuot Mathlib.Combinatorics.SimpleGraph.Acyclic Mathlib.Combinatorics.SimpleGraph.DegreeSum Mathlib.Data.Finite.Sum Mathlib.Logic.Equiv.Sum Mathlib.Data.Int.GCD Mathlib.Data.ZMod.QuotientGroup Mathlib.Data.Matrix.Notation Mathlib.LinearAlgebra.Matrix.Determinant.Basic Mathlib.Tactic.Group Mathlib.Tactic.Abel exited with status 1
+
+    at runLake (file://<PROJECT_ROOT>/scripts/formalize.mjs:18:34)
+    at file://<PROJECT_ROOT>/scripts/formalize.mjs:87:3
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

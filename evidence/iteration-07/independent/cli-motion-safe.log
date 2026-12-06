@@ -1,0 +1,20 @@
+{
+  "format": "knotlab-independent-evidence-recheck",
+  "version": 1,
+  "file": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/data/spatial/iteration-07/motion-safe.json",
+  "accepted": true,
+  "positive": true,
+  "status": "certified",
+  "scope": "One existing vertex follows its declared straight segment for every t in [0,1]; exact binary64 rational predicates; no time sampling; not a Lean or arbitrary-isotopy certificate.",
+  "issues": [],
+  "beforeGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,0],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+  "afterGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,1],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+  "summary": {
+    "points": 5,
+    "fixedPairs": 10,
+    "sweepPairs": 6,
+    "movingPairs": 1,
+    "identityMotion": false
+  },
+  "humanParticipants": 0
+}

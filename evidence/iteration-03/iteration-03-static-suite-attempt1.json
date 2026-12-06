@@ -1,0 +1,165 @@
+{
+  "config": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "<PROJECT_ROOT>/node_modules/.bin/playwright",
+      "test",
+      "--config",
+      "playwright.static.config.ts",
+      "--reporter=line,json"
+    ],
+    "configFile": "<PROJECT_ROOT>/playwright.static.config.ts",
+    "rootDir": "<PROJECT_ROOT>/tests/static",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<PROJECT_ROOT>/test-results/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "static-root",
+        "name": "static-root",
+        "testDir": "<PROJECT_ROOT>/tests/static",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "<PROJECT_ROOT>/test-results/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "static-subpath",
+        "name": "static-subpath",
+        "testDir": "<PROJECT_ROOT>/tests/static",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<PROJECT_ROOT>/test-results/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "static-root",
+        "testDir": "<PROJECT_ROOT>/tests/static",
+        "snapshotDir": "<PROJECT_ROOT>/tests/static",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "<BROWSER_EXECUTABLE>",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "baseURL": "http://127.0.0.1:4187/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "static-root"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<PROJECT_ROOT>/test-results/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "static-subpath",
+        "testDir": "<PROJECT_ROOT>/tests/static",
+        "snapshotDir": "<PROJECT_ROOT>/tests/static",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "<BROWSER_EXECUTABLE>",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "baseURL": "http://127.0.0.1:4188/knotlab/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "static-subpath"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "TypeError: Module \"file://<PROJECT_ROOT>/data/knowledge/sources.json\" needs an import attribute of \"type: json\"",
+      "stack": "TypeError: Module \"file://<PROJECT_ROOT>/data/knowledge/sources.json\" needs an import attribute of \"type: json\"\n    at eval (<anonymous>:1:1)",
+      "location": {
+        "file": "<anonymous>",
+        "column": 1,
+        "line": 1
+      }
+    }
+  ],
+  "stats": {
+    "startTime": "2026-12-04T05:59:56.413Z",
+    "duration": 758.8709999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

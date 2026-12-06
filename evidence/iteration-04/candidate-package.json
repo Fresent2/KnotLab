@@ -1,0 +1,22 @@
+{
+  "archive": "KnotLab-Iteration-04-candidate.zip",
+  "bytes": 55066253,
+  "sha256": "5ea73f935008762f5929676456ffa13538431e88a752318856d7ce93b54052de",
+  "payloadFiles": 1225,
+  "normalizedTextFiles": [
+    "evidence/iteration-04/academy-e2e-development.log",
+    "evidence/iteration-04/baseline-unit.log",
+    "evidence/iteration-04/browser-environment.json",
+    "evidence/iteration-04/course-followup-server-isolation.log",
+    "evidence/iteration-04/course-reading-development-followup.log",
+    "evidence/iteration-04/drawing-calculation-unit.log",
+    "evidence/iteration-04/fox-and-drawing-unit.log",
+    "evidence/iteration-04/production-e2e-first.log",
+    "evidence/iteration-04/unit-integration-first.log",
+    "evidence/iteration-04/unit-release.log",
+    "evidence/iteration-04/lean/baseline-build.log",
+    "evidence/iteration-04/lean/formal-verify-first.log",
+    "evidence/iteration-04/lean/formal-verify-second.log",
+    "evidence/iteration-04/lean/prepare.log"
+  ]
+}

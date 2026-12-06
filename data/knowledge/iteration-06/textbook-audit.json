@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "iteration": 6,
+  "coreLessons": [
+    "read-diagram",
+    "crossing-arrows",
+    "local-moves",
+    "state-sum",
+    "jones-normalize",
+    "loops-and-gluing",
+    "diagram-wirtinger",
+    "fox-calculus",
+    "alexander-module",
+    "fox-alexander-matrix",
+    "alex-unit",
+    "dehn-filling-group"
+  ],
+  "preservedLessons": [
+    "free-groups",
+    "group-presentations",
+    "loops-and-gluing",
+    "abelianization-homology",
+    "read-diagram",
+    "follow-components",
+    "crossing-arrows",
+    "local-moves",
+    "braid-ports",
+    "invariant-test",
+    "four-ports",
+    "ab-smoothing",
+    "whole-state",
+    "loop-weight",
+    "state-sum",
+    "regular-isotopy",
+    "oriented-sign",
+    "writhe-sum",
+    "curl-correction",
+    "jones-normalize",
+    "jones-variable",
+    "mirror-jones",
+    "fox-calculus",
+    "alexander-module",
+    "fox-alexander-matrix",
+    "cut-braid",
+    "generator-block",
+    "row-column",
+    "burau-product",
+    "alex-minor",
+    "alex-unit",
+    "exterior-peripheral",
+    "diagram-wirtinger",
+    "wirtinger-trefoil",
+    "primitive-slopes",
+    "dehn-filling-group",
+    "dehn-homology-examples",
+    "framed-link-homology"
+  ],
+  "newSectionCount": 62,
+  "sectionCount": 351,
+  "workedExamples": 38,
+  "exercises": 143,
+  "detailedExerciseSets": 12,
+  "newDetailedExercises": 48,
+  "assessment": "教材结构和计算核对不代表真人教学效果；教师0人、学生0人、真人试用0场。",
+  "lessons": [
+    {
+      "id": "read-diagram",
+      "sectionCount": 13,
+      "lectureCharacters": 2585,
+      "newSectionIds": [
+        "iteration06-space-question",
+        "iteration06-space-three-objects",
+        "iteration06-space-coordinate-example",
+        "iteration06-space-lab",
+        "iteration06-space-next"
+      ],
+      "figureIds": [
+        "spatial-workplanes",
+        "crossing-versus-collision",
+        "geometry-projection"
+      ]
+    },
+    {
+      "id": "crossing-arrows",
+      "sectionCount": 11,
+      "lectureCharacters": 2007,
+      "newSectionIds": [
+        "iteration06-projection-basis",
+        "iteration06-projection-four-facts",
+        "iteration06-projection-two-calculations",
+        "iteration06-projection-lab",
+        "iteration06-projection-next"
+      ],
+      "figureIds": [
+        "regular-projection-degeneracies",
+        "oriented-ports",
+        "pd-encoding",
+        "crossing-signs"
+      ]
+    },
+    {
+      "id": "local-moves",
+      "sectionCount": 13,
+      "lectureCharacters": 2722,
+      "newSectionIds": [
+        "iteration06-moves-three-layers",
+        "iteration06-moves-read-each",
+        "iteration06-moves-implication",
+        "iteration06-moves-lab",
+        "iteration06-moves-next"
+      ],
+      "figureIds": [
+        "reidemeister-moves",
+        "empty-local-disk",
+        "crossing-signs"
+      ]
+    },
+    {
+      "id": "state-sum",
+      "sectionCount": 15,
+      "lectureCharacters": 2932,
+      "newSectionIds": [
+        "iteration06-states-question",
+        "iteration06-states-recursion",
+        "iteration06-states-eight-diagrams",
+        "iteration06-states-lab",
+        "iteration06-states-next"
+      ],
+      "figureIds": [
+        "smoothing-ab",
+        "extra-loop-factor",
+        "smoothing-states-trefoil"
+      ]
+    },
+    {
+      "id": "jones-normalize",
+      "sectionCount": 14,
+      "lectureCharacters": 3276,
+      "newSectionIds": [
+        "iteration06-jones-why",
+        "iteration06-jones-proof-map",
+        "iteration06-jones-two-projections",
+        "iteration06-jones-lab",
+        "iteration06-jones-next"
+      ],
+      "figureIds": [
+        "writhe-compensation",
+        "temperley-lieb-composition",
+        "mirror-trefoil"
+      ]
+    },
+    {
+      "id": "loops-and-gluing",
+      "sectionCount": 11,
+      "lectureCharacters": 2551,
+      "newSectionIds": [
+        "iteration06-fundamental-question",
+        "iteration06-fundamental-operation",
+        "iteration06-vankampen-use",
+        "iteration06-fundamental-lab",
+        "iteration06-fundamental-next"
+      ],
+      "figureIds": [
+        "basepoint-loops",
+        "meridian-loop",
+        "path-homotopy",
+        "van-kampen-cover",
+        "torus-cell"
+      ]
+    },
+    {
+      "id": "diagram-wirtinger",
+      "sectionCount": 15,
+      "lectureCharacters": 3394,
+      "newSectionIds": [
+        "iteration06-wirtinger-meridians",
+        "iteration06-wirtinger-why-conjugation",
+        "iteration06-wirtinger-global-bridge",
+        "iteration06-wirtinger-trace-example",
+        "iteration06-wirtinger-lab",
+        "iteration06-wirtinger-next"
+      ],
+      "figureIds": [
+        "meridian-loop",
+        "trefoil-generators",
+        "wirtinger-conjugation"
+      ]
+    },
+    {
+      "id": "fox-calculus",
+      "sectionCount": 21,
+      "lectureCharacters": 5169,
+      "newSectionIds": [
+        "iteration06-fox-need-prefix",
+        "iteration06-fox-prefix-worked",
+        "iteration06-fox-cancellation-intuition",
+        "iteration06-fox-lab",
+        "iteration06-fox-next"
+      ],
+      "figureIds": [
+        "fox-prefix",
+        "alexander-boundary"
+      ]
+    },
+    {
+      "id": "alexander-module",
+      "sectionCount": 17,
+      "lectureCharacters": 4137,
+      "newSectionIds": [
+        "iteration06-cover-why",
+        "iteration06-cover-t-action",
+        "iteration06-cover-chain-reading",
+        "iteration06-cover-why-delete",
+        "iteration06-cover-lab",
+        "iteration06-cover-next"
+      ],
+      "figureIds": [
+        "cyclic-cover",
+        "deck-action",
+        "alexander-boundary"
+      ]
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "sectionCount": 19,
+      "lectureCharacters": 4653,
+      "newSectionIds": [
+        "iteration06-matrix-roadmap",
+        "iteration06-matrix-row-column-distinction",
+        "iteration06-matrix-determinant-work",
+        "iteration06-matrix-unit-why",
+        "iteration06-matrix-lab"
+      ],
+      "figureIds": [
+        "alexander-boundary"
+      ]
+    },
+    {
+      "id": "alex-unit",
+      "sectionCount": 24,
+      "lectureCharacters": 5215,
+      "newSectionIds": [
+        "iteration06-seifert-question",
+        "iteration06-seifert-chi-example",
+        "iteration06-seifert-cycles",
+        "iteration06-seifert-lab",
+        "iteration06-seifert-next"
+      ],
+      "figureIds": [
+        "seifert-smoothing",
+        "seifert-bands",
+        "link-comparison",
+        "seifert-cycle-basis",
+        "push-off-pairing"
+      ]
+    },
+    {
+      "id": "dehn-filling-group",
+      "sectionCount": 11,
+      "lectureCharacters": 2939,
+      "newSectionIds": [
+        "iteration06-filling-why-boundary",
+        "iteration06-filling-vankampen",
+        "iteration06-filling-unknot-example",
+        "iteration06-filling-lab",
+        "iteration06-filling-next"
+      ],
+      "figureIds": [
+        "peripheral-torus",
+        "primitive-slope",
+        "dehn-filling"
+      ]
+    }
+  ]
+}

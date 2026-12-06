@@ -1,0 +1,16 @@
+{
+  "archive": "KnotLab-Iteration-02-check.zip",
+  "bytes": 37627118,
+  "sha256": "48ec0df41905b3b3e3f353c7597b35af93609fdca9c1f1120fb882d164bee8d0",
+  "payloadFiles": 699,
+  "normalizedTextFiles": [
+    "evidence/iteration-02/baseline/reader-baseline.json",
+    "evidence/iteration-02/final/unit.log",
+    "evidence/iteration-02/final/ui/reader-release.json",
+    "evidence/iteration-02/integration/reader-focus-build03.log",
+    "evidence/iteration-02/integration/reader-scroll-01.log",
+    "evidence/iteration-02/integration/unit-01.log",
+    "evidence/iteration-02/release/integration-01/reader-release.json",
+    "evidence/iteration-02/release/integration-02/reader-release.json"
+  ]
+}

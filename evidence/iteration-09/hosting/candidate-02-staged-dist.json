@@ -1,0 +1,954 @@
+{
+  "recordedUtc": "2026-12-05T16:30:26.555109+00:00",
+  "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+  "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83",
+  "matchedFiles": 189,
+  "matchedBytes": 7735074,
+  "files": [
+    {
+      "path": "apps/web/dist/LICENSE.txt",
+      "bytes": 1077,
+      "sha256": "f05c584961c71dbf299c7e20f4b0ac2d9b37c75d6b228ff85af72f8536dcd955"
+    },
+    {
+      "path": "apps/web/dist/THIRD_PARTY_NOTICES.md",
+      "bytes": 28105,
+      "sha256": "f79d97f8fd77d162ccc262c215c28b432b6445ce573c53477b4f02a3b3f77145"
+    },
+    {
+      "path": "apps/web/dist/assets/AnnularBraid-Cxb1ZVSJ.js",
+      "bytes": 7274,
+      "sha256": "ec9d5a0869d5d6bf6f74351720129e6231777d8b28ab2e012975293e3f05ab7b"
+    },
+    {
+      "path": "apps/web/dist/assets/AnnularStateSum-CFtvsJTV.js",
+      "bytes": 6707,
+      "sha256": "146da7a696e5b7dd7d7567bb8c3b9f196041fc89dd7308e0ab546a01f5d58c6b"
+    },
+    {
+      "path": "apps/web/dist/assets/Braid-BYF__HwZ.js",
+      "bytes": 2001,
+      "sha256": "a46d40d8fe7df642407d7286741e7dcfe45a4bc5ae3794c634c836ed5c1fbab4"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidGluing-D_gckPjh.js",
+      "bytes": 21538,
+      "sha256": "bbe5d8dfb386caca2db771feea63870e87b6f5d1190acc62a9def0824571a82c"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidMatching-DnNjHkEx.js",
+      "bytes": 13400,
+      "sha256": "741807874b30ad2e3dc80a028f68c4a9fd5f073d9f1a754bd9118e7403c51fb5"
+    },
+    {
+      "path": "apps/web/dist/assets/BraidState-lZs8a0Iz.js",
+      "bytes": 14407,
+      "sha256": "bd3e5ed66b71c8b9d13df9e7b5c6ae6668496ab27c8cec26d6c2b9043b186907"
+    },
+    {
+      "path": "apps/web/dist/assets/Certificates-DMqWdP3R.js",
+      "bytes": 3255,
+      "sha256": "5d6f65ee7dff4f8a13e333f6258a42f3fcfe56f211bc353165155cf25cd11bfa"
+    },
+    {
+      "path": "apps/web/dist/assets/ClassicalCourse-Do0SHjQ2.js",
+      "bytes": 5169,
+      "sha256": "40b62493e3021f199b25c7fb25aa6642091531e520b58dbee34902f61720eab1"
+    },
+    {
+      "path": "apps/web/dist/assets/DrawingFoxCertificate-CoPZ9SHM.css",
+      "bytes": 1338,
+      "sha256": "16fb07545eca3981119627bf58a8db420f2316ba7be078dfc20940b33c1b3f92"
+    },
+    {
+      "path": "apps/web/dist/assets/DrawingFoxCertificate-Dc-r18BH.js",
+      "bytes": 12434,
+      "sha256": "02dcf8a66fea5fafac18606b8d051889f476d800751d4b59828f2a5e4667cfaa"
+    },
+    {
+      "path": "apps/web/dist/assets/DrawingWorkbench-B-4jApvq.js",
+      "bytes": 38821,
+      "sha256": "cdadee7d9dba7c528b99c3849102002df65c2532d3072de30dcab843368c9679"
+    },
+    {
+      "path": "apps/web/dist/assets/FiniteConnectivity-BH2YPJNS.js",
+      "bytes": 9656,
+      "sha256": "2ccf541004caaf7af7757b181f4dc83e191a3499ff5ab2e37985cec8811aedfa"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxAlexanderExamples-D4LJaecc.js",
+      "bytes": 1927,
+      "sha256": "42cdb3e46675c0923beb3f2689855ef6047b7f21fe8df04373337047b5142ba7"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxAlgebra-I7SDbtK5.js",
+      "bytes": 6700,
+      "sha256": "4d94d7214d2495923000f284069010806aaa1976562c8d37162dadfd043a02c5"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxCheck-RcR0Bv0q.js",
+      "bytes": 8404,
+      "sha256": "e7b0519c98c8b6a08d4fcb2f3245a6eca7ae83eafd00c1d6447dfd9196c0ba8c"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxCoverage-BQeUG1lO.js",
+      "bytes": 2634,
+      "sha256": "b58cbeefbc3e22b40cad3d2ca5c2a1efa775a622da537e572cdf975ec0a45ba4"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxDerivative-BEhTiNWN.js",
+      "bytes": 9986,
+      "sha256": "9091faf5fbb6b0947182b214491289c3cc1ca6b89faa66d6bd9c1c7fd5a1b03f"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxDiagram-DYgO6Ee6.js",
+      "bytes": 6742,
+      "sha256": "d440c8aef6c4381efcdb396653b858aeedd0d509ce95c0e61897717d6aef4695"
+    },
+    {
+      "path": "apps/web/dist/assets/FoxJson-CipUV6AN.js",
+      "bytes": 8843,
+      "sha256": "71915e32ea18fafed8bece5aa59447ed35e723462a385800ead001b50e50a594"
+    },
+    {
+      "path": "apps/web/dist/assets/GeometryView-DqRGFexa.js",
+      "bytes": 4740,
+      "sha256": "343be5e4d41d6ab20471c7132cf4331ef8eb834ff047650b34ecd4ace6a82110"
+    },
+    {
+      "path": "apps/web/dist/assets/Gluing-75aI7Ko9.js",
+      "bytes": 17386,
+      "sha256": "43d42f5c1b8b64182c1d006e5ffb97ad8ad6b16f2ee2f33d5b96a8076cfe87af"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingAssociativity-CQEdOIUu.js",
+      "bytes": 32155,
+      "sha256": "6c97f789f47ce59c54f63a8370eaef9759f5cd2a165582481ed29ef9c657d0fb"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingClosure-BTD3hbkz.js",
+      "bytes": 6409,
+      "sha256": "6d25a228fe8cb7afb4962da1a4054e0b03d2986b741db59175d36000a19f4269"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingIdentity-CmjXISIl.js",
+      "bytes": 6876,
+      "sha256": "5e0a1420142fc16822b9b0a5767c5fdaaec5fb344284e6432822ac4bd89c3e04"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingPaths-DQ8WJcJn.js",
+      "bytes": 11242,
+      "sha256": "e569dbcc534dc2464aeac942d53836774d5f91bd5a6e273e3b5c788fcefbd61f"
+    },
+    {
+      "path": "apps/web/dist/assets/GluingPlanarity-QGIZocJm.js",
+      "bytes": 17991,
+      "sha256": "d13686fb7bcafd8c42e95737e4ced32b24952dbb5b8a7e47da6288d588c6fa51"
+    },
+    {
+      "path": "apps/web/dist/assets/GroupCourse-Cxlpj1tU.js",
+      "bytes": 2730,
+      "sha256": "215f2d92c80995fc89a1dd10459b1fcda8c4fdad4d1172b7124ef0365336292d"
+    },
+    {
+      "path": "apps/web/dist/assets/InvariantHistory-CHnU6lm1.css",
+      "bytes": 1768,
+      "sha256": "edb0dad18db3d3ab947b2f48a775e05e4c7a8ac2ffec026c4972844684ea8ff9"
+    },
+    {
+      "path": "apps/web/dist/assets/InvariantHistory-NVp07UZX.js",
+      "bytes": 21154,
+      "sha256": "5558bc670276f4ee717fbdbe5c963d8d30e9a62ba1a92f6cacc299f34ed8b91e"
+    },
+    {
+      "path": "apps/web/dist/assets/InvariantRoutes-BzSSzNva.js",
+      "bytes": 49477,
+      "sha256": "03d2e1e56b3b711d50bce1ccf69990e6929322e84d4e12cf0959dbaea82f2326"
+    },
+    {
+      "path": "apps/web/dist/assets/InvariantRoutes-DiF5P699.css",
+      "bytes": 14546,
+      "sha256": "b54a8f560f09dd1273d16748b77fb313b2a16d80afe7f35001e35a39e2425fba"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+      "bytes": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-DMm9YOAa.woff",
+      "bytes": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_AMS-Regular-DRggAlZN.ttf",
+      "bytes": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf",
+      "bytes": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff",
+      "bytes": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+      "bytes": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff",
+      "bytes": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+      "bytes": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf",
+      "bytes": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf",
+      "bytes": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff",
+      "bytes": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+      "bytes": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-CB_wures.ttf",
+      "bytes": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+      "bytes": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff",
+      "bytes": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+      "bytes": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-Jm3AIy58.woff",
+      "bytes": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Bold-waoOVXN0.ttf",
+      "bytes": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+      "bytes": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf",
+      "bytes": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff",
+      "bytes": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-3WenGoN9.ttf",
+      "bytes": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-BMLOBm91.woff",
+      "bytes": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+      "bytes": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-B22Nviop.woff2",
+      "bytes": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-Dr94JaBh.woff",
+      "bytes": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Main-Regular-ypZvNtVU.ttf",
+      "bytes": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf",
+      "bytes": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+      "bytes": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff",
+      "bytes": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-DA0__PXp.woff",
+      "bytes": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-flOr_0UB.ttf",
+      "bytes": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Math-Italic-t53AETM-.woff2",
+      "bytes": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf",
+      "bytes": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+      "bytes": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff",
+      "bytes": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+      "bytes": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff",
+      "bytes": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf",
+      "bytes": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf",
+      "bytes": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff",
+      "bytes": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+      "bytes": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-C5JkGWo-.ttf",
+      "bytes": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+      "bytes": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Script-Regular-D5yQViql.woff",
+      "bytes": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-C195tn64.woff",
+      "bytes": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf",
+      "bytes": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+      "bytes": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf",
+      "bytes": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+      "bytes": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size2-Regular-oD1tc_U0.woff",
+      "bytes": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size3-Regular-CTq5MqoE.woff",
+      "bytes": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf",
+      "bytes": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-BF-4gkZK.woff",
+      "bytes": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-DWFBv043.ttf",
+      "bytes": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+      "bytes": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff",
+      "bytes": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+      "bytes": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    {
+      "path": "apps/web/dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf",
+      "bytes": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    {
+      "path": "apps/web/dist/assets/Kauffman-Cf9qqFkd.js",
+      "bytes": 4365,
+      "sha256": "ecf3067a350ae8278d88a1402d52e1962ba34b2d22737359dce1dd3c67dc0d20"
+    },
+    {
+      "path": "apps/web/dist/assets/KnowledgeTeaching-C0CYSy33.js",
+      "bytes": 2351,
+      "sha256": "8ce9a79f92d833c6dea395ce67ce8c021ef75d14520cabdf5720c0031a9ea6f4"
+    },
+    {
+      "path": "apps/web/dist/assets/LearningRoadmap-A_CPkLRd.css",
+      "bytes": 2237,
+      "sha256": "7b9b659f9d00bad3d2b55c8af23f96bf46b4332ab54f1d931a9ef46ccd0c38bf"
+    },
+    {
+      "path": "apps/web/dist/assets/LearningRoadmap-BMh5iEnX.js",
+      "bytes": 91365,
+      "sha256": "780958b9e3e7ddc543be9aee91dc1835bf15c7a61a590fab9e33776766a7c858"
+    },
+    {
+      "path": "apps/web/dist/assets/LessonExamples-C40b1k3m.js",
+      "bytes": 4061,
+      "sha256": "03c35d03fc2350f528af368e5d648ce3a2785174a7a63908a3273261d96e4d2a"
+    },
+    {
+      "path": "apps/web/dist/assets/LocalSkein-C5KWm3hp.js",
+      "bytes": 3866,
+      "sha256": "43903446139d33bb574952b1ab1a24310f21d26d20bf46d9af3097816c91b3de"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingAlgebra-D3W4Y3Wo.js",
+      "bytes": 7758,
+      "sha256": "4a1a3099e77aa20555c63785c6ef13f8c70c2d9cb01f1457faa35c42dc4623c9"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingConnectivity-CeEtvkWs.js",
+      "bytes": 3369,
+      "sha256": "b7447f67960a9087a1b01e324d3d1065b50261d42c3cc37e07ca724ae02b2191"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingStates-DUIJu7qL.js",
+      "bytes": 8086,
+      "sha256": "f4365ee9c81120c8b7aac082315149f876cab211c6ad205d9279298a8f24d0c1"
+    },
+    {
+      "path": "apps/web/dist/assets/MatchingSurgery-vE6XEUHm.js",
+      "bytes": 15432,
+      "sha256": "a8081b68528207c72430fa7e1cae2859ecaaf1017dadae6b0ccc53e323713153"
+    },
+    {
+      "path": "apps/web/dist/assets/OrbitControls-4Ls_lH8b.js",
+      "bytes": 543496,
+      "sha256": "3ed1a3182ed38b02c1bb229f441375fd8dc8e30960be229d99e3e057be3108f4"
+    },
+    {
+      "path": "apps/web/dist/assets/PeripheralAlgebra-tlhrc8Wb.js",
+      "bytes": 2370,
+      "sha256": "2ba4f708fac85eb15dfb4516d1706a9bcf1c0d9ad055a9945be10a32617cafa6"
+    },
+    {
+      "path": "apps/web/dist/assets/PortDiagram-D7BpajG4.js",
+      "bytes": 34723,
+      "sha256": "3013cc8e3152a0fbb45b01dfb012d7cb8d18931d2b791520df2a9dc103d92503"
+    },
+    {
+      "path": "apps/web/dist/assets/R3Check-CQB-9v-e.js",
+      "bytes": 8740,
+      "sha256": "f6b35d0213364c966d900fcf089a89866e8a5ee218093715d168af649135f905"
+    },
+    {
+      "path": "apps/web/dist/assets/RiiiCertificatePanel-DI8OEbWV.js",
+      "bytes": 12742,
+      "sha256": "8891d5a0810087dde9b036773bc5ed087365bf8907d59a246ca135b56d7d6802"
+    },
+    {
+      "path": "apps/web/dist/assets/SixPort-BIMpjnE4.js",
+      "bytes": 10636,
+      "sha256": "8cc161392383d5809aebd4bfe1432da60356eddd76f1190c731e137ac2953ab9"
+    },
+    {
+      "path": "apps/web/dist/assets/SixPortLayers-CaITQDJy.js",
+      "bytes": 13399,
+      "sha256": "b336cd1b51dd959f3e4df6125910da539ef1ea2bce39f23252aa673410c224a6"
+    },
+    {
+      "path": "apps/web/dist/assets/SmoothingCheck--4TBA_6l.js",
+      "bytes": 11933,
+      "sha256": "5e425e9cb809190f1a441994c136a0342f9df18ccccefa8c02edd57fb3cd5730"
+    },
+    {
+      "path": "apps/web/dist/assets/SmoothingWeight-BTPk5cLj.js",
+      "bytes": 3304,
+      "sha256": "9f5800b45936232b554280876caa74d4543e521d510a0717da22ee8c62da2c6f"
+    },
+    {
+      "path": "apps/web/dist/assets/SpatialWorkbench-8szcAjTB.js",
+      "bytes": 102617,
+      "sha256": "93fdf0c4f9390ba97e31d808ed89d20b5150a2f547ac56b43c7ab0231966aaa9"
+    },
+    {
+      "path": "apps/web/dist/assets/SpatialWorkbench-RiMqShr3.css",
+      "bytes": 14766,
+      "sha256": "c7d6c61c1b4e1d696ef827a61b02d04cd4bb7a5a1abda07de24259eeef5c1dbc"
+    },
+    {
+      "path": "apps/web/dist/assets/StateWiring--DT5fY97.js",
+      "bytes": 6278,
+      "sha256": "02ce7a371cf5520815733be1486762253e6011b6e8814107148283e2c14dd4dc"
+    },
+    {
+      "path": "apps/web/dist/assets/Surgery-Bnx8PJiu.js",
+      "bytes": 13845,
+      "sha256": "64be8e66b0b5c6fa5daad3558f9287b51d72f6ce945bdba2d2960bff9a78af34"
+    },
+    {
+      "path": "apps/web/dist/assets/Tangle-mZYcI33t.js",
+      "bytes": 15876,
+      "sha256": "1f056f209d81ed98cbb7e0d90070c5620ae5cce804e0543b271186e15e61e554"
+    },
+    {
+      "path": "apps/web/dist/assets/TemperleyLieb-CVDBDfS5.js",
+      "bytes": 3150,
+      "sha256": "256500e0b5dbb5b180ed87196eeb0d4d36de43c12d9335e1bd1660350a8e389b"
+    },
+    {
+      "path": "apps/web/dist/assets/TheoremRegistryView-CnZzS-Qj.js",
+      "bytes": 17604,
+      "sha256": "d3e34d7a56e65a47f0eb57a8c5bd9b13f255924d0773d46da792d990ab9465b9"
+    },
+    {
+      "path": "apps/web/dist/assets/TheoremRegistryView-D2uPR6xw.css",
+      "bytes": 9844,
+      "sha256": "3e66f835831394db4d1f0f8fe54f66ee1180edeab52314d6a71e7de5c43ca2ad"
+    },
+    {
+      "path": "apps/web/dist/assets/TrefoilPresentation-BkMvuxJD.js",
+      "bytes": 6398,
+      "sha256": "08b3af0c2fe18ead5640f47cb03eab841ccf0d05310043b2729cc40a43bb9700"
+    },
+    {
+      "path": "apps/web/dist/assets/TwoStrand-nW2DGXkH.js",
+      "bytes": 8501,
+      "sha256": "f3ad1326e14d0cb29c67c521050b819d2a54fd00029c8dc92bd52583f79caf9b"
+    },
+    {
+      "path": "apps/web/dist/assets/VerticalStack-CPfv7J0U.js",
+      "bytes": 4285,
+      "sha256": "19dd7a4d1688dec572e1944eb0e288ab9dbcca4036e0aedf2c697fdd3759ad27"
+    },
+    {
+      "path": "apps/web/dist/assets/VerticalUnit-B1kfEQW5.js",
+      "bytes": 11341,
+      "sha256": "e1979df1023a9f8754fdd877c69686d20ecdade71b8d346990483971dd10e248"
+    },
+    {
+      "path": "apps/web/dist/assets/drawing-CFSFHQ40.js",
+      "bytes": 27364,
+      "sha256": "f25ef73b83123ea7612fa7a27a5f13580710a8701e0d1246329a7fb2bb4c359b"
+    },
+    {
+      "path": "apps/web/dist/assets/drawing-DWSP3F12.css",
+      "bytes": 11582,
+      "sha256": "ec3350a23f22cfd59599b99d6b2be39f5942004346accc5300b7421590cdb871"
+    },
+    {
+      "path": "apps/web/dist/assets/drawing.worker-CrDey5sW.js",
+      "bytes": 32228,
+      "sha256": "d471a09f6be7b42aead61cf1cda2245da5c152dcac3df27ae602741a5fe3be6f"
+    },
+    {
+      "path": "apps/web/dist/assets/index-DFzsdQSN.css",
+      "bytes": 125459,
+      "sha256": "92c4845453aba200805a74bcb5c2e20e3a8cee921bb2f6366f7f33ade4501917"
+    },
+    {
+      "path": "apps/web/dist/assets/index-Oz3AHPE4.js",
+      "bytes": 4472276,
+      "sha256": "8a7ae95fc99bf3da75f33298c6279ad3bfdcc5105cfbf4fe7b539a11dec85cb3"
+    },
+    {
+      "path": "apps/web/dist/assets/math.worker-0sSrA2o-.js",
+      "bytes": 12355,
+      "sha256": "38ec4445c7fb2527f9ee46679c3ddcb548db6003dc40575ca8d73ded4108ace3"
+    },
+    {
+      "path": "apps/web/dist/assets/ri.worker-A9M1kJJ6.js",
+      "bytes": 37829,
+      "sha256": "f4465209d6772415416091aaefc88281710f97024062364f58b6e13192251a9e"
+    },
+    {
+      "path": "apps/web/dist/assets/spatial-evidence.worker-BGGTxLVU.js",
+      "bytes": 37891,
+      "sha256": "14f892f461b39972df43c6afc8a7b4479085794d40bb18c269d5f563edbb9425"
+    },
+    {
+      "path": "apps/web/dist/assets/spatial.worker-CmxuBfNn.js",
+      "bytes": 44634,
+      "sha256": "b5128959aceb633dc4c5f08ecd7fa42379f99e0e0903227f1402687c0c53c14e"
+    },
+    {
+      "path": "apps/web/dist/assets/surgery.worker-DL5TEa9X.js",
+      "bytes": 4876,
+      "sha256": "aae2ceeb646fd3bed9d2f33cf452881ad0d7fc11879e219d429c9718370a9ad7"
+    },
+    {
+      "path": "apps/web/dist/assets/teaching-Dck7n_MB.js",
+      "bytes": 223577,
+      "sha256": "fc190ff96d92e703aad03ecd3af79863e5f40c65470fdffc995e2c065bf6081e"
+    },
+    {
+      "path": "apps/web/dist/assets/use-drawing-calculation-DJ6dovBN.js",
+      "bytes": 3544,
+      "sha256": "18f46025015adc8caa6c5d209257390978533a511bb5ea5414fc7628b315948a"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/alexander-boundary.svg",
+      "bytes": 2539,
+      "sha256": "efc84bbdaa19a221b64691c5ef16c5f4ef29ba2726757f564da2c25f1f8a26cd"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/basepoint-loops.svg",
+      "bytes": 2074,
+      "sha256": "3e4ee265cc157703a5e82ec59b59505d7565c7e93232fbcfac2fac2823faf2d6"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/crossing-signs.svg",
+      "bytes": 2157,
+      "sha256": "9ef07b817f2ad527f0f6c014d66f042590302bd3891e1766dc64bd410a2239bb"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/crossing-versus-collision.svg",
+      "bytes": 2643,
+      "sha256": "6b7f8938143427e2a054aa2d09588bdef42bea164e3fd60e90251d4b263cfac6"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/cyclic-cover.svg",
+      "bytes": 3514,
+      "sha256": "135b55ea5b7b733b07161d42a2382fd13019bd41c7d60566cda5270829daae1e"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/deck-action.svg",
+      "bytes": 2984,
+      "sha256": "0ebc1052fb88cc475e8edbef5369624727b99630c0719a78bf78f3a69dc687ec"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/dehn-filling.svg",
+      "bytes": 2744,
+      "sha256": "c86b9a2d15155efe8c392b1d2ed542909fd65fed81929598913d7f86b9fcdcf9"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/empty-local-disk.svg",
+      "bytes": 1870,
+      "sha256": "a7f7ff40d3504cc79abf11691275ade4f00c06b0a01888a68b5c719f1bef28ea"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/extra-loop-factor.svg",
+      "bytes": 1618,
+      "sha256": "116dd68cdf0ca3afd53952242f01b92e5357151bdf5bbc295367452787034ecb"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/fox-prefix.svg",
+      "bytes": 3003,
+      "sha256": "f3a1ec65eb13c3a541bdaec59401800edfe1537b9b1dbe0ef12e6be3144293ff"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/framed-link.svg",
+      "bytes": 9209,
+      "sha256": "3f6100bf50af0ff61a7faa885f6a8b0e5cee19a6632c9817b1a3df4f4a654cdd"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/geometry-projection.svg",
+      "bytes": 23667,
+      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/link-comparison.svg",
+      "bytes": 14279,
+      "sha256": "d16dda629c75883e8d593ffd8b6306ddf89126664a0da03206ce34d46c0fe873"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/meridian-loop.svg",
+      "bytes": 2434,
+      "sha256": "417932c0db3ebe8fe8b271a439efef64b460978d9053c91ac540719bc6c6e0ec"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/mirror-trefoil.svg",
+      "bytes": 7596,
+      "sha256": "0986c13d00f52cbb1bc36b0e6b731cd463d8d8d9d541bfd250a55dcaed57fa4f"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/oriented-ports.svg",
+      "bytes": 2664,
+      "sha256": "889541c0674d1318cf0fb2957b896d9ce76b3fad51451601b7735a224151be36"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/path-homotopy.svg",
+      "bytes": 2260,
+      "sha256": "2167fff8a4caa7957f3861b7a3e325ce79cc052b2d2e7fc6ad417712b5c6396f"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/pd-encoding.svg",
+      "bytes": 5262,
+      "sha256": "2b1b9fa9b3923f57b1b10ec150359aa8c709eb5f4978f506e8d7987f5139607e"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/peripheral-torus.svg",
+      "bytes": 2088,
+      "sha256": "4f3f4017699440f5246a991322c2bcc29ac24864a03231a780b3bc52264bc24f"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/primitive-slope.svg",
+      "bytes": 2009,
+      "sha256": "f73ce1ddb1983e98224013d1979ac42db7086c01b33d5a46ad93bf2c09db660d"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/push-off-pairing.svg",
+      "bytes": 2271,
+      "sha256": "601d583e2dba55281d007fd9bce78ea37466d5984c30ef5b12141cb5c0aeced2"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/regular-projection-degeneracies.svg",
+      "bytes": 2259,
+      "sha256": "36ee69ec48715d36f446d83d1007525e02a3379c2c73af804f1026880285ff4b"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/reidemeister-moves.svg",
+      "bytes": 6376,
+      "sha256": "65db0e8948b6dca98aa4adc78753d05795c4082cf332ea39d7b4d86360aabe20"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/seifert-bands.svg",
+      "bytes": 6104,
+      "sha256": "42a413dccabd410673c8520e9ac99507ebed3e66ed48c62118939b754f0c01b8"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/seifert-cycle-basis.svg",
+      "bytes": 3492,
+      "sha256": "108b4c52075ef5c9e6d0b965fb1bcb1691516dd975f8f653fa3b701928df2769"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/seifert-smoothing.svg",
+      "bytes": 7331,
+      "sha256": "4712c0706cc64988cbb49cb806fe11dd52336f1c16c32196220983cece20ae67"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/smoothing-ab.svg",
+      "bytes": 2683,
+      "sha256": "a4f6b8b523a38bd02c7af8fa0eb7dc6f7c6f0fe515b327f4a69e6dde84970719"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/smoothing-states-trefoil.svg",
+      "bytes": 22356,
+      "sha256": "2c8707013111ebd1f77939c183b27bdab721db44c7b9797c9ece0dd59c2fe63c"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/spatial-workplanes.svg",
+      "bytes": 2697,
+      "sha256": "3460ab5d7d614641e98f6129f401949add122d861ed8de00ea7652eebc5f5413"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/temperley-lieb-composition.svg",
+      "bytes": 2055,
+      "sha256": "1f60b8def0ae9d438813701b3cb762bb1c7e2447e3f60bcbc6d0e5c206444d77"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/torus-cell.svg",
+      "bytes": 2204,
+      "sha256": "00a3eff4ee95eaec44958bfba797ff27a099a83986b57a4d3768fcb6f3ae97c0"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/trefoil-generators.svg",
+      "bytes": 8463,
+      "sha256": "3d30252abd43c980064e8531a1be456b1cef898d7f08bfe998bc372365e1e13f"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/van-kampen-cover.svg",
+      "bytes": 2101,
+      "sha256": "b5cb003a38e2441b959a96075cb6c5e94b856c746e2ef02337a1f9a65ebe09b4"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/wirtinger-conjugation.svg",
+      "bytes": 2105,
+      "sha256": "b22f7482bd8a2878dfc196db98ce7754581786fa73b43b10b96897666ea41e65"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-06/writhe-compensation.svg",
+      "bytes": 2102,
+      "sha256": "e96e4fea28a2608f0d3693567c6eeedded0ad64a636b75ac58c0224269bda478"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/alexander-kernel-basis.svg",
+      "bytes": 2482,
+      "sha256": "42cd8a69d0836bce7b341af17f00d4dccb5eaaa94f52f97345ebb58b1bdde917"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/fox-prefix-lift.svg",
+      "bytes": 3794,
+      "sha256": "09d41646fe35c519e8cb1e65e5529f73d0876b5a3bebae8880e8e3acc28a1a7b"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/lifted-cell-boundary.svg",
+      "bytes": 5137,
+      "sha256": "60052350c36514bfbf92c26d5b83070ae0d081c2b4c5ee7ca17a1d2b19956e42"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/meridian-handle-change.svg",
+      "bytes": 3553,
+      "sha256": "d30f699c74b48df7f3b48c2eb5f634815cee6ef565339d7633affdf94acbde55"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/motion-boundary-uncertain.svg",
+      "bytes": 3492,
+      "sha256": "b9c0e9f4c43d72c1c26ebd64aee02f47d02a62b3f7edda7f7a05de22ce93a7f0"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/motion-intermediate-collision.svg",
+      "bytes": 3403,
+      "sha256": "a730974ed8c1c3ec1744e56faa7afe1bb3a1292d018e1a88f7c4ae1cb56a6d70"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/motion-swept-safe.svg",
+      "bytes": 3181,
+      "sha256": "7cd6721ebfcd9ca95cb59c43d0879bfeee0a037c9897225aa2d4ef6da2ab3166"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/projection-evidence-ports.svg",
+      "bytes": 2758,
+      "sha256": "6130bcfe7ddbd2785f6320a865b576fe2f42b46beda9801c1f8eacbdb80817f1"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/projection-pair-completeness.svg",
+      "bytes": 2769,
+      "sha256": "e572675a310dd03da0386baae3c66be5e678df7f4a4c502d6540fa1153bf9607"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-07/seifert-normal-push-off.svg",
+      "bytes": 3098,
+      "sha256": "7976010057d38560a3fb9fef6dd20468747c4a0df7ed8d0006b53ed66d7fd3e0"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-curl-negative.svg",
+      "bytes": 2494,
+      "sha256": "ed91528f32d57c8181fe3413314e6de864bb71b4acdce37542b4abd76bac0c41"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-curl-positive.svg",
+      "bytes": 2486,
+      "sha256": "be45cd9a15b29681fc0ee4ca55bc741128eee65c961c26d3f5d1b432cd4ebb84"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-local-infinity.svg",
+      "bytes": 2140,
+      "sha256": "c4ef403c7bcf2856841e064e119e231efe06bbe750788a7300824c0859ba3428"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-local-over02.svg",
+      "bytes": 2186,
+      "sha256": "4237ca0825493271476eff5432970e123afd46ac34463d0b368981c729773708"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-local-over13.svg",
+      "bytes": 2189,
+      "sha256": "9085e481ec45af9f7893c8c54bf2b978bec6db71c2efc2137bdaa43f1a9bf2c9"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-08/kauffman-local-zero.svg",
+      "bytes": 2130,
+      "sha256": "18f673f43d3c9231933916adf065915a21d0d8dbbb05e319dd9ede28fa89e41e"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-09/alexander-underarc-cycle.svg",
+      "bytes": 7252,
+      "sha256": "b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83"
+    },
+    {
+      "path": "apps/web/dist/figures/iteration-09/fitting-generator-stabilization.svg",
+      "bytes": 6561,
+      "sha256": "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb"
+    },
+    {
+      "path": "apps/web/dist/index.html",
+      "bytes": 563,
+      "sha256": "255fda8a1d12e37eabe57dbcdadcfdff79910f332dfe8779d11a84909c867ba3"
+    }
+  ]
+}

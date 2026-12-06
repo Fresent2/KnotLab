@@ -1,0 +1,7 @@
+✔ [3033/3039] Built KnotLab.R3Check (2.5s)
+✔ [3034/3039] Built KnotLab.R3Check:c.o (362ms)
+✔ [3035/3039] Built KnotLab (1.5s)
+✔ [3037/3039] Built Main (1.9s)
+✔ [3038/3039] Built Main:c.o (1.2s)
+✔ [3039/3039] Built knotcheck:exe (1.9s)
+Build completed successfully (3039 jobs).

@@ -1,0 +1,45 @@
+✖ [3033/3039] Building KnotLab.R3Check (1.7s)
+trace: .> LEAN_PATH=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean /workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/KnotLab/R3Check.lean -o /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean/KnotLab/R3Check.olean -i /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean/KnotLab/R3Check.ilean -c /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/ir/KnotLab/R3Check.c --setup /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/ir/KnotLab/R3Check.setup.json --json
+error: KnotLab/R3Check.lean:74:5: unexpected token 'prefix'; expected '_' or identifier
+error: KnotLab/R3Check.lean:74:11: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:77:25: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:78:24: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:79:72: unexpected token '∧'; expected ':'
+error: KnotLab/R3Check.lean:82:40: unexpected token 'prefix'; expected '_' or identifier
+error: KnotLab/R3Check.lean:82:46: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:83:38: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:100:12: Unknown identifier `CoreFacts`
+error: KnotLab/R3Check.lean:110:5: unexpected token 'prefix'; expected '_' or identifier
+error: KnotLab/R3Check.lean:110:11: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:112:13: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:114:13: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:116:54: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:117:54: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:121:10: unexpected token 'prefix'; expected ',' or binderPred
+error: KnotLab/R3Check.lean:121:17: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:121:49: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:136:21: unexpected token 'prefix'; expected ',' or binderPred
+error: KnotLab/R3Check.lean:136:28: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:137:29: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:139:15: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:141:15: unexpected token '++'; expected ':'
+error: KnotLab/R3Check.lean:145:22: unexpected token ','; expected ':'
+error: KnotLab/R3Check.lean:146:55: unexpected token ','; expected ':'
+error: KnotLab/R3Check.lean:147:49: unexpected identifier; expected ':'
+error: KnotLab/R3Check.lean:152:18: unexpected token 'prefix'; expected rcasesPat
+error: KnotLab/R3Check.lean:152:25: unexpected token ','; expected ':'
+error: KnotLab/R3Check.lean:157:55: Expected type must not contain free variables
+  0 < { strands := 3, word := List.map Subtype.val word }.strands
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+error: KnotLab/R3Check.lean:168:71: Expected type must not contain free variables
+  0 < { strands := 3, word := List.map Subtype.val word }.strands
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+error: KnotLab/R3Check.lean:184:18: unexpected token 'prefix'; expected rcasesPat
+error: KnotLab/R3Check.lean:184:25: unexpected token ','; expected ':'
+error: KnotLab/R3Check.lean:190:53: unexpected identifier; expected ':'
+error: Lean exited with code 1
+Some required targets logged failures:
+- KnotLab.R3Check
+error: build failed

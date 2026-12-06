@@ -1,0 +1,68 @@
+[
+  {
+    "label": "npm-version",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "--version"
+    ],
+    "startedUtc": "2026-12-05T15:19:35.202215+00:00",
+    "exitCode": 0,
+    "seconds": 4.649,
+    "endedUtc": "2026-12-05T15:19:39.850950+00:00"
+  },
+  {
+    "label": "unit",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "test"
+    ],
+    "startedUtc": "2026-12-05T15:19:39.851537+00:00",
+    "exitCode": 0,
+    "seconds": 11.821,
+    "endedUtc": "2026-12-05T15:19:51.672205+00:00"
+  },
+  {
+    "label": "build",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedUtc": "2026-12-05T15:19:51.672645+00:00",
+    "exitCode": 0,
+    "seconds": 56.163,
+    "endedUtc": "2026-12-05T15:20:47.835773+00:00"
+  },
+  {
+    "label": "formal",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "formal:verify"
+    ],
+    "startedUtc": "2026-12-05T15:20:47.837521+00:00",
+    "exitCode": 0,
+    "seconds": 82.598,
+    "endedUtc": "2026-12-05T15:22:10.435583+00:00"
+  }
+]

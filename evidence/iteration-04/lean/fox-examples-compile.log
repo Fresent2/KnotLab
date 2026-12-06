@@ -1,0 +1,9 @@
+KnotLab/FoxAlexanderExamples.lean:31:21: error(lean.unknownIdentifier): Unknown constant `Matrix.empty_val`
+KnotLab/FoxAlexanderExamples.lean:31:39: error: This simp argument is unused:
+  Fin.reduceFinMk
+
+Hint: Omit it from the simp argument list.
+  simp only [figureEightMinor, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+      Matrix.cons_val, Matrix.empty_val,̵ ̵F̵i̵n̵.̵r̵e̵d̵u̵c̵e̵F̵i̵n̵M̵k̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,28 @@
+{
+  "recordedUtc": "2026-12-06T07:02:52.738004+00:00",
+  "reviewer": "root assistant visual inspection; not human teaching feedback",
+  "candidateSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "files": [
+    {
+      "path": "evidence/iteration-10/independent/logs/browser-artifacts/e2e/knot-history-iteration10-h-97cde-o-the-actual-Fox-proof-body/history-method-comparison.png",
+      "sha256": "bdddf9a9bc5f245292f8197b620b53f7698bed33cdd43324df43a24a2e1ddb63"
+    },
+    {
+      "path": "evidence/iteration-10/independent/logs/browser-artifacts/e2e/knot-history-iteration10-e-e1b8a--answered-exercises-at390px/read-diagram-answered-390.png",
+      "sha256": "8c566d51d92fd9a1508291805c31828ed7db27ad494f81a4a6de55b6da8476ae"
+    },
+    {
+      "path": "evidence/iteration-10/independent/logs/browser-artifacts/firefox/knot-history-iteration10-F-93524-t-misreporting-its-renderer/firefox-history-course-390-dark.png",
+      "sha256": "c1a1c024285bdc1e2613a2f1f7e9a693253df030f005878a75e93fbf6ca3968e"
+    }
+  ],
+  "observations": [
+    "Desktop historical comparison uses a readable question/prompt/answer layout, dated source qualifications and a persistent directory.",
+    "390px light course view shows all six navigation entries in two rows; reader toolbar and question text are not overlaid by navigation.",
+    "Actual Firefox 390px dark screenshot shows the original09 exercise followed by the new cofactor counterexample, a readable matrix and expanded answer."
+  ],
+  "limitations": [
+    "Three final screenshots visually reviewed here; full automated screenshot index is separately recorded.",
+    "No real student or teacher participants."
+  ]
+}

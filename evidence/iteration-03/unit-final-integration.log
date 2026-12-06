@@ -1,0 +1,78 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ❯ tests/unit/knowledge.test.ts (6 tests | 3 failed) 398ms
+   ❯ published course and evidence contracts (6)
+     × every cited work is actually read and catalog page links match rendered citations 34ms
+     × each chapter has a complete worked example, exercises, a boundary, and directly used primary works 3ms
+     × worked-example art uses the same supported vocabulary as knowledge figures 4ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every cited work is actually read and catalog page links match rendered citations
+AssertionError: roberts-knotes-2015: expected [ 'abelianization-h-one', …(11) ] to deeply equal [ 'crossing-sign-reversal', …(10) ]
+
+- Expected
++ Received
+
+@@ -1,6 +1,7 @@
+  [
++   "abelianization-h-one",
+    "crossing-sign-reversal",
+    "curl-normalization",
+    "knot-link-components",
+    "pd-relabeling",
+    "projection-degeneracy",
+
+ ❯ tests/unit/knowledge.test.ts:73:69
+     71|     for (const source of sources) {
+     72|       expect([...expected.get(source.id)!.lessons].sort(), source.id).…
+     73|       expect([...expected.get(source.id)!.nodes].sort(), source.id).to…
+       |                                                                     ^
+     74|     }
+     75|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > each chapter has a complete worked example, exercises, a boundary, and directly used primary works
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/unit/knowledge.test.ts:79:118
+     77|   test('each chapter has a complete worked example, exercises, a bound…
+     78|     for (const chapter of curriculum) {
+     79|       expect(chapter.lessons.some(lesson => lesson.workedExample?.figu…
+       |                                                                                                                      ^
+     80|       expect(chapter.lessons.every(lesson => lesson.exercises?.length …
+     81|       const cited = new Set(chapter.lessons.flatMap(lesson => [...(les…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > worked-example art uses the same supported vocabulary as knowledge figures
+TypeError: Cannot read properties of undefined (reading 'panels')
+ ❯ tests/unit/knowledge.test.ts:119:50
+    117|     }
+    118|     const invalid = structuredClone(curriculum);
+    119|     invalid[0].lessons[0].workedExample!.figure!.panels[0][1] = 'nonex…
+       |                                                  ^
+    120|     expect(validateCourse(invalid)).toBe(false);
+    121|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed | 7 passed (8)
+      Tests  3 failed | 99 passed (102)
+   Start at  13:50:50
+   Duration  3.92s (tests 64%, transform 23%, import 12%, worker 1%)
+

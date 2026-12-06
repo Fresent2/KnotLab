@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "knotlab-spatial-v1",
+  "title": "KnotLab editable spatial PL knot, version 1",
+  "description": "Canonical exported schema. Runtime parsing also checks globally unique IDs, finite numbers, total point budget, and spatial geometry; imported computed evidence is discarded.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "name",
+    "components",
+    "projection",
+    "view"
+  ],
+  "properties": {
+    "format": {
+      "const": "knotlab-spatial"
+    },
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/component"
+      }
+    },
+    "projection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "azimuth",
+        "elevation",
+        "locked"
+      ],
+      "properties": {
+        "azimuth": {
+          "$ref": "#/$defs/angle"
+        },
+        "elevation": {
+          "$ref": "#/$defs/angle"
+        },
+        "locked": {
+          "type": "boolean"
+        }
+      },
+      "description": "If locked=false, validated view.azimuth and view.elevation are authoritative. Import normalizes these two projection fields to the view without moving xyz; stored results are discarded."
+    },
+    "view": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "azimuth",
+        "elevation",
+        "zoom",
+        "target"
+      ],
+      "properties": {
+        "azimuth": {
+          "$ref": "#/$defs/angle"
+        },
+        "elevation": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 0.05,
+          "maximum": 100
+        },
+        "target": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/coordinate"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "coordinate": {
+      "type": "number",
+      "minimum": -500,
+      "maximum": 500
+    },
+    "angle": {
+      "type": "number",
+      "minimum": -36000,
+      "maximum": 36000
+    },
+    "point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "x",
+        "y",
+        "z"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "x": {
+          "$ref": "#/$defs/coordinate"
+        },
+        "y": {
+          "$ref": "#/$defs/coordinate"
+        },
+        "z": {
+          "$ref": "#/$defs/coordinate"
+        }
+      }
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "points",
+        "closed",
+        "orientation",
+        "color",
+        "visible"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "points": {
+          "type": "array",
+          "maxItems": 1200,
+          "items": {
+            "$ref": "#/$defs/point"
+          }
+        },
+        "closed": {
+          "type": "boolean"
+        },
+        "orientation": {
+          "enum": [
+            1,
+            -1
+          ]
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

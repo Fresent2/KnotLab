@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/drawing/v1",
+  "title": "KnotLab oriented piecewise-linear drawing, version 1",
+  "description": "Coordinates are mathematical x-right/y-up. Component direction is the point order. This schema checks shape only: parseDrawing re-extracts intersections, requires globally unique IDs and at most 640 total points, validates all choices, and checks an optional Diagram. Unknown metadata, saved results and certificates are discarded.",
+  "type": "object",
+  "required": ["format", "version", "name", "components", "choices"],
+  "properties": {
+    "format": { "const": "knotlab-drawing" },
+    "version": { "const": 1 },
+    "name": { "type": "string", "maxLength": 160 },
+    "components": {
+      "type": "array", "minItems": 1, "maxItems": 4,
+      "items": {
+        "type": "object", "required": ["id", "closed", "points"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "closed": { "type": "boolean" },
+          "points": {
+            "type": "array", "maxItems": 640,
+            "items": {
+              "type": "object", "required": ["id", "x", "y"],
+              "properties": {
+                "id": { "$ref": "#/definitions/id" },
+                "x": { "type": "number", "minimum": -1000, "maximum": 1000 },
+                "y": { "type": "number", "minimum": -1000, "maximum": 1000 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "choices": {
+      "type": "object", "maxProperties": 12,
+      "description": "Crossing key is the lexicographically sorted pair of directed edge IDs separated by |. Value is the explicitly confirmed overpassing edge ID. Geometric validation requires an exact current match.",
+      "propertyNames": { "type": "string", "maxLength": 420, "pattern": "\\|" },
+      "additionalProperties": { "type": "string", "maxLength": 210 }
+    },
+    "diagram": {
+      "type": "object", "required": ["crossings", "arcs", "isolatedCircles"],
+      "description": "Optional derived snapshot, never authoritative. Every port and arc is revalidated and compared with the geometric extraction.",
+      "properties": {
+        "crossings": {
+          "type": "array", "maxItems": 12,
+          "items": {
+            "type": "object", "required": ["over", "incoming"],
+            "properties": {
+              "over": { "enum": [0, 1] },
+              "incoming": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "boolean" } }
+            }
+          }
+        },
+        "arcs": {
+          "type": "array", "maxItems": 24,
+          "items": {
+            "type": "object", "required": ["from", "to"],
+            "properties": {
+              "from": { "type": "integer", "minimum": 0, "maximum": 47 },
+              "to": { "type": "integer", "minimum": 0, "maximum": 47 }
+            }
+          }
+        },
+        "isolatedCircles": { "type": "integer", "minimum": 0, "maximum": 4 }
+      }
+    }
+  },
+  "definitions": { "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{1,64}$" } }
+}

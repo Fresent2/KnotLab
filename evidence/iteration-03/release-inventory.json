@@ -1,0 +1,61 @@
+{
+  "baseline": "KnotLab-Iteration-02.zip",
+  "baselineBytes": 37655303,
+  "baselineSha256": "77c7afcae3fc1ea7ae8562f047e709d54b4a66ff1948a6257ff73ecfef36dbc5",
+  "inventory": {
+    "chapters": 8,
+    "lessons": 32,
+    "knowledgeNodes": 75,
+    "graphEdges": 203,
+    "workedExamples": 26,
+    "exercises": 66,
+    "lectureSections": 72,
+    "sources": 37,
+    "readSources": 37,
+    "auditedDeclarations": 288,
+    "auditedTheorems": 182
+  },
+  "preservationChecks": [
+    {
+      "kind": "lesson IDs",
+      "originalCount": 24,
+      "currentCount": 32,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "knowledge IDs",
+      "originalCount": 56,
+      "currentCount": 75,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "source IDs",
+      "originalCount": 32,
+      "currentCount": 37,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "audited declaration names",
+      "originalCount": 227,
+      "currentCount": 288,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original graph edges",
+      "originalCount": 145,
+      "currentCount": 203,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original computation targets",
+      "changed": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

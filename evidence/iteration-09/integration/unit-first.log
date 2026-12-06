@@ -1,0 +1,103 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09
+
+ ❯ tests/unit/textbook-iteration08.test.ts (4 tests | 1 failed) 86ms
+   ❯ Iteration08 original-source and same-Diagram textbook increment (4)
+     × retains the full 07 section order, exercise objects, worked examples and proof statuses 63ms
+ ❯ tests/unit/textbook.test.ts (9 tests | 2 failed) 564ms
+   ❯ textbook content, exact figures and navigable mathematical goals (9)
+     × all original SVGs have current hashes, actual captions, valid teaching references and a rendered course use 33ms
+     × figure captions and mathematical conventions use explicit valid LaTeX outside their SVG drawings 164ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/textbook-iteration08.test.ts > Iteration08 original-source and same-Diagram textbook increment > retains the full 07 section order, exercise objects, worked examples and proof statuses
+AssertionError: fox-alexander-matrix/proof status: expected { …(23) } to deeply equal { …(23) }
+
+- Expected
++ Received
+
+@@ -6,17 +6,17 @@
+    "iteration06-matrix-determinant-work": null,
+    "iteration06-matrix-lab": null,
+    "iteration06-matrix-roadmap": null,
+    "iteration06-matrix-row-column-distinction": null,
+    "iteration06-matrix-unit-why": null,
+-   "iteration07-matrix-comparison-experiment": "complete",
++   "iteration07-matrix-comparison-experiment": "conditional",
+    "iteration07-matrix-kernel-coordinates": null,
+    "iteration07-matrix-relator-change": null,
+    "iteration07-matrix-small-counterexample": null,
+-   "matrix-cofactor-theorem": "complete",
++   "matrix-cofactor-theorem": "conditional",
+    "matrix-data": null,
+-   "matrix-delete-column-proof": "complete",
++   "matrix-delete-column-proof": "conditional",
+    "matrix-delete-row-proof": "complete",
+    "matrix-determinant": null,
+    "matrix-live": null,
+    "matrix-three-methods": null,
+    "matrix-trefoil": null,
+
+ ❯ tests/unit/textbook-iteration08.test.ts:33:50
+     31|         expectedStatus[id] = 'complete';
+     32|       }
+     33|       expect(status, prior.id + '/proof status').toEqual(expectedStatu…
+       |                                                  ^
+     34|     }
+     35|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/unit/textbook.test.ts > textbook content, exact figures and navigable mathematical goals > all original SVGs have current hashes, actual captions, valid teaching references and a rendered course use
+AssertionError: unused figure alexander-underarc-cycle: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/unit/textbook.test.ts:93:100
+     91|       expect(figure.source.kind).toBe('original');
+     92|       expect(figure.caption.length, figure.id).toBeGreaterThan(30);
+     93|       expect(used.has(figure.id) || figure.id === 'link-comparison', `…
+       |                                                                                                    ^
+     94|       for (const sourceId of figure.source.referenceIds) expect(source…
+     95|       for (const id of figure.lessonIds) expect(byLesson.has(id), `${f…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/unit/textbook.test.ts > textbook content, exact figures and navigable mathematical goals > figure captions and mathematical conventions use explicit valid LaTeX outside their SVG drawings
+AssertionError: alexander-underarc-cycle: 当前十二点三叶的真实欠弧标签构成有向循环：C1为x₂→x₁、C2为x₃→x₂、C3为x₁→x₃。删C3并以x₃为根，约化关联矩阵行列式为1。这是实际Diagram导出的关联图，不是结本身的几何图。: expected true to be false // Object.is equality
+
+- Expected
++ Received
+
+- false
++ true
+
+ ❯ tests/unit/textbook.test.ts:122:107
+    120|       for (const token of readingTokens(value)) {
+    121|         if (token.kind === 'math') expect(() => katex.renderToString(t…
+    122|         else if (token.kind === 'text') expect(rawMath.test(token.valu…
+       |                                                                                                           ^
+    123|       }
+    124|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  2 failed | 30 passed (32)
+      Tests  3 failed | 398 passed (401)
+   Start at  23:13:59
+   Duration  14.08s (tests 47%, transform 39%, import 13%, worker 1%)
+
+    Isolate  32 workers spawned · ~594ms startup each (spawn + environment, per file)
+             at least ~1.78s faster with isolate: false — reuses workers across files instead of one per file
+

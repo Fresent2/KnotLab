@@ -1,0 +1,13 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+apps/web/src/components/FoxCoefficientExperiment.tsx(24,44): error TS2540: Cannot assign to '1' because it is a read-only property.
+packages/knowledge-engine/proof-traces.ts(16,28): error TS2352: Conversion of type '({ theoremId: string; route: string; summary: string; definitions: { id: string; reason: string; }[]; contracts: { name: string; objects: string; hypotheses: string; conclusion: string; stepIds: string[]; coverage: string; }[]; ... 4 more ...; demoLabel: string; } | { ...; } | { ...; } | { ...; } | { ...; })[]' to type 'ProofTrace[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ theoremId: string; route: string; summary: string; definitions: { id: string; reason: string; }[]; contracts: { name: string; objects: string; hypotheses: string; conclusion: string; stepIds: string[]; coverage: string; }[]; ... 4 more ...; demoLabel: string; } | { ...; } | { ...; } | { ...; } | { ...; }' is not comparable to type 'ProofTrace'.
+    Type '{ theoremId: string; route: string; summary: string; definitions: { id: string; reason: string; }[]; contracts: { name: string; objects: string; hypotheses: string; conclusion: string; stepIds: string[]; coverage: string; }[]; ... 4 more ...; softwareLimits?: undefined; }' is not comparable to type 'ProofTrace'.
+      Types of property 'stepDependencies' are incompatible.
+        Type '{ "kauffman-ri-define": { id: string; reason: string; }[]; "kauffman-ri-positive": { id: string; reason: string; }[]; "kauffman-ri-negative": { id: string; reason: string; }[]; "kauffman-ri-circle": { id: string; reason: string; }[]; ... 18 more ...; "curl-normalization-step-4"?: undefined; }' is not comparable to type 'Record<string, TraceReference[]>'.
+          Property '"fox-certificate-finite-coverage"' is incompatible with index signature.
+            Type 'undefined' is not comparable to type 'TraceReference[]'.

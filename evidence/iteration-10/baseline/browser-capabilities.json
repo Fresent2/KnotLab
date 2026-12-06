@@ -1,0 +1,24 @@
+[
+  {
+    "name": "chromium",
+    "startedUtc": "2026-12-06T05:48:05.804Z",
+    "mocked": false,
+    "version": "159.0.8154.6",
+    "title": "KnotLab Iteration10 browser capability probe",
+    "webgl2": true,
+    "executable": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+    "passed": true,
+    "endedUtc": "2026-12-06T05:48:06.917Z"
+  },
+  {
+    "name": "firefox",
+    "startedUtc": "2026-12-06T05:48:06.918Z",
+    "mocked": false,
+    "version": "159.0",
+    "title": "KnotLab Iteration10 browser capability probe",
+    "webgl2": false,
+    "executable": "/home/agent/.cache/ms-playwright/firefox-1572/firefox/firefox",
+    "passed": true,
+    "endedUtc": "2026-12-06T05:48:09.024Z"
+  }
+]

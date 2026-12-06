@@ -1,0 +1,12 @@
+{
+  "reason": "Independent candidate01 production browser: 172 passed, 1 old assertion read the 180 ms debounced persisted snapshot before current four-point model was saved. Runtime geometry and projection had already passed their UI assertions.",
+  "candidate01BrowserPassed": false,
+  "failedTest": "tests/e2e/spatial.spec.ts: a collision edit is refused while an edge-on projection preserves the spatial model",
+  "runtimeChanges": [],
+  "testChange": "tests/e2e/spatial.spec.ts",
+  "beforeSha256": "cee0b898ebd9140f4205b14c10b31bc5957d49e982452485b34dcd2b1aee9c62",
+  "afterSha256": "d6feb6dfa89e6af7a952b2ce39c141aaf98620bbb8462324836302af40a70848",
+  "patch": "candidate02-test-fix.patch",
+  "independentBrowserEndedUtc": "2026-12-05T04:52:20.719515+00:00",
+  "policy": "Retest, freeze candidate02, independently unpack/install/rebuild and rerun all browser gates. Candidate01 raw failure remains."
+}

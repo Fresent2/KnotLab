@@ -1,0 +1,98 @@
+{
+  "capturedAt": "2026-12-03T16:33:32.227Z",
+  "mode": "ordinary-static-http",
+  "screenshots": [
+    "12-pd-worked-example.png",
+    "24-course-eight-state-tree.png",
+    "13-literature-only-course.png",
+    "14-eight-state-proof.png",
+    "15-positive-curl.png",
+    "16-figure-eight-minor.png",
+    "17-seifert-proof.png",
+    "18-source-catalog.png",
+    "19-mobile-course.png",
+    "20-mobile-matrix.png",
+    "21-keyboard-matrix-cell.png",
+    "22-static-offline-lean.png",
+    "23-no-webgl.png"
+  ],
+  "pageErrors": [],
+  "widths": [
+    {
+      "name": "12-pd-worked-example",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "24-course-eight-state-tree",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "13-literature-only-course",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "14-eight-state-proof",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "15-positive-curl",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "16-figure-eight-minor",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "17-seifert-proof",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "18-source-catalog",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "19-mobile-course",
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    {
+      "name": "20-mobile-matrix",
+      "viewport": 390,
+      "scrollWidth": 390
+    },
+    {
+      "name": "21-keyboard-matrix-cell",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "22-static-offline-lean",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    },
+    {
+      "name": "23-no-webgl",
+      "viewport": 1536,
+      "scrollWidth": 1536
+    }
+  ],
+  "browser": "158.0.8127.0",
+  "eightStateTreeLeaves": [
+    "AAA",
+    "AAB",
+    "ABA",
+    "ABB",
+    "BAA",
+    "BAB",
+    "BBA",
+    "BBB"
+  ]
+}

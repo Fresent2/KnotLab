@@ -1,0 +1,1936 @@
+{
+  "capturedAt": "2026-12-04T01:32:04.467Z",
+  "distribution": "<WORKSPACE>/baseline/iteration02-dist",
+  "output": "<PROJECT_ROOT>/evidence/iteration-02/baseline",
+  "scope": "Automated browser measurements of the frozen pre-change production distribution. No human usability participants.",
+  "humanParticipants": 0,
+  "cases": [
+    {
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "name": "knowledge",
+      "hash": "#knowledge/trefoil-eight-states",
+      "selector": ".node-detail",
+      "wait": ".node-detail .teaching-panel",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 3424,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 64,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 352.609375,
+          "bottom": 3272.6875,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 2920.078125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": 352.609375,
+              "bottom": 1000.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 1168.7893749999998,
+        "y": 626.3046875,
+        "hit": {
+          "tag": "SPAN",
+          "className": "mord mathnormal",
+          "text": "A"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 3424,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -886,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -597.390625,
+          "bottom": 2322.6875,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 2920.078125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": -597.390625,
+              "bottom": 50.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          }
+        ]
+      },
+      "bottomWheelSteps": 1,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 2524,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 2524,
+          "scrollHeight": 3424,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -2524,
+            "bottom": -2460,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -2171.390625,
+          "bottom": 748.6875,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 2920.078125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": -2171.390625,
+              "bottom": -1523.390625,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "name": "course",
+      "hash": "#course/state-sum",
+      "selector": ".course-article",
+      "wait": ".worked-example .teaching-panel",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 3402,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 64,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 296.84375,
+          "bottom": 3263.734375,
+          "left": 474.578125,
+          "right": 1420,
+          "width": 945.421875,
+          "height": 2966.890625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "wheel": {
+        "x": 1155.2818750000001,
+        "y": 598.421875,
+        "hit": {
+          "tag": "DIV",
+          "className": "course-prose",
+          "text": "展开每行后按A的整数指数对齐，只合并同次幂的系数；状态行不能因为值相同就删除。完整求和与选哪个交叉先展开无关：任何展开顺序最终都恰好访问同一组2ⁿ个完整状态，每个状态的交叉权重和闭圈数也相同。三叶结可"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 3402,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -886,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -653.15625,
+          "bottom": 2313.734375,
+          "left": 474.578125,
+          "right": 1420,
+          "width": 945.421875,
+          "height": 2966.890625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "bottomWheelSteps": 1,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 2502,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 2502,
+          "scrollHeight": 3402,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -2502,
+            "bottom": -2438,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -2205.15625,
+          "bottom": 761.734375,
+          "left": 474.578125,
+          "right": 1420,
+          "width": 945.421875,
+          "height": 2966.890625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "name": "sources",
+      "hash": "#sources",
+      "selector": ".source-catalog",
+      "wait": ".source-card",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 7375,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 64,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 219.34375,
+          "bottom": 7236.171875,
+          "left": 238,
+          "right": 1420,
+          "width": 1182,
+          "height": 7016.828125
+        },
+        "nestedVerticalScrollers": []
+      },
+      "wheel": {
+        "x": 1089.04,
+        "y": 559.671875,
+        "hit": {
+          "tag": "P",
+          "className": "source-locator",
+          "text": "§2，Definition 2.1与Proposition 2.2，pp.396–397；§2，Lemma 2.3、Propositions 2.4–2.5，p.398"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 7375,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -886,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -730.65625,
+          "bottom": 6286.171875,
+          "left": 238,
+          "right": 1420,
+          "width": 1182,
+          "height": 7016.828125
+        },
+        "nestedVerticalScrollers": []
+      },
+      "bottomWheelSteps": 3,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 6475,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 6475,
+          "scrollHeight": 7375,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -6475,
+            "bottom": -6411,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": -6255.65625,
+          "bottom": 761.171875,
+          "left": 238,
+          "right": 1420,
+          "width": 1182,
+          "height": 7016.828125
+        },
+        "nestedVerticalScrollers": []
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "name": "knowledge",
+      "hash": "#knowledge/trefoil-eight-states",
+      "selector": ".node-detail",
+      "wait": ".node-detail .teaching-panel",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 4675,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 98.296875,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 680.71875,
+          "bottom": 4508.296875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 3827.578125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": 488.890625,
+              "bottom": 668.890625,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 276.159375,
+        "y": 762.359375,
+        "hit": {
+          "tag": "P",
+          "className": "muted",
+          "text": "The eight states of the positive trefoil"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 4675,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -851.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -269.28125,
+          "bottom": 3558.296875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 3827.578125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": -461.109375,
+              "bottom": -281.109375,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          }
+        ]
+      },
+      "bottomWheelSteps": 2,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 3831,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 3831,
+          "scrollHeight": 4675,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -3831,
+            "bottom": -3732.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -3150.28125,
+          "bottom": 677.296875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 3827.578125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": -3342.109375,
+              "bottom": -3162.109375,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "name": "course",
+      "hash": "#course/state-sum",
+      "selector": ".course-article",
+      "wait": ".worked-example .teaching-panel",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 4679,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 98.296875,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 493.84375,
+          "bottom": 4525.484375,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 4031.640625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "wheel": {
+        "x": 276.159375,
+        "y": 668.921875,
+        "hit": {
+          "tag": "svg",
+          "className": "[object SVGAnimatedString]",
+          "text": "C1C2C3"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 4679,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -851.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -456.15625,
+          "bottom": 3575.484375,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 4031.640625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "bottomWheelSteps": 2,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 3835,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 3835,
+          "scrollHeight": 4679,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -3835,
+            "bottom": -3736.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -3341.15625,
+          "bottom": 690.484375,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 4031.640625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "name": "sources",
+      "hash": "#sources",
+      "selector": ".source-catalog",
+      "wait": ".source-card",
+      "first": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 16201,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 98.296875,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 313.359375,
+          "bottom": 16047.875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 15734.515625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "wheel": {
+        "x": 276.159375,
+        "y": 578.6796875,
+        "hit": {
+          "tag": "P",
+          "className": "muted",
+          "text": "32 份作品 · 全索引 32 份已核读指定段落"
+        },
+        "delta": 950
+      },
+      "afterWheel": {
+        "window": {
+          "x": 0,
+          "y": 950,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 950,
+          "scrollHeight": 16201,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -950,
+            "bottom": -851.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -636.640625,
+          "bottom": 15097.875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 15734.515625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "bottomWheelSteps": 7,
+      "bottom": {
+        "window": {
+          "x": 0,
+          "y": 15357,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 15357,
+          "scrollHeight": 16201,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": true
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -15357,
+            "bottom": -15258.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": -15043.640625,
+          "bottom": 690.875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 15734.515625
+        },
+        "nestedVerticalScrollers": []
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    }
+  ],
+  "specialProbes": [
+    {
+      "name": "node-index-wheel",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "before": {
+        "window": {
+          "x": 0,
+          "y": 101,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 101,
+          "scrollHeight": 3424,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -101,
+            "bottom": -37,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 251.609375,
+          "bottom": 3171.6875,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 2920.078125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": 251.609375,
+              "bottom": 899.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 434.5825,
+        "y": 575.609375,
+        "hit": {
+          "tag": "SPAN",
+          "className": "search-result-title",
+          "text": "有向 RII 局部变换"
+        },
+        "delta": 500
+      },
+      "after": {
+        "window": {
+          "x": 0,
+          "y": 101,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 101,
+          "scrollHeight": 3424,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -101,
+            "bottom": -37,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 251.609375,
+          "bottom": 3171.6875,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 2920.078125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 500,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": 251.609375,
+              "bottom": 899.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "name": "lean-source-wheel",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "hash": "#lean/KnotLab.PortDiagram.openSkeleton_restore/source",
+      "before": {
+        "window": {
+          "x": 0,
+          "y": 252,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 252,
+          "scrollHeight": 1255,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -252,
+            "bottom": -188,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 100.609375,
+          "bottom": 851.4375,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 750.828125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": 100.609375,
+              "bottom": 748.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          },
+          {
+            "tag": "pre",
+            "id": "",
+            "className": "",
+            "label": null,
+            "scrollTop": 0,
+            "clientHeight": 350,
+            "scrollHeight": 1099,
+            "overflowY": "auto",
+            "rect": {
+              "top": 433.65625,
+              "bottom": 785.65625,
+              "left": 552.65625,
+              "right": 1390.1875,
+              "width": 837.53125,
+              "height": 352
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 1155.67875,
+        "y": 609.65625,
+        "hit": {
+          "tag": "PRE",
+          "className": "",
+          "text": "theorem openSkeleton_restore {n : Nat} (word : List (SignedCrossing n)) (select : Fin word.length → "
+        },
+        "delta": 450
+      },
+      "after": {
+        "window": {
+          "x": 0,
+          "y": 252,
+          "innerWidth": 1440,
+          "innerHeight": 900
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 252,
+          "scrollHeight": 1255,
+          "clientHeight": 900,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -252,
+            "bottom": -188,
+            "left": 0,
+            "right": 1440,
+            "width": 1440,
+            "height": 64
+          }
+        },
+        "main": {
+          "top": 100.609375,
+          "bottom": 851.4375,
+          "left": 522.859375,
+          "right": 1419.984375,
+          "width": 897.125,
+          "height": 750.828125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 648,
+            "scrollHeight": 2234,
+            "overflowY": "auto",
+            "rect": {
+              "top": 100.609375,
+              "bottom": 748.609375,
+              "left": 238,
+              "right": 511.03125,
+              "width": 273.03125,
+              "height": 648
+            }
+          },
+          {
+            "tag": "pre",
+            "id": "",
+            "className": "",
+            "label": null,
+            "scrollTop": 450,
+            "clientHeight": 350,
+            "scrollHeight": 1099,
+            "overflowY": "auto",
+            "rect": {
+              "top": 433.65625,
+              "bottom": 785.65625,
+              "left": 552.65625,
+              "right": 1390.1875,
+              "width": 837.53125,
+              "height": 352
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "name": "repeat-proof-jump",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "firstJump": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 1011,
+            "innerWidth": 1440,
+            "innerHeight": 900
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 1011,
+            "scrollHeight": 2811,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -1011,
+              "bottom": -947,
+              "left": 0,
+              "right": 1440,
+              "width": 1440,
+              "height": 64
+            }
+          },
+          "main": {
+            "top": -658.390625,
+            "bottom": 1648.609375,
+            "left": 522.859375,
+            "right": 1419.984375,
+            "width": 897.125,
+            "height": 2307
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 648,
+              "scrollHeight": 2234,
+              "overflowY": "auto",
+              "rect": {
+                "top": -658.390625,
+                "bottom": -10.390625,
+                "left": 238,
+                "right": 511.03125,
+                "width": 273.03125,
+                "height": 648
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 10.8125,
+          "bottom": 668.640625
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "beforeSecond": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 185,
+            "innerWidth": 1440,
+            "innerHeight": 900
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 185,
+            "scrollHeight": 2811,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -185,
+              "bottom": -121,
+              "left": 0,
+              "right": 1440,
+              "width": 1440,
+              "height": 64
+            }
+          },
+          "main": {
+            "top": 167.609375,
+            "bottom": 2474.609375,
+            "left": 522.859375,
+            "right": 1419.984375,
+            "width": 897.125,
+            "height": 2307
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 648,
+              "scrollHeight": 2234,
+              "overflowY": "auto",
+              "rect": {
+                "top": 167.609375,
+                "bottom": 815.609375,
+                "left": 238,
+                "right": 511.03125,
+                "width": 273.03125,
+                "height": 648
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 836.8125,
+          "bottom": 1494.640625
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "afterSecond": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 185,
+            "innerWidth": 1440,
+            "innerHeight": 900
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 185,
+            "scrollHeight": 2811,
+            "clientHeight": 900,
+            "scrollWidth": 1440,
+            "clientWidth": 1440,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -185,
+              "bottom": -121,
+              "left": 0,
+              "right": 1440,
+              "width": 1440,
+              "height": 64
+            }
+          },
+          "main": {
+            "top": 167.609375,
+            "bottom": 2474.609375,
+            "left": 522.859375,
+            "right": 1419.984375,
+            "width": 897.125,
+            "height": 2307
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 648,
+              "scrollHeight": 2234,
+              "overflowY": "auto",
+              "rect": {
+                "top": 167.609375,
+                "bottom": 815.609375,
+                "left": 238,
+                "right": 511.03125,
+                "width": 273.03125,
+                "height": 648
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 836.8125,
+          "bottom": 1494.640625
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "name": "node-index-wheel",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 4675,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 98.296875,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 680.71875,
+          "bottom": 4508.296875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 3827.578125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": 488.890625,
+              "bottom": 668.890625,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 276.159375,
+        "y": 578.890625,
+        "hit": {
+          "tag": "SPAN",
+          "className": "search-result-title",
+          "text": "闭辫与定向分支"
+        },
+        "delta": 500
+      },
+      "after": {
+        "window": {
+          "x": 0,
+          "y": 0,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 0,
+          "scrollHeight": 4675,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": 0,
+            "bottom": 98.296875,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 680.71875,
+          "bottom": 4508.296875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 3827.578125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 500,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": 488.890625,
+              "bottom": 668.890625,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "name": "lean-source-wheel",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "hash": "#lean/KnotLab.PortDiagram.openSkeleton_restore/source",
+      "before": {
+        "window": {
+          "x": 0,
+          "y": 571,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 571,
+          "scrollHeight": 1642,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -571,
+            "bottom": -472.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 109.71875,
+          "bottom": 904.171875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 794.453125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": -82.109375,
+              "bottom": 97.890625,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          },
+          {
+            "tag": "pre",
+            "id": "",
+            "className": "",
+            "label": null,
+            "scrollTop": 0,
+            "clientHeight": 350,
+            "scrollHeight": 1099,
+            "overflowY": "auto",
+            "rect": {
+              "top": 492.78125,
+              "bottom": 844.78125,
+              "left": 24.34375,
+              "right": 365.65625,
+              "width": 341.3125,
+              "height": 352
+            }
+          }
+        ]
+      },
+      "wheel": {
+        "x": 270.08875,
+        "y": 668.390625,
+        "hit": {
+          "tag": "CODE",
+          "className": "",
+          "text": "theorem openSkeleton_restore {n : Nat} (word : List (SignedCrossing n)) (select : Fin word.length → "
+        },
+        "delta": 450
+      },
+      "after": {
+        "window": {
+          "x": 0,
+          "y": 571,
+          "innerWidth": 390,
+          "innerHeight": 844
+        },
+        "document": {
+          "tag": "html",
+          "scrollTop": 571,
+          "scrollHeight": 1642,
+          "clientHeight": 844,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "atBottom": false
+        },
+        "header": {
+          "position": "relative",
+          "rect": {
+            "top": -571,
+            "bottom": -472.703125,
+            "left": 0,
+            "right": 390,
+            "width": 390,
+            "height": 98.296875
+          }
+        },
+        "main": {
+          "top": 109.71875,
+          "bottom": 904.171875,
+          "left": 10.546875,
+          "right": 379.453125,
+          "width": 368.90625,
+          "height": 794.453125
+        },
+        "nestedVerticalScrollers": [
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "node-index",
+            "label": "知识节点",
+            "scrollTop": 0,
+            "clientHeight": 180,
+            "scrollHeight": 2195,
+            "overflowY": "auto",
+            "rect": {
+              "top": -82.109375,
+              "bottom": 97.890625,
+              "left": 10.546875,
+              "right": 379.453125,
+              "width": 368.90625,
+              "height": 180
+            }
+          },
+          {
+            "tag": "pre",
+            "id": "",
+            "className": "",
+            "label": null,
+            "scrollTop": 450,
+            "clientHeight": 350,
+            "scrollHeight": 1099,
+            "overflowY": "auto",
+            "rect": {
+              "top": 492.78125,
+              "bottom": 844.78125,
+              "left": 24.34375,
+              "right": 365.65625,
+              "width": 341.3125,
+              "height": 352
+            }
+          }
+        ]
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    },
+    {
+      "name": "repeat-proof-jump",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "firstJump": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 1614,
+            "innerWidth": 390,
+            "innerHeight": 844
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 1614,
+            "scrollHeight": 3963,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -1614,
+              "bottom": -1515.703125,
+              "left": 0,
+              "right": 390,
+              "width": 390,
+              "height": 98.296875
+            }
+          },
+          "main": {
+            "top": -933.28125,
+            "bottom": 2182.390625,
+            "left": 10.546875,
+            "right": 379.453125,
+            "width": 368.90625,
+            "height": 3115.671875
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 180,
+              "scrollHeight": 2195,
+              "overflowY": "auto",
+              "rect": {
+                "top": -1125.109375,
+                "bottom": -945.109375,
+                "left": 10.546875,
+                "right": 379.453125,
+                "width": 368.90625,
+                "height": 180
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 10.96875,
+          "bottom": 866.484375
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "beforeSecond": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 592,
+            "innerWidth": 390,
+            "innerHeight": 844
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 592,
+            "scrollHeight": 3963,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -592,
+              "bottom": -493.703125,
+              "left": 0,
+              "right": 390,
+              "width": 390,
+              "height": 98.296875
+            }
+          },
+          "main": {
+            "top": 88.71875,
+            "bottom": 3204.390625,
+            "left": 10.546875,
+            "right": 379.453125,
+            "width": 368.90625,
+            "height": 3115.671875
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 180,
+              "scrollHeight": 2195,
+              "overflowY": "auto",
+              "rect": {
+                "top": -103.109375,
+                "bottom": 76.890625,
+                "left": 10.546875,
+                "right": 379.453125,
+                "width": 368.90625,
+                "height": 180
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 1032.96875,
+          "bottom": 1888.484375
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "afterSecond": {
+        "page": {
+          "window": {
+            "x": 0,
+            "y": 592,
+            "innerWidth": 390,
+            "innerHeight": 844
+          },
+          "document": {
+            "tag": "html",
+            "scrollTop": 592,
+            "scrollHeight": 3963,
+            "clientHeight": 844,
+            "scrollWidth": 390,
+            "clientWidth": 390,
+            "atBottom": false
+          },
+          "header": {
+            "position": "relative",
+            "rect": {
+              "top": -592,
+              "bottom": -493.703125,
+              "left": 0,
+              "right": 390,
+              "width": 390,
+              "height": 98.296875
+            }
+          },
+          "main": {
+            "top": 88.71875,
+            "bottom": 3204.390625,
+            "left": 10.546875,
+            "right": 379.453125,
+            "width": 368.90625,
+            "height": 3115.671875
+          },
+          "nestedVerticalScrollers": [
+            {
+              "tag": "nav",
+              "id": "",
+              "className": "node-index",
+              "label": "知识节点",
+              "scrollTop": 0,
+              "clientHeight": 180,
+              "scrollHeight": 2195,
+              "overflowY": "auto",
+              "rect": {
+                "top": -103.109375,
+                "bottom": 76.890625,
+                "left": 10.546875,
+                "right": 379.453125,
+                "width": 368.90625,
+                "height": 180
+              }
+            }
+          ]
+        },
+        "proof": {
+          "top": 1032.96875,
+          "bottom": 1888.484375
+        },
+        "hash": "#knowledge/r2-bracket/proof"
+      },
+      "pageErrors": [],
+      "failedResponses": []
+    }
+  ],
+  "browserVersion": "158.0.8127.0"
+}

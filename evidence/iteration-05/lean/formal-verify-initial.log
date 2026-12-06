@@ -1,0 +1,147 @@
+✔ [2939/3018] Built Mathlib.GroupTheory.FreeGroup.Basic:c.o (445ms)
+✔ [2940/3018] Built Mathlib.Algebra.Order.Group.Basic:c.o (54ms)
+✔ [2941/3018] Built Mathlib.Algebra.Order.GroupWithZero.Action.Synonym:c.o (182ms)
+✔ [2942/3018] Built Mathlib.Algebra.Order.Module.Defs:c.o (54ms)
+✔ [2943/3018] Built Mathlib.Tactic.LinearCombination.Lemmas:c.o (134ms)
+✔ [2944/3018] Built KnotLab.FoxAlgebra (2.1s)
+✔ [2945/3018] Built Mathlib.Tactic.Ring.Compare:c.o (1.8s)
+✔ [2946/3018] Built KnotLab.FoxDerivative:c.o (140ms)
+✔ [2947/3018] Built Mathlib.Algebra.BigOperators.RingEquiv:c.o (58ms)
+✔ [2948/3018] Built Mathlib.LinearAlgebra.Matrix.Defs:c.o (318ms)
+✔ [2949/3018] Built Mathlib.Data.Matrix.Diagonal:c.o (140ms)
+✔ [2950/3018] Built Mathlib.Data.Matrix.Mul:c.o (325ms)
+✔ [2951/3018] Built Mathlib.Algebra.Group.Fin.Tuple:c.o (54ms)
+✔ [2952/3018] Built Mathlib.Algebra.Group.Graph:c.o (97ms)
+✔ [2953/3018] Built Mathlib.LinearAlgebra.Prod:c.o (329ms)
+✔ [2954/3018] Built Mathlib.LinearAlgebra.Pi:c.o (241ms)
+✔ [2955/3018] Built Mathlib.Data.Matrix.Basic:c.o (337ms)
+✔ [2956/3018] Built Mathlib.Tactic.LinearCombination:c.o (2.0s)
+✔ [2957/3018] Built Mathlib.Data.Matrix.Basis:c.o (126ms)
+✔ [2958/3018] Built Mathlib.Data.Matrix.Composition:c.o (97ms)
+✔ [2959/3018] Built Mathlib.Algebra.Ring.Aut:c.o (87ms)
+✔ [2960/3018] Built Mathlib.Algebra.Star.BigOperators:c.o (48ms)
+✔ [2961/3018] Built Mathlib.Algebra.Star.Basic:c.o (185ms)
+✔ [2962/3018] Built Mathlib.Algebra.Field.Opposite:c.o (170ms)
+✔ [2963/3018] Built Mathlib.Algebra.Star.Rat:c.o (62ms)
+✔ [2964/3018] Built Mathlib.Algebra.Module.LinearMap.Star:c.o (166ms)
+✔ [2965/3018] Built Mathlib.Algebra.Star.SelfAdjoint:c.o (230ms)
+✔ [2966/3018] Built Mathlib.Algebra.Module.Rat:c.o (56ms)
+✔ [2967/3018] Built Mathlib.Algebra.Star.Module:c.o (87ms)
+✔ [2968/3018] Built Mathlib.LinearAlgebra.Matrix.ConjTranspose:c.o (118ms)
+✔ [2969/3018] Built Mathlib.LinearAlgebra.Matrix.RowCol:c.o (69ms)
+✔ [2970/3018] Built Mathlib.Data.Matrix.Block:c.o (173ms)
+✔ [2971/3018] Built Mathlib.GroupTheory.GroupAction.Ring:c.o (57ms)
+✔ [2972/3018] Built Mathlib.Algebra.GCDMonoid.Multiset:c.o (83ms)
+✔ [2973/3018] Built Mathlib.Algebra.GCDMonoid.Nat:c.o (95ms)
+✔ [2974/3018] Built Mathlib.Algebra.Group.TypeTags.Finite:c.o (58ms)
+✔ [2975/3018] Built Mathlib.Combinatorics.Enumerative.Composition:c.o (331ms)
+✔ [2976/3018] Built Mathlib.LinearAlgebra.Matrix.Notation:c.o (834ms)
+✔ [2977/3018] Built Mathlib.Combinatorics.Enumerative.Partition:c.o (182ms)
+✔ [2978/3018] Built Mathlib.GroupTheory.Perm.Basic:c.o (49ms)
+✔ [2979/3018] Built Mathlib.GroupTheory.Perm.Support:c.o (62ms)
+✔ [2980/3018] Built Mathlib.Data.Fintype.Inv:c.o (62ms)
+✔ [2981/3018] Built Mathlib.GroupTheory.Perm.Finite:c.o (58ms)
+✔ [2982/3018] Built Mathlib.Logic.Equiv.Fintype:c.o (118ms)
+✔ [2983/3018] Built Mathlib.GroupTheory.Perm.List:c.o (130ms)
+✔ [2984/3018] Built Mathlib.Data.Fintype.Perm:c.o (197ms)
+✔ [2985/3018] Built Mathlib.Data.Int.Order.Units:c.o (60ms)
+✔ [2986/3018] Built Mathlib.GroupTheory.Perm.Cycle.Basic:c.o (77ms)
+✔ [2987/3018] Built Mathlib.GroupTheory.Perm.Sign:c.o (187ms)
+✔ [2988/3018] Built Mathlib.GroupTheory.Perm.Closure:c.o (58ms)
+✔ [2989/3018] Built Mathlib.Data.List.Iterate:c.o (75ms)
+✔ [2990/3018] Built Mathlib.Data.Nat.GCD.BigOperators:c.o (51ms)
+✔ [2991/3018] Built Mathlib.GroupTheory.NoncommPiCoprod:c.o (132ms)
+✔ [2992/3018] Built Mathlib.GroupTheory.Perm.Cycle.Factors:c.o (131ms)
+✔ [2993/3018] Built Mathlib.Tactic.Group:c.o (510ms)
+✔ [2994/3018] Built Mathlib.GroupTheory.Perm.Cycle.Type:c.o (181ms)
+✔ [2995/3018] Built Mathlib.GroupTheory.Perm.Option:c.o (87ms)
+✔ [2996/3018] Built Mathlib.Logic.Equiv.Fin.Rotate:c.o (89ms)
+✔ [2997/3018] Built Mathlib.Tactic.NormNum.GCD:c.o (676ms)
+✔ [2998/3018] Built Mathlib.GroupTheory.Perm.Fin:c.o (126ms)
+✔ [2999/3018] Built Mathlib.LinearAlgebra.LinearIndependent.Defs:c.o (145ms)
+✔ [3000/3018] Built Mathlib.LinearAlgebra.Basis.Defs:c.o (92ms)
+✔ [3001/3018] Built Mathlib.Algebra.BigOperators.Group.Finset.Powerset:c.o (78ms)
+✔ [3002/3018] Built Mathlib.LinearAlgebra.Multilinear.Basis:c.o (78ms)
+✔ [3003/3018] Built Mathlib.LinearAlgebra.Multilinear.Basic:c.o (533ms)
+✔ [3004/3018] Built Mathlib.LinearAlgebra.Alternating.Basic:c.o (425ms)
+✔ [3005/3018] Built Mathlib.LinearAlgebra.Matrix.SemiringInverse:c.o (146ms)
+✔ [3006/3018] Built Mathlib.LinearAlgebra.Matrix.Determinant.Basic:c.o (210ms)
+✔ [3007/3018] Built KnotLab.FoxAlgebra:c.o (268ms)
+✔ [3008/3018] Built KnotLab.FoxDiagram (2.5s)
+✔ [3009/3018] Built KnotLab.FoxDiagram:c.o (1.2s)
+✔ [3010/3018] Built KnotLab.FoxCheck (2.4s)
+✔ [3011/3018] Built KnotLab.FoxCheck:c.o (972ms)
+✔ [3012/3018] Built KnotLab (1.6s)
+✔ [3014/3018] Built KnotLab.FoxJson (2.1s)
+✔ [3015/3018] Built KnotLab.FoxJson:c.o (1.4s)
+✔ [3016/3018] Built Main (1.8s)
+✔ [3017/3018] Built Main:c.o (768ms)
+✔ [3018/3018] Built knotcheck:exe (621ms)
+Build completed successfully (3018 jobs).
+'KnotLab.Certificate.check_sound' depends on axioms: [propext]
+'KnotLab.TL.r2_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.TL.inverse_crossings_context' depends on axioms: [propext]
+'KnotLab.TwoStrand.invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Tangle.closeAgainst_through_eq_twoStrand_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Tangle.close_generator_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackDegree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.exteriorPartner_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackExteriorClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingSurgery.splice_noncrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalMatching_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.exteriorNoncrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.LoopMatching.stack_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.LoopMatching.stack_turnback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidGluing.turnbackStack_closedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalMatching_identity_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingAlgebra.compose_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingAlgebra.basis_turnback_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.StateWiring.wiredBracket_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.localSmoothing_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.localSmoothing_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.smoothedCircleCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.globalPort_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.annularSkeleton_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.smoothedCircleCount_eq_annular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.annularSkeletonEdges_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingCheck.portFit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingWeight.coefficients_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.realize_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.bracket_eq_stateSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.bracket_eq_wiredBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.wiredBracket_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidMatching.loopCount_turnback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidState.universal_expansion_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidState.universal_invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.trefoil_wirtinger_iff' depends on axioms: [propext]
+'KnotLab.Surgery.trefoilAbelianEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.fillingQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.bezout_completion' depends on axioms: [propext, Quot.sound]
+'KnotLab.Surgery.hopfCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.singularHopfCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.slide_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.positive_curl_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.negative_curl_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.burau_braid_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.seifert_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.torus_commutator_iff' depends on axioms: [propext]
+'KnotLab.Surgery.peripheralQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxDerivative.groupDerivative_mul' depends on axioms: [propext, Quot.sound]
+'KnotLab.FoxDerivative.group_fundamental_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxDerivative.wirtinger_positive' depends on axioms: [propext, Quot.sound]
+'KnotLab.FoxDerivative.wirtinger_negative' depends on axioms: [propext, Quot.sound]
+'KnotLab.GroupCourse.reduced_representative_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.GroupCourse.presentedGroup_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlexanderExamples.figure_eight_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlgebra.derivative_freeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlgebra.determinant_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean executable: 8 positive and negative certificate cases passed.
+Lean executable: 9 accepted smoothing states and 12 rejected changes.
+Actual Lean Fox CLI: 9 accepted, 33 rejected; executable SHA-256 79ad5714a0625dd310aeef162740b45ec75511a0ec2dbd014f5fd9d8280892eb.
+Exported 372 declarations, including 225 theorems.

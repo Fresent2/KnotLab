@@ -1,0 +1,32 @@
+✔ [1442/1444] Built Mathlib.Tactic.ProxyType (3.5s)
+✔ [1443/1444] Built Mathlib.Tactic.DeriveFintype (1.9s)
+✖ [1444/1444] Building KnotLab.SixPortLayers (2.5s)
+trace: .> LEAN_PATH=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean /workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/KnotLab/SixPortLayers.lean -o /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean/KnotLab/SixPortLayers.olean -i /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean/KnotLab/SixPortLayers.ilean -c /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/ir/KnotLab/SixPortLayers.c --setup /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/ir/KnotLab/SixPortLayers.setup.json --json
+error: KnotLab/SixPortLayers.lean:158:9: Application type mismatch: The argument
+  Eq.symm first
+has type
+  x * (y * x⁻¹) = y⁻¹ * (x * y)
+but is expected to have type
+  x * y * x⁻¹ = y⁻¹ * x * y
+in the application
+  And.intro (Eq.symm first)
+error: KnotLab/SixPortLayers.lean:158:21: Application type mismatch: The argument
+  second
+has type
+  y * (x * y⁻¹) = x⁻¹ * (y * x)
+but is expected to have type
+  x⁻¹ * y * x = y * x * y⁻¹
+in the application
+  And.intro second
+error: KnotLab/SixPortLayers.lean:158:41: Application type mismatch: The argument
+  fourth
+has type
+  y * x⁻¹ * y⁻¹ = x⁻¹ * y⁻¹ * x
+but is expected to have type
+  x⁻¹ * y⁻¹ * x = y * x⁻¹ * y⁻¹
+in the application
+  ⟨Eq.symm third, fourth⟩
+error: Lean exited with code 1
+Some required targets logged failures:
+- KnotLab.SixPortLayers
+error: build failed

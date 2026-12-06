@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "registryRecords": 103,
+    "independentTeachingTheorems": 97,
+    "instanceRecords": 6,
+    "naturalComplete": 70,
+    "leanComplete": 46,
+    "dualComplete": 35,
+    "partialFormalization": 11,
+    "awaitingFormalization": 24,
+    "proofIncomplete": 27,
+    "byStatus": {
+      "A": 35,
+      "B": 11,
+      "C": 24,
+      "D": 27,
+      "E": 6
+    },
+    "dualCoveragePercent": 36.08
+  },
+  "baseline": {
+    "reviewScope": "oldNodeReview按原49节点回审；expandedInheritedReview为本轮对继承命题的当前覆盖审查，不是Iteration-03未登记正文的历史覆盖率。新增登记与新增形式证明分开计数。",
+    "originalTeachingNodeCount": 49,
+    "originalExplicitCourseClaims": 12,
+    "originalLeanDeclarations": 288,
+    "originalLeanTheorems": 182,
+    "oldNodeReview": {
+      "registryRecords": 49,
+      "independentTeachingTheorems": 49,
+      "instanceRecords": 0,
+      "naturalComplete": 34,
+      "leanComplete": 28,
+      "dualComplete": 17,
+      "partialFormalization": 5,
+      "awaitingFormalization": 12,
+      "proofIncomplete": 15,
+      "byStatus": {
+        "A": 17,
+        "B": 5,
+        "C": 12,
+        "D": 15,
+        "E": 0
+      },
+      "dualCoveragePercent": 34.69
+    },
+    "expandedInheritedReview": {
+      "registryRecords": 79,
+      "independentTeachingTheorems": 75,
+      "instanceRecords": 4,
+      "naturalComplete": 52,
+      "leanComplete": 34,
+      "dualComplete": 23,
+      "partialFormalization": 7,
+      "awaitingFormalization": 22,
+      "proofIncomplete": 23,
+      "byStatus": {
+        "A": 23,
+        "B": 7,
+        "C": 22,
+        "D": 23,
+        "E": 4
+      },
+      "dualCoveragePercent": 30.67
+    }
+  },
+  "increment": {
+    "newRegistrations": 24,
+    "newFormalCoreTheorems": 12,
+    "newLeanDeclarations": 39,
+    "newLeanTheorems": 29
+  },
+  "courseClaimCount": 114,
+  "sourceHash": "f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975"
+}

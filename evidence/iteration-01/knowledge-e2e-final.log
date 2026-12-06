@@ -1,0 +1,24 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/knowledge-workbench.spec.ts --reporter=line
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 4 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/4] tests/e2e/knowledge-workbench.spec.ts:8:1 › searches the local knot library by name, notation, family and mirror mark without loading on input
+[2/4] tests/e2e/knowledge-workbench.spec.ts:33:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source
+[3/4] tests/e2e/knowledge-workbench.spec.ts:74:1 › gives every published knowledge node a figure, reasoning and application
+[4/4] tests/e2e/knowledge-workbench.spec.ts:99:1 › traces the current knot through a state-row selection, Jones terms and a checked Burau layer
+  4 passed (24.2s)

@@ -1,0 +1,283 @@
+{
+  "sourceHash": "a1c12541cd5cf01a525da7df246fd2d39f8e70d1c53adebaca3ea51d946833ce",
+  "declarations": [
+    {
+      "name": "KnotLab.FoxAlgebra.value_insert",
+      "file": "formalization/KnotLab/FoxAlgebra.lean",
+      "line": 52,
+      "type": "∀ (a : KnotLab.FoxAlgebra.Term) (p : KnotLab.FoxAlgebra.Poly),\n  KnotLab.FoxAlgebra.value (KnotLab.FoxAlgebra.insert a p) = ↑a.2 * LaurentPolynomial.T a.1 + KnotLab.FoxAlgebra.value p",
+      "imports": [
+        "KnotLab.FoxDerivative",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxAlgebra.value_add",
+      "file": "formalization/KnotLab/FoxAlgebra.lean",
+      "line": 76,
+      "type": "∀ (p q : KnotLab.FoxAlgebra.Poly),\n  KnotLab.FoxAlgebra.value (KnotLab.FoxAlgebra.add p q) = KnotLab.FoxAlgebra.value p + KnotLab.FoxAlgebra.value q",
+      "imports": [
+        "KnotLab.FoxDerivative",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxAlgebra.value_mul",
+      "file": "formalization/KnotLab/FoxAlgebra.lean",
+      "line": 96,
+      "type": "∀ (p q : KnotLab.FoxAlgebra.Poly),\n  KnotLab.FoxAlgebra.value (KnotLab.FoxAlgebra.mul p q) = KnotLab.FoxAlgebra.value p * KnotLab.FoxAlgebra.value q",
+      "imports": [
+        "KnotLab.FoxDerivative",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxAlgebra.derivative_freeGroup",
+      "file": "formalization/KnotLab/FoxAlgebra.lean",
+      "line": 137,
+      "type": "∀ (j : ℕ) (word : List (KnotLab.FoxDerivative.Letter ℕ)),\n  KnotLab.FoxAlgebra.value (KnotLab.FoxAlgebra.derivative j word) =\n    KnotLab.FoxDerivative.groupDerivative (LaurentPolynomial.T 1) (LaurentPolynomial.T (-1))\n      KnotLab.FoxAlgebra.variable_inverse j (FreeGroup.mk word)",
+      "imports": [
+        "KnotLab.FoxDerivative",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxAlgebra.determinant_value",
+      "file": "formalization/KnotLab/FoxAlgebra.lean",
+      "line": 152,
+      "type": "∀ (n : ℕ) (m : Matrix (Fin n) (Fin n) KnotLab.FoxAlgebra.Poly),\n  KnotLab.FoxAlgebra.value (KnotLab.FoxAlgebra.determinant n m) = Matrix.det fun i j => KnotLab.FoxAlgebra.value (m i j)",
+      "imports": [
+        "KnotLab.FoxDerivative",
+        "Mathlib.LinearAlgebra.Matrix.Determinant.Basic"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCheck.algebraCheck_sound",
+      "file": "formalization/KnotLab/FoxCheck.lean",
+      "line": 117,
+      "type": "∀ (c : KnotLab.FoxCheck.Claim),\n  KnotLab.FoxCheck.algebraCheck c = true →\n    List.map (List.map KnotLab.FoxAlgebra.value) c.matrix =\n        List.map\n          (fun r =>\n            List.map\n              (fun j =>\n                KnotLab.FoxDerivative.groupDerivative (LaurentPolynomial.T 1) (LaurentPolynomial.T (-1))\n                  KnotLab.FoxAlgebra.variable_inverse j (FreeGroup.mk r.word))\n              (List.range c.presentation.generators.length))\n          c.presentation.relations ∧\n      (List.map (List.map KnotLab.FoxAlgebra.value) c.minor =\n          List.ofFn fun i => List.ofFn fun j => KnotLab.FoxCheck.semanticMinor c i j) ∧\n        KnotLab.FoxAlgebra.value c.raw = (KnotLab.FoxCheck.semanticMinor c).det ∧\n          KnotLab.FoxAlgebra.value c.normalized = ↑c.sign * LaurentPolynomial.T c.shift * KnotLab.FoxAlgebra.value c.raw",
+      "imports": [
+        "KnotLab.FoxDiagram"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCheck.check_sound",
+      "file": "formalization/KnotLab/FoxCheck.lean",
+      "line": 144,
+      "type": "∀ (c : KnotLab.FoxCheck.Claim),\n  KnotLab.FoxCheck.check c = true →\n    List.map (List.map KnotLab.FoxAlgebra.value) c.matrix =\n        List.map\n          (fun r =>\n            List.map\n              (fun j =>\n                KnotLab.FoxDerivative.groupDerivative (LaurentPolynomial.T 1) (LaurentPolynomial.T (-1))\n                  KnotLab.FoxAlgebra.variable_inverse j (FreeGroup.mk r.word))\n              (List.range c.presentation.generators.length))\n          c.presentation.relations ∧\n      (List.map (List.map KnotLab.FoxAlgebra.value) c.minor =\n          List.ofFn fun i => List.ofFn fun j => KnotLab.FoxCheck.semanticMinor c i j) ∧\n        KnotLab.FoxAlgebra.value c.raw = (KnotLab.FoxCheck.semanticMinor c).det ∧\n          KnotLab.FoxAlgebra.value c.normalized = ↑c.sign * LaurentPolynomial.T c.shift * KnotLab.FoxAlgebra.value c.raw",
+      "imports": [
+        "KnotLab.FoxDiagram"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCheck.check_unit",
+      "file": "formalization/KnotLab/FoxCheck.lean",
+      "line": 156,
+      "type": "∀ (c : KnotLab.FoxCheck.Claim), KnotLab.FoxCheck.check c = true → IsUnit (↑c.sign * LaurentPolynomial.T c.shift)",
+      "imports": [
+        "KnotLab.FoxDiagram"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCoverage.check_sound",
+      "file": "formalization/KnotLab/FoxCoverage.lean",
+      "line": 17,
+      "type": "∀ (size : ℕ) (assignments : List (ℕ × ℕ)),\n  KnotLab.FoxCoverage.check size assignments = true → (List.map Prod.fst assignments).Perm (List.range size)",
+      "imports": [
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.List.Nodup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCoverage.unique_owner",
+      "file": "formalization/KnotLab/FoxCoverage.lean",
+      "line": 32,
+      "type": "∀ (size : ℕ) (assignments : List (ℕ × ℕ)),\n  KnotLab.FoxCoverage.check size assignments = true → ∀ p < size, ∃! owner, (p, owner) ∈ assignments",
+      "imports": [
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Data.List.Nodup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxDiagram.presentation_coverage",
+      "file": "formalization/KnotLab/FoxDiagram.lean",
+      "line": 140,
+      "type": "∀ (d : KnotLab.FoxDiagram.Diagram) (p : KnotLab.FoxDiagram.Presentation),\n  KnotLab.FoxDiagram.presentation? d = some p → KnotLab.FoxDiagram.coverageCheck d p = true",
+      "imports": [
+        "KnotLab.FoxAlgebra",
+        "KnotLab.FoxCoverage"
+      ],
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCheck.check_arc_owner",
+      "file": "formalization/KnotLab/FoxCheck.lean",
+      "line": 171,
+      "type": "∀ (c : KnotLab.FoxCheck.Claim),\n  KnotLab.FoxCheck.check c = true →\n    ∀ a < c.diagram.arcs.length, ∃! g, (a, g) ∈ KnotLab.FoxDiagram.arcAssignments c.presentation",
+      "imports": [
+        "KnotLab.FoxDiagram"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.FoxCheck.check_port_owner",
+      "file": "formalization/KnotLab/FoxCheck.lean",
+      "line": 177,
+      "type": "∀ (c : KnotLab.FoxCheck.Claim),\n  KnotLab.FoxCheck.check c = true →\n    ∀ a < 4 * c.diagram.crossings.length, ∃! g, (a, g) ∈ KnotLab.FoxDiagram.portAssignments c.presentation",
+      "imports": [
+        "KnotLab.FoxDiagram"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.relation_three",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 56,
+      "type": "KnotLab.TrefoilPresentation.meridian3 0 * KnotLab.TrefoilPresentation.meridian3 1 *\n    KnotLab.TrefoilPresentation.meridian3 0 =\n  KnotLab.TrefoilPresentation.meridian3 1 * KnotLab.TrefoilPresentation.meridian3 0 *\n    KnotLab.TrefoilPresentation.meridian3 1",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.toTwo_relations",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 66,
+      "type": "∀ r ∈ KnotLab.TrefoilPresentation.threeRelations, (FreeGroup.lift KnotLab.TrefoilPresentation.toTwoGenerators) r = 1",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.toThree_relations",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 88,
+      "type": "∀ r ∈ KnotLab.TrefoilPresentation.twoRelations, (FreeGroup.lift KnotLab.TrefoilPresentation.toThreeGenerators) r = 1",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.toThree_toTwo",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 107,
+      "type": "KnotLab.TrefoilPresentation.toThree.comp KnotLab.TrefoilPresentation.toTwo =\n  MonoidHom.id KnotLab.TrefoilPresentation.Three",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.toTwo_toThree",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 115,
+      "type": "KnotLab.TrefoilPresentation.toTwo.comp KnotLab.TrefoilPresentation.toThree =\n  MonoidHom.id KnotLab.TrefoilPresentation.Two",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "KnotLab.TrefoilPresentation.exists_equivalence",
+      "file": "formalization/KnotLab/TrefoilPresentation.lean",
+      "line": 135,
+      "type": "∃ e,\n  e (KnotLab.TrefoilPresentation.meridian3 0) = KnotLab.TrefoilPresentation.meridian2 0 ∧\n    e (KnotLab.TrefoilPresentation.meridian3 1) = KnotLab.TrefoilPresentation.meridian2 1 ∧\n      e (KnotLab.TrefoilPresentation.meridian3 2) =\n        KnotLab.TrefoilPresentation.meridian2 0 * KnotLab.TrefoilPresentation.meridian2 1 *\n          (KnotLab.TrefoilPresentation.meridian2 0)⁻¹",
+      "imports": [
+        "KnotLab.Surgery",
+        "Mathlib.GroupTheory.PresentedGroup"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

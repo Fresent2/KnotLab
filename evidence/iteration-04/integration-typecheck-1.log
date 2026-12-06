@@ -1,0 +1,21 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+apps/web/src/components/DrawingWorkbench.tsx(39,14): error TS2554: Expected 1 arguments, but got 0.
+apps/web/src/components/DrawingWorkbench.tsx(70,30): error TS2322: Type 'undefined' is not assignable to type '{ kind: "point"; c: number; p: number; before: KnotDrawing; current: KnotDrawing; } | { kind: "pan"; x: number; y: number; view: { x: number; y: number; width: number; height: number; }; }'.
+apps/web/src/components/DrawingWorkbench.tsx(129,31): error TS2322: Type 'undefined' is not assignable to type '{ kind: "point"; c: number; p: number; before: KnotDrawing; current: KnotDrawing; } | { kind: "pan"; x: number; y: number; view: { x: number; y: number; width: number; height: number; }; }'.
+apps/web/src/components/DrawingWorkbench.tsx(177,33): error TS2322: Type 'undefined' is not assignable to type '{ kind: "point"; c: number; p: number; before: KnotDrawing; current: KnotDrawing; } | { kind: "pan"; x: number; y: number; view: { x: number; y: number; width: number; height: number; }; }'.
+apps/web/src/use-drawing-calculation.ts(11,18): error TS2554: Expected 1 arguments, but got 0.
+apps/web/src/use-drawing-calculation.ts(18,34): error TS2322: Type 'undefined' is not assignable to type 'Worker'.
+apps/web/src/use-drawing-calculation.ts(28,27): error TS2322: Type 'undefined' is not assignable to type 'Worker'.
+apps/web/src/use-drawing-calculation.ts(30,141): error TS2322: Type 'undefined' is not assignable to type 'Worker'.
+apps/web/src/use-drawing-calculation.ts(33,91): error TS2322: Type 'undefined' is not assignable to type 'Worker'.
+apps/web/src/use-drawing-calculation.ts(38,70): error TS2322: Type 'undefined' is not assignable to type 'Worker'.
+packages/geometry-engine/drawing.ts(88,21): error TS2352: Conversion of type 'Record<string, unknown>' to type 'Diagram' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'Record<string, unknown>' is missing the following properties from type 'Diagram': crossings, arcs, isolatedCircles
+packages/polynomial-engine/drawing-calculation.ts(37,9): error TS2322: Type 'LaurentJSON | null' is not assignable to type 'LaurentJSON | undefined'.
+  Type 'null' is not assignable to type 'LaurentJSON | undefined'.
+packages/polynomial-engine/drawing-calculation.ts(40,12): error TS18048: 'result.comparison' is possibly 'undefined'.
+packages/polynomial-engine/drawing-calculation.ts(40,47): error TS18048: 'result.comparison' is possibly 'undefined'.

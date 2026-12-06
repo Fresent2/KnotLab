@@ -1,0 +1,12 @@
+{
+  "command": [
+    "npm",
+    "run",
+    "formal:verify"
+  ],
+  "startedAt": "2026-12-06T06:02:28Z",
+  "finishedAt": "2026-12-06T06:04:32Z",
+  "seconds": 124.34552812576294,
+  "exitCode": 0,
+  "cacheScope": "Only locked third-party Lake packages copied; all project build outputs absent at start."
+}

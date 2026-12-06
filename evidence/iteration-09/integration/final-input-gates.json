@@ -1,0 +1,104 @@
+[
+  {
+    "label": "final-data-export",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "data:export"
+    ],
+    "startedUtc": "2026-12-05T15:43:30.715603+00:00",
+    "exitCode": 0,
+    "seconds": 21.76,
+    "endedUtc": "2026-12-05T15:43:52.475921+00:00"
+  },
+  {
+    "label": "final-figures-export",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "figures:export"
+    ],
+    "startedUtc": "2026-12-05T15:43:52.476749+00:00",
+    "exitCode": 0,
+    "seconds": 15.82,
+    "endedUtc": "2026-12-05T15:44:08.296745+00:00"
+  },
+  {
+    "label": "final-unit",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "test"
+    ],
+    "startedUtc": "2026-12-05T15:44:08.297027+00:00",
+    "exitCode": 0,
+    "seconds": 11.591,
+    "endedUtc": "2026-12-05T15:44:19.887827+00:00"
+  },
+  {
+    "label": "final-build",
+    "argv": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedUtc": "2026-12-05T15:44:19.888630+00:00",
+    "exitCode": 0,
+    "seconds": 67.382,
+    "endedUtc": "2026-12-05T15:45:27.271065+00:00"
+  },
+  {
+    "label": "final-cofactor-independent",
+    "argv": [
+      "python3",
+      "scripts/check-alexander-cofactor-cases.py"
+    ],
+    "startedUtc": "2026-12-05T15:45:27.271925+00:00",
+    "exitCode": 0,
+    "seconds": 0.131,
+    "endedUtc": "2026-12-05T15:45:27.402637+00:00"
+  },
+  {
+    "label": "final-cofactor-figures",
+    "argv": [
+      "python3",
+      "scripts/check-cofactor-figures.py"
+    ],
+    "startedUtc": "2026-12-05T15:45:27.402930+00:00",
+    "exitCode": 0,
+    "seconds": 0.057,
+    "endedUtc": "2026-12-05T15:45:27.460414+00:00"
+  },
+  {
+    "label": "preservation-before-freeze",
+    "argv": [
+      "python3",
+      "scripts/release-inventory.py",
+      "--baseline",
+      "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08.zip"
+    ],
+    "startedUtc": "2026-12-05T15:45:27.460698+00:00",
+    "exitCode": 0,
+    "seconds": 1.809,
+    "endedUtc": "2026-12-05T15:45:29.269763+00:00"
+  }
+]

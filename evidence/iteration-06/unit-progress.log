@@ -1,0 +1,48 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ❯ tests/unit/knowledge.test.ts (6 tests | 1 failed) 830ms
+   ❯ published course and evidence contracts (6)
+     × every cited work is actually read and catalog page links match rendered citations 85ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every cited work is actually read and catalog page links match rendered citations
+AssertionError: roberts-knotes-2015: expected [ 'alexander-cofactor-theorem', …(12) ] to deeply equal [ 'abelianization-h-one', …(13) ]
+
+- Expected
++ Received
+
+@@ -1,7 +1,6 @@
+  [
+-   "abelianization-h-one",
+    "alexander-cofactor-theorem",
+    "crossing-sign-reversal",
+    "curl-normalization",
+    "group-presentation",
+    "knot-link-components",
+
+ ❯ tests/unit/knowledge.test.ts:74:69
+     72|     for (const source of sources) {
+     73|       expect([...expected.get(source.id)!.lessons].sort(), source.id).…
+     74|       expect([...expected.get(source.id)!.nodes].sort(), source.id).to…
+       |                                                                     ^
+     75|     }
+     76|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 20 passed (21)
+      Tests  1 failed | 324 passed (325)
+   Start at  00:47:54
+   Duration  3.08s (tests 69%, import 18%, transform 12%, worker 1%)
+
+    Isolate  21 workers spawned · ~286ms startup each (spawn + environment, per file)
+             at least ~465ms faster with isolate: false — reuses workers across files instead of one per file
+

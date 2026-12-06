@@ -1,0 +1,8 @@
+{
+  "project_id": "appgprj_6b13b75d08a081919802535197bf4724",
+  "checkout_path": "/workspace/scratch/5b2ca3ecb71a/site-checkout-09/.sites-checkout",
+  "commit_sha": "de67f22869c06042c128b4fa24127c7549b37333",
+  "archive": "/workspace/scratch/5b2ca3ecb71a/releases/KnotLab-Iteration-09-site.tar.gz",
+  "phase": "Source committed and deployment archive prepared; this receipt alone is not publication success.",
+  "publishOnPushAccepted": false
+}

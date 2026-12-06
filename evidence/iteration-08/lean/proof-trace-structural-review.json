@@ -1,0 +1,10 @@
+{
+  "traceRecords": 5,
+  "contracts": 13,
+  "referenceLinksChecked": 68,
+  "authorDataRecordsIdentical": true,
+  "allContractNamesActuallyAudited": true,
+  "coreRIUsesActualIntegerPowerDependencies": true,
+  "gapAlexanderCoverChainExists": true,
+  "issues": []
+}

@@ -1,0 +1,7 @@
+{
+  "startedUtc": "2026-12-04T15:03:27.975882+00:00",
+  "nodeModulesExisted": false,
+  "nodeVersion": "v24.22.3",
+  "packageLockSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+  "cachePolicy": "New project node_modules, npm ci from unchanged lock; pre-existing global npm package download cache may be reused. No original project node_modules copied."
+}

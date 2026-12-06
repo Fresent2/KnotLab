@@ -1,0 +1,85 @@
+Independent unpacked mathematical review
+Source/cwd: <WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06
+All module and fixture reads below use the unpacked tree. No Lake or full unit suite.
+
+$ spatial casebook --check
+COMMAND ["node", "scripts/export-spatial-casebook.mjs", "--check"]
+{"mode":"checked","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+
+EXIT 0; SECONDS 3.331
+
+$ spatial learning cases --check
+COMMAND ["node", "scripts/export-spatial-learning-cases.mjs", "--check"]
+{"mode":"check","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"4d73e70499fc617c049b3d405a024f4a050e3af511ad22a76ad2daa64c4b7b81"}
+
+EXIT 0; SECONDS 0.09
+
+$ 35 textbook figures --check
+COMMAND ["node", "scripts/export-textbook-figures.mjs", "--check"]
+1:27:51 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+
+EXIT 0; SECONDS 3.037
+
+$ independent finite graph and rational SVG checks (read-only output capture)
+COMMAND ["python3", "-"]
+STDIN SOURCE
+
+from pathlib import Path
+import runpy
+root=Path.cwd().resolve()
+target=root/'evidence/iteration-06/figure-independent-checks.json'
+def capture(self, data, *args, **kwargs):
+    if self.resolve()!=target: raise RuntimeError('Unexpected write from independent checker: '+str(self))
+    print('CAPTURED_FIGURE_REPORT='+data.replace('\n',''))
+    return len(data)
+Path.write_text=capture
+runpy.run_path(str(root/'evidence/iteration-06/figure-independent-checks.py'),run_name='__main__')
+
+END STDIN SOURCE
+CAPTURED_FIGURE_REPORT={  "reviewKind": "independent-automated-finite-checks",  "humanReviewers": 0,  "states": [    {      "choices": "AAA",      "circles": 2,      "aMinusB": 3,      "contribution": [        [          1,          -1        ],        [          5,          -1        ]      ]    },    {      "choices": "AAB",      "circles": 1,      "aMinusB": 1,      "contribution": [        [          1,          1        ]      ]    },    {      "choices": "ABA",      "circles": 1,      "aMinusB": 1,      "contribution": [        [          1,          1        ]      ]    },    {      "choices": "ABB",      "circles": 2,      "aMinusB": -1,      "contribution": [        [          -3,          -1        ],        [          1,          -1        ]      ]    },    {      "choices": "BAA",      "circles": 1,      "aMinusB": 1,      "contribution": [        [          1,          1        ]      ]    },    {      "choices": "BAB",      "circles": 2,      "aMinusB": -1,      "contribution": [        [          -3,          -1        ],        [          1,          -1        ]      ]    },    {      "choices": "BBA",      "circles": 2,      "aMinusB": -1,      "contribution": [        [          -3,          -1        ],        [          1,          -1        ]      ]    },    {      "choices": "BBB",      "circles": 3,      "aMinusB": -3,      "contribution": [        [          -7,          1        ],        [          -3,          2        ],        [          1,          1        ]      ]    }  ],  "bracket": [    [      -7,      1    ],    [      -3,      -1    ],    [      5,      -1    ]  ],  "seifertCircles": [    [      0,      4,      2    ],    [      1,      5,      3    ]  ],  "integerCycles": [    {      "chain": [        -1,        1,        0      ],      "boundary": [        0,        0      ]    },    {      "chain": [        1,        0,        1      ],      "boundary": [        0,        0      ]    }  ],  "wirtingerRelations": [    "x_{1}=x_{3}x_{2}x_{3}^{-1}",    "x_{2}=x_{1}x_{3}x_{1}^{-1}",    "x_{3}=x_{2}x_{1}x_{2}^{-1}"  ],  "torusCuts": [    "0",    "1/3",    "1/2",    "2/3",    "1"  ],  "torusSvgSegments": [    [      "90",      "275",      "330",      "115"    ],    [      "90",      "115",      "210",      "35"    ],    [      "210",      "275",      "330",      "195"    ],    [      "90",      "195",      "330",      "35"    ]  ],  "figureSha256": {    "smoothing-states-trefoil": "2c8707013111ebd1f77939c183b27bdab721db44c7b9797c9ece0dd59c2fe63c",    "trefoil-generators": "3d30252abd43c980064e8531a1be456b1cef898d7f08bfe998bc372365e1e13f",    "seifert-smoothing": "4712c0706cc64988cbb49cb806fe11dd52336f1c16c32196220983cece20ae67",    "seifert-bands": "42a413dccabd410673c8520e9ac99507ebed3e66ed48c62118939b754f0c01b8",    "seifert-cycle-basis": "108b4c52075ef5c9e6d0b965fb1bcb1691516dd975f8f653fa3b701928df2769",    "cyclic-cover": "2a3f31d25d5d5fdd3dec6abcc834051bad96da05da94150eed8ec498fe1a8b3c",    "deck-action": "0ebc1052fb88cc475e8edbef5369624727b99630c0719a78bf78f3a69dc687ec",    "primitive-slope": "f73ce1ddb1983e98224013d1979ac42db7086c01b33d5a46ad93bf2c09db660d",    "dehn-filling": "c86b9a2d15155efe8c392b1d2ed542909fd65fed81929598913d7f86b9fcdcf9",    "push-off-pairing": "601d583e2dba55281d007fd9bce78ea37466d5984c30ef5b12141cb5c0aeced2"  },  "scope": "Finite saved fixtures and SVG segment consistency; no general topology or Lean geometry certificate."}
+{"passed": true, "states": 8, "cycles": 2, "relations": 3, "wrappedTorusSegments": 4}
+
+EXIT 0; SECONDS 0.054
+
+$ unpacked 3D export roundtrips and zero-crossing budget counterexamples
+COMMAND ["node", "--input-type=module"]
+STDIN SOURCE
+
+import {createServer} from 'vite';
+import {realpath} from 'node:fs/promises';
+const server=await createServer({configFile:false,server:{middlewareMode:true},appType:'custom'});
+try {
+ const [sp,ex,dr,di]=await Promise.all([
+  server.ssrLoadModule('/packages/geometry-engine/spatial.ts'),
+  server.ssrLoadModule('/packages/geometry-engine/spatial-examples.ts'),
+  server.ssrLoadModule('/packages/geometry-engine/drawing.ts'),
+  server.ssrLoadModule('/packages/diagram-engine/diagram.ts')
+ ]);
+ const results=[];
+ for(const id of ['trefoil','hopf']){
+  const model=ex.makeSpatialExample(id);if(id==='trefoil')model.components[0].orientation=-1;
+  const analysis=sp.analyzeSpatialKnot(model);
+  if(!analysis.drawing||!analysis.projection)throw Error('Missing ordinary diagram adapter');
+  const exported=dr.drawingFile(analysis.drawing),parsed=dr.parseDrawing(JSON.parse(JSON.stringify(exported)));
+  const recovered=dr.analyzeDrawing(parsed).projection;
+  if(!recovered||di.diagramSignature(recovered.diagram)!==di.diagramSignature(analysis.projection.diagram))throw Error('Old-format roundtrip changed Diagram');
+  results.push({id,orientation:model.components[0].orientation,format:exported.format,crossings:recovered.crossings.length,roundtrip:true});
+ }
+ for(const [components,points]of[[5,12],[1,700]]){
+  const model=sp.emptySpatialKnot();
+  model.components=Array.from({length:components},(_,c)=>({id:'c'+c,closed:true,orientation:1,color:'#2563eb',visible:true,
+   points:Array.from({length:points},(_,i)=>{const t=2*Math.PI*(i+.137)/points;return{id:'p'+c+'_'+i,x:4*c+Math.cos(t),y:Math.sin(t),z:0};})}));
+  const analysis=sp.analyzeSpatialKnot(model);
+  if(!analysis.geometry.valid||!analysis.projection||analysis.drawing||analysis.projection.crossings.length!==0)throw Error('Budget counterexample failed');
+  results.push({id:components+'components_'+points+'points_each',geometry:analysis.geometry.status,crossings:0,oldDrawingAdapter:false,reasons:analysis.calculationIssues});
+ }
+ console.log('API_REPORT='+JSON.stringify({cwd:process.cwd(),node:process.version,vitePackage:await realpath('node_modules/vite/package.json'),checks:results}));
+} finally{await server.close();}
+
+END STDIN SOURCE
+1:27:54 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+API_REPORT={"cwd":"<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06","node":"v24.22.3","vitePackage":"<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/node_modules/vite/package.json","checks":[{"id":"trefoil","orientation":-1,"format":"knotlab-drawing","crossings":3,"roundtrip":true},{"id":"hopf","orientation":1,"format":"knotlab-drawing","crossings":2,"roundtrip":true},{"id":"5components_12points_each","geometry":"valid","crossings":0,"oldDrawingAdapter":false,"reasons":["当前有 5 分支；现有精确计算接口支持 4 分支。"]},{"id":"1components_700points_each","geometry":"valid","crossings":0,"oldDrawingAdapter":false,"reasons":["当前空间模型有 700 点；现有精确计算接口支持 640 点。"]}]}
+
+EXIT 0; SECONDS 1.638
+

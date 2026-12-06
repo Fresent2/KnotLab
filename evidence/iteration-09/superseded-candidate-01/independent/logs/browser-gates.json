@@ -1,0 +1,36 @@
+{
+  "mode": "browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09",
+  "startedUtc": "2026-12-05T16:12:16.263095+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/browser-artifacts/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:12:17.043786+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/current-evidence/browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/evidence/iteration-09/independent/current-evidence/browser/r3-browser"
+      }
+    }
+  ],
+  "passed": false
+}

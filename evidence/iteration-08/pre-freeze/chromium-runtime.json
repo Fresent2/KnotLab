@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-05T07:39:26.525Z",
+  "browser": "Chromium",
+  "version": "159.0.8154.6",
+  "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+  "args": [
+    "--use-angle=swiftshader",
+    "--enable-unsafe-swiftshader"
+  ],
+  "webgl2": true,
+  "scope": "Actual runtime capability probe using the same executable/arguments as release Playwright; not an additional UI test or human trial."
+}

@@ -1,0 +1,13 @@
+{
+  "browser": "Chromium 158.0.8127.0",
+  "npmPackage": "@sparticuz/chromium@158.0.0",
+  "packageSha256": "216d1badc4df6595fd12a5fc4553f78e041a5c24eee313a251d35b63a1737ed4",
+  "packageBytes": 77870789,
+  "installation": "External scratch runtime, not a project dependency or shipped binary",
+  "systemBrowserAttempt": "/usr/bin/chromium wrapper failed: /usr/lib/chromium/chromium not found",
+  "runtime": "Node 24.22.3; npm ci through npm@11.13.0",
+  "humans": {
+    "teachers": 0,
+    "students": 0
+  }
+}

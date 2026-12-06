@@ -1,0 +1,262 @@
+{
+  "rawLog": "formal-verify.log",
+  "rawLogSHA256": "7325890e8a76e62d9d5322e83d43488ba259e9a24d259499a9bed4ab3b537872",
+  "projectLeanBuiltCount": 45,
+  "uniqueBuiltCount": 45,
+  "libraryNamespaceModules": 43,
+  "rootAggregatorModules": [
+    "KnotLab"
+  ],
+  "executableEntryModules": [
+    "Main"
+  ],
+  "modules": [
+    {
+      "module": "KnotLab.Braid",
+      "reportedDuration": "404ms",
+      "rawLine": "✔ [434/629] Built KnotLab.Braid (404ms)"
+    },
+    {
+      "module": "KnotLab.Certificates",
+      "reportedDuration": "361ms",
+      "rawLine": "✔ [919/1114] Built KnotLab.Certificates (361ms)"
+    },
+    {
+      "module": "KnotLab.TemperleyLieb",
+      "reportedDuration": "4.4s",
+      "rawLine": "✔ [1481/1521] Built KnotLab.TemperleyLieb (4.4s)"
+    },
+    {
+      "module": "KnotLab.FoxDerivative",
+      "reportedDuration": "5.0s",
+      "rawLine": "✔ [1484/1524] Built KnotLab.FoxDerivative (5.0s)"
+    },
+    {
+      "module": "KnotLab.TwoStrand",
+      "reportedDuration": "2.8s",
+      "rawLine": "✔ [1485/1524] Built KnotLab.TwoStrand (2.8s)"
+    },
+    {
+      "module": "KnotLab.FoxCoverage",
+      "reportedDuration": "1.5s",
+      "rawLine": "✔ [1487/1524] Built KnotLab.FoxCoverage (1.5s)"
+    },
+    {
+      "module": "KnotLab.Surgery",
+      "reportedDuration": "4.1s",
+      "rawLine": "✔ [1488/1524] Built KnotLab.Surgery (4.1s)"
+    },
+    {
+      "module": "KnotLab.FoxAlgebra",
+      "reportedDuration": "2.9s",
+      "rawLine": "✔ [1489/1524] Built KnotLab.FoxAlgebra (2.9s)"
+    },
+    {
+      "module": "KnotLab.FoxAlexanderExamples",
+      "reportedDuration": "1.0s",
+      "rawLine": "✔ [1491/1524] Built KnotLab.FoxAlexanderExamples (1.0s)"
+    },
+    {
+      "module": "KnotLab.SmoothingWeight",
+      "reportedDuration": "1.9s",
+      "rawLine": "✔ [1492/1524] Built KnotLab.SmoothingWeight (1.9s)"
+    },
+    {
+      "module": "KnotLab.BraidState",
+      "reportedDuration": "2.0s",
+      "rawLine": "✔ [1493/1529] Built KnotLab.BraidState (2.0s)"
+    },
+    {
+      "module": "KnotLab.Tangle",
+      "reportedDuration": "2.2s",
+      "rawLine": "✔ [1494/1529] Built KnotLab.Tangle (2.2s)"
+    },
+    {
+      "module": "KnotLab.GroupCourse",
+      "reportedDuration": "1.2s",
+      "rawLine": "✔ [1495/1529] Built KnotLab.GroupCourse (1.2s)"
+    },
+    {
+      "module": "KnotLab.TrefoilPresentation",
+      "reportedDuration": "2.6s",
+      "rawLine": "✔ [1496/1529] Built KnotLab.TrefoilPresentation (2.6s)"
+    },
+    {
+      "module": "KnotLab.PeripheralAlgebra",
+      "reportedDuration": "2.1s",
+      "rawLine": "✔ [1497/1529] Built KnotLab.PeripheralAlgebra (2.1s)"
+    },
+    {
+      "module": "KnotLab.LocalSkein",
+      "reportedDuration": "2.4s",
+      "rawLine": "✔ [1498/1532] Built KnotLab.LocalSkein (2.4s)"
+    },
+    {
+      "module": "KnotLab.FoxDiagram",
+      "reportedDuration": "3.3s",
+      "rawLine": "✔ [1501/3027] Built KnotLab.FoxDiagram (3.3s)"
+    },
+    {
+      "module": "KnotLab.MatchingSurgery",
+      "reportedDuration": "2.2s",
+      "rawLine": "✔ [1502/3027] Built KnotLab.MatchingSurgery (2.2s)"
+    },
+    {
+      "module": "KnotLab.Gluing",
+      "reportedDuration": "2.4s",
+      "rawLine": "✔ [1503/3027] Built KnotLab.Gluing (2.4s)"
+    },
+    {
+      "module": "KnotLab.BraidMatching",
+      "reportedDuration": "2.6s",
+      "rawLine": "✔ [2908/3027] Built KnotLab.BraidMatching (2.6s)"
+    },
+    {
+      "module": "KnotLab.FoxCheck",
+      "reportedDuration": "2.5s",
+      "rawLine": "✔ [2984/3027] Built KnotLab.FoxCheck (2.5s)"
+    },
+    {
+      "module": "KnotLab.FiniteConnectivity",
+      "reportedDuration": "2.2s",
+      "rawLine": "✔ [2985/3027] Built KnotLab.FiniteConnectivity (2.2s)"
+    },
+    {
+      "module": "KnotLab.MatchingConnectivity",
+      "reportedDuration": "1.5s",
+      "rawLine": "✔ [2986/3027] Built KnotLab.MatchingConnectivity (1.5s)"
+    },
+    {
+      "module": "KnotLab.GluingPaths",
+      "reportedDuration": "2.1s",
+      "rawLine": "✔ [2988/3027] Built KnotLab.GluingPaths (2.1s)"
+    },
+    {
+      "module": "KnotLab.GluingClosure",
+      "reportedDuration": "1.5s",
+      "rawLine": "✔ [2992/3027] Built KnotLab.GluingClosure (1.5s)"
+    },
+    {
+      "module": "KnotLab.FoxJson",
+      "reportedDuration": "2.0s",
+      "rawLine": "✔ [2994/3027] Built KnotLab.FoxJson (2.0s)"
+    },
+    {
+      "module": "KnotLab.BraidGluing",
+      "reportedDuration": "2.6s",
+      "rawLine": "✔ [2995/3027] Built KnotLab.BraidGluing (2.6s)"
+    },
+    {
+      "module": "KnotLab.GluingPlanarity",
+      "reportedDuration": "2.7s",
+      "rawLine": "✔ [2996/3027] Built KnotLab.GluingPlanarity (2.7s)"
+    },
+    {
+      "module": "KnotLab.GluingIdentity",
+      "reportedDuration": "1.7s",
+      "rawLine": "✔ [2997/3027] Built KnotLab.GluingIdentity (1.7s)"
+    },
+    {
+      "module": "KnotLab.GluingAssociativity",
+      "reportedDuration": "2.6s",
+      "rawLine": "✔ [2998/3027] Built KnotLab.GluingAssociativity (2.6s)"
+    },
+    {
+      "module": "KnotLab.VerticalStack",
+      "reportedDuration": "1.5s",
+      "rawLine": "✔ [3004/3027] Built KnotLab.VerticalStack (1.5s)"
+    },
+    {
+      "module": "KnotLab.VerticalUnit",
+      "reportedDuration": "2.0s",
+      "rawLine": "✔ [3006/3027] Built KnotLab.VerticalUnit (2.0s)"
+    },
+    {
+      "module": "KnotLab.MatchingStates",
+      "reportedDuration": "2.0s",
+      "rawLine": "✔ [3008/3027] Built KnotLab.MatchingStates (2.0s)"
+    },
+    {
+      "module": "KnotLab.StateWiring",
+      "reportedDuration": "2.0s",
+      "rawLine": "✔ [3010/3027] Built KnotLab.StateWiring (2.0s)"
+    },
+    {
+      "module": "KnotLab.MatchingAlgebra",
+      "reportedDuration": "4.1s",
+      "rawLine": "✔ [3011/3027] Built KnotLab.MatchingAlgebra (4.1s)"
+    },
+    {
+      "module": "KnotLab.PortDiagram",
+      "reportedDuration": "2.9s",
+      "rawLine": "✔ [3013/3027] Built KnotLab.PortDiagram (2.9s)"
+    },
+    {
+      "module": "KnotLab.AnnularBraid",
+      "reportedDuration": "7.3s",
+      "rawLine": "✔ [3014/3027] Built KnotLab.AnnularBraid (7.3s)"
+    },
+    {
+      "module": "KnotLab.SmoothingCheck",
+      "reportedDuration": "2.2s",
+      "rawLine": "✔ [3016/3027] Built KnotLab.SmoothingCheck (2.2s)"
+    },
+    {
+      "module": "KnotLab.SixPort",
+      "reportedDuration": "7.9s",
+      "rawLine": "✔ [3017/3027] Built KnotLab.SixPort (7.9s)"
+    },
+    {
+      "module": "KnotLab.LessonExamples",
+      "reportedDuration": "1.8s",
+      "rawLine": "✔ [3018/3027] Built KnotLab.LessonExamples (1.8s)"
+    },
+    {
+      "module": "KnotLab.AnnularStateSum",
+      "reportedDuration": "1.7s",
+      "rawLine": "✔ [3020/3027] Built KnotLab.AnnularStateSum (1.7s)"
+    },
+    {
+      "module": "Main",
+      "reportedDuration": "1.9s",
+      "rawLine": "✔ [3021/3027] Built Main (1.9s)"
+    },
+    {
+      "module": "KnotLab.ClassicalCourse",
+      "reportedDuration": "5.1s",
+      "rawLine": "✔ [3023/3027] Built KnotLab.ClassicalCourse (5.1s)"
+    },
+    {
+      "module": "KnotLab.SixPortLayers",
+      "reportedDuration": "2.8s",
+      "rawLine": "✔ [3024/3027] Built KnotLab.SixPortLayers (2.8s)"
+    },
+    {
+      "module": "KnotLab",
+      "reportedDuration": "1.7s",
+      "rawLine": "✔ [3026/3027] Built KnotLab (1.7s)"
+    }
+  ],
+  "auditElaboration": {
+    "source": "formalization/Audit.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-DwarningAsError=true",
+      "Audit.lean"
+    ],
+    "countedAsBuiltModule": false,
+    "executedBy": "npm run formal:verify",
+    "exportedDeclarations": 470,
+    "exportedTheorems": 287
+  },
+  "excludedFromModuleCount": [
+    "C object tasks (:c.o)",
+    "executable linking (:exe)",
+    "third-party dependencies",
+    "cached/replayed tasks",
+    "Audit.lean direct elaboration"
+  ],
+  "totalLakeJobsReported": 3027
+}

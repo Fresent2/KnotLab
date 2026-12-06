@@ -1,0 +1,235 @@
+{
+  "alexander-underarc-cycle": {
+    "source": "data/knowledge/iteration-09/cofactor-cases.json",
+    "sourceSha256": "364b6a2040414882d8f136fea2df70a4c43b643ac97354bd6bd20a60586e1929",
+    "caseId": "trefoil",
+    "drawingSha256": "e9609784a980d5958b5fc480144b586ca9adb171aa6791dc1eed1b61e36f5e6d",
+    "positions": [
+      [
+        105,
+        250
+      ],
+      [
+        208,
+        125
+      ],
+      [
+        310,
+        250
+      ]
+    ],
+    "directedEdges": [
+      {
+        "relation": 0,
+        "source": 1,
+        "target": 0
+      },
+      {
+        "relation": 1,
+        "source": 2,
+        "target": 1
+      },
+      {
+        "relation": 2,
+        "source": 0,
+        "target": 2
+      }
+    ],
+    "deletedRow": 2,
+    "deletedColumn": 2,
+    "matrixAtOne": [
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "reducedAtOne": [
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "determinant": 1
+  },
+  "fitting-generator-stabilization": {
+    "ring": "Z[t,t^-1]",
+    "p": [
+      [
+        0,
+        "1"
+      ],
+      [
+        1,
+        "-1"
+      ],
+      [
+        2,
+        "1"
+      ]
+    ],
+    "a": [
+      [
+        1,
+        "1"
+      ]
+    ],
+    "oldMatrix": [
+      [
+        [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ]
+      ]
+    ],
+    "enlargedMatrix": [
+      [
+        [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        [
+          [
+            1,
+            "-1"
+          ]
+        ]
+      ],
+      [
+        [],
+        [
+          [
+            0,
+            "1"
+          ]
+        ]
+      ]
+    ],
+    "targetBasisChange": [
+      [
+        [
+          [
+            0,
+            "1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ]
+        ]
+      ],
+      [
+        [],
+        [
+          [
+            0,
+            "1"
+          ]
+        ]
+      ]
+    ],
+    "targetBasisInverse": [
+      [
+        [
+          [
+            0,
+            "1"
+          ]
+        ],
+        [
+          [
+            1,
+            "-1"
+          ]
+        ]
+      ],
+      [
+        [],
+        [
+          [
+            0,
+            "1"
+          ]
+        ]
+      ]
+    ],
+    "afterBasisChange": [
+      [
+        [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        []
+      ],
+      [
+        [],
+        [
+          [
+            0,
+            "1"
+          ]
+        ]
+      ]
+    ],
+    "determinant": [
+      [
+        0,
+        "1"
+      ],
+      [
+        1,
+        "-1"
+      ],
+      [
+        2,
+        "1"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+<WORKSPACE>/task-tools/lean/ClassicalCoursePrototype.lean:37:2: error: No goals to be solved
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+<WORKSPACE>/task-tools/lean/ClassicalCoursePrototype.lean:104:49: error: unsolved goals
+R : Type u_1
+inst✝ : CommRing R
+t : R
+⊢ 1 + Matrix.vecHead (Matrix.vecHead (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i))) +
+          Matrix.vecHead (Matrix.vecHead (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i))) *
+            Matrix.vecHead
+              (Matrix.vecTail
+                (Matrix.vecHead
+                  (Matrix.vecTail (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i))))) +
+        Matrix.vecHead
+          (Matrix.vecTail
+            (Matrix.vecHead
+              (Matrix.vecTail (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i))))) +
+      (Matrix.vecHead
+          (Matrix.vecTail
+            (Matrix.vecHead (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i)))) -
+        Matrix.vecHead
+            (Matrix.vecTail
+              (Matrix.vecHead (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i)))) *
+          Matrix.vecHead
+            (Matrix.vecHead
+              (Matrix.vecTail (t • fun i => Matrix.vecCons (![-1, 0] i) (Matrix.transpose ![![1, -1]] i))))) =
+    1 - t + t ^ 2

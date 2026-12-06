@@ -1,0 +1,31 @@
+import { expect, test } from '@playwright/test';
+import { writeFileSync } from 'node:fs';
+
+test('Firefox follows the actual five-crossing input through Fox rows, original minor labels and source revocation', async ({ page, browser }, info) => {
+  await page.goto('/#draw?example=cinquefoil');
+  const drawing = page.getByRole('region', { name: '自由纽结绘制工作台', exact: true });
+  await drawing.getByRole('button', { name: '送入同图推导', exact: true }).click();
+  const app = page.getByTestId('invariant-routes');
+  await expect(app.getByTestId('ir-input-identity')).toContainText('5 交叉');
+  await expect(app.getByTestId('ir-jones-result')).toBeVisible();
+  await app.getByRole('button', { name: 'Alexander 路线', exact: true }).click();
+  await app.getByRole('navigation', { name: 'Alexander步骤' }).getByRole('button', { name: /Alexander 矩阵/ }).click();
+  await app.getByRole('button', { name: '矩阵 C5 x5', exact: true }).click();
+  await expect(app.getByTestId('ir-selection')).toContainText('C5 与生成弧 x5');
+  await app.getByRole('navigation', { name: 'Alexander步骤' }).getByRole('button', { name: /取一个余子式/ }).click();
+  await app.getByRole('button', { name: '余子式 C4 x4', exact: true }).click();
+  await expect(app.getByTestId('ir-selection')).toContainText('C4 与生成弧 x4');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole('button', { name: '切换深色主题', exact: true }).click();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  await expect(app.locator('.katex-error')).toHaveCount(0);
+  await page.screenshot({ path: info.outputPath('firefox-current-five-crossing-minor-dark-390.png'), fullPage: true });
+  await page.getByRole('region', { name: '同图推导输入来源', exact: true }).getByRole('button', { name: '返回编辑当前绘图', exact: true }).click();
+  await drawing.getByRole('button', { name: '镜像', exact: true }).click();
+  await page.getByRole('button', { name: '不变量脉络', exact: true }).click();
+  await expect(app.getByTestId('ir-input-revoked')).toBeVisible();
+  await expect(app.getByTestId('ir-jones-result')).toHaveCount(0);
+  const observationPath = info.outputPath('actual-firefox-engine.json');
+  writeFileSync(observationPath, JSON.stringify({ browser: 'Firefox', version: browser.version(), observedAt: new Date().toISOString(), viewport: { width: 390, height: 844 }, input: 'cinquefoil current drawing', mocked: false }, null, 2) + '\n');
+  await info.attach('actual Firefox engine', { path: observationPath, contentType: 'application/json' });
+});

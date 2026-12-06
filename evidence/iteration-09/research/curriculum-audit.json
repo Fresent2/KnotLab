@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "iteration": 9,
+  "immutableBaseline": "evidence/iteration-09/curriculum/baseline-curriculum.json",
+  "baselineFileSha256": "cade618a483fabe4ceb63a62cdf1735e1d49cf49ad3747e330b2f9a73e3b9af0",
+  "retainedChapters": 8,
+  "retainedLessons": 38,
+  "oldSections": 398,
+  "oldExercises": 183,
+  "oldExerciseObjectsAndOrderPreserved": true,
+  "oldSectionIdsAndOrderPreserved": true,
+  "oldWorkedExamplesPreserved": true,
+  "explicitOldStatusChanges": [
+    {
+      "lessonId": "fox-alexander-matrix",
+      "sectionId": "matrix-cofactor-theorem",
+      "field": "proofStatus",
+      "before": "conditional",
+      "after": "complete",
+      "reason": "Existing cofactor theorem independently reviewed D -> C; original body unchanged."
+    },
+    {
+      "lessonId": "fox-alexander-matrix",
+      "sectionId": "matrix-delete-column-proof",
+      "field": "proofStatus",
+      "before": "conditional",
+      "after": "complete",
+      "reason": "Existing cofactor theorem independently reviewed D -> C; original body unchanged."
+    },
+    {
+      "lessonId": "fox-alexander-matrix",
+      "sectionId": "iteration07-matrix-comparison-experiment",
+      "field": "proofStatus",
+      "before": "conditional",
+      "after": "complete",
+      "reason": "Existing cofactor theorem independently reviewed D -> C; original body unchanged."
+    }
+  ],
+  "newSectionIds": [
+    "iteration09-fox-normal-consequence",
+    "iteration09-fox-new-generator-weight",
+    "iteration09-fox-current-certificate-and-theorem",
+    "iteration09-module-split-relative",
+    "iteration09-module-fitting-common-generators",
+    "iteration09-module-order-loses-information",
+    "iteration09-matrix-fitting-completion",
+    "iteration09-matrix-underarc-cycle",
+    "iteration09-matrix-three-actual-ledgers",
+    "iteration09-minor-separate-presentations",
+    "iteration09-minor-at-one-is-not-reciprocity",
+    "iteration09-minor-empty-and-one-crossing"
+  ],
+  "newExerciseQuestions": [
+    "Iteration09 · 手算：取$r=xyx^{-1}z^{-1}$、$w=x^2y^{-1}$，求$s=wr^{-1}w^{-1}$的交换化Fox行。",
+    "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？",
+    "Iteration09 · 手算：取n=4、参考列c=2及循环向量$(t-1,1,-t,0)$，写出核基坐标并恢复原向量。",
+    "Iteration09 · 概念辨析：模阶为1是否说明模为零？具体检验$H=\\Lambda/(2,t-1)$。",
+    "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？",
+    "Iteration09 · 证明题：删循环一边后，为何任意根的约化关联行列式是±1？",
+    "Iteration09 · 反例题：用$p(t)=2-t$检验“在1取值为1会自动给整数幂中心化”这一说法。",
+    "Iteration09 · 实验题：接受后改输入，旧证书为什么不能复用？"
+  ],
+  "sectionCount": 410,
+  "exerciseCount": 191,
+  "workedExamples": 38,
+  "humanTeachers": 0,
+  "humanStudents": 0,
+  "humanReviewers": 0,
+  "lessons": [
+    {
+      "id": "fox-calculus",
+      "newSections": 3,
+      "newExercises": 2,
+      "oldExerciseSha256": "29696a7cc8113b93d9740f233abfe9895dbcab05ccf2354e8985377dfe5f4866",
+      "sectionCount": 28,
+      "exerciseCount": 14
+    },
+    {
+      "id": "alexander-module",
+      "newSections": 3,
+      "newExercises": 2,
+      "oldExerciseSha256": "0f2cff255bfc4485b88656f41d0a6169fda08248c2c454035aa136a98f37b677",
+      "sectionCount": 25,
+      "exerciseCount": 13
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "newSections": 3,
+      "newExercises": 2,
+      "oldExerciseSha256": "f1dd7cbe0af2cbceca3a21b84dbf71ad82cd04da4c2febc70f82d9f226c773bb",
+      "sectionCount": 28,
+      "exerciseCount": 17
+    },
+    {
+      "id": "alex-minor",
+      "newSections": 3,
+      "newExercises": 2,
+      "oldExerciseSha256": "96b54f27f5ded4db1f1d9ca5ce97731646a348cd423921381d007ea046ebbfce",
+      "sectionCount": 11,
+      "exerciseCount": 4
+    }
+  ]
+}

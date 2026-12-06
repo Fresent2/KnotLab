@@ -1,0 +1,26 @@
+.alexander-lab > summary + section { margin-top: .65rem; }
+.alexander-trace, .alexander-cofactor { display: grid; gap: .55rem; min-width: 0; }
+.alexander-cofactor { margin-block: .9rem; padding-top: .8rem; border-top: 1px solid var(--border); }
+.alexander-braid {
+  min-width: 0; overflow-x: auto; display: flex; justify-content: start;
+  background: var(--subtle); border: 1px solid var(--border); border-radius: 6px;
+}
+.alexander-braid svg { width: 100%; height: auto; flex: 0 0 auto; display: block; }
+.alexander-braid svg text { fill: var(--muted); font-size: 12px; }
+.alexander-braid svg line { stroke: var(--muted); stroke-width: 1.6; stroke-linecap: round; }
+.alexander-braid svg .alexander-active-layer { fill: var(--violet-wash); }
+.alexander-braid svg .alexander-active-strands line:not(.alexander-spectator) { stroke: var(--violet); stroke-width: 2.8; }
+.alexander-layers, .alexander-layer-nav, .alexander-formula {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .55rem;
+}
+.alexander-layer-nav span { font-size: .85rem; color: var(--muted); }
+.alexander-layers button[aria-pressed="true"], .alexander-column button[aria-pressed="true"] {
+  color: var(--violet); background: var(--violet-wash); border-color: var(--violet);
+}
+.alexander-column { background-color: var(--violet-wash); }
+.matrix td[data-factor] { box-shadow: inset 0 -2px var(--violet); }
+.alexander-column button { width: 100%; justify-content: center; padding: .23rem .38rem; }
+.alexander-deleted { background: var(--subtle); text-decoration: line-through; color: var(--muted); }
+.alexander-cell { display: grid; gap: .35rem; padding: .55rem; border-radius: 5px; background: var(--subtle); }
+.alexander-formula > span { max-width: 100%; overflow-x: auto; white-space: nowrap; }
+.alexander-normalization { display: grid; gap: .35rem; }

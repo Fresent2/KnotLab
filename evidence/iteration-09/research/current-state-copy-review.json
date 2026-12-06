@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "reviewedAtUtc": "2026-12-05T16:28:29.810970+00:00",
+  "reviewer": {
+    "agent": "/root/alexander",
+    "kind": "independent project agent source review",
+    "humanReviewers": 0,
+    "humanTeachers": 0,
+    "humanStudents": 0,
+    "humanParticipants": 0
+  },
+  "scope": "只读复核本次当前状态文案修正；检查六个指定文件、当前注册表和保留的08历史数据；仅新增本审查证据文件。未修改运行时、数据、测试或既有历史证据。",
+  "method": "阅读生产导入路径与可见文案、校验脚本和浏览器断言源码；比较09与08历史JSON差异；对保留08文件与不可变输入实际逐字节比较；记录所读文件SHA-256。",
+  "filesRead": [
+    {
+      "path": "apps/web/src/components/InvariantHistory.tsx",
+      "bytes": 7001,
+      "sha256": "b0521d8eb5eedb3a82fb3a3e6ee32b0464e6dbd938f8e120846b034a6c9ba065"
+    },
+    {
+      "path": "data/knowledge/iteration-09/history-research.json",
+      "bytes": 18608,
+      "sha256": "ae77a8b27731bab6be09a3aa7952a4a2b7e5824659c01c48694c98b4c6dc5626"
+    },
+    {
+      "path": "apps/web/src/components/TheoremRegistryView.tsx",
+      "bytes": 18589,
+      "sha256": "b425b431f2e10f4a3c863a7c103e52d3e1179c2be1b740c4305db1d27764aefb"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeLab.tsx",
+      "bytes": 15908,
+      "sha256": "b6ee8b57bfb2eb78cb09738b191add03cd9e849cdd2c36ec2ff4833f225d15ee"
+    },
+    {
+      "path": "scripts/validate-invariant-history.mjs",
+      "bytes": 4906,
+      "sha256": "8d1c1ff9826ba9d76216aa1e9907aaf361eb65bcac2b2d4130e065043c0288a5"
+    },
+    {
+      "path": "tests/e2e/proof-trace-acceptance.spec.ts",
+      "bytes": 11335,
+      "sha256": "e0ffba2b8a536eadcd20abed0f1c2e58038eb9a806f7df6dc271d17e6b17f6dd"
+    },
+    {
+      "path": "data/knowledge/iteration-08/history-research.json",
+      "bytes": 18012,
+      "sha256": "e67ebf261b2366473b4cbb1c854d362d071c4fb5c99d75003e6363617a8d3e0d"
+    },
+    {
+      "path": "data/knowledge/theorems.json",
+      "bytes": 997549,
+      "sha256": "ad19756a1bb7def34bd700f8e525f6284fa4f917e87305e9aef662decae71759"
+    }
+  ],
+  "checks": [
+    {
+      "id": "current-cofactor-status",
+      "result": "pass",
+      "entry": "#invariants → 历史与关系 → Diagram到Fox–Alexander",
+      "finding": "InvariantHistory实际导入iteration-09/history-research.json；关系条件、说明及动态注册表状态一致，显示自然证明完整C、完整Lean仍缺；链接指向既有alexander-cofactor-theorem。",
+      "registry": {
+        "id": "alexander-cofactor-theorem",
+        "status": "C",
+        "naturalComplete": true,
+        "leanCoverage": "none",
+        "leanNames": []
+      }
+    },
+    {
+      "id": "fixed-reference-vs-current-drawing",
+      "result": "pass",
+      "entry": "#invariants → 历史与关系",
+      "finding": "当前有效自由图须明确发送，Jones与Fox共享该输入的实际Diagram；固定十二点参考、文献二元F和旧36点空间采样分别标识。comparison.actualResults只属于固定十二点参考，currentFixture指向09固定参考；没有把文献F称为当前编辑输入的计算结果。"
+    },
+    {
+      "id": "iteration-labels",
+      "result": "pass",
+      "entry": "#proofs 与 #knowledge/kauffman-two",
+      "finding": "TheoremRegistryView明确Kauffman条件命题于Iteration08新增，Iteration09仍101教学命题/49完整Lean；最早49节点回审使用“最早原始基线”标签。KnowledgeLab明确“Iteration08加入的A”；三处旧轮次标签均已修正。"
+    },
+    {
+      "id": "current-counts",
+      "result": "pass",
+      "entry": "#proofs",
+      "finding": "当前动态summary为107记录=101教学+6实例、自然完整96、完整Lean49；增量为1自然补全、0教学新增、18技术声明/6theorem。未把历史90/95当作当前统计。",
+      "summary": {
+        "registryRecords": 107,
+        "independentTeachingTheorems": 101,
+        "instanceRecords": 6,
+        "naturalComplete": 96,
+        "leanComplete": 49,
+        "dualComplete": 49,
+        "partialFormalization": 13,
+        "awaitingFormalization": 34,
+        "proofIncomplete": 5,
+        "byStatus": {
+          "A": 49,
+          "B": 13,
+          "C": 34,
+          "D": 5,
+          "E": 6
+        },
+        "dualCoveragePercent": 48.51,
+        "naturalProofsWithOpenDependencies": 3
+      },
+      "increment": {
+        "newRegistrations": 0,
+        "newFormalCoreTheorems": 0,
+        "newNaturalProofs": 1,
+        "newDualProofs": 0,
+        "naturalCompletionsWithExistingLean": [],
+        "newTeachingTheorems": 0,
+        "newLeanDeclarations": 18,
+        "newLeanTheorems": 6
+      }
+    },
+    {
+      "id": "preserve-history",
+      "result": "pass",
+      "finding": "09新文件承载当前说明；08原始history-research.json与不可变08输入逐字节相同。09保持history/relations/substitutions/workedExamples的原ID与顺序，原数学公式、原文定位和固定参考数值保留；只更新当前状态、轮次、输入边界及证据路径。",
+      "baselinePath": "../iteration09-baseline/KnotLab-Iteration-08/data/knowledge/iteration-08/history-research.json",
+      "baselineBytes": 18012,
+      "baselineSha256": "e67ebf261b2366473b4cbb1c854d362d071c4fb5c99d75003e6363617a8d3e0d",
+      "byteIdentical": true,
+      "idsAndOrderPreserved": {
+        "history": true,
+        "relations": true,
+        "substitutions": true,
+        "workedExamples": true
+      }
+    },
+    {
+      "id": "validation-and-acceptance-guards",
+      "result": "pass-source-review",
+      "finding": "validate-invariant-history读取09并单独读取08；检查当前C/naturalComplete/leanCoverage none、缺少完整Lean说明、无当前cofactor D、09参考路径、旧ID顺序、来源/声明引用。proof-trace-acceptance原真实Lean接受/改系数拒绝流程保留，新增可见C/Lean缺口、固定例隔离和三处轮次标签断言；本审查没有运行这些测试。"
+    },
+    {
+      "id": "conditional-kauffman-scope",
+      "result": "pass",
+      "finding": "现有KnotLab.Kauffman仍明确只覆盖给定raw卷曲等式后的归一化；一般存在唯一性仍由外部原文支持。单次固定特化不冒充任意二元求值器。历史页“本轮实际编译”的RI命题指本轮回归编译，不宣称本轮新增。"
+    }
+  ],
+  "conclusion": "所审当前状态与输入边界修正准确；未发现需阻止重新冻结的新文案问题。旧08历史字节保留。此结论仅为代理源码/数据审阅，不是浏览器复验、Lean复编或真人试用。",
+  "executions": {
+    "testsRun": false,
+    "browserRun": false,
+    "leanRun": false,
+    "validatorRun": false,
+    "runtimeFilesModified": false,
+    "onlyNewFile": "evidence/iteration-09/research/current-state-copy-review.json"
+  }
+}

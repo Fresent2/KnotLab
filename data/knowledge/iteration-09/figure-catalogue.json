@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "iteration": 9,
+  "generator": "scripts/export-cofactor-figures.py",
+  "figures": [
+    {
+      "id": "alexander-underarc-cycle",
+      "number": 46,
+      "title": "从欠弧循环到非零余子式",
+      "caption": "当前十二点三叶的真实欠弧标签构成有向循环：$C_1$为$x_2\\to x_1$、$C_2$为$x_3\\to x_2$、$C_3$为$x_1\\to x_3$。删$C_3$并以$x_3$为根，约化关联矩阵行列式为1。这是实际Diagram导出的关联图，不是结本身的几何图。",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem"
+      ],
+      "path": "figures/iteration-09/alexander-underarc-cycle.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "关系$J_i(1)=e_{\\mathrm{underIn}}-e_{\\mathrm{underOut}}$，箭头从入弧到出弧；矩阵为负关联约定。删行号与根列号均为零基2，图上显示$C_3$与$x_3$。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration09",
+        "license": "MIT",
+        "referenceIds": [
+          "fox-free-differential-calculus-ii-1954",
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "原创程序化SVG；精确有限数学输入、标签和检验值保存于iteration-09/figure-fixtures.json，不复制原文图，也不把有限例当一般证明。"
+      },
+      "width": 900,
+      "height": 475,
+      "sha256": "b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83"
+    },
+    {
+      "id": "fitting-generator-stabilization",
+      "number": 47,
+      "title": "新增生成元后，最大子式怎样保持",
+      "caption": "精确有限例取$p=1-t+t^2$、$H=\\Lambda/(p)$，新增$y=tx$。关系矩阵由$(p)$扩大为$\\left(\\begin{smallmatrix}p&-t\\\\0&1\\end{smallmatrix}\\right)$；左乘可逆$U=\\left(\\begin{smallmatrix}1&t\\\\0&1\\end{smallmatrix}\\right)$成为$\\operatorname{diag}(p,1)$，行列式仍为$p$。图中关系作列，和Fox关系作行的约定通过转置明确区别。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem"
+      ],
+      "path": "figures/iteration-09/fitting-generator-stabilization.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "本图模呈示矩阵的列为关系，坐标用列向量；Fox关系作行时需先转置。$U$在目标上作可逆行变换，新增$y$的定义关系不改变余核。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration09",
+        "license": "MIT",
+        "referenceIds": [
+          "stacks-fitting-ideals",
+          "fox-free-differential-calculus-ii-1954"
+        ],
+        "note": "原创程序化SVG；精确有限数学输入、标签和检验值保存于iteration-09/figure-fixtures.json，不复制原文图，也不把有限例当一般证明。"
+      },
+      "width": 900,
+      "height": 445,
+      "sha256": "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb"
+    }
+  ]
+}

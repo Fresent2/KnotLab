@@ -1,0 +1,20 @@
+{
+  "archive": "KnotLab-Iteration-06-candidate-v2.zip",
+  "bytes": 76312076,
+  "sha256": "f830c9af2c9a72aef45ad6525dbf75382e698e596169204a161bb1991ae8e2a1",
+  "payloadFiles": 1843,
+  "normalizedTextFiles": [
+    "evidence/iteration-06/baseline-unit.log",
+    "evidence/iteration-06/browser-release.log",
+    "evidence/iteration-06/capture-progress.log",
+    "evidence/iteration-06/freeze-created.json",
+    "evidence/iteration-06/proof-reading-development.log",
+    "evidence/iteration-06/spatial-browser-production-first.log",
+    "evidence/iteration-06/spatial-deep-integration-first.log",
+    "evidence/iteration-06/spatial-lifecycle-gizmo-first.log",
+    "evidence/iteration-06/spatial-unit-tests.log",
+    "evidence/iteration-06/unit-progress.log",
+    "evidence/iteration-06/unit-release-final.log",
+    "evidence/iteration-06/unit-release.log"
+  ]
+}

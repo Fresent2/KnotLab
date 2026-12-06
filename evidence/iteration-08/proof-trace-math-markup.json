@@ -1,0 +1,332 @@
+{
+  "scope": "Author-delimited TeX for mathematics; inline code for actual Lean names/type fragments. No theorem statement/hypothesis, ID, formal type, proof or status changed.",
+  "changedTraceFields": 63,
+  "changes": [
+    {
+      "path": "records[0].summary",
+      "before": "对解码为当前 Claim 的证书 c，在 Lean 检查器满足 check c = true 时，可推出所提交字列表的 Fox 矩阵、指定余子式、行列式及单位倍规范式正确，并由配套引理得到弧与端口地址的唯一归属。",
+      "after": "对解码为当前 `Claim` 的证书 $c$，在 Lean 检查器满足 `check c = true` 时，可推出所提交字列表的 Fox 矩阵、指定余子式、行列式及单位倍规范式正确，并由配套引理得到弧与端口地址的唯一归属。"
+    },
+    {
+      "path": "records[0].contracts[0].objects",
+      "before": "∀ c : KnotLab.FoxCheck.Claim；形式定理量化Lean中的有限结构体，不要求先提供其JSON解码来源；系数为 ℤ[t,t⁻¹]。",
+      "after": "`∀ c : KnotLab.FoxCheck.Claim`；形式定理量化Lean中的有限结构体，不要求先提供其JSON解码来源；系数为 $\\mathbb Z[t,t^{-1}]$。"
+    },
+    {
+      "path": "records[0].contracts[0].hypotheses",
+      "before": "唯一逻辑前提是 KnotLab.FoxCheck.check c = true。check包含版本、最多6交叉的组合图检查、重新追踪、删行列及代数/规范比较；JSON语法、256 KiB和HTTP几何绑定属于外层，不能混写成同一个形式前提。",
+      "after": "唯一逻辑前提是 `KnotLab.FoxCheck.check c = true`。`check`包含版本、最多6交叉的组合图检查、重新追踪、删行列及代数/规范比较；JSON语法、256 KiB和HTTP几何绑定属于外层，不能混写成同一个形式前提。"
+    },
+    {
+      "path": "records[0].contracts[0].conclusion",
+      "before": "四个合取：提交矩阵的值=提交关系字的自由群交换化 Fox 值；提交 minor 的值=semanticMinor；raw 的值=其 Mathlib.det；normalized 的值=sign·t^shift·raw 的值。",
+      "after": "四个合取：提交矩阵的值等于提交关系字的自由群交换化 Fox 值；提交 `minor` 的值等于 `semanticMinor`；`raw` 的值等于该矩阵的 `Matrix.det`；`normalized` 的值等于 $st^k$ 乘 `raw` 的值，其中 $s,k$ 分别表示 `c.sign`、`c.shift`。"
+    },
+    {
+      "path": "records[0].contracts[0].coverage",
+      "before": "完整覆盖这四个代数结论；不独自证明符号为±1或地址唯一性。",
+      "after": "完整覆盖这四个代数结论；不独自证明符号为 $\\pm1$ 或地址唯一性。"
+    },
+    {
+      "path": "records[0].contracts[1].objects",
+      "before": "∀ c : Claim；目标单位位于整数 Laurent 环。",
+      "after": "`∀ c : Claim`；目标单位位于整数 Laurent 环。"
+    },
+    {
+      "path": "records[0].contracts[1].hypotheses",
+      "before": "同一前提 check c = true。",
+      "after": "同一前提 `check c = true`。"
+    },
+    {
+      "path": "records[0].contracts[1].conclusion",
+      "before": "IsUnit (↑c.sign * LaurentPolynomial.T c.shift)。",
+      "after": "`IsUnit (↑c.sign * LaurentPolynomial.T c.shift)`。"
+    },
+    {
+      "path": "records[0].contracts[2].objects",
+      "before": "∀ c : Claim，∀ a : ℕ；a是实际弧列表的自然数地址。",
+      "after": "`∀ c : Claim`，`∀ a : Nat`；`a`是实际弧列表的自然数地址。"
+    },
+    {
+      "path": "records[0].contracts[2].hypotheses",
+      "before": "check c = true 且 a < c.diagram.arcs.length。",
+      "after": "`check c = true` 且 `a < c.diagram.arcs.length`。"
+    },
+    {
+      "path": "records[0].contracts[2].conclusion",
+      "before": "∃! g : ℕ，(a,g) ∈ KnotLab.FoxDiagram.arcAssignments c.presentation；唯一性针对归属表中的自然数标号，不把类型偷换为Fin。",
+      "after": "`∃! g : Nat, (a,g) ∈ KnotLab.FoxDiagram.arcAssignments c.presentation`；唯一性针对归属表中的自然数标号，不把类型偷换为 `Fin`。"
+    },
+    {
+      "path": "records[0].contracts[3].objects",
+      "before": "∀ c : Claim，∀ a : ℕ；a是编码后的交叉端口自然数地址。",
+      "after": "`∀ c : Claim`，`∀ a : Nat`；`a`是编码后的交叉端口自然数地址。"
+    },
+    {
+      "path": "records[0].contracts[3].hypotheses",
+      "before": "check c = true 且 a < 4 * c.diagram.crossings.length。",
+      "after": "`check c = true` 且 `a < 4 * c.diagram.crossings.length`。"
+    },
+    {
+      "path": "records[0].contracts[3].conclusion",
+      "before": "∃! g : ℕ，(a,g) ∈ KnotLab.FoxDiagram.portAssignments c.presentation；结论是实际成员关系中的标号存在唯一。",
+      "after": "`∃! g : Nat, (a,g) ∈ KnotLab.FoxDiagram.portAssignments c.presentation`；结论是实际成员关系中的标号存在唯一。"
+    },
+    {
+      "path": "records[0].contracts[3].coverage",
+      "before": "有限端口归属；同一 check 前提不可省略。",
+      "after": "有限端口归属；同一 `check` 前提不可省略。"
+    },
+    {
+      "path": "records[0].stepDependencies.fox-certificate-unit[0].reason",
+      "before": "±t^k 的逆为 ±t^{-k}。",
+      "after": "$(\\pm t^k)^{-1}=\\pm t^{-k}$，两处取相同符号。"
+    },
+    {
+      "path": "records[0].stepDependencies.fox-certificate-scope[0].reason",
+      "before": "后续拓扑应用需要的另一个命题，不是 check_sound 的输入。",
+      "after": "后续拓扑应用需要的另一个命题，不是 `check_sound` 的输入。"
+    },
+    {
+      "path": "records[0].gaps[0].statement",
+      "before": "对每张合法有向结图，证明当前端口追踪产生的生成元与关系呈示其补空间基本群，并符合 x=μ⁻¹ 的几何经线字典。",
+      "after": "对每张合法有向结图，证明当前端口追踪产生的生成元与关系呈示其补空间基本群，并符合 $x=\\mu^{-1}$ 的几何经线字典。"
+    },
+    {
+      "path": "records[0].gaps[2].statement",
+      "before": "在明确的单结 Wirtinger、模阶与初等理想条件下，证明所有合法删行删列所得非零余子式代表同一 ±t^k 单位类，并等于 Alexander 模阶。",
+      "after": "在明确的单结 Wirtinger、模阶与初等理想条件下，证明所有合法删行删列所得非零余子式代表同一 $\\pm t^k$ 单位类，并等于 Alexander 模阶。"
+    },
+    {
+      "path": "records[1].summary",
+      "before": "对任意可判等生成元标签和交换环中的互逆 t、u，四字母关系 o^ε a o^{-ε} b^{-1} 的交换化 Fox 行等于 (1−t^ε)e_o+t^εe_a−e_b，且三个角色的标签可以重复。",
+      "after": "对任意可判等生成元标签和交换环中的互逆 $t,u$，四字母关系 $o^{\\varepsilon}a o^{-\\varepsilon}b^{-1}$ 的交换化 Fox 行等于 $(1-t^{\\varepsilon})e_o+t^{\\varepsilon}e_a-e_b$，且三个角色的标签可以重复。"
+    },
+    {
+      "path": "records[1].definitions[1].reason",
+      "before": "实际 Lean 的 R 值逐字导数。",
+      "after": "实际 Lean 的 $R$ 值逐字导数。"
+    },
+    {
+      "path": "records[1].contracts[0].objects",
+      "before": "∀ 类型 α、R，DecidableEq α，CommRing R；∀ t u : R；∀ o a b j : α。",
+      "after": "任意类型 $\\alpha,R$，类型类 `DecidableEq α`、`CommRing R`；任意 `t u : R` 和 `o a b j : α`。"
+    },
+    {
+      "path": "records[1].contracts[0].hypotheses",
+      "before": "t*u=1；并不要求 o、a、b 互异。",
+      "after": "$tu=1$；并不要求 $o,a,b$ 互异。"
+    },
+    {
+      "path": "records[1].contracts[0].conclusion",
+      "before": "对 [(o,true),(a,true),(o,false),(b,false)] 的第j列导数等于 (1−t)·[o=j]+t·[a=j]−[b=j]；方括号为R中的0/1指标，同名标签贡献相加。",
+      "after": "对 `[(o,true),(a,true),(o,false),(b,false)]` 的第 $j$ 列导数等于 $(1-t)[o=j]+t[a=j]-[b=j]$；方括号为 $R$ 中的 $0/1$ 指标，同名标签贡献相加。"
+    },
+    {
+      "path": "records[1].contracts[1].objects",
+      "before": "同一 α、R、t、u、o、a、b、j 的全称量化。",
+      "after": "同一 $\\alpha,R,t,u,o,a,b,j$ 的全称量化。"
+    },
+    {
+      "path": "records[1].contracts[1].hypotheses",
+      "before": "t*u=1；u 表示 t⁻¹。",
+      "after": "$tu=1$；$u$ 表示 $t^{-1}$。"
+    },
+    {
+      "path": "records[1].contracts[1].conclusion",
+      "before": "对 [(o,false),(a,true),(o,true),(b,false)] 的导数为 (1-u)e_o+u e_a-e_b。",
+      "after": "对 `[(o,false),(a,true),(o,true),(b,false)]` 的导数为 $(1-u)e_o+u e_a-e_b$。"
+    },
+    {
+      "path": "records[1].stepDependencies.fox-wirtinger-sign-dictionary-i07[0].reason",
+      "before": "只为应用到图说明 x=μ⁻¹ 的字典，不作为纯代数定理的前提。",
+      "after": "只为应用到图说明 $x=\\mu^{-1}$ 的字典，不作为纯代数定理的前提。"
+    },
+    {
+      "path": "records[1].stepDependencies.fox-wirtinger-negative-proof[0].reason",
+      "before": "逆元导数贡献 −t⁻¹。",
+      "after": "逆元导数贡献 $-t^{-1}$。"
+    },
+    {
+      "path": "records[2].definitions[0].reason",
+      "before": "A/B 态权与单圈归一化。",
+      "after": "$A/B$ 态权与单圈归一化。"
+    },
+    {
+      "path": "records[2].contracts[0].objects",
+      "before": "∀ d : KnotLab.Braid.Diagram；对象为闭辫股数与有限字，不是任意空间模型或自由绘图的Diagram。实际类型没有6股或12交叉的软件预算前提。",
+      "after": "`∀ d : KnotLab.Braid.Diagram`；对象为闭辫股数与有限字，不是任意空间模型或自由绘图的 `Diagram`。实际类型没有6股或12交叉的软件预算前提。"
+    },
+    {
+      "path": "records[2].contracts[0].hypotheses",
+      "before": "nonempty : 0 < d.strands；valid : ∀ g∈d.word, GeneratorValid d.strands g。",
+      "after": "`nonempty : 0 < d.strands`；`valid : ∀ g ∈ d.word, GeneratorValid d.strands g`。"
+    },
+    {
+      "path": "records[2].contracts[0].conclusion",
+      "before": "bracket d nonempty = wiredBracket nonempty (checkedWord d.word valid)。",
+      "after": "`bracket d nonempty = wiredBracket nonempty (checkedWord d.word valid)`。"
+    },
+    {
+      "path": "records[2].contracts[0].coverage",
+      "before": "完整匹配合法非空环带闭辫的两种态和。任意自由绘图或xyz模型须另证其Diagram与该闭辫接线的表示对应，不能由一次计算相等直接借用此定理。",
+      "after": "完整匹配合法非空环带闭辫的两种态和。任意自由绘图或xyz模型须另证其 `Diagram` 与该闭辫接线的表示对应，不能由一次计算相等直接借用此定理。"
+    },
+    {
+      "path": "records[2].gaps[0].statement",
+      "before": "将任意合法平面图局部盘、六端口配对和程序 Diagram 的表示对应起来，覆盖完整几何 RIII。",
+      "after": "将任意合法平面图局部盘、六端口配对和程序 `Diagram` 的表示对应起来，覆盖完整几何 RIII。"
+    },
+    {
+      "path": "records[3].summary",
+      "before": "对在同一小盘外接线一致、盘内相差一次合法正或负 RI 卷曲的有向图，单圈归一化括号乘以 −A^{±3}，writhe 改变 ±1，因此校正值保持。",
+      "after": "对在同一小盘外接线一致、盘内相差一次合法正或负 RI 卷曲的有向图，单圈归一化括号乘以 $-A^{\\pm3}$，writhe 改变 $\\pm1$，因此校正值保持。"
+    },
+    {
+      "path": "records[3].definitions[0].reason",
+      "before": "两种局部配对和 A/B 权。",
+      "after": "两种局部配对和 $A/B$ 权。"
+    },
+    {
+      "path": "records[3].definitions[1].reason",
+      "before": "额外圈因子 δ=−A²−A⁻²。",
+      "after": "额外圈因子 $\\delta=-A^2-A^{-2}$。"
+    },
+    {
+      "path": "records[3].definitions[3].reason",
+      "before": "先乘 (−A³)⁻ʷ，再令 A=t⁻¹/⁴。",
+      "after": "先乘 $(-A^3)^{-w}$，再令 $A=t^{-1/4}$。"
+    },
+    {
+      "path": "records[3].contracts[0].hypotheses",
+      "before": "没有图参数；δ 已展开为 −A²−A⁻²。",
+      "after": "没有图参数；$\\delta$ 已展开为 $-A^2-A^{-2}$。"
+    },
+    {
+      "path": "records[3].contracts[0].conclusion",
+      "before": "Aδ+A⁻¹=−A³。",
+      "after": "$A\\delta+A^{-1}=-A^3$。"
+    },
+    {
+      "path": "records[3].contracts[1].hypotheses",
+      "before": "同一 A/B 与圈因子约定。",
+      "after": "同一 $A/B$ 与圈因子约定。"
+    },
+    {
+      "path": "records[3].contracts[1].conclusion",
+      "before": "A⁻¹δ+A=−A⁻³。",
+      "after": "$A^{-1}\\delta+A=-A^{-3}$。"
+    },
+    {
+      "path": "records[3].contracts[2].objects",
+      "before": "∀ w : ℤ，∀ P : LaurentPolynomial ℤ。",
+      "after": "`∀ w : ℤ`，`∀ P : LaurentPolynomial ℤ`。"
+    },
+    {
+      "path": "records[3].contracts[2].hypotheses",
+      "before": "P 是任意多项式，不假设来自某个图。",
+      "after": "$P$ 是任意多项式，不假设来自某个图。"
+    },
+    {
+      "path": "records[3].contracts[2].conclusion",
+      "before": "normalization(w+1)*(-A³*P)=normalization(w)*P。",
+      "after": "$\\operatorname{normalization}(w+1)(-A^3P)=\\operatorname{normalization}(w)P$。"
+    },
+    {
+      "path": "records[3].contracts[2].coverage",
+      "before": "完整证明正卷曲代数抵消；几何 P 的身份仍需接口。",
+      "after": "完整证明正卷曲代数抵消；几何 $P$ 的身份仍需接口。"
+    },
+    {
+      "path": "records[3].contracts[3].objects",
+      "before": "∀ w : ℤ，∀ P : LaurentPolynomial ℤ。",
+      "after": "`∀ w : ℤ`，`∀ P : LaurentPolynomial ℤ`。"
+    },
+    {
+      "path": "records[3].contracts[3].conclusion",
+      "before": "normalization(w−1)*(-A⁻³*P)=normalization(w)*P。",
+      "after": "$\\operatorname{normalization}(w-1)(-A^{-3}P)=\\operatorname{normalization}(w)P$。"
+    },
+    {
+      "path": "records[3].stepDependencies.curl-normalization-step-3[0].reason",
+      "before": "任意 w 与 P 的校正代数。",
+      "after": "任意 $w$ 与 $P$ 的校正代数。"
+    },
+    {
+      "path": "records[3].gaps[0].statement",
+      "before": "对一般合法有向 Diagram 构造 RI 盘内外分解，证明两种平滑同一外闭合的括号值分别产生所列因子，并证明 writhe 改变±1。",
+      "after": "对一般合法有向 `Diagram` 构造 RI 盘内外分解，证明两种平滑同一外闭合的括号值分别产生所列因子，并证明 writhe 改变 $\\pm1$。"
+    },
+    {
+      "path": "records[4].summary",
+      "before": "对任意交换环 R、单位 a、整数 w 和系数值 L，在明确给定 L₊=aL 或 L₋=a⁻¹L 的卷曲律时，归一化值 a⁻ʷL 在相应的 w±1 后相等。",
+      "after": "对任意交换环 $R$、单位 $a$、整数 $w$ 和系数值 $L$，在明确给定 $L_+=aL$ 或 $L_-=a^{-1}L$ 的卷曲律时，归一化值 $a^{-w}L$ 在相应的 $w\\pm1$ 后相等。"
+    },
+    {
+      "path": "records[4].definitions[0].reason",
+      "before": "原始和式 Λ 与 F=a⁻ʷΛ；区别于 Dubrovnik 差式。",
+      "after": "原始和式 $\\Lambda$ 与 $F=a^{-w}\\Lambda$；区别于 Dubrovnik 差式。"
+    },
+    {
+      "path": "records[4].contracts[0].objects",
+      "before": "∀ {R : Type*} [CommRing R]，∀ a : Rˣ，w : ℤ，base curled : R。",
+      "after": "任意 `{R : Type*}`、`[CommRing R]`，以及 `a : Rˣ`、`w : ℤ`、`base curled : R`。"
+    },
+    {
+      "path": "records[4].contracts[0].hypotheses",
+      "before": "curl : curled = ↑a * base；这是前提，不是本模块已证明的几何卷曲律。",
+      "after": "`curl : curled = ↑a * base`；这是前提，不是本模块已证明的几何卷曲律。"
+    },
+    {
+      "path": "records[4].contracts[0].conclusion",
+      "before": "normalize a (w+1) curled = normalize a w base。",
+      "after": "`normalize a (w+1) curled = normalize a w base`。"
+    },
+    {
+      "path": "records[4].contracts[0].coverage",
+      "before": "完整条件代数命题；不量化图、z 或环境同痕。",
+      "after": "完整条件代数命题；不量化图、$z$ 或环境同痕。"
+    },
+    {
+      "path": "records[4].contracts[1].objects",
+      "before": "相同 R、a、w、base、curled。",
+      "after": "相同 `R`、`a`、`w`、`base`、`curled`。"
+    },
+    {
+      "path": "records[4].contracts[1].hypotheses",
+      "before": "curl : curled = ↑(a⁻¹) * base。",
+      "after": "`curl : curled = ↑(a⁻¹) * base`。"
+    },
+    {
+      "path": "records[4].contracts[1].conclusion",
+      "before": "normalize a (w−1) curled = normalize a w base。",
+      "after": "`normalize a (w-1) curled = normalize a w base`。"
+    },
+    {
+      "path": "records[4].stepDependencies.kauffman-ri-positive[0].reason",
+      "before": "正文直接用整数幂法则与给定curl等式；Mathlib直接依赖见机器提取表。",
+      "after": "正文直接用整数幂法则与给定 `curl` 等式；Mathlib直接依赖见机器提取表。"
+    },
+    {
+      "path": "records[4].gaps[0].statement",
+      "before": "在所有无向链环图上构造满足单圈值、和式与正负卷曲律的唯一正则同痕不变量 Λ，并证明其良定义与RII/RIII不变性。",
+      "after": "在所有无向链环图上构造满足单圈值、和式与正负卷曲律的唯一正则同痕不变量 $\\Lambda$，并证明其良定义与RII/RIII不变性。"
+    },
+    {
+      "path": "records[4].gaps[1].statement",
+      "before": "将具体有向图的RI操作、Λ卷曲乘子与writhe变化接到本系数定理，进而构造F的环境同痕不变性。",
+      "after": "将具体有向图的RI操作、$\\Lambda$ 卷曲乘子与writhe变化接到本系数定理，进而构造 $F$ 的环境同痕不变性。"
+    }
+  ],
+  "newExample": {
+    "theoremId": "kauffman-ri-normalization",
+    "before": "单圆与正、负卷曲圆分别代入 (0,1)、(1,a)、(-1,a^{-1})，规范值都为1；不把规则级例子称为任意图的二元算法。",
+    "after": "单圆与正、负卷曲圆分别代入 $(0,1)$、$(1,a)$、$(-1,a^{-1})$，规范值都为1；不把规则级例子称为任意图的二元算法。"
+  },
+  "authorFunction": "apply_trace_math_markup",
+  "idempotent": true,
+  "fullAuthorGeneratorReplayed": false,
+  "proofTraceSha256": "fa7ea5ca323d1ab3ba8dd36b65d51a6423ed81ddb7ba025a7e59c080972c044b",
+  "oldTheoremStatementsHypothesesPreserved": true,
+  "authorTraceParity": true
+}

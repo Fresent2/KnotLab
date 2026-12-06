@@ -1,0 +1,484 @@
+{
+  "format": "KnotLab-final-document-review",
+  "version": 1,
+  "iteration": "10",
+  "reviewedAtUTC": "2026-12-06T06:53:31.837146+00:00",
+  "reviewedAtLosAngeles": "2026-12-05T22:53:31.837146-08:00",
+  "reviewer": "history10 agent; historical-content author reviewing root documentation consistency",
+  "humanReviewers": 0,
+  "scope": "只读审查根文档与当前数据/脚本，不重新执行浏览器、Lake、构建或发布验收，不替代独立数学审查。",
+  "result": "no-blocking-inconsistency; prerequisite clarification resolved",
+  "counts": {
+    "chapters": 8,
+    "lessons": 38,
+    "stages": 7,
+    "goals": 7,
+    "sections": 434,
+    "additionalExercises": 207,
+    "structuredWorkedExamples": 38,
+    "knowledgeNodes": 85,
+    "originalKnowledgeRelations": 229,
+    "sourceWorks": 48,
+    "sourceReadStatuses": {
+      "read": 47,
+      "metadata-only": 1
+    },
+    "textbookFigures": 51,
+    "computedFigures": 26,
+    "schematicFigures": 25,
+    "historyEras": 4,
+    "historyMilestones": 13,
+    "historyRelations": 14,
+    "historyActivities": 13,
+    "historyComparisonQuestions": 4,
+    "registry": {
+      "registryRecords": 107,
+      "independentTeachingTheorems": 101,
+      "instanceRecords": 6,
+      "naturalComplete": 96,
+      "leanComplete": 49,
+      "dualComplete": 49,
+      "partialFormalization": 13,
+      "awaitingFormalization": 34,
+      "proofIncomplete": 5,
+      "byStatus": {
+        "A": 49,
+        "B": 13,
+        "C": 34,
+        "D": 5,
+        "E": 6
+      },
+      "dualCoveragePercent": 48.51,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "leanDeclarations": 497,
+    "leanTheorems": 299
+  },
+  "fiveD": [
+    "surgery-trace",
+    "reidemeister-theorem",
+    "burau-alexander-closure",
+    "seifert-alexander-formula",
+    "alexander-knot-symmetry"
+  ],
+  "naturalCompleteWithOpenDependencies": [
+    {
+      "id": "jones-chirality-test",
+      "status": "C",
+      "dependencies": [
+        "reidemeister-theorem"
+      ]
+    },
+    {
+      "id": "alexander-unit-normalization",
+      "status": "C",
+      "dependencies": [
+        "alexander-knot-symmetry",
+        "seifert-alexander-formula"
+      ]
+    },
+    {
+      "id": "jones-topological-invariance",
+      "status": "B",
+      "dependencies": [
+        "reidemeister-theorem"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "python-prerequisite",
+      "severity": "nonblocking-documentation-clarification",
+      "status": "resolved-by-parent-and-reread",
+      "claim": "完整数据导出、图生成、独立核算和生产重建需要可执行的 python3；纯生产静态服务只需 Node。",
+      "evidence": [
+        "package.json scripts.data:export",
+        "package.json scripts.figures:export",
+        "package.json scripts.data:validate",
+        "package.json scripts.build"
+      ],
+      "resolution": "主代理已在START-HERE与README补充完整重建需要Python≥3.10，相关Python脚本仅标准库；静态阅读只需Node。本代理重新核读这两份文件与版本回执并更新SHA。",
+      "resolutionEvidence": [
+        "START-HERE.md",
+        "README.md",
+        "evidence/iteration-10/release/environment/python-version-receipt.json"
+      ],
+      "actualPythonVersionReceipt": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+    }
+  ],
+  "fileSnapshots": [
+    {
+      "path": "START-HERE.md",
+      "bytes": 7537,
+      "sha256": "aaab7ec15cc54cd6c77bb72f120422ce9024af40dd15b71da83779650a4f6acb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3495,
+      "sha256": "797e36cf181147f4b0015f0ac63f651b970d07bda97c65fea59319468f6a44b3"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 2515,
+      "sha256": "84be6e7f5676829b6dcc2a1be0abfdcdd52bbef5c6e6b002b69d0f5251741405"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 10070,
+      "sha256": "422699d4f646b6ea003c1d63ab04587ccbc2380527e099212949347d4bee8ce1"
+    },
+    {
+      "path": "FORMALIZATION_STATUS.md",
+      "bytes": 12048,
+      "sha256": "15d18d2988a8b49e36af870f3d63ed5df2c8ac421250f55cd74fa4810f6380bc"
+    },
+    {
+      "path": "NEXT-ITERATION-PROMPT.md",
+      "bytes": 8743,
+      "sha256": "d01e3d41ee5d86d6a8186306de88921d2a8c9e193c85d1f4f54fa22f6ef2fe41"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 5657,
+      "sha256": "896b44b3eea11c6df93d6da10cf56bef9276cbd9b4837db91609cf804e5f8fdf"
+    },
+    {
+      "path": "docs/limitations.md",
+      "bytes": 11031,
+      "sha256": "d495ad2db8133388d169edba26bb89c24f9a4cf58a6b47f2f3932f241702645d"
+    },
+    {
+      "path": "docs/iteration-10/RELEASE-NOTES.md",
+      "bytes": 7662,
+      "sha256": "4782a916847302eb460aa407ed3ea6b9e1108c493a9bd06ac37b3ffaa4571bfc"
+    },
+    {
+      "path": "docs/iteration-10/MATHEMATICAL-REVIEW.md",
+      "bytes": 3840,
+      "sha256": "4c247de8921f81038f3fbed00dad54d853fa78e5b6e1febcbd1ab96f712d62b2"
+    },
+    {
+      "path": "data/knowledge/curriculum.json",
+      "bytes": 793234,
+      "sha256": "4701dfc1b99ffadd743821fc559319c42040644f824ed12cfa2eb432ff49e640"
+    },
+    {
+      "path": "data/knowledge/course-study.json",
+      "bytes": 106759,
+      "sha256": "6ea8c8ef3589c99801fcaf5f9fc20316392ae3d7cc5b7cebba04d68adb2118c6"
+    },
+    {
+      "path": "data/knowledge/learning-paths.json",
+      "bytes": 11144,
+      "sha256": "c1ecfe69071a1792fec664d95aa44e948c8f63fd02a9ef99f017b7287620a5ad"
+    },
+    {
+      "path": "data/knowledge/graph.json",
+      "bytes": 1320749,
+      "sha256": "00f5ad39a23190db0cb91b49057a9cefeae14de76f61bafd8fd8158da631f28b"
+    },
+    {
+      "path": "data/knowledge/sources.json",
+      "bytes": 65613,
+      "sha256": "225f434c93e2ac1c674a4f4d2505df911e153cd4c2c9537bf2c21ff6ed82119c"
+    },
+    {
+      "path": "data/knowledge/textbook-figures.json",
+      "bytes": 62228,
+      "sha256": "391396809fd05b5410cd8bebf713c843481a665cb730ca5d2bf89859f3cd9761"
+    },
+    {
+      "path": "data/knowledge/iteration-10/knot-history.json",
+      "bytes": 52326,
+      "sha256": "6a15040ec8894924651c1ede5062292030c9a4e93fb7a45aaa27bfa907adeb48"
+    },
+    {
+      "path": "data/knowledge/theorems.json",
+      "bytes": 1004219,
+      "sha256": "791da071c540a83ff267d0e9c93258ccc90f25d3441bba5489ac09df29871cd1"
+    },
+    {
+      "path": "data/knowledge/lean-audit.json",
+      "bytes": 3111359,
+      "sha256": "31a826391fdf8cd3cb3ff4ec2e889c4b26cd664bbc47f1c0e76fb4b83f3a7a6f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 4332,
+      "sha256": "688308bb7112fc071eb711a499476028cd83bba14fc938febc971571be247714"
+    },
+    {
+      "path": "scripts/serve-static.mjs",
+      "bytes": 2918,
+      "sha256": "5181cca7eb4356bd1b6d1c7b078831e7a145b8b44167b691d4bf94869e07953c"
+    },
+    {
+      "path": "formalization/lean-toolchain",
+      "bytes": 25,
+      "sha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434"
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "bytes": 262,
+      "sha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d"
+    },
+    {
+      "path": "formalization/lake-manifest.json",
+      "bytes": 3099,
+      "sha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d"
+    },
+    {
+      "path": "evidence/iteration-10/release/environment/python-version-receipt.json",
+      "bytes": 356,
+      "sha256": "05cf1190d98f803903a33a09351e8ca97ff74e952254987b191e9cdfdd2cb32d"
+    }
+  ],
+  "localMarkdownLinks": [
+    {
+      "document": "START-HERE.md",
+      "target": "docs/iteration-10/CURRICULUM-REVIEW.md",
+      "path": "docs/iteration-10/CURRICULUM-REVIEW.md",
+      "state": "exists"
+    },
+    {
+      "document": "START-HERE.md",
+      "target": "docs/iteration-10/MATHEMATICAL-REVIEW.md",
+      "path": "docs/iteration-10/MATHEMATICAL-REVIEW.md",
+      "state": "exists"
+    },
+    {
+      "document": "START-HERE.md",
+      "target": "docs/iteration-10/HISTORY-SOURCE-REVIEW.md",
+      "path": "docs/iteration-10/HISTORY-SOURCE-REVIEW.md",
+      "state": "exists"
+    },
+    {
+      "document": "START-HERE.md",
+      "target": "docs/iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "START-HERE.md",
+      "target": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "path": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "START-HERE.md",
+      "target": "NEXT-ITERATION-PROMPT.md",
+      "path": "NEXT-ITERATION-PROMPT.md",
+      "state": "exists"
+    },
+    {
+      "document": "README.md",
+      "target": "START-HERE.md",
+      "path": "START-HERE.md",
+      "state": "exists"
+    },
+    {
+      "document": "README.md",
+      "target": "AGENTS.md",
+      "path": "AGENTS.md",
+      "state": "exists"
+    },
+    {
+      "document": "README.md",
+      "target": "ARCHITECTURE.md",
+      "path": "ARCHITECTURE.md",
+      "state": "exists"
+    },
+    {
+      "document": "README.md",
+      "target": "conventions.md",
+      "path": "conventions.md",
+      "state": "exists"
+    },
+    {
+      "document": "README.md",
+      "target": "FORMALIZATION_STATUS.md",
+      "path": "FORMALIZATION_STATUS.md",
+      "state": "exists"
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "target": "HANDOFF.md",
+      "path": "HANDOFF.md",
+      "state": "exists"
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "target": "docs/iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "target": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "path": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "evidence/iteration-10/lean/formal-verify.log",
+      "path": "evidence/iteration-10/lean/formal-verify.log",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "path": "docs/iteration-10/INDEPENDENT-UNPACK.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "evidence/iteration-10/review/theorem-record-field-diff.json",
+      "path": "evidence/iteration-10/review/theorem-record-field-diff.json",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "evidence/iteration-10/review/core-byte-comparison.json",
+      "path": "evidence/iteration-10/review/core-byte-comparison.json",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-09/LEAN-PROOF-GAPS.md",
+      "path": "docs/iteration-09/LEAN-PROOF-GAPS.md",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "evidence/iteration-09/lean/r3-declarations.json",
+      "path": "evidence/iteration-09/lean/r3-declarations.json",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+      "path": "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-09/MATHEMATICAL-REVIEW.md",
+      "path": "docs/iteration-09/MATHEMATICAL-REVIEW.md",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+      "path": "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "data/knowledge/iteration-09/proof-traces.json",
+      "path": "data/knowledge/iteration-09/proof-traces.json",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "evidence/iteration-10/proof-contracts.json",
+      "path": "evidence/iteration-10/proof-contracts.json",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-08/KAUFFMAN-LEAN-SCOPE.md",
+      "path": "docs/iteration-08/KAUFFMAN-LEAN-SCOPE.md",
+      "state": "exists"
+    },
+    {
+      "document": "FORMALIZATION_STATUS.md",
+      "target": "docs/iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "ROADMAP.md",
+      "target": "docs/iteration-09/VALIDATION.md",
+      "path": "docs/iteration-09/VALIDATION.md",
+      "state": "exists"
+    },
+    {
+      "document": "ROADMAP.md",
+      "target": "docs/iteration-09/INDEPENDENT-UNPACK.md",
+      "path": "docs/iteration-09/INDEPENDENT-UNPACK.md",
+      "state": "exists"
+    },
+    {
+      "document": "ROADMAP.md",
+      "target": "docs/iteration-09/NEXT-ITERATION-PROMPT.md",
+      "path": "docs/iteration-09/NEXT-ITERATION-PROMPT.md",
+      "state": "exists"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "iteration-09/EDITABLE-SAME-DIAGRAM.md",
+      "path": "docs/iteration-09/EDITABLE-SAME-DIAGRAM.md",
+      "state": "exists"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "iteration-09/RIII-CERTIFICATE.md",
+      "path": "docs/iteration-09/RIII-CERTIFICATE.md",
+      "state": "exists"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "../FORMALIZATION_STATUS.md",
+      "path": "FORMALIZATION_STATUS.md",
+      "state": "exists"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "iteration-09/LEAN-PROOF-GAPS.md",
+      "path": "docs/iteration-09/LEAN-PROOF-GAPS.md",
+      "state": "exists"
+    },
+    {
+      "document": "docs/limitations.md",
+      "target": "iteration-10/VALIDATION.md",
+      "path": "docs/iteration-10/VALIDATION.md",
+      "state": "parent-finalizing"
+    }
+  ],
+  "deferredFinalReports": [
+    "docs/iteration-10/INDEPENDENT-UNPACK.md",
+    "docs/iteration-10/VALIDATION.md"
+  ],
+  "frozenInputsModified": false,
+  "browserOrLakeRun": false,
+  "exploratoryHelperNotes": [
+    "早期计数脚本误把 curriculum 顶层列表当作字典、把注册字段 records 误作 theorems；均为只读检查助手的结构假设错误，已按实际 schema 重算，未触及项目文件。",
+    "Lean theorem 计数取真实布尔字段 theorem，不使用不存在的 kind 字段。"
+  ],
+  "supersededRootDocumentSnapshotsBeforePrerequisiteClarification": [
+    {
+      "path": "START-HERE.md",
+      "bytes": 7537,
+      "sha256": "aaab7ec15cc54cd6c77bb72f120422ce9024af40dd15b71da83779650a4f6acb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3495,
+      "sha256": "797e36cf181147f4b0015f0ac63f651b970d07bda97c65fea59319468f6a44b3"
+    }
+  ],
+  "prerequisiteResolutionReviewedAtUTC": "2026-12-06T06:53:58.168769+00:00",
+  "prerequisiteResolutionReviewedAtLosAngeles": "2026-12-05T22:53:58.168769-08:00"
+}

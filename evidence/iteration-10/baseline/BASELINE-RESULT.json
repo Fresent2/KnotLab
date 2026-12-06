@@ -1,0 +1,34 @@
+{
+  "recordedUtc": "2026-12-06T06:01:42.155366+00:00",
+  "scope": "Actual Iteration09 baseline in separate execution copy; no Iteration10 release acceptance is claimed.",
+  "executionRoot": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+  "jsPassed": true,
+  "formalPassed": true,
+  "unitTests": 401,
+  "unitFiles": 32,
+  "formalDeclarations": 497,
+  "formalTheorems": 299,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "oldNativeCliSummaries": [
+    "Lean executable: 8 positive and negative certificate cases passed.",
+    "Lean executable: 9 accepted smoothing states and 12 rejected changes.",
+    "Actual Lean Fox CLI: 9 accepted, 33 rejected; executable SHA-256 f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be.",
+    "Actual Lean RIII CLI: 13 accepted, 12 rejected; max 2091.6 ms; executable SHA-256 f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be."
+  ],
+  "originalMathematicalLeanModules": 45,
+  "changedMathematicalModules": [],
+  "distComparison": {
+    "recordedUtc": "2026-12-06T05:48:36.137587+00:00",
+    "comparison": "Baseline build vs immutable09 archived dist",
+    "fileCount": 189,
+    "changedOrMissing": [],
+    "passed": true
+  },
+  "actualAuditSha256": "31a826391fdf8cd3cb3ff4ec2e889c4b26cd664bbc47f1c0e76fb4b83f3a7a6f",
+  "summaryGenerationNote": "An initial summary-only assertion incorrectly expected one Lean executable summary; actual formal:verify emits separate RII and smoothing summaries. The initial summary command exited 1; corrected aggregation preserves all four actual CLI result lines. No formal gate was rerun or failed.",
+  "passed": true
+}

@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --output test-results/static-final-iteration02
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:57) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [static-root] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (4.2s)
+  ✓  2 [static-root] › tests/static/site.spec.ts:36:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (4.3s)
+  ✓  3 [static-root] › tests/static/site.spec.ts:71:1 › honestly reports offline Lean and preserves browser calculations (1.8s)
+  ✓  4 [static-root] › tests/static/site.spec.ts:85:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (1.1s)
+(node:201) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  5 [static-subpath] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (4.5s)
+  ✓  6 [static-subpath] › tests/static/site.spec.ts:36:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (4.4s)
+  ✓  7 [static-subpath] › tests/static/site.spec.ts:71:1 › honestly reports offline Lean and preserves browser calculations (2.0s)
+  ✓  8 [static-subpath] › tests/static/site.spec.ts:85:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (1.2s)
+
+  8 passed (26.0s)

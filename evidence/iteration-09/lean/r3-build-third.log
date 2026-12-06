@@ -1,0 +1,20 @@
+✖ [3033/3039] Building KnotLab.R3Check (1.8s)
+trace: .> LEAN_PATH=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean /workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/KnotLab/R3Check.lean -o /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean/KnotLab/R3Check.olean -i /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/lib/lean/KnotLab/R3Check.ilean -c /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/ir/KnotLab/R3Check.c --setup /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/build/ir/KnotLab/R3Check.setup.json --json
+error: KnotLab/R3Check.lean:123:9: unsolved goals
+case none
+c : Claim
+hw : decodeWord c.before.word = none
+accepted : false = true
+⊢ ∃ kind leftCtx rightCtx, CoreFacts c kind leftCtx rightCtx
+error: KnotLab/R3Check.lean:126:11: unsolved goals
+case some.none
+c : Claim
+word : List (SignedCrossing 3)
+hw : decodeWord c.before.word = some word
+hk : decodeKind c.move.heightType = none
+accepted : false = true
+⊢ ∃ kind leftCtx rightCtx, CoreFacts c kind leftCtx rightCtx
+error: Lean exited with code 1
+Some required targets logged failures:
+- KnotLab.R3Check
+error: build failed

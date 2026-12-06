@@ -1,0 +1,66 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/reader-scroll.spec.ts --output test-results/reader-integration
+
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 1 worker
+
+(node:83) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/reader-scroll.spec.ts:56:35 › scrolls the knowledge entry with a real wheel while the application header stays visible (2.6s)
+  ✓  2 tests/e2e/reader-scroll.spec.ts:56:35 › scrolls the course lesson with a real wheel while the application header stays visible (1.3s)
+  ✓  3 tests/e2e/reader-scroll.spec.ts:56:35 › scrolls the source catalog with a real wheel while the application header stays visible (1.0s)
+  ✓  4 tests/e2e/reader-scroll.spec.ts:74:1 › lets vertical wheel input over long Lean source continue through the main reader (1.3s)
+  ✓  5 tests/e2e/reader-scroll.spec.ts:90:1 › jumps to the same proof again after the reader has scrolled back to its paragraph links (1.6s)
+  ✓  6 tests/e2e/reader-scroll.spec.ts:110:1 › restores the source filters and the actual reading position after a course visit (1.8s)
+  ✓  7 tests/e2e/reader-scroll.spec.ts:138:1 › keeps independent article and course reading positions through back and forward navigation (2.2s)
+  ✓  8 tests/e2e/reader-scroll.spec.ts:167:1 › supports native PageDown when the main reading area has keyboard focus (1.9s)
+  ✘  9 tests/e2e/reader-scroll.spec.ts:181:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader (6.6s)
+
+
+  1) tests/e2e/reader-scroll.spec.ts:181:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('button', { name: '展开知识目录', exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('button', { name: '展开知识目录', exact: true }) with timeout 5000ms
+      - waiting for getByRole('button', { name: '展开知识目录', exact: true })
+
+
+      196 |   await page.getByRole('navigation', { name: '知识节点', exact: true })
+      197 |     .getByRole('button', { name: '正三叶结的八态账本', exact: true }).press('Enter');
+    > 198 |   await expect(toggle).toBeVisible();
+          |                        ^
+      199 |   await expect(reader.locator('.node-detail')).toBeFocused();
+      200 |   await expect(page.getByRole('searchbox', { name: '搜索知识条目' })).toBeHidden();
+      201 |
+        at <PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:198:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/reader-integration/reader-scroll-returns-focu-08bbb--formulas-inside-the-reader/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/reader-integration/reader-scroll-returns-focu-08bbb--formulas-inside-the-reader/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/reader-integration/reader-scroll-returns-focu-08bbb--formulas-inside-the-reader/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/reader-integration/reader-scroll-returns-focu-08bbb--formulas-inside-the-reader/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/reader-scroll.spec.ts:181:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader 
+  8 passed (22.5s)

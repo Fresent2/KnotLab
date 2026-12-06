@@ -1,0 +1,45 @@
+{
+  "recordedUtc": "2026-12-05T16:47:35.502637+00:00",
+  "candidate": {
+    "archive": "KnotLab-Iteration-09-candidate-02.zip",
+    "bytes": 305160383,
+    "sha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+    "payloadFiles": 5813,
+    "normalizedTextFiles": []
+  },
+  "freezeUtc": "2026-12-05T16:25:54.016709+00:00",
+  "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83",
+  "frozenRuntimeFiles": 567,
+  "frozenRuntimeBytes": 33917221,
+  "distFiles": 189,
+  "distBytes": 7735074,
+  "independentRoot": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09",
+  "buildStartedUtc": "2026-12-05T16:26:23.470121+00:00",
+  "buildEndedUtc": "2026-12-05T16:31:28.681506+00:00",
+  "browserStartedUtc": "2026-12-05T16:31:29.562429+00:00",
+  "browserEndedUtc": "2026-12-05T16:47:21.453413+00:00",
+  "unitPassed": 401,
+  "browserPassed": {
+    "production-e2e": 196,
+    "static": 34,
+    "firefox": 7
+  },
+  "auditDeclarations": 497,
+  "auditTheorems": 299,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "rebuiltChecker": {
+    "bytes": 224322200,
+    "sha256": "f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be"
+  },
+  "secondsSinceFinalFreeze": 1301.486,
+  "finalScreenshots": 84,
+  "allCommandExitsZero": true,
+  "runtimeAndDistByteIdentical": true,
+  "humanTeachers": 0,
+  "humanStudents": 0,
+  "humanReviewers": 0
+}

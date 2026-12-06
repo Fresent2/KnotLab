@@ -1,0 +1,162 @@
+<div id="knotlab-smoothing-study" class="viz-dotted-background" lang="zh-CN">
+  <style>
+    #knotlab-smoothing-study {
+      --paper: light-dark(#ffffff, #202131);
+      --ink: light-dark(#24253b, #f0eef7);
+      --quiet: light-dark(#5e6075, #bcbacc);
+      --rule: light-dark(#dfdeeb, #414157);
+      --purple: light-dark(#5239ab, #b5a2ff);
+      --teal: light-dark(#107c75, #72d3c2);
+      --tint: light-dark(#f4f1fc, #302b43);
+      padding: 10px;
+      font-family: Inter, "Microsoft YaHei", system-ui, sans-serif;
+      color: var(--ink);
+    }
+    #knotlab-smoothing-study * { box-sizing: border-box; }
+    #knotlab-smoothing-study .study {
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 11px;
+    }
+    #knotlab-smoothing-study .heading {
+      display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px;
+      padding: 13px 18px; border-bottom: 1px solid var(--rule);
+    }
+    #knotlab-smoothing-study .name { font-size: 19px; font-weight: 600; }
+    #knotlab-smoothing-study .topic, #knotlab-smoothing-study .note {
+      color: var(--quiet); font-size: 13px;
+    }
+    #knotlab-smoothing-study .body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(190px, .8fr); }
+    #knotlab-smoothing-study .diagrams {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center; align-content: center; padding: 12px 4px;
+    }
+    #knotlab-smoothing-study figure { margin: 0; min-width: 0; text-align: center; }
+    #knotlab-smoothing-study figcaption { font-size: 14px; font-weight: 500; }
+    #knotlab-smoothing-study .plate { position: relative; width: 100%; max-width: 255px; margin: 0 auto; }
+    #knotlab-smoothing-study .plate svg { display: block; width: 100%; height: auto; }
+    #knotlab-smoothing-study .rope {
+      fill: none; stroke: var(--purple); stroke-width: 3.8; stroke-linecap: round; stroke-linejoin: round;
+    }
+    #knotlab-smoothing-study .loop-two { stroke: var(--teal); }
+    #knotlab-smoothing-study .window {
+      stroke: var(--quiet); stroke-width: 1.2; stroke-dasharray: 3 4; fill: none;
+    }
+    #knotlab-smoothing-study .cross-label {
+      position: absolute; left: 10%; top: 68%; color: var(--ink); font-size: 14px;
+    }
+    #knotlab-smoothing-study .loop-number {
+      position: absolute; transform: translate(-50%, -50%); width: 19px; height: 19px;
+      display: grid; place-items: center; border: 1.5px solid var(--purple); border-radius: 100%;
+      background: var(--paper); font: 500 12px/1 Inter, system-ui, sans-serif; color: var(--ink);
+    }
+    #knotlab-smoothing-study .first { left: 12.7%; top: 41.5%; }
+    #knotlab-smoothing-study .second { left: 50%; top: 67.9%; border-color: var(--teal); }
+    #knotlab-smoothing-study .inspector {
+      min-width: 0; border-left: 1px solid var(--rule); padding: 15px 17px;
+      display: grid; gap: 10px; align-content: center;
+    }
+    #knotlab-smoothing-study h3, #knotlab-smoothing-study p { margin: 0; }
+    #knotlab-smoothing-study h3 { font-size: 16px; color: var(--ink); }
+    #knotlab-smoothing-study .choices { display: flex; flex-wrap: wrap; gap: 6px; }
+    #knotlab-smoothing-study button {
+      font: inherit; font-size: 14px; color: var(--ink); background: var(--paper);
+      border: 1px solid var(--rule); border-radius: 6px; padding: 6px 12px;
+    }
+    #knotlab-smoothing-study button[aria-pressed="true"] { color: var(--purple); background: var(--tint); border-color: var(--purple); }
+    #knotlab-smoothing-study dl { margin: 0; padding: 10px 0 0; border-top: 1px solid var(--rule); display: grid; gap: 5px; }
+    #knotlab-smoothing-study dl div { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: baseline; }
+    #knotlab-smoothing-study dt { color: var(--quiet); font-size: 13px; }
+    #knotlab-smoothing-study dd { text-align: right; margin: 0; font-variant-numeric: tabular-nums; }
+    #knotlab-smoothing-study .term { font: 18px Georgia, "Times New Roman", serif; }
+    #knotlab-smoothing-study .term sup { font-size: .7em; }
+    #knotlab-smoothing-study [hidden] { display: none !important; }
+    @media (max-width: 570px) {
+      #knotlab-smoothing-study { padding: 4px; }
+      #knotlab-smoothing-study .body { grid-template-columns: minmax(0, 1fr); }
+      #knotlab-smoothing-study .inspector { border-left: 0; border-top: 1px solid var(--rule); }
+      #knotlab-smoothing-study .diagrams { padding: 6px 0 10px; }
+      #knotlab-smoothing-study .plate { max-width: 190px; }
+    }
+    @media (pointer: coarse) { #knotlab-smoothing-study button { min-height: 44px; } }
+  </style>
+  <section class="study" aria-label="同屏推导设计示例">
+    <header class="heading"><strong class="name">三叶结 3₁</strong><span class="topic">Kauffman bracket · 一个平滑态</span></header>
+    <div class="body">
+      <div class="diagrams">
+        <figure>
+          <div class="plate">
+            <svg viewBox="0 0 232 206" role="img" aria-label="正三叶结的 XY 投影，虚线圈选交叉点 C2">
+              <path class="rope" d="M67.2,137.5L68.6,138L74.2,139.7L79.6,140.8L84.8,141.4L89.7,141.6L94.3,141.5L98.5,141.2L102.5,140.8L106.1,140.4L109.6,140.1L112.8,139.9L116,139.8L119.2,139.9L122.4,140.1L125.9,140.4L129.5,140.8L133.5,141.2L137.7,141.5L142.3,141.6L147.2,141.4L152.4,140.8L157.8,139.7L163.4,138L169.1,135.7L174.7,132.7L180.2,129L185.3,124.5L190,119.3L194.1,113.5L197.5,107.1L200.1,100.2L201.8,93L202.5,85.5L202.2,77.9L200.8,70.5L198.5,63.2L195.1,56.3L190.8,50L185.7,44.3L179.9,39.4L173.5,35.4L166.7,32.2L159.6,30.1L152.3,28.9L145.1,28.6L138,29.3L131.1,30.7L124.7,33L123.2,33.7 M109.7,42L108.5,42.9L104.3,46.9L100.6,51.1L97.5,55.3L94.9,59.4L92.7,63.5L90.8,67.3L89.1,70.9L87.6,74.2L86.2,77.4L84.8,80.3L83.3,83.1L81.6,85.8L79.8,88.5L77.8,91.3L75.6,94.3L73.3,97.5L71,101.1L68.6,105L66.3,109.3L64.2,114.1L62.5,119.4L61.1,125.1L60.3,131.1L60.1,137.5L60.6,144.1L61.9,150.7L64,157.4L67,163.9L70.8,170L75.5,175.7L80.9,180.8L87,185.1L93.7,188.7L100.9,191.2L108.4,192.8L116,193.4L123.6,192.8L131.1,191.2L138.3,188.7L145,185.1L151.1,180.8L156.5,175.7L161.2,170L165,163.9L168,157.4L170.1,150.7L171.4,144.1L171.6,142.3 M171.1,126.5L170.9,125.1L169.5,119.4L167.8,114.1L165.7,109.3L163.4,105L161,101.1L158.7,97.5L156.4,94.3L154.2,91.3L152.2,88.5L150.4,85.8L148.7,83.1L147.2,80.3L145.8,77.4L144.4,74.2L142.9,70.9L141.2,67.3L139.3,63.5L137.1,59.4L134.5,55.3L131.4,51.1L127.7,46.9L123.5,42.9L118.6,39.2L113.2,35.8L107.3,33L100.9,30.7L94,29.3L86.9,28.6L79.7,28.9L72.4,30.1L65.3,32.2L58.5,35.4L52.1,39.4L46.3,44.3L41.2,50L36.9,56.3L33.5,63.2L31.2,70.5L29.8,77.9L29.5,85.5L30.2,93L31.9,100.2L34.5,107.1L37.9,113.5L42,119.3L46.7,124.5L51.8,129L53.3,129.9"/>
+              <circle class="window" cx="60.2" cy="134.2" r="19"/>
+            </svg>
+            <span class="cross-label" aria-hidden="true">C₂</span>
+          </div>
+          <figcaption>原结图</figcaption>
+        </figure>
+        <figure>
+          <div class="plate">
+            <svg class="smoothed" viewBox="0 0 232 206" role="img" aria-label="AAA 平滑得到 2 个闭环">
+              <g data-contour="A">
+                <path class="rope" d="M96.9,29.9L94,29.3L86.9,28.6L79.7,28.9L72.4,30.1L65.3,32.2L58.5,35.4L52.1,39.4L46.3,44.3L41.2,50L36.9,56.3L33.5,63.2L31.2,70.5L29.8,77.9L29.5,85.5L30.2,93L31.9,100.2L34.5,107.1L37.9,113.5L42,119.3L44,121.5Q60.2,134.2 63.1,154.6L64,157.4L67,163.9L70.8,170L75.5,175.7L80.9,180.8L87,185.1L93.7,188.7L100.9,191.2L108.4,192.8L116,193.4L123.6,192.8L131.1,191.2L138.3,188.7L145,185.1L151.1,180.8L156.5,175.7L161.2,170L165,163.9L168,157.4L168.9,154.6Q171.8,134.2 188,121.5L190,119.3L194.1,113.5L197.5,107.1L200.1,100.2L201.8,93L202.5,85.5L202.2,77.9L200.8,70.5L198.5,63.2L195.1,56.3L190.8,50L185.7,44.3L179.9,39.4L173.5,35.4L166.7,32.2L159.6,30.1L152.3,28.9L145.1,28.6L138,29.3L135.1,29.9Q116,37.5 96.9,29.9Z"/>
+                <path class="rope loop-two" d="M77.5,140.3L79.6,140.8L84.8,141.4L89.7,141.6L94.3,141.5L98.5,141.2L102.5,140.8L106.1,140.4L109.6,140.1L112.8,139.9L116,139.8L119.2,139.9L122.4,140.1L125.9,140.4L129.5,140.8L133.5,141.2L137.7,141.5L142.3,141.6L147.2,141.4L152.4,140.8L154.5,140.3Q171.8,134.2 168.5,116.2L167.8,114.1L165.7,109.3L163.4,105L161,101.1L158.7,97.5L156.4,94.3L154.2,91.3L152.2,88.5L150.4,85.8L148.7,83.1L147.2,80.3L145.8,77.4L144.4,74.2L142.9,70.9L141.2,67.3L139.3,63.5L137.1,59.4L134.5,55.3L131.4,51.1L130,49.5Q116,37.5 102,49.5L100.6,51.1L97.5,55.3L94.9,59.4L92.7,63.5L90.8,67.3L89.1,70.9L87.6,74.2L86.2,77.4L84.8,80.3L83.3,83.1L81.6,85.8L79.8,88.5L77.8,91.3L75.6,94.3L73.3,97.5L71,101.1L68.6,105L66.3,109.3L64.2,114.1L63.5,116.2Q60.2,134.2 77.5,140.3Z"/>
+              </g>
+              <g data-contour="B" style="display:none">
+                <path class="rope" d="M96.9,29.9L94,29.3L86.9,28.6L79.7,28.9L72.4,30.1L65.3,32.2L58.5,35.4L52.1,39.4L46.3,44.3L41.2,50L36.9,56.3L33.5,63.2L31.2,70.5L29.8,77.9L29.5,85.5L30.2,93L31.9,100.2L34.5,107.1L37.9,113.5L42,119.3L44,121.5Q60.2,134.2 63.5,116.2L64.2,114.1L66.3,109.3L68.6,105L71,101.1L73.3,97.5L75.6,94.3L77.8,91.3L79.8,88.5L81.6,85.8L83.3,83.1L84.8,80.3L86.2,77.4L87.6,74.2L89.1,70.9L90.8,67.3L92.7,63.5L94.9,59.4L97.5,55.3L100.6,51.1L102,49.5Q116,37.5 130,49.5L131.4,51.1L134.5,55.3L137.1,59.4L139.3,63.5L141.2,67.3L142.9,70.9L144.4,74.2L145.8,77.4L147.2,80.3L148.7,83.1L150.4,85.8L152.2,88.5L154.2,91.3L156.4,94.3L158.7,97.5L161,101.1L163.4,105L165.7,109.3L167.8,114.1L168.5,116.2Q171.8,134.2 154.5,140.3L152.4,140.8L147.2,141.4L142.3,141.6L137.7,141.5L133.5,141.2L129.5,140.8L125.9,140.4L122.4,140.1L119.2,139.9L116,139.8L112.8,139.9L109.6,140.1L106.1,140.4L102.5,140.8L98.5,141.2L94.3,141.5L89.7,141.6L84.8,141.4L79.6,140.8L77.5,140.3Q60.2,134.2 63.1,154.6L64,157.4L67,163.9L70.8,170L75.5,175.7L80.9,180.8L87,185.1L93.7,188.7L100.9,191.2L108.4,192.8L116,193.4L123.6,192.8L131.1,191.2L138.3,188.7L145,185.1L151.1,180.8L156.5,175.7L161.2,170L165,163.9L168,157.4L168.9,154.6Q171.8,134.2 188,121.5L190,119.3L194.1,113.5L197.5,107.1L200.1,100.2L201.8,93L202.5,85.5L202.2,77.9L200.8,70.5L198.5,63.2L195.1,56.3L190.8,50L185.7,44.3L179.9,39.4L173.5,35.4L166.7,32.2L159.6,30.1L152.3,28.9L145.1,28.6L138,29.3L135.1,29.9Q116,37.5 96.9,29.9Z"/>
+              </g>
+              <circle class="window" cx="60.2" cy="134.2" r="19"/>
+            </svg>
+            <span class="loop-number first" aria-hidden="true">1</span>
+            <span class="loop-number second" aria-hidden="true">2</span>
+          </div>
+          <figcaption>该状态的闭环</figcaption>
+        </figure>
+      </div>
+      <section class="inspector" aria-label="C2 平滑推导">
+        <h3>怎样接回 C₂ 的四个端口？</h3>
+        <p class="note">C₁ 和 C₃ 均取 A 平滑。</p>
+        <div class="choices" role="group" aria-label="C2 的接法">
+          <button class="cursor-interaction" type="button" data-choice="A" aria-pressed="true">A 平滑</button>
+          <button class="cursor-interaction" type="button" data-choice="B" aria-pressed="false">B 平滑</button>
+        </div>
+        <dl aria-live="polite" aria-atomic="true">
+          <div><dt>状态</dt><dd data-value="state">AAA</dd></div>
+          <div><dt>闭环数</dt><dd data-value="circles">2</dd></div>
+          <div><dt>本态贡献</dt><dd class="term"><span data-term="A">A<sup>3</sup>δ = −A<sup>5</sup> − A</span><span data-term="B" hidden>A · 1 = A</span></dd></div>
+        </dl>
+      </section>
+    </div>
+  </section>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('knotlab-smoothing-study');
+  const buttons = root.querySelectorAll('[data-choice]');
+  const states = { A: { word: 'AAA', circles: 2 }, B: { word: 'ABA', circles: 1 } };
+  function show(choice) {
+    const selected = choice === 'B' ? 'B' : 'A';
+    const state = states[selected];
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.choice === selected));
+    for (const contour of root.querySelectorAll('[data-contour]')) {
+      contour.style.display = contour.dataset.contour === selected ? '' : 'none';
+    }
+    for (const term of root.querySelectorAll('[data-term]')) term.hidden = term.dataset.term !== selected;
+    root.querySelector('.second').hidden = state.circles === 1;
+    root.querySelector('.smoothed').setAttribute('aria-label', state.word + ' 平滑得到 ' + state.circles + ' 个闭环');
+    root.querySelector('[data-value="state"]').textContent = state.word;
+    root.querySelector('[data-value="circles"]').textContent = String(state.circles);
+  }
+  show(window.openai?.widgetState?.modelContent?.c2);
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const c2 = button.dataset.choice;
+      show(c2);
+      window.openai?.setWidgetState?.({ modelContent: { c2 }, privateContent: null })?.catch(() => {});
+    });
+  }
+  window.addEventListener('openai:set_globals', event => {
+    if (event.detail?.globals && 'widgetState' in event.detail.globals) show(event.detail.globals.widgetState?.modelContent?.c2);
+  });
+})();
+</script>

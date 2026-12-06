@@ -1,0 +1,76 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --reporter=line
+
+[WebServer] (node:154) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:167) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 8 tests using 1 worker
+
+(node:179) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/8] [static-root] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+  1) [static-root] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open '<PROJECT_ROOT>/test-results/.playwright-artifacts-0/traces/5c02723ad68c2a0d50c5-4b3bae9d31b7e49f3d4c.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:265) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[2/8] [static-root] › tests/static/site.spec.ts:31:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[3/8] [static-root] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations
+[4/8] [static-root] › tests/static/site.spec.ts:79:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+(node:391) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/8] [static-subpath] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+[6/8] [static-subpath] › tests/static/site.spec.ts:31:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[7/8] [static-subpath] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations
+  2) [static-subpath] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open '<PROJECT_ROOT>/test-results/.playwright-artifacts-2/traces/5c02723ad68c2a0d50c5-bb43b4e4cdb50dd3efc1-recording4.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/site-honestly-reports-offl-91eed-serves-browser-calculations-static-subpath/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/site-honestly-reports-offl-91eed-serves-browser-calculations-static-subpath/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/site-honestly-reports-offl-91eed-serves-browser-calculations-static-subpath/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/site-honestly-reports-offl-91eed-serves-browser-calculations-static-subpath/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:518) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[8/8] [static-subpath] › tests/static/site.spec.ts:79:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+  2 failed
+    [static-root] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+    [static-subpath] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations 
+  6 passed (27.9s)

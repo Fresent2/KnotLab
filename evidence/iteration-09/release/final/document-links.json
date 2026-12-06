@@ -1,0 +1,93 @@
+{
+  "recordedUtc": "2026-12-05T16:48:59.369281+00:00",
+  "documents": [
+    {
+      "path": "START-HERE.md",
+      "sha256": "a0780a02953d305e4e9628c6d71d1130671389539138dd41bec80cfc36c205ba"
+    },
+    {
+      "path": "README.md",
+      "sha256": "de336d6178619d4a14c30dac1ddbc4eee62cb9143432269d6e8ae9eb659eff4d"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3cac3483eb4f3d05a433f93b2c9fb155a9bdfab68176b63488474eda5bc24216"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "1c3ae8913914630cc5664af81bdc877323961d8dae6c0eccfe1b14d9595c99bf"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "sha256": "7beefc506e644a328544c2917195f95edf4b2e0e94ac20846b00dbaf16167867"
+    },
+    {
+      "path": "PROGRESS.md",
+      "sha256": "5fb0a8e28049a6ff7697ae6df473c323716f94cbd6499c1e068bb824ad6d29b4"
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "00899daf814c0ebdc5d51cc1f71764a88296a9d8808d7c338870581ccabc3023"
+    },
+    {
+      "path": "FORMALIZATION_STATUS.md",
+      "sha256": "b4c001f5d88f9771402ea4b89024aaab8d65ac48da9694b6e56e0f6b208f0ce5"
+    },
+    {
+      "path": "docs/iteration-09/ALEXANDER-COFACTOR-EXPERIMENTS.md",
+      "sha256": "15bbad9074eed7a154010325c21850dda7e8ce911f93bd6afb91f5acc4705845"
+    },
+    {
+      "path": "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+      "sha256": "8e2eb4a196c3d51406767ec7010e13feb3361fb9ee5d9405ac82e13297050330"
+    },
+    {
+      "path": "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+      "sha256": "8d2e12961f2861192cfd9a9f1589ecaac5e4fcfb630e74f01d71b754e23131e5"
+    },
+    {
+      "path": "docs/iteration-09/EDITABLE-INDEPENDENT-REVIEW.md",
+      "sha256": "e922d03b587b4385ec3c3e4848a990f9f7eea60cc7df3e93ec93d9e0ec2cdbaf"
+    },
+    {
+      "path": "docs/iteration-09/EDITABLE-SAME-DIAGRAM.md",
+      "sha256": "ae2a5a9c4cd89e006cf927608e7627150fec141548b2c8f7bac43b7e7c502052"
+    },
+    {
+      "path": "docs/iteration-09/INDEPENDENT-UNPACK.md",
+      "sha256": "5d04925fe0d7035a097a29d6db90219ff6daf295850a163192eecdbd24d74bb3"
+    },
+    {
+      "path": "docs/iteration-09/LEAN-PROOF-GAPS.md",
+      "sha256": "2802e78f7bd49152e55170ae09fe71cddc694027bdbe8aa3cecbdfcc80814c02"
+    },
+    {
+      "path": "docs/iteration-09/MATHEMATICAL-REVIEW.md",
+      "sha256": "3bcee48e35f7c5707611c1db4b0d8c07c3caef0ed6e8535e62b21fe0d734ed5f"
+    },
+    {
+      "path": "docs/iteration-09/NEXT-ITERATION-PROMPT.md",
+      "sha256": "8cc3d3af7b17720d14a19638b4fdd8057e368d703023e5a1879dc91a47e3cf5c"
+    },
+    {
+      "path": "docs/iteration-09/POST-FREEZE-ERRATUM.md",
+      "sha256": "70a880e4574fcff5f2ee6fb34dbf164068372180fa511b06049084ba3839dc48"
+    },
+    {
+      "path": "docs/iteration-09/RIII-CERTIFICATE.md",
+      "sha256": "1c5e131d6138779991aa130271fd5d58a9c4366b7c27ea1c195d19d93aebbd66"
+    },
+    {
+      "path": "docs/iteration-09/THEOREM-COVERAGE.md",
+      "sha256": "af70dba706b4a0c1f2e9f461374f5b8b09ab2c240bfce57036b969b3e37d7b68"
+    },
+    {
+      "path": "docs/iteration-09/VALIDATION.md",
+      "sha256": "faf0af10ce3e6c96e6905c39478d079135fa8dcdc03e1765e07db785c49c81e5"
+    }
+  ],
+  "localLinksChecked": 153,
+  "missing": [],
+  "scope": "Local target existence in final root and Iteration09 Markdown; does not validate external web authentication or mathematical semantics.",
+  "passed": true
+}

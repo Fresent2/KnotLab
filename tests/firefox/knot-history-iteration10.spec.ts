@@ -1,0 +1,30 @@
+import { expect, test } from '@playwright/test';
+
+test('Firefox reads the new historical sources, narrow course tasks and conditional proof without misreporting its renderer', async ({ page, browser }, info) => {
+  await page.goto('/#history/history-kauffman-existence-1990');
+  await expect(page.locator('.history-milestone')).toContainText('存在唯一性');
+  await expect(page.locator('.history-primary-sources')).toContainText('Theorem2.3');
+  const directory = page.getByRole('complementary', { name: '历史节点目录' });
+  await directory.getByLabel('搜索历史问题、人物或年份').fill('Fox 1954');
+  await directory.locator('.history-list a').press('Enter');
+  await expect(page).toHaveURL(/#history\/history-fox-1954$/);
+  await page.locator('.history-proof-status a[href="#theorem/fox-certificate-soundness"]').click();
+  await expect(page.getByTestId('proof-one-sentence')).toContainText('check c = true');
+  await page.goBack();
+  await expect(directory.getByLabel('搜索历史问题、人物或年份')).toHaveValue('Fox 1954');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole('button', { name: '切换深色主题', exact: true }).click();
+  await page.locator('.history-activity').getByRole('button', { name: '查看答案与理由', exact: true }).click();
+  await expect(page.locator('.history-activity .history-answer')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  await page.locator('.history-course-bridge a[href="#course/alex-minor"]').click();
+  const activity = page.locator('.course-exercise').filter({ hasText: 'Iteration10 · 反例手算' });
+  await activity.getByText('先看提示', { exact: true }).click();
+  await activity.getByText('核对答案与理由', { exact: true }).click();
+  await expect(activity.locator('details[open]')).toHaveCount(2);
+  await expect(page.locator('.course-article .katex-error')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  const webgl2 = await page.evaluate(() => Boolean(document.createElement('canvas').getContext('webgl2')));
+  await info.attach('Actual Firefox history observation', { body: JSON.stringify({ checkedAt: new Date().toISOString(), browser: browser.version(), viewport: { width: 390, height: 844 }, webgl2, humanParticipants: 0, scope: 'Actual Firefox history, source, proof and course reading; renderer availability measured independently.' }, null, 2), contentType: 'application/json' });
+  await page.screenshot({ path: info.outputPath('firefox-history-course-390-dark.png') });
+});

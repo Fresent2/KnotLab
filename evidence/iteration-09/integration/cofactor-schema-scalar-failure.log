@@ -1,0 +1,122 @@
+{
+  "valid": false,
+  "errors": [
+    {
+      "instancePath": "/cases/0/presentation/relations/0/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/1/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/2/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/0/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/1/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/2/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/3/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/0/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/1/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/2/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/3/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/4/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    },
+    {
+      "instancePath": "/cases/4/presentation/relations/0/abelianizedExponent",
+      "schemaPath": "#/properties/abelianizedExponent/type",
+      "keyword": "type",
+      "params": {
+        "type": "array"
+      },
+      "message": "must be array"
+    }
+  ]
+}

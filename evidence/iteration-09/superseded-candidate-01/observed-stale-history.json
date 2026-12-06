@@ -1,0 +1,15 @@
+{
+  "recordedUtc": "2026-12-05T16:17:47.893397+00:00",
+  "observationSource": "Actual CUA accessibility snapshot, browser tab3 at http://127.0.0.1:4173/#invariants; history tab selected after current figure-eight input.",
+  "candidateSha256": "91b5b2debee5ada2d1223fddfb9018ea3f2ad91dce953ddee0cd391e37f61951",
+  "observedCurrentText": [
+    "从一般余子式到Alexander单位类的识别仍依赖经典外部理论；项目注册命题alexander-cofactor-theorem保持D",
+    "当前固定十二点三叶从同一Diagram实际计算；本项目一般余子式定理仍D。Alexander1928只作为历史区域矩阵来源，不能为后来Fox构造背书。",
+    "§4.1，Definitions4.4、4.9及Proposition4.6，PDF pp.1–3；Observation4.17，PDF pp.8–9；一般余子式在项目内仍D"
+  ],
+  "sourceFile": "data/knowledge/iteration-08/history-research.json",
+  "sourceSha256": "e67ebf261b2366473b4cbb1c854d362d071c4fb5c99d75003e6363617a8d3e0d",
+  "actualRegistryStatus": "C; naturalComplete true; no same-scope Lean proof",
+  "classification": "Current UI imported historical08 state text. This does not invalidate the new natural proof but makes proof-state navigation contradictory.",
+  "response": "Preserve archived08 data; introduce current09 view/reference, test rendered consistency, build and freeze a new candidate. The first candidate is explicitly superseded."
+}

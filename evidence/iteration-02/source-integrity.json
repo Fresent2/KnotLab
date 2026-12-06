@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-03",
+  "reviewTimezone": "America/Los_Angeles",
+  "description": "Iteration 02 read-only byte comparison of protected mathematical, formal-data, Lean, calculation lifecycle, bridge, dependency, and convention files. This is file-integrity evidence, not a new Lean execution or proof audit.",
+  "baseline": {
+    "archiveName": "KnotLab-Iteration-01.zip",
+    "archiveBytes": 30929365,
+    "archiveSha256": "0507e1d6b688d46c8c9d0c80da6de4b8151046e1961b4ea4077f3230c7beda2d",
+    "archiveMemberPrefix": "KnotLab-Iteration-01/",
+    "gitCommit": "a4671f3e07a4f0a6b93d238745bbd66f24e737bb"
+  },
+  "protectedPaths": [
+    "packages",
+    "data",
+    "formalization",
+    "apps/web/src/math.worker.ts",
+    "apps/web/src/use-calculation.ts",
+    "apps/web/src/use-certificate-verification.ts",
+    "apps/web/src/use-rii-playback.ts",
+    "apps/web/server",
+    "package.json",
+    "package-lock.json",
+    "apps/web/package.json",
+    "conventions.md"
+  ],
+  "fileCount": 87,
+  "allMatchOriginal": true,
+  "allMatchGitBaseline": true,
+  "untrackedProtectedFiles": [],
+  "files": [
+    {
+      "path": "apps/web/package.json",
+      "originalBytes": 90,
+      "currentBytes": 90,
+      "originalSha256": "51a9a2f579192ead04a1d014c1d069d3bb7a469f2f592723306aae6cb96516c9",
+      "currentSha256": "51a9a2f579192ead04a1d014c1d069d3bb7a469f2f592723306aae6cb96516c9",
+      "gitBaselineSha256": "51a9a2f579192ead04a1d014c1d069d3bb7a469f2f592723306aae6cb96516c9",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "apps/web/server/lean-bridge.ts",
+      "originalBytes": 5282,
+      "currentBytes": 5282,
+      "originalSha256": "9d31b7c15df24860f2de03bfad2cd94fe3f95aaeac3cdfa1ffe214cdebe007c1",
+      "currentSha256": "9d31b7c15df24860f2de03bfad2cd94fe3f95aaeac3cdfa1ffe214cdebe007c1",
+      "gitBaselineSha256": "9d31b7c15df24860f2de03bfad2cd94fe3f95aaeac3cdfa1ffe214cdebe007c1",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "apps/web/src/math.worker.ts",
+      "originalBytes": 581,
+      "currentBytes": 581,
+      "originalSha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f",
+      "currentSha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f",
+      "gitBaselineSha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "apps/web/src/use-calculation.ts",
+      "originalBytes": 3290,
+      "currentBytes": 3290,
+      "originalSha256": "01380793948f6d1d38ac9da038a041b578abd9020d05c2f14a0773282106deb7",
+      "currentSha256": "01380793948f6d1d38ac9da038a041b578abd9020d05c2f14a0773282106deb7",
+      "gitBaselineSha256": "01380793948f6d1d38ac9da038a041b578abd9020d05c2f14a0773282106deb7",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "apps/web/src/use-certificate-verification.ts",
+      "originalBytes": 2114,
+      "currentBytes": 2114,
+      "originalSha256": "8febb6c03a23710a586909368f8b1616ae7a6d7ff1b49416265e29ddb25d904e",
+      "currentSha256": "8febb6c03a23710a586909368f8b1616ae7a6d7ff1b49416265e29ddb25d904e",
+      "gitBaselineSha256": "8febb6c03a23710a586909368f8b1616ae7a6d7ff1b49416265e29ddb25d904e",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "apps/web/src/use-rii-playback.ts",
+      "originalBytes": 1656,
+      "currentBytes": 1656,
+      "originalSha256": "effbba5adb44053c6a83a90cb69a8ace8963ecab82542fb21a41a23bd1719d5f",
+      "currentSha256": "effbba5adb44053c6a83a90cb69a8ace8963ecab82542fb21a41a23bd1719d5f",
+      "gitBaselineSha256": "effbba5adb44053c6a83a90cb69a8ace8963ecab82542fb21a41a23bd1719d5f",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "conventions.md",
+      "originalBytes": 6134,
+      "currentBytes": 6134,
+      "originalSha256": "cfdfab7e00e19d2e6034e073c16f2ef72ca475575733cf2e573d195d1af8a46b",
+      "currentSha256": "cfdfab7e00e19d2e6034e073c16f2ef72ca475575733cf2e573d195d1af8a46b",
+      "gitBaselineSha256": "cfdfab7e00e19d2e6034e073c16f2ef72ca475575733cf2e573d195d1af8a46b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/experiments/labs.json",
+      "originalBytes": 2556,
+      "currentBytes": 2556,
+      "originalSha256": "2e33641abcbf00f7ae052f531335701b1ef819655b7035138bb075f93d3c7963",
+      "currentSha256": "2e33641abcbf00f7ae052f531335701b1ef819655b7035138bb075f93d3c7963",
+      "gitBaselineSha256": "2e33641abcbf00f7ae052f531335701b1ef819655b7035138bb075f93d3c7963",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knots/README.md",
+      "originalBytes": 738,
+      "currentBytes": 738,
+      "originalSha256": "c40430064e5037b1a44f5daab14a00483c407e4c52991db1efbb24ccc437ca0d",
+      "currentSha256": "c40430064e5037b1a44f5daab14a00483c407e4c52991db1efbb24ccc437ca0d",
+      "gitBaselineSha256": "c40430064e5037b1a44f5daab14a00483c407e4c52991db1efbb24ccc437ca0d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knots/library.json",
+      "originalBytes": 2893,
+      "currentBytes": 2893,
+      "originalSha256": "d2691dc434b8cf9b801344080260d8ea45ba73dcbe7db63bbccc28f2df952e94",
+      "currentSha256": "d2691dc434b8cf9b801344080260d8ea45ba73dcbe7db63bbccc28f2df952e94",
+      "gitBaselineSha256": "d2691dc434b8cf9b801344080260d8ea45ba73dcbe7db63bbccc28f2df952e94",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knots/references.json",
+      "originalBytes": 2131,
+      "currentBytes": 2131,
+      "originalSha256": "1910ea918e0c0d83b9ae5dce69455f048a7ad339cec798a800ce11f78e11e8f9",
+      "currentSha256": "1910ea918e0c0d83b9ae5dce69455f048a7ad339cec798a800ce11f78e11e8f9",
+      "gitBaselineSha256": "1910ea918e0c0d83b9ae5dce69455f048a7ad339cec798a800ce11f78e11e8f9",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/curriculum.json",
+      "originalBytes": 111747,
+      "currentBytes": 111747,
+      "originalSha256": "5cd32c8eecd9123eb80969751ad3e27e85004615958d3cae022d021113c78244",
+      "currentSha256": "5cd32c8eecd9123eb80969751ad3e27e85004615958d3cae022d021113c78244",
+      "gitBaselineSha256": "5cd32c8eecd9123eb80969751ad3e27e85004615958d3cae022d021113c78244",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/declaration-index.json",
+      "originalBytes": 26358,
+      "currentBytes": 26358,
+      "originalSha256": "fa6f01c5f212b111e1875d08dfaa961a25b3c26486f57b9de56a5c21eaed5180",
+      "currentSha256": "fa6f01c5f212b111e1875d08dfaa961a25b3c26486f57b9de56a5c21eaed5180",
+      "gitBaselineSha256": "fa6f01c5f212b111e1875d08dfaa961a25b3c26486f57b9de56a5c21eaed5180",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/entry-search.json",
+      "originalBytes": 23678,
+      "currentBytes": 23678,
+      "originalSha256": "44719fb7284c49c64a66a9f044019d711bc74f8c370fa09e3336f5dcc421ca6d",
+      "currentSha256": "44719fb7284c49c64a66a9f044019d711bc74f8c370fa09e3336f5dcc421ca6d",
+      "gitBaselineSha256": "44719fb7284c49c64a66a9f044019d711bc74f8c370fa09e3336f5dcc421ca6d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/graph.json",
+      "originalBytes": 378254,
+      "currentBytes": 378254,
+      "originalSha256": "382f3c6fb093a5ac716ecb4f3e58645c9d228b5a44829e02062fcbd7141facb5",
+      "currentSha256": "382f3c6fb093a5ac716ecb4f3e58645c9d228b5a44829e02062fcbd7141facb5",
+      "gitBaselineSha256": "382f3c6fb093a5ac716ecb4f3e58645c9d228b5a44829e02062fcbd7141facb5",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/iteration-01/chapters12.json",
+      "originalBytes": 97001,
+      "currentBytes": 97001,
+      "originalSha256": "60230aa97d43213f44056340d261d6f7c496900ee71733523690526959a20a5c",
+      "currentSha256": "60230aa97d43213f44056340d261d6f7c496900ee71733523690526959a20a5c",
+      "gitBaselineSha256": "60230aa97d43213f44056340d261d6f7c496900ee71733523690526959a20a5c",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/iteration-01/chapters34.json",
+      "originalBytes": 87390,
+      "currentBytes": 87390,
+      "originalSha256": "aea5aa5fa0bea7cdd02bbbd82511565b612fd02d82843321296a1caea0f99639",
+      "currentSha256": "aea5aa5fa0bea7cdd02bbbd82511565b612fd02d82843321296a1caea0f99639",
+      "gitBaselineSha256": "aea5aa5fa0bea7cdd02bbbd82511565b612fd02d82843321296a1caea0f99639",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/iteration-01/sources12.json",
+      "originalBytes": 18353,
+      "currentBytes": 18353,
+      "originalSha256": "b93207335a5a2fc90bbe476374253bd7354eea6f4691b7e00f3fc4ceb6f00de4",
+      "currentSha256": "b93207335a5a2fc90bbe476374253bd7354eea6f4691b7e00f3fc4ceb6f00de4",
+      "gitBaselineSha256": "b93207335a5a2fc90bbe476374253bd7354eea6f4691b7e00f3fc4ceb6f00de4",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/iteration-01/sources34.json",
+      "originalBytes": 18681,
+      "currentBytes": 18681,
+      "originalSha256": "2caea9c0c221923de39f391b90a77c9a599185ccf55a5149e9d8976b312278c4",
+      "currentSha256": "2caea9c0c221923de39f391b90a77c9a599185ccf55a5149e9d8976b312278c4",
+      "gitBaselineSha256": "2caea9c0c221923de39f391b90a77c9a599185ccf55a5149e9d8976b312278c4",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/lean-audit.json",
+      "originalBytes": 1302456,
+      "currentBytes": 1302456,
+      "originalSha256": "37592a4d713147fe88c94e3f2dcc5eb6cf02927844eb6cb3da40b6857cc8f8af",
+      "currentSha256": "37592a4d713147fe88c94e3f2dcc5eb6cf02927844eb6cb3da40b6857cc8f8af",
+      "gitBaselineSha256": "37592a4d713147fe88c94e3f2dcc5eb6cf02927844eb6cb3da40b6857cc8f8af",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/nodes.json",
+      "originalBytes": 50013,
+      "currentBytes": 50013,
+      "originalSha256": "f8e13a11d6dc021f7d7add2f1e430b179997755312d3e412836abd63b0443336",
+      "currentSha256": "f8e13a11d6dc021f7d7add2f1e430b179997755312d3e412836abd63b0443336",
+      "gitBaselineSha256": "f8e13a11d6dc021f7d7add2f1e430b179997755312d3e412836abd63b0443336",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/relations.json",
+      "originalBytes": 586,
+      "currentBytes": 586,
+      "originalSha256": "0c71fd552a9442dc1998393b4630969b3ed1b35bc9100a949efab9db2febd5c0",
+      "currentSha256": "0c71fd552a9442dc1998393b4630969b3ed1b35bc9100a949efab9db2febd5c0",
+      "gitBaselineSha256": "0c71fd552a9442dc1998393b4630969b3ed1b35bc9100a949efab9db2febd5c0",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/sources.json",
+      "originalBytes": 37238,
+      "currentBytes": 37238,
+      "originalSha256": "8301fe80a3319ad999ad141077a21556c8a2309ba749ebc08c6ec51f2efba622",
+      "currentSha256": "8301fe80a3319ad999ad141077a21556c8a2309ba749ebc08c6ec51f2efba622",
+      "gitBaselineSha256": "8301fe80a3319ad999ad141077a21556c8a2309ba749ebc08c6ec51f2efba622",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/knowledge/teaching.json",
+      "originalBytes": 128555,
+      "currentBytes": 128555,
+      "originalSha256": "f57b406e95b92ba8284bfb859132c547e9a072c7d2758ab15940e986b50cf2cb",
+      "currentSha256": "f57b406e95b92ba8284bfb859132c547e9a072c7d2758ab15940e986b50cf2cb",
+      "gitBaselineSha256": "f57b406e95b92ba8284bfb859132c547e9a072c7d2758ab15940e986b50cf2cb",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/braid.schema.json",
+      "originalBytes": 460,
+      "currentBytes": 460,
+      "originalSha256": "fbe90cd0f01e3ee09ea5e2d9c3f15dd23116d1fcc0b6f9c8157a8d91f8fbdc09",
+      "currentSha256": "fbe90cd0f01e3ee09ea5e2d9c3f15dd23116d1fcc0b6f9c8157a8d91f8fbdc09",
+      "gitBaselineSha256": "fbe90cd0f01e3ee09ea5e2d9c3f15dd23116d1fcc0b6f9c8157a8d91f8fbdc09",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/certificate.schema.json",
+      "originalBytes": 1247,
+      "currentBytes": 1247,
+      "originalSha256": "7357d15576e8230ac08dfbde12687dfa54ed704538674f40fac4fd21c57436bc",
+      "currentSha256": "7357d15576e8230ac08dfbde12687dfa54ed704538674f40fac4fd21c57436bc",
+      "gitBaselineSha256": "7357d15576e8230ac08dfbde12687dfa54ed704538674f40fac4fd21c57436bc",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/curriculum.schema.json",
+      "originalBytes": 3653,
+      "currentBytes": 3653,
+      "originalSha256": "996473952c6e688aca1de45d0ce59568a02dece3084259506e652c3e7b634e55",
+      "currentSha256": "996473952c6e688aca1de45d0ce59568a02dece3084259506e652c3e7b634e55",
+      "gitBaselineSha256": "996473952c6e688aca1de45d0ce59568a02dece3084259506e652c3e7b634e55",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/figure-panel.schema.json",
+      "originalBytes": 1240,
+      "currentBytes": 1240,
+      "originalSha256": "255ef46cc07dde69b8054bd0714a271b89a66986c0f0961434dcee344920c8f7",
+      "currentSha256": "255ef46cc07dde69b8054bd0714a271b89a66986c0f0961434dcee344920c8f7",
+      "gitBaselineSha256": "255ef46cc07dde69b8054bd0714a271b89a66986c0f0961434dcee344920c8f7",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/knowledge-graph.schema.json",
+      "originalBytes": 7836,
+      "currentBytes": 7836,
+      "originalSha256": "cb711cd7801dc9796f0dd347d921389b343fc20458affe71c2154e34185ef9c8",
+      "currentSha256": "cb711cd7801dc9796f0dd347d921389b343fc20458affe71c2154e34185ef9c8",
+      "gitBaselineSha256": "cb711cd7801dc9796f0dd347d921389b343fc20458affe71c2154e34185ef9c8",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/lean-audit.schema.json",
+      "originalBytes": 1462,
+      "currentBytes": 1462,
+      "originalSha256": "db98c4471aabf43412dbc2fafbe45f6ea1b4ca5cba61861ef9a59c99644513c4",
+      "currentSha256": "db98c4471aabf43412dbc2fafbe45f6ea1b4ca5cba61861ef9a59c99644513c4",
+      "gitBaselineSha256": "db98c4471aabf43412dbc2fafbe45f6ea1b4ca5cba61861ef9a59c99644513c4",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/smoothing-state.schema.json",
+      "originalBytes": 2047,
+      "currentBytes": 2047,
+      "originalSha256": "d5494291aaa4b0e9de612d4577961517e96ef2c5248bcd78f2a7c08ed5da7512",
+      "currentSha256": "d5494291aaa4b0e9de612d4577961517e96ef2c5248bcd78f2a7c08ed5da7512",
+      "gitBaselineSha256": "d5494291aaa4b0e9de612d4577961517e96ef2c5248bcd78f2a7c08ed5da7512",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "data/schemas/sources.schema.json",
+      "originalBytes": 6205,
+      "currentBytes": 6205,
+      "originalSha256": "6aeacbdf286e66da2674a04fe4f066e12436c41ec7ca0f43c65f1e2095ac07d8",
+      "currentSha256": "6aeacbdf286e66da2674a04fe4f066e12436c41ec7ca0f43c65f1e2095ac07d8",
+      "gitBaselineSha256": "6aeacbdf286e66da2674a04fe4f066e12436c41ec7ca0f43c65f1e2095ac07d8",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/Audit.lean",
+      "originalBytes": 13511,
+      "currentBytes": 13511,
+      "originalSha256": "8faa626921a061db1feb56571a3f9f447022c5331f60fee9c9752c18983e1846",
+      "currentSha256": "8faa626921a061db1feb56571a3f9f447022c5331f60fee9c9752c18983e1846",
+      "gitBaselineSha256": "8faa626921a061db1feb56571a3f9f447022c5331f60fee9c9752c18983e1846",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab.lean",
+      "originalBytes": 435,
+      "currentBytes": 435,
+      "originalSha256": "66ca6a2f3e2eeb11255a28ee215c6510750a640cd0cb292edfc5a765898f5918",
+      "currentSha256": "66ca6a2f3e2eeb11255a28ee215c6510750a640cd0cb292edfc5a765898f5918",
+      "gitBaselineSha256": "66ca6a2f3e2eeb11255a28ee215c6510750a640cd0cb292edfc5a765898f5918",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/AnnularBraid.lean",
+      "originalBytes": 7236,
+      "currentBytes": 7236,
+      "originalSha256": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e",
+      "currentSha256": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e",
+      "gitBaselineSha256": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/AnnularStateSum.lean",
+      "originalBytes": 6677,
+      "currentBytes": 6677,
+      "originalSha256": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337",
+      "currentSha256": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337",
+      "gitBaselineSha256": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/Braid.lean",
+      "originalBytes": 1965,
+      "currentBytes": 1965,
+      "originalSha256": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3",
+      "currentSha256": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3",
+      "gitBaselineSha256": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/BraidGluing.lean",
+      "originalBytes": 21506,
+      "currentBytes": 21506,
+      "originalSha256": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4",
+      "currentSha256": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4",
+      "gitBaselineSha256": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/BraidMatching.lean",
+      "originalBytes": 13354,
+      "currentBytes": 13354,
+      "originalSha256": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff",
+      "currentSha256": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff",
+      "gitBaselineSha256": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/BraidState.lean",
+      "originalBytes": 14377,
+      "currentBytes": 14377,
+      "originalSha256": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277",
+      "currentSha256": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277",
+      "gitBaselineSha256": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/Certificates.lean",
+      "originalBytes": 3223,
+      "currentBytes": 3223,
+      "originalSha256": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b",
+      "currentSha256": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b",
+      "gitBaselineSha256": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/FiniteConnectivity.lean",
+      "originalBytes": 9624,
+      "currentBytes": 9624,
+      "originalSha256": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04",
+      "currentSha256": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04",
+      "gitBaselineSha256": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/Gluing.lean",
+      "originalBytes": 17346,
+      "currentBytes": 17346,
+      "originalSha256": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74",
+      "currentSha256": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74",
+      "gitBaselineSha256": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/GluingAssociativity.lean",
+      "originalBytes": 32125,
+      "currentBytes": 32125,
+      "originalSha256": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4",
+      "currentSha256": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4",
+      "gitBaselineSha256": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/GluingClosure.lean",
+      "originalBytes": 6377,
+      "currentBytes": 6377,
+      "originalSha256": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d",
+      "currentSha256": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d",
+      "gitBaselineSha256": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/GluingIdentity.lean",
+      "originalBytes": 6846,
+      "currentBytes": 6846,
+      "originalSha256": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8",
+      "currentSha256": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8",
+      "gitBaselineSha256": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/GluingPaths.lean",
+      "originalBytes": 11210,
+      "currentBytes": 11210,
+      "originalSha256": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc",
+      "currentSha256": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc",
+      "gitBaselineSha256": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/GluingPlanarity.lean",
+      "originalBytes": 17959,
+      "currentBytes": 17959,
+      "originalSha256": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223",
+      "currentSha256": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223",
+      "gitBaselineSha256": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/LessonExamples.lean",
+      "originalBytes": 4031,
+      "currentBytes": 4031,
+      "originalSha256": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578",
+      "currentSha256": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578",
+      "gitBaselineSha256": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/MatchingAlgebra.lean",
+      "originalBytes": 7722,
+      "currentBytes": 7722,
+      "originalSha256": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733",
+      "currentSha256": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733",
+      "gitBaselineSha256": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/MatchingConnectivity.lean",
+      "originalBytes": 3331,
+      "currentBytes": 3331,
+      "originalSha256": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b",
+      "currentSha256": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b",
+      "gitBaselineSha256": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/MatchingStates.lean",
+      "originalBytes": 8044,
+      "currentBytes": 8044,
+      "originalSha256": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7",
+      "currentSha256": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7",
+      "gitBaselineSha256": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/MatchingSurgery.lean",
+      "originalBytes": 15402,
+      "currentBytes": 15402,
+      "originalSha256": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e",
+      "currentSha256": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e",
+      "gitBaselineSha256": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/PortDiagram.lean",
+      "originalBytes": 34693,
+      "currentBytes": 34693,
+      "originalSha256": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b",
+      "currentSha256": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b",
+      "gitBaselineSha256": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingCheck.lean",
+      "originalBytes": 11903,
+      "currentBytes": 11903,
+      "originalSha256": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9",
+      "currentSha256": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9",
+      "gitBaselineSha256": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingWeight.lean",
+      "originalBytes": 3274,
+      "currentBytes": 3274,
+      "originalSha256": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119",
+      "currentSha256": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119",
+      "gitBaselineSha256": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/StateWiring.lean",
+      "originalBytes": 6246,
+      "currentBytes": 6246,
+      "originalSha256": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98",
+      "currentSha256": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98",
+      "gitBaselineSha256": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/Tangle.lean",
+      "originalBytes": 15836,
+      "currentBytes": 15836,
+      "originalSha256": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50",
+      "currentSha256": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50",
+      "gitBaselineSha256": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/TemperleyLieb.lean",
+      "originalBytes": 3106,
+      "currentBytes": 3106,
+      "originalSha256": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53",
+      "currentSha256": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53",
+      "gitBaselineSha256": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/TwoStrand.lean",
+      "originalBytes": 8470,
+      "currentBytes": 8470,
+      "originalSha256": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e",
+      "currentSha256": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e",
+      "gitBaselineSha256": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/VerticalStack.lean",
+      "originalBytes": 4255,
+      "currentBytes": 4255,
+      "originalSha256": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b",
+      "currentSha256": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b",
+      "gitBaselineSha256": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/KnotLab/VerticalUnit.lean",
+      "originalBytes": 11305,
+      "currentBytes": 11305,
+      "originalSha256": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736",
+      "currentSha256": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736",
+      "gitBaselineSha256": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/Main.lean",
+      "originalBytes": 4764,
+      "currentBytes": 4764,
+      "originalSha256": "ead2ea0121486e7071aa1585e96f0da297b08c13e5f8a780da05d94dad4206b7",
+      "currentSha256": "ead2ea0121486e7071aa1585e96f0da297b08c13e5f8a780da05d94dad4206b7",
+      "gitBaselineSha256": "ead2ea0121486e7071aa1585e96f0da297b08c13e5f8a780da05d94dad4206b7",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/lake-manifest.json",
+      "originalBytes": 3099,
+      "currentBytes": 3099,
+      "originalSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+      "currentSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+      "gitBaselineSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "originalBytes": 262,
+      "currentBytes": 262,
+      "originalSha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+      "currentSha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+      "gitBaselineSha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "formalization/lean-toolchain",
+      "originalBytes": 25,
+      "currentBytes": 25,
+      "originalSha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+      "currentSha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+      "gitBaselineSha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "package-lock.json",
+      "originalBytes": 49750,
+      "currentBytes": 49750,
+      "originalSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+      "currentSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+      "gitBaselineSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "package.json",
+      "originalBytes": 1450,
+      "currentBytes": 1450,
+      "originalSha256": "ac80181632f172723ef1377637ac0ea077a7098ea58c82c331c9532ac0be475c",
+      "currentSha256": "ac80181632f172723ef1377637ac0ea077a7098ea58c82c331c9532ac0be475c",
+      "gitBaselineSha256": "ac80181632f172723ef1377637ac0ea077a7098ea58c82c331c9532ac0be475c",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/certificate-engine/r2.ts",
+      "originalBytes": 4138,
+      "currentBytes": 4138,
+      "originalSha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909",
+      "currentSha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909",
+      "gitBaselineSha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/certificate-engine/smoothing.ts",
+      "originalBytes": 520,
+      "currentBytes": 520,
+      "originalSha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066",
+      "currentSha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066",
+      "gitBaselineSha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/diagram-engine/diagram.ts",
+      "originalBytes": 6663,
+      "currentBytes": 6663,
+      "originalSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213",
+      "currentSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213",
+      "gitBaselineSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/diagram-engine/tangle.ts",
+      "originalBytes": 4793,
+      "currentBytes": 4793,
+      "originalSha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f",
+      "currentSha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f",
+      "gitBaselineSha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/geometry-engine/embedding.ts",
+      "originalBytes": 6796,
+      "currentBytes": 6796,
+      "originalSha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a",
+      "currentSha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a",
+      "gitBaselineSha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/geometry-engine/projection.ts",
+      "originalBytes": 7319,
+      "currentBytes": 7319,
+      "originalSha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1",
+      "currentSha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1",
+      "gitBaselineSha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/geometry-engine/rii.ts",
+      "originalBytes": 11418,
+      "currentBytes": 11418,
+      "originalSha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0",
+      "currentSha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0",
+      "gitBaselineSha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knot-model/braid.ts",
+      "originalBytes": 2911,
+      "currentBytes": 2911,
+      "originalSha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e",
+      "currentSha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e",
+      "gitBaselineSha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knot-model/diagram.ts",
+      "originalBytes": 1402,
+      "currentBytes": 1402,
+      "originalSha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa",
+      "currentSha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa",
+      "gitBaselineSha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knowledge-engine/curriculum.ts",
+      "originalBytes": 1755,
+      "currentBytes": 1755,
+      "originalSha256": "0f40f8607771ceab9d09b7935b7617b318b44ec6eaa953130de717acd662a44f",
+      "currentSha256": "0f40f8607771ceab9d09b7935b7617b318b44ec6eaa953130de717acd662a44f",
+      "gitBaselineSha256": "0f40f8607771ceab9d09b7935b7617b318b44ec6eaa953130de717acd662a44f",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knowledge-engine/knowledge.ts",
+      "originalBytes": 7094,
+      "currentBytes": 7094,
+      "originalSha256": "342277b5e144aa8df2587dc54f806dee57f7c5f5af9453b02820c426ca1f53f2",
+      "currentSha256": "342277b5e144aa8df2587dc54f806dee57f7c5f5af9453b02820c426ca1f53f2",
+      "gitBaselineSha256": "342277b5e144aa8df2587dc54f806dee57f7c5f5af9453b02820c426ca1f53f2",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knowledge-engine/search.ts",
+      "originalBytes": 1906,
+      "currentBytes": 1906,
+      "originalSha256": "712eede06932f6f2bf2757d0ef6db491159a48e54b4130e556c63b53c7eaa17f",
+      "currentSha256": "712eede06932f6f2bf2757d0ef6db491159a48e54b4130e556c63b53c7eaa17f",
+      "gitBaselineSha256": "712eede06932f6f2bf2757d0ef6db491159a48e54b4130e556c63b53c7eaa17f",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/knowledge-engine/sources.ts",
+      "originalBytes": 1711,
+      "currentBytes": 1711,
+      "originalSha256": "c5a2685f07eb9739fd63aca32d999235b1aec227f74317cdc2d9f365cd71d876",
+      "currentSha256": "c5a2685f07eb9739fd63aca32d999235b1aec227f74317cdc2d9f365cd71d876",
+      "gitBaselineSha256": "c5a2685f07eb9739fd63aca32d999235b1aec227f74317cdc2d9f365cd71d876",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/math-core/disjoint-set.ts",
+      "originalBytes": 613,
+      "currentBytes": 613,
+      "originalSha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95",
+      "currentSha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95",
+      "gitBaselineSha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/math-core/laurent.ts",
+      "originalBytes": 4224,
+      "currentBytes": 4224,
+      "originalSha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b",
+      "currentSha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b",
+      "gitBaselineSha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/polynomial-engine/alexander.ts",
+      "originalBytes": 4648,
+      "currentBytes": 4648,
+      "originalSha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d",
+      "currentSha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d",
+      "gitBaselineSha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/polynomial-engine/bracket.ts",
+      "originalBytes": 4013,
+      "currentBytes": 4013,
+      "originalSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+      "currentSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+      "gitBaselineSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/polynomial-engine/calculation.ts",
+      "originalBytes": 3034,
+      "currentBytes": 3034,
+      "originalSha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8",
+      "currentSha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8",
+      "gitBaselineSha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    },
+    {
+      "path": "packages/polynomial-engine/tangle-bracket.ts",
+      "originalBytes": 3740,
+      "currentBytes": 3740,
+      "originalSha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c",
+      "currentSha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c",
+      "gitBaselineSha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c",
+      "matchesOriginal": true,
+      "matchesGitBaseline": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "kind": "development-fix-verification",
+  "recordedUtc": "2026-12-05T16:22:48.888939+00:00",
+  "original08File": "data/knowledge/iteration-08/history-research.json",
+  "original08UnchangedFromInput": true,
+  "original08Sha256": "e67ebf261b2366473b4cbb1c854d362d071c4fb5c99d75003e6363617a8d3e0d",
+  "current09File": "data/knowledge/iteration-09/history-research.json",
+  "changedHistoryPaths": [
+    "/iteration",
+    "/updatedUtc",
+    "/purpose",
+    "/relations/2/conditions/3",
+    "/relations/2/locator",
+    "/relations/2/implementation",
+    "/relations/3/conditions/0",
+    "/substitutions/0/status",
+    "/substitutions/1/status",
+    "/workedExamples/5/scope",
+    "/existenceUniqueness/projectStatus",
+    "/comparison/rule",
+    "/comparison/currentFixture",
+    "/comparison/fixtureStatus",
+    "/limitations/4",
+    "/evidence/curriculumAudit"
+  ],
+  "idsAndOrderPreserved": true,
+  "currentReferenceFixture": "evidence/iteration-09/invariant-reference.json",
+  "codeAndDataFiles": [
+    {
+      "path": "apps/web/src/components/InvariantHistory.tsx",
+      "sha256": "b0521d8eb5eedb3a82fb3a3e6ee32b0464e6dbd938f8e120846b034a6c9ba065"
+    },
+    {
+      "path": "apps/web/src/components/TheoremRegistryView.tsx",
+      "sha256": "b425b431f2e10f4a3c863a7c103e52d3e1179c2be1b740c4305db1d27764aefb"
+    },
+    {
+      "path": "apps/web/src/components/KnowledgeLab.tsx",
+      "sha256": "b6ee8b57bfb2eb78cb09738b191add03cd9e849cdd2c36ec2ff4833f225d15ee"
+    },
+    {
+      "path": "data/knowledge/iteration-09/history-research.json",
+      "sha256": "ae77a8b27731bab6be09a3aa7952a4a2b7e5824659c01c48694c98b4c6dc5626"
+    },
+    {
+      "path": "data/schemas/invariant-history.schema.json",
+      "sha256": "9b9a1a3f5a892464c519c45ec98b92c8410b8e472478bf433b889cd6834f3c69"
+    },
+    {
+      "path": "scripts/validate-invariant-history.mjs",
+      "sha256": "8d1c1ff9826ba9d76216aa1e9907aaf361eb65bcac2b2d4130e065043c0288a5"
+    },
+    {
+      "path": "tests/e2e/proof-trace-acceptance.spec.ts",
+      "sha256": "e0ffba2b8a536eadcd20abed0f1c2e58038eb9a806f7df6dc271d17e6b17f6dd"
+    }
+  ],
+  "observedCommandExitCodes": {
+    "typecheck.log": 0,
+    "data-validate.log": 0,
+    "browser.log": 0,
+    "typecheck-v2.log": 0,
+    "history-validate-v2.log": 0,
+    "browser-v2.log": 1,
+    "browser-v3.log": 0,
+    "typecheck-v3.log": 0
+  },
+  "failureAndFix": "browser-v2 matched two .proof-scope paragraphs; actual displayed revision text was correct. Narrowed the selector by its specific text. Failed trace/screenshot kept in browser-v2-failure-artifacts.",
+  "lastBrowserResult": "1 passed; existing history test includes current cofactor C/Lean gap, original proposition link, no obsolete D wording, editable-input scope, revision counts, 390px light/dark and five proof pages.",
+  "artifactOutput": "All proof-trace screenshots and native receipt JSON use per-test info.outputPath; development config contains separate port4193 and output directory.",
+  "finalReleaseScope": "These are development fix results. Root must regenerate/build, refreeze and run candidate and independent release gates."
+}

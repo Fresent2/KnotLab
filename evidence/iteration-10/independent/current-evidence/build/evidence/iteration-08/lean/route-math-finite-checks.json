@@ -1,0 +1,265 @@
+{
+  "implementation": "Independent Python integer/Fraction arithmetic and source parsing; no production imports.",
+  "scope": "Finite displayed four-port closure, SVG arrow geometry, and coefficient examples only. Not a browser test, general Kauffman evaluator, or topology proof.",
+  "sourceFiles": [
+    {
+      "path": "apps/web/src/components/invariant-route-model.ts",
+      "sha256": "36e4e4a0f8ac677759152c7a7f7ed836a06e845007498fb87d5e7af9a9624df5"
+    },
+    {
+      "path": "apps/web/src/components/InvariantRoutes.tsx",
+      "sha256": "884416e796cfd51aa82c93164f0c5902fae4c4bf47cac43c77f900b823f84b5d"
+    }
+  ],
+  "checks": [
+    {
+      "name": "same-outside closure: crossing",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "same-outside closure: zero",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "same-outside closure: infinity",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "over02 writhe sign",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "over13 writhe sign",
+      "actual": -1,
+      "expected": -1,
+      "passed": true
+    },
+    {
+      "name": "one globally oriented closed component",
+      "actual": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "expected": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "right arrow follows the exact outside cubic downward",
+      "actual": [
+        [
+          "4264/25",
+          "1924/25"
+        ],
+        [
+          "4288/25",
+          "406/5"
+        ],
+        [
+          "172",
+          "428/5"
+        ],
+        [
+          "172",
+          "90"
+        ]
+      ],
+      "expected": [
+        [
+          "4264/25",
+          "1924/25"
+        ],
+        [
+          "4288/25",
+          "406/5"
+        ],
+        [
+          "172",
+          "428/5"
+        ],
+        [
+          "172",
+          "90"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "left arrow follows the exact outside cubic downward",
+      "actual": [
+        [
+          "8",
+          "90"
+        ],
+        [
+          "8",
+          "472/5"
+        ],
+        [
+          "212/25",
+          "494/5"
+        ],
+        [
+          "236/25",
+          "2576/25"
+        ]
+      ],
+      "expected": [
+        [
+          "8",
+          "90"
+        ],
+        [
+          "8",
+          "472/5"
+        ],
+        [
+          "212/25",
+          "494/5"
+        ],
+        [
+          "236/25",
+          "2576/25"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "actual source extra-circle expression",
+      "actual": [
+        [
+          -1,
+          -1,
+          "1"
+        ],
+        [
+          0,
+          0,
+          "-1"
+        ],
+        [
+          1,
+          -1,
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          -1,
+          "1"
+        ],
+        [
+          0,
+          0,
+          "-1"
+        ],
+        [
+          1,
+          -1,
+          "1"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "original sum-skein coefficient identity",
+      "actual": [
+        [
+          -1,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "1"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "coefficient normalization at writhe -1",
+      "actual": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "coefficient normalization at writhe 0",
+      "actual": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "coefficient normalization at writhe 1",
+      "actual": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "count": 13,
+  "passed": true,
+  "humanReviewers": 0
+}

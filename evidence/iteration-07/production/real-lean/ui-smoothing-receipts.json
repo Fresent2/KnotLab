@@ -1,0 +1,190 @@
+{
+  "mocked": false,
+  "productionPreview": true,
+  "observed": [
+    {
+      "state": "AAA",
+      "submitted": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 2,
+          "word": [
+            1,
+            1,
+            1
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 1,
+              "incoming": [
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 3,
+              "to": 7
+            },
+            {
+              "from": 5,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 2
+            },
+            {
+              "from": 0,
+              "to": 6
+            },
+            {
+              "from": 4,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            1,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ]
+      },
+      "reply": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 2
+      }
+    },
+    {
+      "state": "ABA",
+      "submitted": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 2,
+          "word": [
+            1,
+            1,
+            1
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 1,
+              "incoming": [
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 3,
+              "to": 7
+            },
+            {
+              "from": 5,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 2
+            },
+            {
+              "from": 0,
+              "to": 6
+            },
+            {
+              "from": 4,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "B",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            1,
+            "1"
+          ]
+        ]
+      },
+      "reply": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 1
+      }
+    }
+  ]
+}

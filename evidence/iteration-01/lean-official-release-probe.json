@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-03T15:40:05.903447+00:00",
+  "installed": {
+    "elan": null,
+    "lean": null,
+    "lake": null
+  },
+  "probes": [
+    {
+      "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz",
+      "status": 200,
+      "content_length": "5350019",
+      "redirect_host": "release-assets.githubusercontent.com"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst",
+      "status": 200,
+      "content_length": "459625674",
+      "redirect_host": "release-assets.githubusercontent.com"
+    },
+    {
+      "url": "https://api.github.com/repos/leanprover/elan/releases/tags/v4.5.0",
+      "status": 200,
+      "content_length": "10192",
+      "redirect_host": "api.github.com"
+    }
+  ]
+}

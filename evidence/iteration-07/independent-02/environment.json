@@ -1,0 +1,37 @@
+{
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+  "checkedUtc": "2026-12-05T04:56:24.861242+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "versions": [
+    {
+      "argv": [
+        "node",
+        "--version"
+      ],
+      "exitCode": 0,
+      "stdout": "v24.22.3\n"
+    },
+    {
+      "argv": [
+        "python3",
+        "--version"
+      ],
+      "exitCode": 0,
+      "stdout": "Python 3.12.16\n"
+    },
+    {
+      "argv": [
+        "/workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean",
+        "--version"
+      ],
+      "exitCode": 0,
+      "stdout": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)\n"
+    }
+  ],
+  "runnerPath": "evidence/iteration-07/run-release-gates.py",
+  "runnerSHA256": "e3394d3f6f066502903e16acba0ecd4ef2c1f18747dc43a5c845f1aeafda1b75",
+  "sameExecutionHost": true,
+  "browserStartedByThisBuildReview": false,
+  "humanParticipants": 0
+}

@@ -1,0 +1,476 @@
+{
+  "recordedUtc": "2026-12-06T06:29:48.980446+00:00",
+  "baseline": "KnotLab-Iteration-09.zip",
+  "scope": "Source and locks only; historical evidence guard is running separately.",
+  "groups": {
+    "mathematicalKernels": {
+      "files": 42,
+      "changes": [],
+      "identities": [
+        {
+          "path": "packages/certificate-engine/fox.ts",
+          "bytes": 8360,
+          "sha256": "c113eef3aea4634b1db01a6747be973b8cace40c3caf40c5ce45246971d7474b"
+        },
+        {
+          "path": "packages/certificate-engine/r2.ts",
+          "bytes": 4138,
+          "sha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909"
+        },
+        {
+          "path": "packages/certificate-engine/r3.ts",
+          "bytes": 4957,
+          "sha256": "e7f3b2b6e0b64ca17940c5164097ada62195a6c716ae3e2fc5308628558c0ba5"
+        },
+        {
+          "path": "packages/certificate-engine/smoothing.ts",
+          "bytes": 520,
+          "sha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066"
+        },
+        {
+          "path": "packages/diagram-engine/diagram.ts",
+          "bytes": 6663,
+          "sha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213"
+        },
+        {
+          "path": "packages/diagram-engine/seifert.ts",
+          "bytes": 6471,
+          "sha256": "ef4eaea291f2cb95b1bb0fdb82077928425814e1eed424d78733c3774d0de681"
+        },
+        {
+          "path": "packages/diagram-engine/tangle.ts",
+          "bytes": 4793,
+          "sha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f"
+        },
+        {
+          "path": "packages/geometry-engine/crossing-neighborhood.ts",
+          "bytes": 2734,
+          "sha256": "e62fa2a70fe8cbe9269b935680b6aa9b5c21fe9c8fea75bf8ae63217d1db3fa6"
+        },
+        {
+          "path": "packages/geometry-engine/drawing-examples.ts",
+          "bytes": 3710,
+          "sha256": "6cc617ba42a97a6e79591550334d234396e781b15818452c9f4dc7935a917d3e"
+        },
+        {
+          "path": "packages/geometry-engine/drawing-ri.ts",
+          "bytes": 10903,
+          "sha256": "7368ba7815d9f17fdb1ead198c604c3a245db7c9da18aff5ba4133e1ff556177"
+        },
+        {
+          "path": "packages/geometry-engine/drawing.ts",
+          "bytes": 16598,
+          "sha256": "90b2900152a6dbbb5d43ce747a7d1c89b9552f9a37d4e1d6b05e0043e9f321d6"
+        },
+        {
+          "path": "packages/geometry-engine/embedding.ts",
+          "bytes": 6796,
+          "sha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a"
+        },
+        {
+          "path": "packages/geometry-engine/projection.ts",
+          "bytes": 7319,
+          "sha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1"
+        },
+        {
+          "path": "packages/geometry-engine/rii.ts",
+          "bytes": 11418,
+          "sha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0"
+        },
+        {
+          "path": "packages/geometry-engine/seifert-band.ts",
+          "bytes": 910,
+          "sha256": "ede955afafcf5102be562120a9991f914ce5e50fd0f75f72f42ace2e6b962de2"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-examples.ts",
+          "bytes": 3502,
+          "sha256": "7c0d87ef90357a0923fb43262974311fdcc0b3b2e4a01faf76001181b122bdea"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-projection-witness.ts",
+          "bytes": 12896,
+          "sha256": "8149a080be10fea54955c9f26be664587be36e4e850936e140c8934f5cbb6e1d"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-projection.ts",
+          "bytes": 12612,
+          "sha256": "80c3ee9803a8a8e2846e47381ed13f9c561e8cb22e8ed651fd5d40b20eeb0545"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-validation.ts",
+          "bytes": 7381,
+          "sha256": "ae349ce9e2da3ec6251feaeeed6a22f64fa1a9df517080d9474bd139191d0a88"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-witness-exact.ts",
+          "bytes": 7420,
+          "sha256": "e67ae45959af464d21f3a39a312e39095467ee7dc36a2e482c2011ab39be5bbb"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-witness-fixtures.ts",
+          "bytes": 2235,
+          "sha256": "2064b5945b5541b4821dcf6ad9d64b685444914635553db98400f64f0d2071d5"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-witness-model.ts",
+          "bytes": 3775,
+          "sha256": "c9f995d0832937c0cf8d5cef0a6ec570d9afafd077fa1f02614dd480512460b2"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-witness-types.ts",
+          "bytes": 3869,
+          "sha256": "fba513a85401f8caeb452d88ab48e478352d3cbbe4973b00eae87647461c316a"
+        },
+        {
+          "path": "packages/geometry-engine/spatial-witness.ts",
+          "bytes": 12314,
+          "sha256": "f564924a9235c6966d301dbb995f1a0e7c17740471cf3a1f9512f784a9a1a2a3"
+        },
+        {
+          "path": "packages/geometry-engine/spatial.ts",
+          "bytes": 9537,
+          "sha256": "f74edd319ebccfdfa9280e19ecac76f1f6ad4dd6e4321e6b9500c5934a064138"
+        },
+        {
+          "path": "packages/knot-model/braid.ts",
+          "bytes": 2911,
+          "sha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e"
+        },
+        {
+          "path": "packages/knot-model/diagram.ts",
+          "bytes": 1402,
+          "sha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa"
+        },
+        {
+          "path": "packages/math-core/disjoint-set.ts",
+          "bytes": 613,
+          "sha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95"
+        },
+        {
+          "path": "packages/math-core/laurent.ts",
+          "bytes": 4224,
+          "sha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b"
+        },
+        {
+          "path": "packages/polynomial-engine/alexander.ts",
+          "bytes": 4648,
+          "sha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d"
+        },
+        {
+          "path": "packages/polynomial-engine/bracket.ts",
+          "bytes": 4013,
+          "sha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d"
+        },
+        {
+          "path": "packages/polynomial-engine/calculation.ts",
+          "bytes": 3034,
+          "sha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8"
+        },
+        {
+          "path": "packages/polynomial-engine/drawing-calculation.ts",
+          "bytes": 2898,
+          "sha256": "38d3e31a18286e4b368f3c9c7688710df3208194c567de0a916331800ac414d8"
+        },
+        {
+          "path": "packages/polynomial-engine/drawing-ri.ts",
+          "bytes": 2282,
+          "sha256": "0d51cc06010c84cd113a8b535f4e7118bbfbb5d4404e44f6124784a339c3a3c9"
+        },
+        {
+          "path": "packages/polynomial-engine/fox-alexander.ts",
+          "bytes": 9935,
+          "sha256": "24659835a372831c1327c81fac067004cc71b8584e3c5d881fddd49d6ac9834f"
+        },
+        {
+          "path": "packages/polynomial-engine/tangle-bracket.ts",
+          "bytes": 3740,
+          "sha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c"
+        },
+        {
+          "path": "packages/surgery-engine/diagram-wirtinger.ts",
+          "bytes": 7708,
+          "sha256": "96255dd5603edfc2060e0686eb747c0f9829b0d98be13f972ccb2dc78fa434dc"
+        },
+        {
+          "path": "packages/surgery-engine/index.ts",
+          "bytes": 107,
+          "sha256": "2e22ca10d24d49cbc389e760492e183c5b959cd47e3634eea95bf666fdc7d3e4"
+        },
+        {
+          "path": "packages/surgery-engine/integer.ts",
+          "bytes": 3361,
+          "sha256": "5b498ebe92f16a2ed5de5d26e17c21ee16aaa610fd80d262e9d79847e0ce4c1c"
+        },
+        {
+          "path": "packages/surgery-engine/slopes.ts",
+          "bytes": 2320,
+          "sha256": "2f67b0b2785888486abb779e5f9d348ef022b8ef8bb39c52b792433e55da4de3"
+        },
+        {
+          "path": "packages/surgery-engine/smith.ts",
+          "bytes": 8090,
+          "sha256": "39563dfa69121cf947a234a9f2ff5d3d4243760e8321b673efc33933ec1bcfb9"
+        },
+        {
+          "path": "packages/surgery-engine/wirtinger.ts",
+          "bytes": 7091,
+          "sha256": "46d8b9846f3a3384a53089f70bd4ae691a3f95383ecf87cf197f7111dc4820f1"
+        }
+      ]
+    },
+    "leanMathematicalModules": {
+      "files": 45,
+      "changes": [],
+      "identities": [
+        {
+          "path": "formalization/KnotLab/AnnularBraid.lean",
+          "bytes": 7236,
+          "sha256": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e"
+        },
+        {
+          "path": "formalization/KnotLab/AnnularStateSum.lean",
+          "bytes": 6677,
+          "sha256": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337"
+        },
+        {
+          "path": "formalization/KnotLab/Braid.lean",
+          "bytes": 1965,
+          "sha256": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3"
+        },
+        {
+          "path": "formalization/KnotLab/BraidGluing.lean",
+          "bytes": 21506,
+          "sha256": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4"
+        },
+        {
+          "path": "formalization/KnotLab/BraidMatching.lean",
+          "bytes": 13354,
+          "sha256": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff"
+        },
+        {
+          "path": "formalization/KnotLab/BraidState.lean",
+          "bytes": 14377,
+          "sha256": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277"
+        },
+        {
+          "path": "formalization/KnotLab/Certificates.lean",
+          "bytes": 3223,
+          "sha256": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b"
+        },
+        {
+          "path": "formalization/KnotLab/ClassicalCourse.lean",
+          "bytes": 5139,
+          "sha256": "86adedea2743b98fa602ee8c2fd1447cd508937787bedd1f2d92bcf9b93b4803"
+        },
+        {
+          "path": "formalization/KnotLab/FiniteConnectivity.lean",
+          "bytes": 9624,
+          "sha256": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04"
+        },
+        {
+          "path": "formalization/KnotLab/FoxAlexanderExamples.lean",
+          "bytes": 1897,
+          "sha256": "88e00b617fbbda535bcb60b768aa4b286d1be21a8a439d9d58b4d2f28115e135"
+        },
+        {
+          "path": "formalization/KnotLab/FoxAlgebra.lean",
+          "bytes": 6670,
+          "sha256": "332051d276d0e9ef9f91a98ec5e1fba2679fa5ee8a708cc1b22f0b8f05e27d77"
+        },
+        {
+          "path": "formalization/KnotLab/FoxCheck.lean",
+          "bytes": 8370,
+          "sha256": "8027103a94a7011539a561f41fef8890dd9617be004e364905ce82a5910f4898"
+        },
+        {
+          "path": "formalization/KnotLab/FoxCoverage.lean",
+          "bytes": 2604,
+          "sha256": "a620dd7d924d56ec01d414c714beee53f17c389ad345a38c1c0450a8d086bb0d"
+        },
+        {
+          "path": "formalization/KnotLab/FoxDerivative.lean",
+          "bytes": 9940,
+          "sha256": "9ad9a735396f5c6430c1ea6aea65ebc9bb99bee8b1757564003275f9c1d72efe"
+        },
+        {
+          "path": "formalization/KnotLab/FoxDiagram.lean",
+          "bytes": 6712,
+          "sha256": "d01a5d63076cf159a082f7137e6a938e77ff4cdb7297e309bfea4a1927c86130"
+        },
+        {
+          "path": "formalization/KnotLab/FoxJson.lean",
+          "bytes": 8811,
+          "sha256": "b15ce3fef881e10237b365bb9521414198a9ba2edcdfbeb62094b4397c149051"
+        },
+        {
+          "path": "formalization/KnotLab/Gluing.lean",
+          "bytes": 17346,
+          "sha256": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74"
+        },
+        {
+          "path": "formalization/KnotLab/GluingAssociativity.lean",
+          "bytes": 32125,
+          "sha256": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4"
+        },
+        {
+          "path": "formalization/KnotLab/GluingClosure.lean",
+          "bytes": 6377,
+          "sha256": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d"
+        },
+        {
+          "path": "formalization/KnotLab/GluingIdentity.lean",
+          "bytes": 6846,
+          "sha256": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8"
+        },
+        {
+          "path": "formalization/KnotLab/GluingPaths.lean",
+          "bytes": 11210,
+          "sha256": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc"
+        },
+        {
+          "path": "formalization/KnotLab/GluingPlanarity.lean",
+          "bytes": 17959,
+          "sha256": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223"
+        },
+        {
+          "path": "formalization/KnotLab/GroupCourse.lean",
+          "bytes": 2700,
+          "sha256": "bc76f15dd42236523b78e38fb683f6c48b53cb623af5df6d0eba7655ab57a51f"
+        },
+        {
+          "path": "formalization/KnotLab/Kauffman.lean",
+          "bytes": 4313,
+          "sha256": "107f463ab05897afd840bd1f8fb373997ba14277b8ec011b0b1d2c1b2a7a75ee"
+        },
+        {
+          "path": "formalization/KnotLab/LessonExamples.lean",
+          "bytes": 4031,
+          "sha256": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578"
+        },
+        {
+          "path": "formalization/KnotLab/LocalSkein.lean",
+          "bytes": 3832,
+          "sha256": "33f78031dc34283d1444756e873646abbe79a8e57a997f867adc13960ebfb235"
+        },
+        {
+          "path": "formalization/KnotLab/MatchingAlgebra.lean",
+          "bytes": 7722,
+          "sha256": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733"
+        },
+        {
+          "path": "formalization/KnotLab/MatchingConnectivity.lean",
+          "bytes": 3331,
+          "sha256": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b"
+        },
+        {
+          "path": "formalization/KnotLab/MatchingStates.lean",
+          "bytes": 8044,
+          "sha256": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7"
+        },
+        {
+          "path": "formalization/KnotLab/MatchingSurgery.lean",
+          "bytes": 15402,
+          "sha256": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e"
+        },
+        {
+          "path": "formalization/KnotLab/PeripheralAlgebra.lean",
+          "bytes": 2340,
+          "sha256": "255ce8537471fb3f532dabfe8bb42d0501436beeaad8dd85e9ada19bf89c0061"
+        },
+        {
+          "path": "formalization/KnotLab/PortDiagram.lean",
+          "bytes": 34693,
+          "sha256": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b"
+        },
+        {
+          "path": "formalization/KnotLab/R3Check.lean",
+          "bytes": 8710,
+          "sha256": "69c60d10ac6d6c06f5c18ac85edfbf6a520486a005e37b2ceae1885637638916"
+        },
+        {
+          "path": "formalization/KnotLab/SixPort.lean",
+          "bytes": 10600,
+          "sha256": "bf991ec119663bb946e51591b28d8b3f33f316171b20dd57654efd83fdc7d4bd"
+        },
+        {
+          "path": "formalization/KnotLab/SixPortLayers.lean",
+          "bytes": 13363,
+          "sha256": "f0141b4ee0e2fb7138aa2ec4d6bec91dd7541563ff3ca550e69d48f4faf46ee7"
+        },
+        {
+          "path": "formalization/KnotLab/SmoothingCheck.lean",
+          "bytes": 11903,
+          "sha256": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9"
+        },
+        {
+          "path": "formalization/KnotLab/SmoothingWeight.lean",
+          "bytes": 3274,
+          "sha256": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119"
+        },
+        {
+          "path": "formalization/KnotLab/StateWiring.lean",
+          "bytes": 6246,
+          "sha256": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98"
+        },
+        {
+          "path": "formalization/KnotLab/Surgery.lean",
+          "bytes": 13813,
+          "sha256": "95845725975e98aa2166ab37d5287ff4f5b15437041c68d8c4c04ddd26d9802e"
+        },
+        {
+          "path": "formalization/KnotLab/Tangle.lean",
+          "bytes": 15836,
+          "sha256": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50"
+        },
+        {
+          "path": "formalization/KnotLab/TemperleyLieb.lean",
+          "bytes": 3106,
+          "sha256": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53"
+        },
+        {
+          "path": "formalization/KnotLab/TrefoilPresentation.lean",
+          "bytes": 6368,
+          "sha256": "c60721bcca5eb8f7d7e78da5f60cacc66efee5c646ddaf06ef4759956f60e96e"
+        },
+        {
+          "path": "formalization/KnotLab/TwoStrand.lean",
+          "bytes": 8470,
+          "sha256": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e"
+        },
+        {
+          "path": "formalization/KnotLab/VerticalStack.lean",
+          "bytes": 4255,
+          "sha256": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b"
+        },
+        {
+          "path": "formalization/KnotLab/VerticalUnit.lean",
+          "bytes": 11305,
+          "sha256": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736"
+        }
+      ]
+    },
+    "pins": {
+      "files": 3,
+      "changes": [],
+      "identities": [
+        {
+          "path": "package-lock.json",
+          "bytes": 49750,
+          "sha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0"
+        },
+        {
+          "path": "formalization/lean-toolchain",
+          "bytes": 25,
+          "sha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434"
+        },
+        {
+          "path": "formalization/lake-manifest.json",
+          "bytes": 3099,
+          "sha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d"
+        }
+      ]
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/proof-traces/v1",
+  "type": "object", "additionalProperties": false,
+  "required": ["version","reviewedAt","reviewer","method","records"],
+  "properties": {
+    "version": {"const": 1}, "reviewedAt": {"type":"string"}, "reviewer": {"type":"string","minLength":1}, "method":{"type":"string","minLength":1},
+    "records":{"type":"array","minItems":3,"maxItems":6,"items":{"$ref":"#/definitions/trace"}}
+  },
+  "definitions":{
+    "text":{"type":"string","minLength":1},
+    "reference":{"type":"object","additionalProperties":false,"required":["id","reason"],"properties":{"id":{"$ref":"#/definitions/text"},"reason":{"$ref":"#/definitions/text"}}},
+    "contract":{"type":"object","additionalProperties":false,"required":["name","objects","hypotheses","conclusion","stepIds","coverage"],"properties":{"name":{"$ref":"#/definitions/text"},"objects":{"$ref":"#/definitions/text"},"hypotheses":{"$ref":"#/definitions/text"},"conclusion":{"$ref":"#/definitions/text"},"stepIds":{"type":"array","minItems":1,"uniqueItems":true,"items":{"$ref":"#/definitions/text"}},"coverage":{"$ref":"#/definitions/text"}}},
+    "gap":{"type":"object","additionalProperties":false,"required":["id","statement","status"],"properties":{"id":{"$ref":"#/definitions/text"},"statement":{"$ref":"#/definitions/text"},"status":{"$ref":"#/definitions/text"}}},
+    "trace":{"type":"object","additionalProperties":false,"required":["theoremId","route","summary","definitions","contracts","stepDependencies","gaps","demoHref","demoLabel"],"properties":{
+      "theoremId":{"$ref":"#/definitions/text"},"route":{"$ref":"#/definitions/text"},"summary":{"$ref":"#/definitions/text"},
+      "definitions":{"type":"array","minItems":1,"items":{"$ref":"#/definitions/reference"}},
+      "contracts":{"type":"array","minItems":1,"items":{"$ref":"#/definitions/contract"}},
+      "stepDependencies":{"type":"object","minProperties":1,"additionalProperties":{"type":"array","minItems":1,"items":{"$ref":"#/definitions/reference"}}},
+      "gaps":{"type":"array","items":{"$ref":"#/definitions/gap"}},"softwareLimits":{"$ref":"#/definitions/text"},
+      "demoHref":{"const":"#invariants"},"demoLabel":{"$ref":"#/definitions/text"}
+    }}
+  }
+}

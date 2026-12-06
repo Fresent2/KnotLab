@@ -1,0 +1,1960 @@
+{
+  "lessonUpdates": [
+    {
+      "id": "oriented-sign",
+      "title": "怎样判断一个交叉的符号",
+      "node": "crossing-sign-reversal",
+      "target": "writhe",
+      "body": "判断符号需要同时知道上下穿、两股方向和投影平面的定向。在选中的交叉处，先把上穿股沿箭头的切向量作为第一列，再把下穿股的切向量作为第二列，取行列式的正负。用同一张图练习三个动作：交换上下穿、只反向一股、同时反向两股；前两个让符号变号，最后一个保留符号。改变三维观察相机不等于改变数学投影。",
+      "question": "翻转这一交叉的上下穿，而保持两股方向时，符号怎样变化？",
+      "answer": "两根切向量在行列式里交换位置，符号反转。先在当前图读出一个符号，再去镜像一节比较。",
+      "formula": "\\epsilon(c)=\\operatorname{sgn}\\det(v_{\\rm over},v_{\\rm under})",
+      "basis": "Lean 的 writhe 定义读取有符号辫词；此处行列式的三条符号规则由下面的二维线性代数论证给出。工作台数值交叉仍需通过一般位置检查。",
+      "lean": [
+        "KnotLab.TwoStrand.writhe"
+      ],
+      "action": "在原图定位交叉符号",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57",
+          "supports": "writhe 校正、Jones 不变性与三叶镜像计算"
+        },
+        {
+          "sourceId": "collins-seifert-2007",
+          "locator": "§2.1, Definition 2.9, p. 5",
+          "supports": "有向交叉符号与链接数所用约定"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "已有 Lean 声明给出闭辫 writhe 的定义；任意投影向量的符号计算及几何一般位置由页面说明和算法负责。"
+      },
+      "workedExample": {
+        "title": "用两根箭头算一次正负号",
+        "input": "局部投影基取右手定向；v_over=(1,0)，v_under=(0,1)。",
+        "steps": [
+          {
+            "title": "照规定的顺序排向量",
+            "text": "两列构成单位矩阵，因此这是正交叉。",
+            "formula": "\\det\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}=1"
+          },
+          {
+            "title": "镜像只交换上下穿",
+            "text": "交换两列，行列式变为负数。若同时把两股箭头反向，则两列各乘−1，原符号恢复。",
+            "formula": "\\det(v_u,v_o)=-1,\\quad\\det(-v_o,-v_u)=1"
+          }
+        ],
+        "conclusion": "上穿顺序和方向承担不同作用，不能只凭两条线的斜率判断正负。",
+        "figure": {
+          "caption": "端口编号和箭头保持可见；左、右图只交换上下穿。",
+          "panels": [
+            [
+              "原交叉",
+              "cross-positive",
+              "按上穿、下穿的顺序读行列式。"
+            ],
+            [
+              "交换上下穿",
+              "cross-negative",
+              "两个向量互换，符号取反。"
+            ]
+          ]
+        }
+      },
+      "exercises": [
+        {
+          "question": "如果把整条有向纽结的方向反过来，所有交叉符号怎样变？",
+          "hint": "每个自交叉的两股都一起反向。",
+          "answer": "每处行列式乘(−1)²=1，符号和 writhe 均不变。对链环只反向其中一个分支时，它与其他分支的交叉会变号，不能照搬这个结论。"
+        }
+      ],
+      "pitfall": "交叉两股投影切向量共线时行列式为零，这不是“零号交叉”，而是本定义不适用的退化投影。"
+    },
+    {
+      "id": "writhe-sum",
+      "title": "把符号加成 writhe",
+      "node": "writhe",
+      "target": "writhe",
+      "body": "按当前图的交叉编号逐项列出 +1 或 −1，再做整数加法。正三叶结为 1+1+1=3；八字闭辫 [1,−2,1,−2] 为 1−1+1−1=0。writhe 依赖图式：在圆上添一个正卷曲会从 0 变成 1，所以单独的 writhe 不能作为一般纽结不变量。合法 RII 的两个新交叉符号相反，因此它不改这个和。",
+      "question": "插入一对相反的辫生成元，writhe 为什么保持？",
+      "answer": "新增两项是 +1、−1，原来各项的符号仍然相同。点每个符号可回指它的交叉。",
+      "formula": "w(D)=\\sum_{c}\\epsilon(c)",
+      "basis": "符号和的定义与受限 RII 的 writhe 保持定理都已审计。当前一般位置投影的数值取自实际图。",
+      "lean": [
+        "KnotLab.TwoStrand.writhe",
+        "KnotLab.TwoStrand.writhe_of_step"
+      ],
+      "action": "在当前图计算 writhe",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57",
+          "supports": "writhe 校正、Jones 不变性与三叶镜像计算"
+        },
+        {
+          "sourceId": "watson-ubc-2023",
+          "locator": "Lectures 17–20；Assignment 4, problem 1",
+          "supports": "从卷曲图看 bracket 与 writhe 的共同变化"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "闭辫符号和以及受限 RII 的 writhe 保持性已有审计声明；一般 RI/RIII 图式结论使用经典文献。"
+      },
+      "workedExample": {
+        "title": "三叶、八字与一对逆交叉",
+        "input": "依次选择三叶 [1,1,1] 和八字 [1,−2,1,−2]。",
+        "steps": [
+          {
+            "title": "逐处求和",
+            "text": "三叶三个正号得到3；八字两个正号、两个负号得到0。",
+            "formula": "w(3_1)=3,\\qquad w(4_1)=0"
+          },
+          {
+            "title": "加入合法局部逆对",
+            "text": "在同一前后文中插入 g,g⁻¹，两项贡献正好抵消。",
+            "formula": "w(Pgg^{-1}Q)=w(PQ)+1-1=w(PQ)",
+            "basis": "KnotLab.TwoStrand.writhe_of_step"
+          }
+        ],
+        "conclusion": "看见数值相同只核对了符号和；RII 合法性还要检查局部窗口及完整拼接。"
+      },
+      "exercises": [
+        {
+          "question": "辫词 [1,1,1,−1,1] 的交叉数和 writhe 各是多少？",
+          "hint": "长度计全部交叉，writhe 把负号计−1。",
+          "answer": "有5个交叉，w=1+1+1−1+1=3。末段−1,1是否能实际消去仍由窗口与完整输入检查决定。"
+        }
+      ],
+      "pitfall": "“writhe=0”不意味着平凡结：八字结的标准图就是反例。"
+    },
+    {
+      "id": "curl-correction",
+      "title": "一个卷曲怎样抵消",
+      "node": "curl-normalization",
+      "target": "normalize",
+      "body": "固定一根有向弧及盘外连接。在正卷曲处展开，A 平滑比直弧多一个独立圆环，B 平滑留下直弧，因此乘子是 Aδ+A⁻¹=−A³。负卷曲的 A/B 角色互换，乘子是 A+A⁻¹δ=−A⁻³。把每张图乘以 (−A³)⁻ʷ，恰好补上新增乘子的逆。这个论证解释 RI 校正；要得到经典 Jones 的完整不变性，还需 bracket 的 RII、RIII 不变性。",
+      "question": "正卷曲的两个新因子相乘得到什么？",
+      "answer": "(−A³)⁻¹ 与 −A³ 相乘为 1。这样解释校正的来源，在当前图上再算出实际用到的幂。",
+      "formula": "\\langle D_+\\rangle=-A^3\\langle D\\rangle,\\quad w(D_+)=w(D)+1,\\quad f_{D_+}=f_D",
+      "basis": "已有 Lean 定义给出归一化单项式，并有两股单交叉实例。这里完成局部因子的纸笔推导；任意空间 RI 的形式化不在现有声明范围内。",
+      "lean": [
+        "KnotLab.TwoStrand.normalization",
+        "KnotLab.TwoStrand.jones"
+      ],
+      "action": "查看当前图的 writhe 校正",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "§2",
+          "supports": "bracket 局部平滑、圆环因子与定向归一化"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57",
+          "supports": "writhe 校正、Jones 不变性与三叶镜像计算"
+        },
+        {
+          "sourceId": "akveld-eth-2019",
+          "locator": "Weeks 5–6",
+          "supports": "用态展开和卷曲校正引入 Jones"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "卷曲展开及一般 RI 的解释依文献；现有 Lean 仅有归一化定义和特定闭辫实例。"
+      },
+      "workedExample": {
+        "title": "给无交叉圆添一个正卷曲",
+        "input": "一个圆的 bracket=1、w=0。",
+        "steps": [
+          {
+            "title": "只展开卷曲处",
+            "text": "额外圆环的乘子为δ，单圈基准值为1，所以正卷曲乘子为Aδ+A⁻¹。",
+            "formula": "A(-A^2-A^{-2})+A^{-1}=-A^3"
+          },
+          {
+            "title": "加上新 writhe 的校正",
+            "text": "新图w=1，因子为(−A³)⁻¹。两个因子逐项相乘为1。",
+            "formula": "(-A^3)^{-1}(-A^3)=1"
+          },
+          {
+            "title": "再换变量",
+            "text": "常数1在A=t⁻¹⁄⁴下保持，恢复平凡纽结Jones。",
+            "formula": "V_U(t)=1"
+          }
+        ],
+        "conclusion": "卷曲改变的是图式 bracket；归一化后的值恢复为1。",
+        "figure": {
+          "caption": "同一个有向圆添正卷曲，四端口及盘外连接保持；A贯通闭成两圈，B回接闭成一圈。",
+          "panels": [
+            [
+              "原正卷曲",
+              "curl-positive",
+              "按箭头读出一个正交叉，w=1。"
+            ],
+            [
+              "A态：两圈",
+              "closed-through",
+              "A贯通接法与盘外连线组成两圈，贡献Aδ。"
+            ],
+            [
+              "B态：一圈",
+              "closed-turn",
+              "B回接接法闭成一圈，贡献A⁻¹。"
+            ],
+            [
+              "局部乘子",
+              "math",
+              "A\\delta+A^{-1}=-A^3"
+            ]
+          ]
+        }
+      },
+      "exercises": [
+        {
+          "question": "一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？",
+          "hint": "先乘三个局部因子，再算w=2−1。",
+          "answer": "bracket=(−A³)²(−A⁻³)=−A³；w=1，乘(−A³)⁻¹后等于1，故Jones=1。"
+        }
+      ],
+      "pitfall": "工作台当前只交互支持受限闭辫 RII。读懂 RI 因子不表示软件已经提供任意 RI 拖动或 Lean 证书。"
+    },
+    {
+      "id": "jones-normalize",
+      "title": "把 bracket 乘上归一化因子",
+      "node": "jones-term-trace",
+      "target": "normalize",
+      "body": "正三叶结的 bracket 已合并为 −A⁵−A⁻³+A⁻⁷。由原图读出 w=3，校正因子是 −A⁻⁹。系数都乘−1，指数都加−9，三项便成为 A⁻⁴+A⁻¹²−A⁻¹⁶。下面把整条计算走完。Jones 原始代数构造用满足闭包条件的特殊迹；本工作台采用更便于手算的 bracket 路径，不能用 Burau 矩阵的普通迹替代这一步。",
+      "question": "三叶结最后一项 +A⁻⁷ 乘这个因子后是什么？",
+      "answer": "系数变成 −1，两个幂指数相加得 −16，所以这一项是 −A⁻¹⁶。",
+      "formula": "f_D(A)=(-A^3)^{-w(D)}\\langle D\\rangle",
+      "basis": "环带 Jones 定义给出乘法。教学定理验证三个正交叉的具体 Laurent 等式。",
+      "lean": [
+        "KnotLab.AnnularBraid.jones",
+        "KnotLab.LessonExamples.trefoilNormalization"
+      ],
+      "action": "计算当前图的归一化",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "§2",
+          "supports": "bracket 局部平滑、圆环因子与定向归一化"
+        },
+        {
+          "sourceId": "jones-survey-2005",
+          "locator": "§1, pp. 1–4",
+          "supports": "三叶结例值、writhe 校正及镜像"
+        },
+        {
+          "sourceId": "jones-hecke-1987",
+          "locator": "§5, Theorem 5.1；§6, Definition 6.1",
+          "supports": "代数迹构造的边界；本课实际使用 bracket 路径"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "特定三叶 Laurent 归一化已有 Lean 定理；当前输入的所有 TypeScript 系数并未自动获得整个 Jones 的 Lean 回执。"
+      },
+      "workedExample": {
+        "title": "正三叶结：八态合并后逐项得到 Jones",
+        "input": "闭辫 {\"strands\":2,\"word\":[1,1,1]}；项目规定 A=t⁻¹⁄⁴。",
+        "steps": [
+          {
+            "title": "读图和定向",
+            "text": "三个生成元都是正号；在原图点C₁、C₂、C₃依次核对。",
+            "formula": "w=1+1+1=3",
+            "basis": "writhe"
+          },
+          {
+            "title": "从完整状态取得 bracket",
+            "text": "AAA贡献−A⁵−A；三个仅含一个B的状态各贡献A；三个含两个B的状态各贡献−A−A⁻³；BBB贡献A+2A⁻³+A⁻⁷。按同次幂合并。",
+            "formula": "\\langle D\\rangle=-A^5-A^{-3}+A^{-7}",
+            "basis": "bracket",
+            "references": [
+              {
+                "sourceId": "kauffman-state-models-1987",
+                "locator": "§2",
+                "supports": "bracket 局部平滑、圆环因子与定向归一化"
+              }
+            ]
+          },
+          {
+            "title": "固定唯一的校正因子",
+            "text": "用原图w=3取因子。这个乘子要乘到每一个已合并的 bracket 项上。",
+            "formula": "(-A^3)^{-3}=-A^{-9}",
+            "basis": "KnotLab.AnnularBraid.jones"
+          },
+          {
+            "title": "第一项与中间项",
+            "text": "负系数乘负系数变正；指数相加。",
+            "formula": "(-A^5)(-A^{-9})=A^{-4},\\qquad(-A^{-3})(-A^{-9})=A^{-12}"
+          },
+          {
+            "title": "追踪最后一项",
+            "text": "BBB中的δ²最低A幂贡献+A⁻⁷；乘校正后产生−A⁻¹⁶。页面点Jones末项可返回这条指数链。",
+            "formula": "A^{-3}\\delta^2\\supset A^{-7},\\qquad A^{-7}(-A^{-9})=-A^{-16}"
+          },
+          {
+            "title": "逐项换元并核对",
+            "text": "把每个A指数乘−1/4，系数不变。再检查V(1)=1。",
+            "formula": "V_{3_1}(t)=t+t^3-t^4,\\qquad V_{3_1}(1)=1",
+            "basis": "KnotLab.LessonExamples.trefoilNormalization",
+            "references": [
+              {
+                "sourceId": "jones-survey-2005",
+                "locator": "§1, pp. 1–4",
+                "supports": "三叶结例值、writhe 校正及镜像"
+              }
+            ]
+          }
+        ],
+        "conclusion": "已经走完原图符号、八态合并、校正单项式和三项换元；末项的负号来自 writhe 校正，四次幂来自−16乘−1/4。",
+        "figure": {
+          "caption": "三幅图保持同一条正三叶结及w=3；公式追踪的是同一个原始项。",
+          "panels": [
+            [
+              "原图读正号",
+              "trefoil-signs",
+              "C₁、C₂、C₃均为+1。"
+            ],
+            [
+              "归一化前",
+              "math",
+              "+A^{-7}"
+            ],
+            [
+              "乘校正再换元",
+              "math",
+              "A^{-7}(-A^{-9})=-A^{-16}\\mapsto-t^4"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      },
+      "exercises": [
+        {
+          "question": "不看答案，把三叶 bracket 的中间项−A⁻³沿整条链算到t变量。",
+          "hint": "先乘−A⁻⁹，再把所得指数乘−1/4。",
+          "answer": "(−A⁻³)(−A⁻⁹)=A⁻¹²，A⁻¹²↦t³。系数为+1，不能把负A指数误读成负系数。"
+        },
+        {
+          "question": "若把归一化因子错写为−A⁹，哪一步能立即发现错误？",
+          "hint": "正卷曲使bracket多乘−A³，校正必须多乘其逆。",
+          "answer": "错误因子会把新增卷曲再放大，无法使f_D在RI下保持。局部卷曲例提供了独立于三叶答案的检查。"
+        }
+      ],
+      "pitfall": "writhe 必须来自未平滑的原图。平滑图已经没有原来的交叉，不能在那里重新取 w=0。"
+    },
+    {
+      "id": "jones-variable",
+      "title": "从 A 换到 Jones 的 t",
+      "node": "jones",
+      "target": "jones",
+      "body": "内部保留整数 A 指数，展示时才令 A=t⁻¹⁄⁴。指数乘−1/4，整数系数照抄，所以−A⁻¹⁶变成−t⁴。单结的最终 t 指数为整数；偶数分支链环可能出现半整数幂，例如本项目正 Hopf 的−t¹⁄²−t⁵⁄²。与外部软件比较时先确认最后的 t 约定；一些软件以另一方向的 A 换元显示中间式。",
+      "question": "−A⁻¹⁶ 换元后为什么是 −t⁴？",
+      "answer": "指数是 (−16)×(−1/4)=4，前面的负号来自系数，换元时照抄。",
+      "formula": "A^m\\mapsto t^{-m/4},\\qquad V_D(t)=f_D(t^{-1/4})",
+      "basis": "Lean 的环带 Jones 保留整数 A 指数。展示层依项目约定转换变量，教学定理核对三叶结校正后的 A 式。",
+      "lean": [
+        "KnotLab.AnnularBraid.jones",
+        "KnotLab.LessonExamples.trefoilNormalization"
+      ],
+      "action": "在当前图逐项换元",
+      "references": [
+        {
+          "sourceId": "jones-original-1985",
+          "locator": "p. 105, Theorems 1–3",
+          "supports": "Jones 不变性、指数范围及镜像关系"
+        },
+        {
+          "sourceId": "jones-survey-2005",
+          "locator": "§1, pp. 1–4",
+          "supports": "三叶结例值、writhe 校正及镜像"
+        },
+        {
+          "sourceId": "sage-knots-reference",
+          "locator": "jones_polynomial(), skein_normalization examples",
+          "supports": "外部软件的中间 A 式与最终 t 式须分开比较"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "Lean 的 Jones 定义保留整数A指数；当前换元展示由精确整数指数转换，经典链环指数范围来自文献。"
+      },
+      "workedExample": {
+        "title": "三叶三项与 Hopf 的半整数幂",
+        "input": "三叶校正式 A⁻⁴+A⁻¹²−A⁻¹⁶；正Hopf校正式−A⁻²−A⁻¹⁰。",
+        "steps": [
+          {
+            "title": "给每个指数套同一个规则",
+            "text": "三叶的−4、−12、−16分别映成1、3、4。",
+            "formula": "(m,c)\\longmapsto(-m/4,c)"
+          },
+          {
+            "title": "保留合法分数",
+            "text": "Hopf的−2、−10分别映成1/2、5/2。",
+            "formula": "-A^{-2}-A^{-10}\\mapsto-t^{1/2}-t^{5/2}"
+          },
+          {
+            "title": "用分支数做检查",
+            "text": "一分支三叶在1处为1；二分支Hopf在1处为−2，符合经典值。",
+            "formula": "V_{3_1}(1)=1,\\qquad V_H(1)=-2",
+            "references": [
+              {
+                "sourceId": "jones-original-1985",
+                "locator": "p. 107, Theorem 15",
+                "supports": "分支数对应的t=1特化"
+              }
+            ]
+          }
+        ],
+        "conclusion": "分数指数是链环的合法输出；转换变量时不四舍五入、不改系数。"
+      },
+      "exercises": [
+        {
+          "question": "cAᵐ中m=−10、c=−3时换元结果是什么？",
+          "hint": "先做有理数运算−m/4。",
+          "answer": "−3t⁵⁄²。把5/2取整会改变多项式。"
+        }
+      ],
+      "pitfall": "若两份资料的三叶t式互为变量反演，先核对选的是哪一个镜像与A换元约定，不能立即断言其中一个算法算错。"
+    },
+    {
+      "id": "mirror-jones",
+      "title": "用镜像检验手性",
+      "node": "jones-chirality-test",
+      "target": "mirror",
+      "body": "镜像交换所有上下穿，保留投影连接与股的方向。每个状态交换 A/B 后圈数相同，δ在 A↔A⁻¹下保持，writhe则变号；因此 V镜像(t)=V原(t⁻¹)。正三叶的t¹系数为1，而镜像同次幂为0，两者不同，所以经典Jones不变性排除了同痕。相同值只说明这次检验未区分两者；9₄₂是有手性却有对称Jones的具体反例。",
+      "question": "如果当前图的 Jones 与镜像相等，还能否由此次比较证明它有手性？",
+      "answer": "此次比较只得到相同值。两式存在不同系数时，结合 Jones 的经典不变性才能据此区分原结和镜像。",
+      "formula": "V_{\\bar K}(t)=V_K(t^{-1})",
+      "basis": "教学定理核验三叶结的两条展示式系数不同。一般镜像公式来自经典理论，工作台分别计算当前图及翻转后的图。",
+      "lean": [
+        "KnotLab.LessonExamples.differentJonesCoefficients",
+        "KnotLab.LessonExamples.differentValuesExclude"
+      ],
+      "action": "比较当前结的镜像多项式",
+      "references": [
+        {
+          "sourceId": "jones-original-1985",
+          "locator": "p. 105, Theorems 1–3",
+          "supports": "Jones 不变性、指数范围及镜像关系"
+        },
+        {
+          "sourceId": "ramadevi-chirality-1994",
+          "locator": "§1；§2, equation (1), p. 3",
+          "supports": "9₄₂反例说明反演对称不能推出无手性"
+        },
+        {
+          "sourceId": "watson-ubc-2023",
+          "locator": "Lecture 19: Trefoils",
+          "supports": "用三叶镜像开展计算判别"
+        },
+        {
+          "sourceId": "akveld-eth-2019",
+          "locator": "Week 6: mirror images；Knot_Examples.pdf",
+          "supports": "比较不同与相同不变量的用途边界"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "一般镜像关系和9₄₂反例依文献；已有Lean定理仅核对特定三叶系数差与抽象反证逻辑。"
+      },
+      "workedExample": {
+        "title": "一项系数证明三叶手性",
+        "input": "K为正三叶，K̄为它的镜像。",
+        "steps": [
+          {
+            "title": "同时写出两式",
+            "text": "对原式的每个t指数取负，得到镜像式。",
+            "formula": "V_K=t+t^3-t^4,\\qquad V_{\\bar K}=t^{-1}+t^{-3}-t^{-4}",
+            "basis": "mirror"
+          },
+          {
+            "title": "比较相同指数",
+            "text": "取t¹这一格：原式系数1，镜像系数0。",
+            "formula": "[t^1]V_K=1\\ne0=[t^1]V_{\\bar K}",
+            "references": [
+              {
+                "sourceId": "jones-original-1985",
+                "locator": "p. 105, Theorems 1–3",
+                "supports": "Jones 不变性、指数范围及镜像关系"
+              }
+            ]
+          },
+          {
+            "title": "用不变性作反证",
+            "text": "若K与镜像同痕，Jones应相等，与系数不同矛盾。此步使用经典Jones不变性，而不是把程序算得不同本身当作同痕定理。",
+            "basis": "KnotLab.LessonExamples.differentValuesExclude"
+          }
+        ],
+        "conclusion": "此例足以证明三叶有手性；八字的Jones虽然反演对称，单凭这一条计算仍不能证明它无手性。",
+        "figure": {
+          "caption": "两幅有向交叉图只交换上下穿；完整状态双射在每处重复这个动作。",
+          "panels": [
+            [
+              "原交叉",
+              "cross-positive",
+              "上穿、下穿与箭头按项目约定。"
+            ],
+            [
+              "镜像交叉",
+              "cross-negative",
+              "圈数不变，A/B和符号互换。"
+            ],
+            [
+              "判别项",
+              "math",
+              "[t]V_K=1,\\quad[t]V_{\\bar K}=0"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      },
+      "exercises": [
+        {
+          "question": "八字的Jones是t⁻²−t⁻¹+1−t+t²。变量反演后会怎样？能否仅据此证明它无手性？",
+          "hint": "逐项把指数取负，然后按指数重排。",
+          "answer": "得到相同多项式；只能说这项检验未发现手性。要证明无手性还需要实际同痕或其他理论。"
+        },
+        {
+          "question": "核对文献反例9₄₂的Jones：t⁻³−t⁻²+t⁻¹−1+t−t²+t³。为何它反驳“Jones对称就无手性”？",
+          "hint": "逐指数配对系数；文献同时给出9₄₂的手性证据。",
+          "answer": "指数±1、±2、±3的系数分别相同，故反演不改式子；文献证明该结有手性，足以否定逆命题。本工作台未提供这个反例的手性Lean证明。"
+        }
+      ],
+      "pitfall": "反转一条单结的取向与镜像是两种操作。前者同时反向每处两股箭头，后者交换上下穿。"
+    },
+    {
+      "id": "cut-braid",
+      "title": "切开闭辫再看闭包",
+      "node": "braid",
+      "target": "origin",
+      "body": "沿闭辫的环带接缝切开，把每一层按辫词列出。第r层经过后得到Bᵣ=Bᵣ₋₁Gᵣ，起点B₀=I。这里每个矩阵描述未封口的辫作用，最后才进行闭包和余子式计算。保持股数也很重要：三股辫[1]还有一条独立圆环，不能删除第三股后当成两股输入。相机转动不改辫词；换数学投影只影响当前平面图，Burau输入仍是这条闭辫。",
+      "question": "第一层之前还没有经过交叉，累积作用是什么？",
+      "answer": "单位矩阵 I。每一列仍然代表它原来的股。空辫词从这里直接走到闭包。",
+      "formula": "B_0=I_n,\\qquad B(\\beta)=G_1G_2\\cdots G_m",
+      "basis": "Lean 的闭辫结构保存股数与有符号辫词。这里展开的图直接读取同一辫词，矩阵运算由 Worker 完成。",
+      "lean": [
+        "KnotLab.Braid.Diagram"
+      ],
+      "action": "看当前闭辫的展开图",
+      "references": [
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§2.1, pp. 12–13",
+          "supports": "闭辫与不同闭辫表示的关系"
+        },
+        {
+          "sourceId": "rolfsen-braids-2010",
+          "locator": "pp. 20–21, Exercise 3.11",
+          "supports": "Burau 的几何来源与相邻生成元块"
+        },
+        {
+          "sourceId": "spherogram-reference",
+          "locator": "Tutorial: figure-eight as a closed braid",
+          "supports": "八字闭辫[1,−2,1,−2]的独立表示"
+        },
+        {
+          "sourceId": "jones-hecke-1987",
+          "locator": "§6, Definition 6.1",
+          "supports": "闭包不变量还需规定闭包评价，不是任取矩阵数值"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "Lean闭辫定义保存输入；本课程矩阵路径和闭包解释有文献依据，通用Burau闭包不变性尚未形式化。"
+      },
+      "workedExample": {
+        "title": "从三股八字辫读四层",
+        "input": "{\"strands\":3,\"word\":[1,-2,1,-2]}",
+        "steps": [
+          {
+            "title": "先看股数再看生成元",
+            "text": "3股给3×3单位矩阵；第一、三层作用第1、2股，第二、四层作用第2、3股。",
+            "formula": "B_0=I_3,\\qquad B=G_1G_2^{-1}G_1G_2^{-1}"
+          },
+          {
+            "title": "把接缝接回同列",
+            "text": "置换乘积形成一个3循环，所以闭包为单分支；矩阵大小3并不表示结有三个分支。",
+            "formula": "\\pi_\\beta=(12)(23)(12)(23)\\ \\text{为一个三循环}"
+          }
+        ],
+        "conclusion": "几何中的交叉只有在逐端口核对的XY图中才与这个辫层编号双向对应。",
+        "presetId": "figure-eight"
+      },
+      "exercises": [
+        {
+          "question": "空的三股辫与空的一股辫，输入矩阵和闭包各是什么？",
+          "hint": "空词给单位矩阵，但股数不能删。",
+          "answer": "分别是I₃与I₁；闭包分别为三个独立圆环和一个圆。工作台保留这些独立分支。"
+        }
+      ],
+      "pitfall": "Sage的Link(braid)构造有删除闲置股的已记录行为。做独立软件对照时必须另行核对分支数，不能直接比较空辫返回值。"
+    },
+    {
+      "id": "generator-block",
+      "title": "正负生成元怎样改变两股",
+      "node": "burau-inverse-block",
+      "target": "layer",
+      "body": "在第i、i+1位置嵌入正块G₊=[[1−t,t],[1,0]]，其余股用恒等作用。负生成元使用G₋=[[0,1],[t⁻¹,1−t⁻¹]]。由于t在整数Laurent环里可逆，两块相乘的两种次序都给I₂。把这个二维核对嵌入同一对相邻坐标，就解释为什么相邻逆生成元在精确矩阵路径上消去。它还没有证明三股的辫关系或任意闭包不变性。",
+      "question": "怎么判断一个生成元应该用逆块？",
+      "answer": "看辫词这一项的正负。负数表示相邻两股以相反的交叉方式交换。",
+      "formula": "G_+=\\begin{pmatrix}1-t&t\\\\1&0\\end{pmatrix},\\quad G_-=\\begin{pmatrix}0&1\\\\t^{-1}&1-t^{-1}\\end{pmatrix}",
+      "basis": "教学定义给出两股正块和负块的行更新。互逆定理在交换环中证明，只要 t 与 u 相乘为 1，先正后负或先负后正都恢复原来的两格。一般辫关系和闭包不变性尚待形式化。",
+      "lean": [
+        "KnotLab.LessonExamples.positiveRow",
+        "KnotLab.LessonExamples.negativeRow",
+        "KnotLab.LessonExamples.generatorRows_cancel"
+      ],
+      "action": "定位当前辫层的生成元",
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "arXiv v3, §4.2, pp. 8–9",
+          "supports": "本项目未约化 Burau 块及第一主余子式公式"
+        },
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§4.2, pp. 46–47",
+          "supports": "未约化和约化 Burau 的区别"
+        },
+        {
+          "sourceId": "rolfsen-braids-2010",
+          "locator": "pp. 20–21, Exercise 3.11",
+          "supports": "Burau 的几何来源与相邻生成元块"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "正负行更新互逆已有Lean定理；完整Burau表示及其与经典Alexander的对应仍以文献为据。"
+      },
+      "workedExample": {
+        "title": "手验G₊G₋的四格",
+        "input": "在Z[t,t⁻¹]中，tt⁻¹=1。",
+        "steps": [
+          {
+            "title": "第一行第一格",
+            "text": "(1−t)×0+t×t⁻¹=1。",
+            "formula": "(G_+G_-)_{11}=1"
+          },
+          {
+            "title": "第一行第二格",
+            "text": "(1−t)×1+t×(1−t⁻¹)=1−t+t−1=0。",
+            "formula": "(G_+G_-)_{12}=0"
+          },
+          {
+            "title": "第二行与反向乘法",
+            "text": "第二行得到(0,1)。反向乘法的非显然格是t⁻¹(1−t)+(1−t⁻¹)=0。",
+            "formula": "G_+G_-=G_-G_+=I_2",
+            "basis": "KnotLab.LessonExamples.generatorRows_cancel"
+          }
+        ],
+        "conclusion": "负块必须同时有t⁻¹和1−t⁻¹；把负生成元误当作正块乘−1会破坏互逆性。"
+      },
+      "exercises": [
+        {
+          "question": "把t暂取2，只做有理数检查，G₊与G₋分别是什么？",
+          "hint": "负块的t⁻¹变成1/2。",
+          "answer": "G₊=[[-1,2],[1,0]]，G₋=[[0,1],[1/2,1/2]]；相乘为I₂。这是数值自检，不能代替Laurent恒等式证明。"
+        }
+      ],
+      "pitfall": "t是可逆的形式变量，不能在含t⁻¹的块里直接代t=0。"
+    },
+    {
+      "id": "row-column",
+      "title": "手算矩阵的一格",
+      "node": "alexander",
+      "target": "cell",
+      "body": "右乘会更新列。正层把同一行相邻两格(x,y)改成((1−t)x+y,tx)；负层改成(t⁻¹y,x+(1−t⁻¹)y)。必须使用同一份乘前x、y，不能先覆盖左格后再用新左格算右格。在八字结第4层选(3,2)，上一层该行是(t⁻¹,0,1−t⁻¹)，负块作用第2、3列，所以新格是(1−t⁻¹)t⁻¹=t⁻¹−t⁻²。",
+      "question": "单位矩阵的末行 (0,1) 过一层正交叉后成了哪一行？",
+      "answer": "左格是 0×(1−t)+1×1=1，右格是 0×t+1×0=0，因此得到 (1,0)。",
+      "formula": "(x,y)G_+=\\big((1-t)x+y,\\,tx\\big)",
+      "basis": "正负两种 Burau 块的行乘列都有 Lean 定义。三叶结余子式定理把正块连续右乘三次。任意当前辫层的中间值由精确 Laurent 运算产生。",
+      "lean": [
+        "KnotLab.LessonExamples.positiveRow",
+        "KnotLab.LessonExamples.negativeRow",
+        "KnotLab.LessonExamples.trefoilCofactor"
+      ],
+      "action": "在当前层检查矩阵乘加",
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "arXiv v3, §4.2, pp. 8–9",
+          "supports": "本项目未约化 Burau 块及第一主余子式公式"
+        },
+        {
+          "sourceId": "rolfsen-braids-2010",
+          "locator": "pp. 20–21, Exercise 3.11",
+          "supports": "Burau 的几何来源与相邻生成元块"
+        },
+        {
+          "sourceId": "sage-knots-reference",
+          "locator": "alexander_polynomial(), figure-eight example",
+          "supports": "同辫词八字结的独立实现例值"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "已有Lean核对两格更新的定义及互逆；本次具体中间矩阵由精确Laurent运算并与手算核对。"
+      },
+      "workedExample": {
+        "title": "八字结第4层：手算第3行第2列",
+        "input": "八字[1,−2,1,−2]，第4层为σ₂⁻¹；选乘后矩阵(3,2)。",
+        "steps": [
+          {
+            "title": "拿到乘前的两格",
+            "text": "第3层的第3行是(t⁻¹,0,1−t⁻¹)。受影响的第2、3列因此为x=0、y=1−t⁻¹。",
+            "formula": "(x,y)=(0,1-t^{-1})"
+          },
+          {
+            "title": "点明负块的目标列",
+            "text": "G₋左列为(0,t⁻¹)，因此目标是x×0+y×t⁻¹。",
+            "formula": "B_{4;3,2}=0\\cdot0+(1-t^{-1})t^{-1}=t^{-1}-t^{-2}"
+          },
+          {
+            "title": "同时核对右格",
+            "text": "负块右列为(1,1−t⁻¹)，计算另一格而不覆盖x,y。",
+            "formula": "B_{4;3,3}=0+(1-t^{-1})^2=1-2t^{-1}+t^{-2}"
+          }
+        ],
+        "conclusion": "在界面按辫层、更新列和矩阵格依次定位，可以知道这个t⁻²究竟来自哪两个因子。",
+        "presetId": "figure-eight"
+      },
+      "exercises": [
+        {
+          "question": "同一负层中，若乘前相邻两格是(t,1)，乘后是什么？",
+          "hint": "使用(x,y)G₋=(t⁻¹y,x+(1−t⁻¹)y)。",
+          "answer": "得到(t⁻¹,t+1−t⁻¹)。原x=t必须保留到右格算完。"
+        }
+      ],
+      "pitfall": "行向量右乘和列向量左乘会使用不同书写次序。比较参考书时先统一约定；本项目始终按词序右乘。"
+    },
+    {
+      "id": "burau-product",
+      "title": "把辫层乘成总矩阵",
+      "node": "alexander",
+      "target": "product",
+      "body": "从I开始，把每层的乘后矩阵带到下一层。矩阵乘法一般不交换，辫词中不同层的前后次序必须保持。三叶只重复同一个正块，末行依次为(0,1)、(1,0)、(1−t,t)、(1−t+t²,t−t²)。八字则交替作用两对坐标，不能把四个生成元块先按正负分别分组。一个很实用的中途检查是每一行的元素和始终为1。",
+      "question": "若有 m 个辫交叉，总乘积要做多少次生成元右乘？",
+      "answer": "从 I 开始正好 m 次。可点起点和最后一层比较，也可逐层核对每次改变的两列。",
+      "formula": "B_r=B_{r-1}G_r,\\quad B_0=I",
+      "basis": "教学定理验证三层正两股辫的末行计算。其余辫词会显示各自的计算数据，通用 Burau 理论仍待证明。",
+      "lean": [
+        "KnotLab.LessonExamples.trefoilCofactor"
+      ],
+      "action": "沿当前辫词逐层右乘",
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "arXiv v3, §4.2, pp. 8–9",
+          "supports": "本项目未约化 Burau 块及第一主余子式公式"
+        },
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§4.2, pp. 46–47",
+          "supports": "未约化和约化 Burau 的区别"
+        },
+        {
+          "sourceId": "rolfsen-braids-2010",
+          "locator": "pp. 20–21",
+          "supports": "辫作用与Burau块的几何解释"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "三叶末行算式有Lean实例；一般乘积顺序、行和及图式对应由本节线性代数和经典表示理论解释。"
+      },
+      "workedExample": {
+        "title": "三叶末行连续右乘三次",
+        "input": "{\"strands\":2,\"word\":[1,1,1]}",
+        "steps": [
+          {
+            "title": "第一层",
+            "text": "从单位矩阵末行(0,1)出发，正块给(1,0)。",
+            "formula": "(0,1)G_+=(1,0)"
+          },
+          {
+            "title": "第二层",
+            "text": "再右乘一次。",
+            "formula": "(1,0)G_+=(1-t,t)"
+          },
+          {
+            "title": "第三层",
+            "text": "把前两格分别乘加。",
+            "formula": "(1-t,t)G_+=(1-t+t^2,t-t^2)",
+            "basis": "KnotLab.LessonExamples.trefoilCofactor"
+          },
+          {
+            "title": "检查行和",
+            "text": "最后两格相加为1，这是固定全1向量留下的校验。",
+            "formula": "(1-t+t^2)+(t-t^2)=1",
+            "basis": "alexander-fixed-vector"
+          }
+        ],
+        "conclusion": "右下格t−t²将在下一课的I−B中变成1−t+t²；计算每层的对象始终是同一辫词。",
+        "presetId": "trefoil"
+      },
+      "exercises": [
+        {
+          "question": "为何不能将八字的G₁G₂⁻¹G₁G₂⁻¹改成G₁²G₂⁻²？",
+          "hint": "两个块共享第2股，不必交换。",
+          "answer": "那会交换中间两层的次序；矩阵一般不交换，得到的是另一个辫词，不能据原词给出此等式。合法交换需单独的辫关系或矩阵恒等式依据。"
+        }
+      ],
+      "pitfall": "同一个矩阵结果也不能自动证明两个辫相等；这里要核对计算链，不把表示当作完整分类器。"
+    },
+    {
+      "id": "alex-minor",
+      "title": "删行列，再取行列式",
+      "node": "alexander-fixed-vector",
+      "target": "minor",
+      "body": "未约化Burau每行的和为1，所以B固定列向量(1,…,1)ᵀ，I−B必然奇异。闭包公式指定对I−B删去第一行第一列，再取行列式。这个指定的主余子式才是本算法的输出；“因为整块奇异，任意删一行一列都行”还缺少余子式之间的关系。约化Burau是另一种矩阵，文献公式有(1−t)/(1−tⁿ)因子，不能把两套公式混用。",
+      "question": "对两股三叶结，最后只剩哪一格？",
+      "answer": "右下格是 1−(t−t²)=1−t+t²。一阶行列式就是它自己。三股辫留下二阶矩阵，可以按第一行作带符号的展开。",
+      "formula": "\\Delta_{\\widehat\\beta}(t)\\doteq\\det\\!\\left((I-B)_{\\widehat 1,\\widehat 1}\\right)",
+      "basis": "教学定理在任意交换环中验证三叶结的一格余子式。余子式等于经典 Alexander 单位类的一般定理有文献依据，尚待项目形式化。",
+      "lean": [
+        "KnotLab.LessonExamples.trefoilCofactor"
+      ],
+      "action": "定位当前结的删行列与余子式",
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "arXiv v3, §4.2, pp. 8–9",
+          "supports": "本项目未约化 Burau 块及第一主余子式公式"
+        },
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§4.2, pp. 46–47",
+          "supports": "未约化和约化 Burau 的区别"
+        },
+        {
+          "sourceId": "morton-alexander-1998",
+          "locator": "§1, p. 1",
+          "supports": "约化Burau闭包公式的附加因子"
+        },
+        {
+          "sourceId": "alexander-invariants-1928",
+          "locator": "§3–4, pp. 278–281",
+          "supports": "原始图式矩阵、删列单位类和三叶算例提供另一来源"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "三叶余子式已有Lean例；固定向量的线性代数证明在本节完成，通用Burau余子式对应经典Alexander使用文献。"
+      },
+      "workedExample": {
+        "title": "八字结：四层矩阵到一元 Alexander",
+        "input": "闭辫 {\"strands\":3,\"word\":[1,-2,1,-2]}；单分支；从I₃右乘。",
+        "steps": [
+          {
+            "title": "写第一层与第二层",
+            "text": "第一层是σ₁正块，第二层是σ₂负块；第二层只更新第2、3列。",
+            "formula": "B_1=\\begin{pmatrix}1-t&t&0\\\\1&0&0\\\\0&0&1\\end{pmatrix},\\quad B_2=\\begin{pmatrix}1-t&0&t\\\\1&0&0\\\\0&t^{-1}&1-t^{-1}\\end{pmatrix}",
+            "references": [
+              {
+                "sourceId": "bnv-polynomial-time-2019",
+                "locator": "arXiv v3, §4.2, pp. 8–9",
+                "supports": "本项目未约化 Burau 块及第一主余子式公式"
+              }
+            ]
+          },
+          {
+            "title": "第三层继续右乘",
+            "text": "第三层重新作用第1、2列，保留第3列。",
+            "formula": "B_3=\\begin{pmatrix}(1-t)^2&t-t^2&t\\\\1-t&t&0\\\\t^{-1}&0&1-t^{-1}\\end{pmatrix}"
+          },
+          {
+            "title": "第四层核对目标格并得总矩阵",
+            "text": "σ₂⁻¹更新第2、3列。(3,2)格是(1−t⁻¹)t⁻¹，其余格同法计算。",
+            "formula": "B_4=\\begin{pmatrix}(1-t)^2&1&-t^2+2t-1\\\\1-t&0&t\\\\t^{-1}&t^{-1}-t^{-2}&1-2t^{-1}+t^{-2}\\end{pmatrix}"
+          },
+          {
+            "title": "从I−B删除首行首列",
+            "text": "先用单位矩阵I减去B，再删首行和首列，留下2×2矩阵M。",
+            "formula": "M=\\begin{pmatrix}1&-t\\\\t^{-2}-t^{-1}&2t^{-1}-t^{-2}\\end{pmatrix}",
+            "basis": "alexander-fixed-vector"
+          },
+          {
+            "title": "带符号展开二阶行列式",
+            "text": "乘主对角，再减副对角；注意右上格自身已有负号。",
+            "formula": "\\det M=(2t^{-1}-t^{-2})-(-t)(t^{-2}-t^{-1})=-t^{-2}+3t^{-1}-1"
+          },
+          {
+            "title": "按单结规则选择代表",
+            "text": "最低、最高指数是−2和0，中心−1；乘t把中心移到0。t=1时为1，因此不再变号。",
+            "formula": "\\Delta_{4_1}(t)=t\\det M=-t^{-1}+3-t",
+            "basis": "alexander-unit-normalization"
+          },
+          {
+            "title": "用独立路径比较",
+            "text": "Sage官方同辫词示例直接给−t⁻¹+3−t；Spherogram给t²−3t+1，乘单位−t⁻¹后相同。本次是核读其公开示例，并非声称在这里运行这些软件。",
+            "formula": "(-t^{-1})(t^2-3t+1)=-t^{-1}+3-t",
+            "references": [
+              {
+                "sourceId": "sage-knots-reference",
+                "locator": "alexander_polynomial(), figure-eight example",
+                "supports": "同辫词八字结的独立实现例值"
+              },
+              {
+                "sourceId": "spherogram-reference",
+                "locator": "alexander_polynomial(), 4_1 example",
+                "supports": "八字结的另一单位代表 t²−3t+1"
+              }
+            ]
+          }
+        ],
+        "conclusion": "得到对称、在1处为1的单结代表。矩阵一格、删行列和单位归一化都能在当前八字结的实际演算中定位。",
+        "figure": {
+          "caption": "余子式先在I−B上删首行首列，图示中的保留区域不是直接从B读取。",
+          "panels": [
+            [
+              "删除位置",
+              "minor-three",
+              "从3×3的I−B删第1行和第1列，保留右下2×2。"
+            ],
+            [
+              "本例保留矩阵",
+              "math",
+              "\\begin{pmatrix}1&-t\\\\t^{-2}-t^{-1}&2t^{-1}-t^{-2}\\end{pmatrix}"
+            ],
+            [
+              "最终代表",
+              "math",
+              "\\Delta_{4_1}=-t^{-1}+3-t"
+            ]
+          ]
+        },
+        "presetId": "figure-eight"
+      },
+      "exercises": [
+        {
+          "question": "八字例中为什么副对角项对行列式贡献的是+t⁻¹−1？",
+          "hint": "代入−b c，其中b=−t、c=t⁻²−t⁻¹。",
+          "answer": "−(−t)(t⁻²−t⁻¹)=t⁻¹−1；与主对角2t⁻¹−t⁻²相加得到−t⁻²+3t⁻¹−1。"
+        },
+        {
+          "question": "一股空辫删除唯一行列后，留下0×0矩阵。它的行列式为什么取1？",
+          "hint": "行列式是空置换的乘积之和，空乘积为1。",
+          "answer": "0×0行列式按标准约定为1，得到平凡纽结Alexander=1；不能把空矩阵误作零矩阵的行列式0。"
+        }
+      ],
+      "pitfall": "计算顺序是I−B、删行列、行列式。直接取B的同位置余子式或直接取det(I−B)都不是本项目公式。"
+    },
+    {
+      "id": "alex-unit",
+      "title": "从余子式选出 Δ(t)",
+      "node": "alexander-unit-normalization",
+      "target": "unit",
+      "body": "余子式先给出±tᵏ的单位类。对单分支结，取非零多项式最小、最大指数m、M，把它乘t⁻⁽ᵐ⁺ᴹ⁾⁄²，再调整总符号使Δ(1)=1；最后核对Δ(t)=Δ(t⁻¹)。三叶1−t+t²乘t⁻¹得t⁻¹−1+t。多分支不使用这套单结校正：Hopf的1−t在1处是0，不能强行调成1。多变量Alexander的对角特化还可能少一个(t−1)因子，所以本页明确展示一元单位类。",
+      "question": "如何证明三叶结的 Alexander 单位类与平凡结不同？",
+      "answer": "在 t=−1 代入后取绝对值，乘 ±tᵏ 不改变它。三叶结给 3，平凡结给 1，单位类因此不同。",
+      "formula": "\\Delta(t)\\doteq\\pm t^k\\Delta(t),\\qquad \\Delta_K(t)=\\Delta_K(t^{-1}),\\quad\\Delta_K(1)=1\\ \\text{（单结）}",
+      "basis": "教学定理核对三叶结余子式与平凡结在 −1 的取值差。任意闭辫的单位归一化及其与经典 Alexander 的对应仍待形式化。",
+      "lean": [
+        "KnotLab.LessonExamples.differentAlexanderEvaluations",
+        "KnotLab.LessonExamples.trefoilCofactor"
+      ],
+      "action": "定位当前结的单位归一化",
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "arXiv v3, §4.2, pp. 8–9",
+          "supports": "本项目未约化 Burau 块及第一主余子式公式"
+        },
+        {
+          "sourceId": "alexander-invariants-1928",
+          "locator": "p. 275",
+          "supports": "三叶结原始代表1−t+t²"
+        },
+        {
+          "sourceId": "gardner-seifert-notes",
+          "locator": "§6.2, Corollaries 6.2.2 and 6.2.4",
+          "supports": "对称性与单位歧义"
+        },
+        {
+          "sourceId": "cimasoni-seifert-2004",
+          "locator": "§2, Proposition 2.1, pp. 2–3",
+          "supports": "多分支一元对象与多变量特化的(t−1)因子"
+        },
+        {
+          "sourceId": "watson-ubc-2023",
+          "locator": "Assignment 6, problem 1",
+          "supports": "分裂链环为零的边界任务"
+        },
+        {
+          "sourceId": "sage-knots-reference",
+          "locator": "alexander_polynomial(), figure-eight example",
+          "supports": "同辫词八字结的独立实现例值"
+        },
+        {
+          "sourceId": "spherogram-reference",
+          "locator": "alexander_polynomial(), 4_1 example",
+          "supports": "八字结的另一单位代表 t²−3t+1"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "三叶余子式及在−1的具体比较有Lean实例；任意输入的单位归一化和多分支理论以精确计算与文献为据。"
+      },
+      "workedExample": {
+        "title": "同一三叶结用 Seifert 矩阵再算一次",
+        "input": "按Collins的正辫[1,1,1]基环与正推离约定，取S=[[-1,0],[1,-1]]。",
+        "steps": [
+          {
+            "title": "先说明矩阵每格的对象",
+            "text": "在两盘三带的曲面上，两个基环分别跨带1/2和2/3。Sᵢⱼ记录αᵢ与αⱼ沿正法向推离后的链接数。曲面示意图只定位基环，不单独证明链接数。",
+            "formula": "S_{ij}=\\operatorname{lk}(\\alpha_i,\\alpha_j^+)",
+            "references": [
+              {
+                "sourceId": "collins-seifert-2007",
+                "locator": "§2.1, pp. 3–5；§3.1–3.3, pp. 8–11",
+                "supports": "Seifert 基环、正推离和矩阵取值算法"
+              }
+            ]
+          },
+          {
+            "title": "从辫的相邻带核对四个整数",
+            "text": "Collins的正交叉对给两个对角元−1；相邻基环共享正交叉时S₁₂=0、S₂₁=1。若换手性或基，矩阵可改变，本例只比较Alexander单位类。",
+            "formula": "S=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix}",
+            "references": [
+              {
+                "sourceId": "collins-seifert-2007",
+                "locator": "§3.2–3.3, pp. 9–11",
+                "supports": "两个对角元与共享正交叉的非对角元"
+              }
+            ]
+          },
+          {
+            "title": "计算另一个行列式",
+            "text": "转置只交换非对角格。直接算主对角积减副对角积。",
+            "formula": "S-tS^T=\\begin{pmatrix}t-1&-t\\\\1&t-1\\end{pmatrix},\\quad\\det(S-tS^T)=(t-1)^2+t=1-t+t^2"
+          },
+          {
+            "title": "和Burau路径对照",
+            "text": "与三叶Burau首主余子式相同，乘t⁻¹即对称标准代表。",
+            "formula": "\\Delta_{3_1}=t^{-1}-1+t,\\quad\\Delta(1)=1,\\quad|\\Delta(-1)|=3",
+            "basis": "KnotLab.LessonExamples.trefoilCofactor"
+          }
+        ],
+        "conclusion": "这是同一例上的两条数学来源核对。当前工作台实际计算仍采用Burau余子式；页面Seifert内容是纸笔讲解，不是已经上线的通用曲面构造器。",
+        "figure": {
+          "caption": "两盘三带、基环及正法向n⁺的原创示意；链接数取值依Collins§3.2–3.3，图像本身不构成链接数证明。",
+          "panels": [
+            [
+              "基环和正推离",
+              "seifert-bands",
+              "α₁跨带1/2，α₂跨带2/3；箭头n⁺表示推离方向，αⱼ⁺是推离后用来算链接数的整条闭环。"
+            ],
+            [
+              "矩阵的行列标签",
+              "math",
+              "S_{\\alpha_i,\\alpha_j^+}=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix}"
+            ],
+            [
+              "行列式核对",
+              "math",
+              "\\det(S-tS^T)=1-t+t^2"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      },
+      "exercises": [
+        {
+          "question": "八字的三个代表−t⁻²+3t⁻¹−1、−t⁻¹+3−t、t²−3t+1，分别如何变成中间式？",
+          "hint": "分别乘单位t、1、−t⁻¹。",
+          "answer": "第一式乘t；第二式不变；第三式乘−t⁻¹，均为−t⁻¹+3−t。"
+        },
+        {
+          "question": "Hopf的一元代表1−t为什么不能使用Δ(1)=1的单结规则？",
+          "hint": "先把t代1，再判断整体变号或移指数能否改变该值。",
+          "answer": "在1处为0，乘任意±tᵏ仍为0。它是二分支链环；当前软件正确保留一元单位类，不伪造单结归一化。"
+        },
+        {
+          "question": "空的两股辫的Alexander余子式是什么？",
+          "hint": "B=I₂，I−B是零矩阵。",
+          "answer": "删除首行首列剩[0]，行列式0，符合分裂两圆链环的一元Alexander为0。零多项式没有最高最低指数，不可强行取中心。"
+        }
+      ],
+      "pitfall": "Alexander相同不意味着结相同；三叶及其镜像共享t⁻¹−1+t。单变量Hopf=1−t也不应与多变量Hopf代表1直接逐项比较。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "crossing-sign-reversal",
+      "name": "交叉符号：镜像与反向",
+      "english": "Crossing sign under mirror and orientation reversal",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "设交叉在有向投影平面中横截，且两股都有方向。交换上下穿或只反向其中一股会使符号变号；同时反向两股则保留符号。",
+      "intuition": "把符号看成两根有序向量的行列式，就能区分镜像和反向。对单结整体反向时，每处自交叉的两股都同时反向。",
+      "formula": "\\epsilon=\\operatorname{sgn}\\det(v_o,v_u),\\quad\\det(v_u,v_o)=-\\det(v_o,v_u),\\quad\\det(-v_o,-v_u)=\\det(v_o,v_u)",
+      "prerequisites": [
+        "pd",
+        "writhe"
+      ],
+      "related": [
+        "mirror",
+        "curl-normalization"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf"
+      ],
+      "lean": null,
+      "experiment": "states"
+    },
+    {
+      "id": "curl-normalization",
+      "name": "正负卷曲与 Jones 校正",
+      "english": "Reidemeister I curl normalization",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "设有向图D与D±只在一个固定边界的小盘中相差一个正或负RI卷曲，盘外连接相同。依项目A/B约定，bracket分别多乘−A³或−A⁻³；writhe分别增1或减1，故f_D=(−A³)⁻ʷ⟨D⟩在这一步保持。",
+      "intuition": "卷曲的两种平滑，一种额外产生圆环，另一种恢复原弧；writhe的变化准确抵消这个局部乘子。",
+      "formula": "\\langle D_\\pm\\rangle=-A^{\\pm3}\\langle D\\rangle,\\qquad f_{D_\\pm}=f_D",
+      "prerequisites": [
+        "bracket",
+        "writhe"
+      ],
+      "related": [
+        "jones",
+        "r2-bracket"
+      ],
+      "sources": [
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+      ],
+      "lean": null,
+      "experiment": "states"
+    },
+    {
+      "id": "jones-term-trace",
+      "name": "三叶 Jones 的末项从哪里来",
+      "english": "Tracing a trefoil Jones term",
+      "kind": "example",
+      "topic": "多项式",
+      "statement": "对本项目正三叶闭辫[1,1,1]，w=3、⟨D⟩=−A⁵−A⁻³+A⁻⁷。归一化的指数平移与换元把+A⁻⁷唯一对应到−t⁴。",
+      "intuition": "单项式乘法只是统一平移所有指数并统一改系数符号；不同的原指数不会在这一步突然合并。",
+      "formula": "A^{-7}\\xrightarrow{\\times(-A^{-9})}-A^{-16}\\xrightarrow{A=t^{-1/4}}-t^4",
+      "prerequisites": [
+        "bracket",
+        "writhe",
+        "jones"
+      ],
+      "related": [
+        "mirror",
+        "jones-chirality-test"
+      ],
+      "sources": [
+        "https://math.berkeley.edu/~vfr/jones.pdf",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+      ],
+      "lean": "KnotLab.LessonExamples.trefoilNormalization",
+      "experiment": "states"
+    },
+    {
+      "id": "jones-chirality-test",
+      "name": "Jones 判手性的充分条件",
+      "english": "A sufficient Jones test for chirality",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "设K是经典纽结，Jones依项目约定定义。若V_K(t)与V_K(t⁻¹)不同，则K不同痕于镜像，因而有手性。反向推理不成立。",
+      "intuition": "这是不变量的反证法：若两结同痕，其不变量必须相同。一次无法区分并不提供同痕见证。",
+      "formula": "V_K(t)\\ne V_K(t^{-1})\\Longrightarrow K\\not\\sim\\bar K",
+      "prerequisites": [
+        "jones",
+        "mirror"
+      ],
+      "related": [
+        "alexander",
+        "crossing-sign-reversal"
+      ],
+      "sources": [
+        "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+        "https://arxiv.org/pdf/hep-th/9401095"
+      ],
+      "lean": null,
+      "experiment": "mirror"
+    },
+    {
+      "id": "burau-inverse-block",
+      "name": "Burau 正负块互逆",
+      "english": "Inverse unreduced Burau blocks",
+      "kind": "lemma",
+      "topic": "多项式",
+      "statement": "在整数Laurent环Z[t,t⁻¹]中，G₊=[[1−t,t],[1,0]]与G₋=[[0,1],[t⁻¹,1−t⁻¹]]互为左右逆。把它们嵌入同一对相邻坐标，仍互逆。",
+      "intuition": "负交叉对应逆作用。右乘时只需同时更新两列，就能把一正一负局部对消回原矩阵。",
+      "formula": "G_+G_-=G_-G_+=I_2",
+      "prerequisites": [
+        "braid",
+        "alexander"
+      ],
+      "related": [
+        "alexander-fixed-vector"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1708.04853",
+        "https://arxiv.org/pdf/1010.4051"
+      ],
+      "lean": "KnotLab.LessonExamples.generatorRows_cancel",
+      "experiment": "alexander"
+    },
+    {
+      "id": "alexander-fixed-vector",
+      "name": "为什么先删行列：Burau 的固定向量",
+      "english": "The fixed vector and the Alexander cofactor",
+      "kind": "lemma",
+      "topic": "多项式",
+      "statement": "对任意合法n股辫的未约化Burau矩阵B，B固定全1列向量。故n≥1时det(I−B)=0。项目使用另有经典依据的第一主余子式计算Alexander，而不是整块行列式。",
+      "intuition": "每层的行和都是1，乘积仍保持这条共同方向。闭包方程因此有一个冗余方向；指定余子式去掉相应冗余。",
+      "formula": "G_\\pm\\mathbf1=\\mathbf1,\\quad B\\mathbf1=\\mathbf1,\\quad (I-B)\\mathbf1=0",
+      "prerequisites": [
+        "burau-inverse-block",
+        "alexander"
+      ],
+      "related": [
+        "alexander-unit-normalization",
+        "seifert-matrix-check"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1708.04853",
+        "https://arxiv.org/pdf/math/0409205",
+        "https://arxiv.org/pdf/math/9803138"
+      ],
+      "lean": null,
+      "experiment": "alexander"
+    },
+    {
+      "id": "alexander-unit-normalization",
+      "name": "Alexander 单位类与单结标准代表",
+      "english": "Alexander units and knot normalization",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "设非零Laurent多项式P代表一个单结Alexander单位类，满足经典对称性及P(1)=±1。把最低最高指数的中心移到0，再唯一选择使值在1处为1的符号，得到唯一的对称代表。多分支和零多项式不得强行使用这套条件。",
+      "intuition": "乘±tᵏ只会整体变号或平移指数。先固定中心，再固定符号，就消除了两种歧义；这解释不同软件的多项式为何可看起来不同。",
+      "formula": "\\Delta_K(t)=P(1)\\,t^{-(m+M)/2}P(t),\\quad\\Delta_K(t)=\\Delta_K(t^{-1}),\\quad\\Delta_K(1)=1",
+      "prerequisites": [
+        "alexander",
+        "alexander-fixed-vector"
+      ],
+      "related": [
+        "mirror",
+        "seifert-matrix-check"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1708.04853",
+        "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+        "https://arxiv.org/pdf/math/0406150"
+      ],
+      "lean": null,
+      "experiment": "alexander"
+    },
+    {
+      "id": "seifert-matrix-check",
+      "name": "Seifert 矩阵：独立核对三叶 Alexander",
+      "english": "A Seifert-matrix check of the trefoil",
+      "kind": "construction",
+      "topic": "多项式",
+      "statement": "设Σ是嵌入有向S³的紧致、连通、有向曲面，边界为有向纽结K，αᵢ是H₁(Σ;Z)的一组整数基，并按曲面取向选正法向。定义Sᵢⱼ=lk(αᵢ,αⱼ⁺)，则det(S−tSᵀ)给K的Alexander单位类。本例从三叶两盘三带曲面得到S=[[-1,0],[1,-1]]并算出1−t+t²。",
+      "intuition": "Burau沿辫的层累积作用；Seifert矩阵记录曲面上基环与正推离基环的链接。这是同一多项式的两种不同输入来源。",
+      "formula": "S=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix},\\quad\\det(S-tS^T)=1-t+t^2",
+      "prerequisites": [
+        "braid",
+        "alexander-unit-normalization"
+      ],
+      "related": [
+        "alexander",
+        "jones-chirality-test"
+      ],
+      "sources": [
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+        "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+        "https://snappy.computop.org/spherogram.html"
+      ],
+      "lean": null,
+      "experiment": "alexander"
+    }
+  ],
+  "teaching": {
+    "crossing-sign-reversal": {
+      "aliases": [
+        "交叉变号",
+        "反向",
+        "reverse orientation",
+        "镜像不是反向",
+        "上下穿交换",
+        "行列式符号"
+      ],
+      "figure": {
+        "caption": "箭头和端口明确保留；两图只交换哪一股上穿。",
+        "panels": [
+          [
+            "原交叉",
+            "cross-positive",
+            "有序列(v_over,v_under)。"
+          ],
+          [
+            "交换上下穿",
+            "cross-negative",
+            "有序列交换，符号反转。"
+          ],
+          [
+            "两股一起反向",
+            "math",
+            "\\det(-v_o,-v_u)=(-1)^2\\det(v_o,v_u)"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "声明定义域",
+          "text": "两股的投影切向量线性无关，行列式非零，所以符号只能是±1。共线和同深度退化不在此命题适用范围。",
+          "basis": "projection"
+        },
+        {
+          "title": "交换上下穿",
+          "text": "行列式交换两列乘−1，因此镜像中的对应交叉符号取负。",
+          "formula": "\\det(v_u,v_o)=-\\det(v_o,v_u)",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57",
+              "supports": "writhe 校正、Jones 不变性与三叶镜像计算"
+            }
+          ]
+        },
+        {
+          "title": "逐列反向",
+          "text": "反向一股使该列乘−1；同时反向两列则乘(−1)²。把这个局部结论用于单结所有自交叉，得到整体反向保留writhe。",
+          "formula": "\\det(-v_o,v_u)=-\\det(v_o,v_u)"
+        }
+      ],
+      "uses": {
+        "summary": "读原图符号、解释镜像writhe变号，并避免把取向反转误当成镜像。",
+        "example": "取v_o=(1,0)、v_u=(0,1)，原符号+1；交换上下穿后−1；同时反向两股后仍+1。三叶全部镜像使w从3变−3。",
+        "entry": "mirror"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.2, p. 52",
+          "supports": "有向图式、交叉符号和 writhe 校正"
+        },
+        {
+          "sourceId": "collins-seifert-2007",
+          "locator": "§2.1, Definition 2.9",
+          "supports": "有向交叉符号"
+        }
+      ],
+      "proofScope": "本条给出完整的二维行列式证明；它没有证明数值投影始终一般位置，也未声称已有对应Lean命题。"
+    },
+    "curl-normalization": {
+      "aliases": [
+        "RI",
+        "RⅠ",
+        "卷曲",
+        "curl",
+        "正卷曲",
+        "负卷曲",
+        "归一化为什么"
+      ],
+      "figure": {
+        "caption": "原正卷曲和两态使用相同端口及盘外闭包；A态额外多一圈，B态保留一个圈。",
+        "panels": [
+          [
+            "原正卷曲",
+            "curl-positive",
+            "两条定向股在交叉处给+1。"
+          ],
+          [
+            "A态：贯通",
+            "closed-through",
+            "两圈，权重Aδ。"
+          ],
+          [
+            "B态：回接",
+            "closed-turn",
+            "一圈，权重A⁻¹。"
+          ],
+          [
+            "局部抵消",
+            "math",
+            "A\\delta+A^{-1}=-A^3"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "固定窗口和外部",
+          "text": "两张图的小盘边界端点、方向与盘外连接相同，局部式才能线性地用于同一个闭包。",
+          "basis": "matching-closure"
+        },
+        {
+          "title": "计算正负局部因子",
+          "text": "将δ=−A²−A⁻²代入两种平滑的系数和；展开后中间的A⁻¹项或A项恰好抵消。",
+          "formula": "A\\delta+A^{-1}=-A^3,\\qquad A+A^{-1}\\delta=-A^{-3}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2",
+              "supports": "bracket 局部平滑、圆环因子与定向归一化"
+            }
+          ]
+        },
+        {
+          "title": "配对writhe变化",
+          "text": "正卷曲的w增加1，校正多乘(−A³)⁻¹；负卷曲反向。两种情况都抵消。",
+          "formula": "(-A^3)^{-(w\\pm1)}(-A^{\\pm3})=(-A^3)^{-w}"
+        },
+        {
+          "title": "说明完整结论边界",
+          "text": "这一命题证明的是一次RI下f保持。经典环境同痕不变性还要结合RII/RIII及Reidemeister定理。",
+          "basis": "jones",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§4.2, p. 52, Theorem 4.2.4；§4.4, pp. 55–57",
+              "supports": "writhe 校正、Jones 不变性与三叶镜像计算"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "解释归一化指数为什么必须取−w，检查程序与纸笔计算的正负号。",
+        "example": "一个圆添两正一负卷曲，bracket=(−A³)²(−A⁻³)=−A³，w=1；校正后为1。",
+        "entry": "jones-term-trace"
+      },
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "§2",
+          "supports": "卷曲展开与writhe校正"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.1, pp. 47–49；§4.2, p. 52",
+          "supports": "bracket卷曲因子和writhe抵消的局部论证"
+        }
+      ],
+      "proofScope": "局部代数推导在本条完整给出；一般RI的空间同痕与形式化证书不在当前项目实现范围内。"
+    },
+    "jones-term-trace": {
+      "aliases": [
+        "Jones末项",
+        "末项回溯",
+        "-A^-16",
+        "-t^4",
+        "三叶Jones",
+        "负号来源"
+      ],
+      "figure": {
+        "caption": "同一原始Laurent项从当前三叶图流向最终Jones项。",
+        "panels": [
+          [
+            "原图",
+            "trefoil-signs",
+            "三个正交叉给w=3。"
+          ],
+          [
+            "bracket项",
+            "math",
+            "+A^{-7}"
+          ],
+          [
+            "校正项",
+            "math",
+            "-A^{-16}"
+          ],
+          [
+            "Jones项",
+            "math",
+            "-t^4"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "先在态和中定位",
+          "text": "BBB贡献A⁻³δ²=A+2A⁻³+A⁻⁷。八态合并后，A⁻⁷项的系数为+1。",
+          "formula": "A^{-3}(-A^2-A^{-2})^2=A+2A^{-3}+A^{-7}",
+          "basis": "bracket"
+        },
+        {
+          "title": "乘原图的校正因子",
+          "text": "w=3给−A⁻⁹，因此系数由+1变−1，指数由−7变−16。",
+          "formula": "(+1)(-1)=-1,\\qquad -7+(-9)=-16",
+          "basis": "KnotLab.LessonExamples.trefoilNormalization"
+        },
+        {
+          "title": "执行精确换元",
+          "text": "将−16乘−1/4得到4，负系数保持。相同过程把−A⁵、−A⁻³分别送到t、t³。",
+          "formula": "V_{3_1}(t)=t+t^3-t^4",
+          "references": [
+            {
+              "sourceId": "jones-survey-2005",
+              "locator": "§1, pp. 1–4",
+              "supports": "三叶结例值、writhe 校正及镜像"
+            }
+          ]
+        },
+        {
+          "title": "说明一一追溯为何成立",
+          "text": "在固定w下，m↦−(m−3w)/4是单射，非零系数只乘共同符号(−1)ʷ。因此归一化与换元不会把两个不同的A指数混成同一个t指数。",
+          "formula": "m_1\\ne m_2\\Rightarrow -(m_1-3w)/4\\ne-(m_2-3w)/4"
+        }
+      ],
+      "uses": {
+        "summary": "把最终项的系数和指数逐一返回当前bracket项，定位归一化或换元错误。",
+        "example": "点击−t⁴应看到−A⁻¹⁶，再看到+A⁻⁷与共同因子−A⁻⁹；不是把A⁻⁷直接换成t⁴。",
+        "entry": "jones"
+      },
+      "references": [
+        {
+          "sourceId": "jones-survey-2005",
+          "locator": "§1, p. 1",
+          "supports": "正三叶最终Jones值"
+        },
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "§2",
+          "supports": "状态和与归一化构造"
+        }
+      ],
+      "proofScope": "已有Lean定理核对固定三叶的归一化恒等式；当前任意输入的完整Jones计算仍没有自动Lean回执。"
+    },
+    "jones-chirality-test": {
+      "aliases": [
+        "手性判据",
+        "Jones一样",
+        "相同多项式",
+        "9_42",
+        "942",
+        "充分条件",
+        "镜像判别"
+      ],
+      "figure": {
+        "caption": "镜像交换上下穿；比较的是同一个t指数位置的系数。",
+        "panels": [
+          [
+            "原交叉",
+            "cross-positive",
+            "保持两股方向。"
+          ],
+          [
+            "镜像",
+            "cross-negative",
+            "上、下穿互换。"
+          ],
+          [
+            "三叶判别",
+            "math",
+            "[t]V_{3_1}=1\\ne0=[t]V_{\\overline{3_1}}"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "调用镜像关系",
+          "text": "原图每处交换A/B给状态双射，圈数不变；writhe取负。于是V镜像(t)=V原(t⁻¹)。",
+          "basis": "mirror",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "p. 105, Theorems 1–3",
+              "supports": "Jones 不变性、指数范围及镜像关系"
+            }
+          ]
+        },
+        {
+          "title": "作反证",
+          "text": "若K与镜像同痕，经典Jones不变性给V_K=V镜像，与假设不同矛盾。",
+          "basis": "KnotLab.LessonExamples.differentValuesExclude"
+        },
+        {
+          "title": "算一个足够的见证",
+          "text": "三叶的t¹系数为1，反演后的同格为0；只需这一格不同即能排除相等。",
+          "formula": "V_{3_1}=t+t^3-t^4,\\quad V_{\\overline{3_1}}=t^{-1}+t^{-3}-t^{-4}",
+          "basis": "KnotLab.LessonExamples.differentJonesCoefficients"
+        },
+        {
+          "title": "用反例排除逆命题",
+          "text": "文献中的9₄₂有手性，而其Jones在指数±1、±2、±3的系数两两相同。",
+          "formula": "V_{9_{42}}=t^{-3}-t^{-2}+t^{-1}-1+t-t^2+t^3",
+          "references": [
+            {
+              "sourceId": "ramadevi-chirality-1994",
+              "locator": "§2, equation (1), p. 3",
+              "supports": "有手性且Jones对称的明确反例"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "正确解释原结/镜像比较结果，并把数值相等、算法正确性和空间同痕分开。",
+        "example": "三叶比较足以证明手性。八字t⁻²−t⁻¹+1−t+t²的对称只表示该检验未区分；9₄₂说明这条逻辑限制是实质性的。",
+        "entry": "mirror"
+      },
+      "references": [
+        {
+          "sourceId": "jones-original-1985",
+          "locator": "p. 105, Theorem 3",
+          "supports": "镜像变量反演"
+        },
+        {
+          "sourceId": "ramadevi-chirality-1994",
+          "locator": "§2, equation (1), p. 3",
+          "supports": "9₄₂反例"
+        }
+      ],
+      "proofScope": "完整反证逻辑与三叶系数核算在正文给出；一般Jones不变性和9₄₂的手性来自明确文献，项目未形式化该反例。"
+    },
+    "burau-inverse-block": {
+      "aliases": [
+        "Burau逆矩阵",
+        "负生成元",
+        "两列更新",
+        "G+G-",
+        "矩阵消去",
+        "generatorRows_cancel"
+      ],
+      "figure": {
+        "caption": "生成元只作用于相邻两股；矩阵的行列顺序与展开辫一致。",
+        "panels": [
+          [
+            "逆对辫层",
+            "inverse-braid",
+            "先正层后负层，边界股恢复原位置。"
+          ],
+          [
+            "正块",
+            "math",
+            "G_+=\\begin{pmatrix}1-t&t\\\\1&0\\end{pmatrix}"
+          ],
+          [
+            "负块",
+            "math",
+            "G_-=\\begin{pmatrix}0&1\\\\t^{-1}&1-t^{-1}\\end{pmatrix}"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "先写右乘的两格规则",
+          "text": "正层把(x,y)变成((1−t)x+y,tx)，负层变成(t⁻¹y,x+(1−t⁻¹)y)。",
+          "basis": "KnotLab.LessonExamples.positiveRow"
+        },
+        {
+          "title": "先正后负",
+          "text": "第一格t⁻¹(tx)=x，第二格(1−t)x+y+(1−t⁻¹)tx=y。",
+          "formula": "((1-t)x+y,tx)G_-=(x,y)",
+          "basis": "KnotLab.LessonExamples.generatorRows_cancel"
+        },
+        {
+          "title": "先负后正",
+          "text": "第一格(1−t)t⁻¹y+x+(1−t⁻¹)y=x，第二格t(t⁻¹y)=y。",
+          "formula": "(t^{-1}y,x+(1-t^{-1})y)G_+=(x,y)",
+          "basis": "KnotLab.LessonExamples.generatorRows_cancel"
+        },
+        {
+          "title": "嵌入不改变结论",
+          "text": "其他坐标由恒等块保持，受影响坐标的两格计算已恢复原值。因此前后任意矩阵右乘相邻逆对均保持。",
+          "references": [
+            {
+              "sourceId": "bnv-polynomial-time-2019",
+              "locator": "arXiv v3, §4.2, pp. 8–9",
+              "supports": "本项目未约化 Burau 块及第一主余子式公式"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "核对负生成元实现、逐层缓存结果和受限RII两端的Burau矩阵。",
+        "example": "行(1,t)先右乘G₊得(1,t)，再右乘G₋仍为(1,t)；一般行的等式由上面符号计算保证。",
+        "entry": "alexander"
+      },
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "§4.2, p. 8",
+          "supports": "未约化Burau生成元块"
+        },
+        {
+          "sourceId": "rolfsen-braids-2010",
+          "locator": "Exercise 3.11, p. 21",
+          "supports": "相邻块公式"
+        }
+      ],
+      "proofScope": "Lean审计的是任意交换环中t·u=1条件下的正负行更新互逆。一般Burau辫关系和闭包Alexander不变性不由这个引理单独推出。"
+    },
+    "alexander-fixed-vector": {
+      "aliases": [
+        "全1向量",
+        "行和",
+        "I-B奇异",
+        "为什么删行列",
+        "主余子式",
+        "冗余方向"
+      ],
+      "figure": {
+        "caption": "先构造I−B，划去第1行第1列；矩阵标签标出删取方向。",
+        "panels": [
+          [
+            "固定方向",
+            "math",
+            "B\\begin{pmatrix}1\\\\\\vdots\\\\1\\end{pmatrix}=\\begin{pmatrix}1\\\\\\vdots\\\\1\\end{pmatrix}"
+          ],
+          [
+            "首行首列",
+            "minor",
+            "高亮保留的主余子式位置。"
+          ],
+          [
+            "三叶剩余一格",
+            "math",
+            "1-(t-t^2)=1-t+t^2"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "逐层核对行和",
+          "text": "正块两行和分别为(1−t)+t和1+0，都是1；负块分别为0+1和t⁻¹+(1−t⁻¹)，也都是1。",
+          "formula": "G_\\pm(1,1)^T=(1,1)^T"
+        },
+        {
+          "title": "沿词归纳",
+          "text": "如果Bᵣ₋₁固定全1向量，且Gᵣ也固定它，则Bᵣ₋₁Gᵣ也固定它；起点I显然满足。",
+          "formula": "B_r\\mathbf1=B_{r-1}(G_r\\mathbf1)=\\mathbf1"
+        },
+        {
+          "title": "说明整块行列式为零",
+          "text": "Laurent环是整环，进入其分式域后全1向量给非零核向量，因此det(I−B)=0。也可直接看所有列的和为零。",
+          "formula": "\\sum_j(I-B)_{ij}=0"
+        },
+        {
+          "title": "再调用正确的闭包公式",
+          "text": "前面只证明奇异性；第一主余子式等于经典Alexander单位类是另一条文献定理。约化矩阵的行列式要配相应因子，不能将两种公式混搭。",
+          "formula": "\\Delta_{\\widehat\\beta}\\doteq\\det((I-B)_{\\widehat1,\\widehat1})",
+          "references": [
+            {
+              "sourceId": "bnv-polynomial-time-2019",
+              "locator": "arXiv v3, §4.2, pp. 8–9",
+              "supports": "本项目未约化 Burau 块及第一主余子式公式"
+            },
+            {
+              "sourceId": "birman-brendle-braids-2005",
+              "locator": "§4.2, pp. 46–47",
+              "supports": "未约化和约化 Burau 的区别"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "在每个矩阵步骤用行和1定位算错的格，并理解为什么取指定余子式。",
+        "example": "三叶B₂₂=t−t²，故留下的(I−B)₂₂=1−t+t²；一股空辫留下0×0行列式1。",
+        "entry": "alexander-unit-normalization"
+      },
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "§4.2, p. 8",
+          "supports": "第一主余子式公式"
+        },
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§4.2, pp. 46–47",
+          "supports": "约化与未约化表示"
+        },
+        {
+          "sourceId": "morton-alexander-1998",
+          "locator": "§1, p. 1",
+          "supports": "约化公式需要额外因子"
+        }
+      ],
+      "proofScope": "固定向量与奇异性的完整线性代数证明已给出。余子式与经典Alexander的普遍对应引用文献，未宣称已经由本项目Lean证明。"
+    },
+    "alexander-unit-normalization": {
+      "aliases": [
+        "单位歧义",
+        "±t^k",
+        "规范化",
+        "归一化",
+        "多分支",
+        "Hopf Alexander",
+        "零多项式",
+        "Δ(1)"
+      ],
+      "figure": {
+        "caption": "箭头标明指数整体向左平移1；每一项的系数保持，得到三叶的对称代表。",
+        "panels": [
+          [
+            "原指数到新指数",
+            "math",
+            "(0,1,2)\\xrightarrow{-1}(-1,0,1)"
+          ],
+          [
+            "三叶原余子式",
+            "math",
+            "1-t+t^2"
+          ],
+          [
+            "乘单位t⁻¹",
+            "math",
+            "t^{-1}-1+t"
+          ],
+          [
+            "多分支边界",
+            "math",
+            "P_H=1-t,\\quad P_H(1)=0"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "确定指数平移",
+          "text": "若对称代表最低最高指数是−d,d，则原P的最低最高指数m,M满足中心为整数(m+M)/2。移位−(m+M)/2将其中心放到0。",
+          "formula": "k=-(m+M)/2"
+        },
+        {
+          "title": "确定符号",
+          "text": "因P(1)=±1，乘P(1)就使新值等于P(1)²=1。移位在t=1处不改值。",
+          "formula": "\\Delta(1)=P(1)^2=1"
+        },
+        {
+          "title": "证明唯一性",
+          "text": "同单位类另一个对称非零代表若等于εtʳΔ，比较最高最低指数之和得2r=0，所以r=0；再比较t=1得ε=1。",
+          "formula": "\\Delta_{\\mathrm{new}}=\\varepsilon t^r\\Delta\\ \\Rightarrow\\ r=0,\\ \\varepsilon=1"
+        },
+        {
+          "title": "检查不适用情况",
+          "text": "Hopf的P=1−t在1处为0，任何单位都无法改成1；空两股辫给P=0，没有最高最低指数。多分支单变量还与多变量对角特化相差(t−1)因子，需说明所算对象。",
+          "references": [
+            {
+              "sourceId": "cimasoni-seifert-2004",
+              "locator": "§2, Proposition 2.1",
+              "supports": "各分支权重为1时的一元/多变量比较"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "比较不同软件或不同构造的Alexander输出，并识别单结归一化的适用范围。",
+        "example": "八字P=−t⁻²+3t⁻¹−1，m=−2,M=0,P(1)=1，故乘t得−t⁻¹+3−t。Spherogram的t²−3t+1乘−t⁻¹得到同式。",
+        "entry": "seifert-matrix-check"
+      },
+      "references": [
+        {
+          "sourceId": "bnv-polynomial-time-2019",
+          "locator": "§4.2, p. 8",
+          "supports": "±tᵏ单位歧义"
+        },
+        {
+          "sourceId": "gardner-seifert-notes",
+          "locator": "§6.2, Corollaries 6.2.2 and 6.2.4",
+          "supports": "对称性和单位类"
+        },
+        {
+          "sourceId": "cimasoni-seifert-2004",
+          "locator": "§2, Proposition 2.1",
+          "supports": "多分支一元与多变量特化区别"
+        }
+      ],
+      "proofScope": "唯一性在给定经典对称性和P(1)=±1前提下完整证明；这些前提对所有纽结的拓扑证明引用文献。项目在运行时验证单结对称性和值，不把测试当作一般定理。"
+    },
+    "seifert-matrix-check": {
+      "aliases": [
+        "Seifert",
+        "塞弗特",
+        "正推离",
+        "push-off",
+        "曲面矩阵",
+        "曲面Alexander",
+        "另一种算法",
+        "两盘三带"
+      ],
+      "figure": {
+        "caption": "原创两盘三带、基环及正法向n⁺示意；矩阵链接数依Collins§3.2–3.3的有向带计算。示意图不单独证明链接数，也不承担区分三叶两种手性的任务。",
+        "panels": [
+          [
+            "基环与正推离",
+            "seifert-bands",
+            "α₁跨带1/2，α₂跨带2/3；箭头n⁺是推离方向，αⱼ⁺是推离后得到的整条闭环。"
+          ],
+          [
+            "有标签的矩阵",
+            "math",
+            "S_{\\alpha_i,\\alpha_j^+}=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix}"
+          ],
+          [
+            "展开行列式",
+            "math",
+            "\\det\\begin{pmatrix}t-1&-t\\\\1&t-1\\end{pmatrix}=(t-1)^2+t"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "构造曲面并选基",
+          "text": "对三叶的三个有向正交叉作Seifert平滑，得到两圈；填成两盘，再在原交叉处接三条半扭带。两个独立基环取跨带1/2及2/3。",
+          "references": [
+            {
+              "sourceId": "collins-seifert-2007",
+              "locator": "§2.1, Theorem 2.3；§3.1",
+              "supports": "Seifert算法和基环选取"
+            }
+          ]
+        },
+        {
+          "title": "计算链接数的四格",
+          "text": "按同一正推离约定，两个基环分别经过两个正交叉，给S₁₁=S₂₂=−1；共享正交叉的情况给S₁₂=0、S₂₁=1。换法向或镜像时不可仍照抄这四个数。",
+          "references": [
+            {
+              "sourceId": "collins-seifert-2007",
+              "locator": "§3.2, pp. 9–10；§3.3 case 3, pp. 10–11",
+              "supports": "对角及共享正交叉的非对角取值"
+            }
+          ]
+        },
+        {
+          "title": "执行两阶行列式",
+          "text": "转置S、乘t、相减，再算主对角积减副对角积，得到1−t+t²。",
+          "formula": "S-tS^T=\\begin{pmatrix}t-1&-t\\\\1&t-1\\end{pmatrix}"
+        },
+        {
+          "title": "比较同一个单位类",
+          "text": "三叶Burau的第一主余子式也为1−t+t²。两条路径都乘t⁻¹得到t⁻¹−1+t。一般两构造对应是经典理论输入，这个例子只独立核算具体结果。",
+          "formula": "t^{-1}(1-t+t^2)=t^{-1}-1+t",
+          "basis": "KnotLab.LessonExamples.trefoilCofactor"
+        }
+      ],
+      "uses": {
+        "summary": "从曲面理解Alexander的另一来源，并用独立的2×2整数矩阵核对三叶算例。",
+        "example": "在t=−1处，det(S+Sᵀ)=3；对称Alexander的绝对值也为3。这个不变量无法区分三叶与镜像。",
+        "entry": "alexander"
+      },
+      "references": [
+        {
+          "sourceId": "collins-seifert-2007",
+          "locator": "§2.1；§3.1–3.3",
+          "supports": "曲面构造、正推离及矩阵整数取值"
+        },
+        {
+          "sourceId": "gardner-seifert-notes",
+          "locator": "§6.1；§6.2, Theorem 6.2.1",
+          "supports": "矩阵定义及经典行列式对应"
+        },
+        {
+          "sourceId": "spherogram-reference",
+          "locator": "seifert_matrix()",
+          "supports": "独立软件采用的Seifert矩阵路径"
+        }
+      ],
+      "proofScope": "构造与本例四格的取值有指定文献步骤，行列式计算在本条完成。曲面选择无关性的完整拓扑证明及自动Seifert曲面/矩阵计算未在本项目实现；当前实际内核仍用Burau余子式。"
+    }
+  }
+}

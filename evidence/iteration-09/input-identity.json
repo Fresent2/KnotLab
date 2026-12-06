@@ -1,0 +1,11 @@
+{
+  "filename": "KnotLab-Iteration-08.zip",
+  "bytes": 144721330,
+  "sha256": "455a7c5fb8ea1f9b1f5509e9a2c9baedd255121607819afd44de0f164d801c83",
+  "checkedAt": "2026-12-05T14:50:59.454971+00:00",
+  "payloadFiles": 2973,
+  "manifestSha256": "2230a725ae6025d7ca925a2f444e7235432690820e4759b3c0ebe5ba1a1569fb",
+  "allPayloadVerified": true,
+  "recoveredLibraryFileId": "libfile_2e9dd58e3f188191b4364d663e252f88",
+  "iteration08Unmodified": true
+}

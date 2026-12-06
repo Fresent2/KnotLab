@@ -1,0 +1,609 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+[WebServer]   - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+[WebServer]   - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+[WebServer]   - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+[WebServer]   - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+[WebServer]   - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+[WebServer]   - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+[WebServer] Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+Running 5 tests using 1 worker
+
+(node:85) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/math-reading.spec.ts:24:1 › renders LaTeX throughout all 85 knowledge bodies without raw authored formula delimiters (12.1s)
+(node:172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/math-reading.spec.ts:39:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline (9.3s)
+(node:259) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 tests/e2e/math-reading.spec.ts:53:1 › keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation (8.6s)
+(node:353) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 1440px (6.2s)
+(node:441) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  5 tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 390px (6.1s)
+
+
+  1) tests/e2e/math-reading.spec.ts:24:1 › renders LaTeX throughout all 85 knowledge bodies without raw authored formula delimiters 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 146
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "pd",
+    +     "text": "读三叶结 C₂",
+    +   },
+    +   Object {
+    +     "id": "pd",
+    +     "text": "三叶结 C₂ 的四格来自同一处交叉。按按钮沿逆时针顺序读取各端口所在弧的编号。",
+    +   },
+    +   Object {
+    +     "id": "bracket",
+    +     "text": "三个 A 的权重为 A³，额外一个圈乘 δ。",
+    +   },
+    +   Object {
+    +     "id": "jones",
+    +     "text": "w=3，校正因子为 −A⁻⁹。",
+    +   },
+    +   Object {
+    +     "id": "r2-algebra",
+    +     "text": "分别贡献 a²E 和 b²E。",
+    +   },
+    +   Object {
+    +     "id": "r2-bracket",
+    +     "text": "上层 A 与下层 B 的权重相乘，A·A⁻¹=1。",
+    +   },
+    +   Object {
+    +     "id": "r2-bracket",
+    +     "text": "回接项 A²E。",
+    +   },
+    +   Object {
+    +     "id": "r2-bracket",
+    +     "text": "回接项 A⁻²E。",
+    +   },
+    +   Object {
+    +     "id": "pd-relabeling",
+    +     "text": "原C₂",
+    +   },
+    +   Object {
+    +     "id": "trefoil-eight-states",
+    +     "text": "AAA：两圈，项为−A⁵−A。",
+    +   },
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "选中C₂前，两条状态圈分别闭合。",
+    +   },
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "改接C₂后，两圈接成一圈。",
+    +   },
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "同一C₂的局部改接，盘外曲线全部保持。",
+    +   },
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "算完三叶C₂例",
+    +   },
+    +   Object {
+    +     "id": "crossing-sign-reversal",
+    +     "text": "有序列(v_over,v_under)。",
+    +   },
+    +   Object {
+    +     "id": "curl-normalization",
+    +     "text": "一圈，权重A⁻¹。",
+    +   },
+    +   Object {
+    +     "id": "jones-chirality-test",
+    +     "text": "两个不变量相同都不足以推出对象等价；Jones 和 H₁ 各自只有已说明的区分能力。",
+    +   },
+    +   Object {
+    +     "id": "alexander-unit-normalization",
+    +     "text": "乘单位t⁻¹",
+    +   },
+    +   Object {
+    +     "id": "seifert-matrix-check",
+    +     "text": "α₁跨带1/2，α₂跨带2/3；箭头n⁺是推离方向，αⱼ⁺是推离后得到的整条闭环。",
+    +   },
+    +   Object {
+    +     "id": "abelianization-h-one",
+    +     "text": "第一维 Hurewicz 将几何 H₁ 问题转成已经明确的群表示交换化。",
+    +   },
+    +   Object {
+    +     "id": "torus-boundary",
+    +     "text": "H₁(T²)=ℤ² 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。",
+    +   },
+    +   Object {
+    +     "id": "meridian-longitude",
+    +     "text": "经线生成外部 H₁、首选纬线像为零，使填充关系简化成 p[μ]=0。",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-presentation",
+    +     "text": "三叶结是 Wirtinger 表示的具体算例：固定 σ₁³ 三个交叉读出三元表示，再作可逆消元。",
+    +   },
+    +   Object {
+    +     "id": "trefoil-group",
+    +     "text": "代数等价、第三关系冗余及具体 S₃ 换位关系与不交换性有实际 Lean 声明；从图识别群以及呈示群到 S₃ 的满同态构造按正文和文献论证。",
+    +   },
+    +   Object {
+    +     "id": "trefoil-group",
+    +     "text": "三叶结是 Wirtinger 表示的具体算例：固定 σ₁³ 三个交叉读出三元表示，再作可逆消元。",
+    +   },
+    +   Object {
+    +     "id": "trefoil-abelianization",
+    +     "text": "第一维 Hurewicz 将几何 H₁ 问题转成已经明确的群表示交换化。",
+    +   },
+    +   Object {
+    +     "id": "primitive-slope",
+    +     "text": "H₁(T²)=ℤ² 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling",
+    +     "text": "无穷斜率：为什么会回到 S³",
+    +   },
+    +   Object {
+    +     "id": "surgery-homology",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "surgery-homology",
+    +     "text": "经线生成外部 H₁、首选纬线像为零，使填充关系简化成 p[μ]=0。",
+    +   },
+    +   Object {
+    +     "id": "surgery-homology",
+    +     "text": "两个不变量相同都不足以推出对象等价；Jones 和 H₁ 各自只有已说明的区分能力。",
+    +   },
+    +   Object {
+    +     "id": "linking-matrix",
+    +     "text": "从 B⁴ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。",
+    +   },
+    +   Object {
+    +     "id": "surgery-trace",
+    +     "text": "交叉形式的几何证明为明确标注的证明思路，采用 Calegari Lemma1.5。只适用从 B⁴ 加二柄的情形；一般 Kirby 图与四维流形几何未自动构造。",
+    +   },
+    +   Object {
+    +     "id": "surgery-trace",
+    +     "text": "从 B⁴ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。",
+    +   },
+    +   Object {
+    +     "id": "alexander-module",
+    +     "text": "定义：把甲板作用保留在 H₁ 中",
+    +   },
+    +   Object {
+    +     "id": "alexander-module",
+    +     "text": "为何呈示复形足以计算这一个 H₁",
+    +   },
+    + ]
+
+      33 |   save('knowledge-dom-audit',rows);
+      34 |   expect(rows.flatMap(r=>r.katexErrors?[r.id]:[])).toEqual([]);
+    > 35 |   expect(rows.flatMap(r=>r.raw.map(text=>({id:r.id,text})))).toEqual([]);
+         |                                                              ^
+      36 |   expect(rows.reduce((sum,r)=>sum+r.mathFragments,0)).toBeGreaterThan(800);
+      37 | });
+      38 |
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:35:62
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-renders-LaTeX-5b0dc-authored-formula-delimiters/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/curriculum05-math-first/math-reading-renders-LaTeX-5b0dc-authored-formula-delimiters/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-renders-LaTeX-5b0dc-authored-formula-delimiters/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/curriculum05-math-first/math-reading-renders-LaTeX-5b0dc-authored-formula-delimiters/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/math-reading.spec.ts:39:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 34
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "把其他交叉全部平滑 → 用平面性限制外部配对 → 比较相同与不同配对 → 算完三叶C₂例 → 知道这条检查能做什么",
+    +   },
+    +   Object {
+    +     "id": "smoothing-circle-change",
+    +     "text": "算完三叶C₂例",
+    +   },
+    +   Object {
+    +     "id": "surgery-homology",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "dehn-surgery-homology",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "unknot-zero-surgery",
+    +     "text": "平凡结零手术得到S²×S¹",
+    +   },
+    +   Object {
+    +     "id": "unknot-zero-surgery",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "mayer-vietoris-sequence",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "alexander-cover-chain-model",
+    +     "text": "为何呈示复形足以计算这一个 H₁",
+    +   },
+    + ]
+
+      48 |   expect(rows).toHaveLength(registry.records.length);
+      49 |   expect(rows.flatMap(r=>r.katexErrors?[r.id]:[])).toEqual([]);
+    > 50 |   expect(rows.flatMap(r=>r.raw.map(text=>({id:r.id,text})))).toEqual([]);
+         |                                                              ^
+      51 | });
+      52 |
+      53 | test('keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation',async({page})=>{
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:50:62
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/curriculum05-math-first/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/curriculum05-math-first/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/math-reading.spec.ts:53:1 › keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 206
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "abelianization-homology",
+    +     "text": "用 C₂ 的 z = xyx⁻¹ 代入 C₁，再依次在右侧乘 y、乘 x：",
+    +   },
+    +   Object {
+    +     "id": "abelianization-homology",
+    +     "text": "C₃ 也由这个关系推出。保留三条交叉关系用于看图；消去 z 后得到二生成元表示。",
+    +   },
+    +   Object {
+    +     "id": "read-diagram",
+    +     "text": "完整读图例：正三叶结从闭辫到C₂的四个弧号",
+    +   },
+    +   Object {
+    +     "id": "read-diagram",
+    +     "text": "C₂四端口",
+    +   },
+    +   Object {
+    +     "id": "read-diagram",
+    +     "text": "在C₂读四端口",
+    +   },
+    +   Object {
+    +     "id": "four-ports",
+    +     "text": "完整手算：标准三叶C₁的四端口与PD",
+    +   },
+    +   Object {
+    +     "id": "ab-smoothing",
+    +     "text": "精讲：C₂从AAA切到ABA，为什么两圈合成一圈",
+    +   },
+    +   Object {
+    +     "id": "ab-smoothing",
+    +     "text": "C₁、C₂、C₃均取A；沿圈号分别追踪。",
+    +   },
+    +   Object {
+    +     "id": "ab-smoothing",
+    +     "text": "仅把C₂改成B，原来的两条回路被接通。",
+    +   },
+    +   Object {
+    +     "id": "ab-smoothing",
+    +     "text": "所有图均为项目原创几何：同一三叶结、同一C₂，其余交叉保持A。",
+    +   },
+    +   Object {
+    +     "id": "ab-smoothing",
+    +     "text": "只在C₂改连",
+    +   },
+    +   Object {
+    +     "id": "loop-weight",
+    +     "text": "完整展开δ²而不是把它写成两项",
+    +   },
+    +   Object {
+    +     "id": "state-sum",
+    +     "text": "完整追踪三叶的消失项A¹",
+    +   },
+    +   Object {
+    +     "id": "state-sum",
+    +     "text": "AAA：两圈，项为−A⁵−A。",
+    +   },
+    +   Object {
+    +     "id": "regular-isotopy",
+    +     "text": "权重A²，留下E。",
+    +   },
+    +   Object {
+    +     "id": "regular-isotopy",
+    +     "text": "权重A⁻²，留下E。",
+    +   },
+    +   Object {
+    +     "id": "curl-correction",
+    +     "text": "B回接接法闭成一圈，贡献A⁻¹。",
+    +   },
+    +   Object {
+    +     "id": "jones-normalize",
+    +     "text": "C₁、C₂、C₃均为+1。",
+    +   },
+    +   Object {
+    +     "id": "alexander-module",
+    +     "text": "定义：把甲板作用保留在 H₁ 中",
+    +   },
+    +   Object {
+    +     "id": "alexander-module",
+    +     "text": "为何呈示复形足以计算这一个 H₁",
+    +   },
+    +   Object {
+    +     "id": "cut-braid",
+    +     "text": "为什么矩阵项含t和t⁻¹",
+    +   },
+    +   Object {
+    +     "id": "alex-unit",
+    +     "text": "α₁跨带1/2，α₂跨带2/3；箭头n⁺表示推离方向，αⱼ⁺是推离后用来算链接数的整条闭环。",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "用 C₂ 的 z = xyx⁻¹ 代入 C₁，再依次在右侧乘 y、乘 x：",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "C₃ 也由这个关系推出。保留三条交叉关系用于看图；消去 z 后得到二生成元表示。",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "完整算例：点击 C₂，再消去 z",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "从 C₂ 读局部关系",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "送到 C₁",
+    +   },
+    +   Object {
+    +     "id": "wirtinger-trefoil",
+    +     "text": "核对 C₃",
+    +   },
+    +   Object {
+    +     "id": "primitive-slopes",
+    +     "text": "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+    +   },
+    +   Object {
+    +     "id": "primitive-slopes",
+    +     "text": "单分支纽结 · S³ · 首选纬线",
+    +   },
+    +   Object {
+    +     "id": "primitive-slopes",
+    +     "text": "交换化求 H₁",
+    +   },
+    +   Object {
+    +     "id": "primitive-slopes",
+    +     "text": "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+    +   },
+    +   Object {
+    +     "id": "primitive-slopes",
+    +     "text": "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "单分支纽结 · S³ · 首选纬线",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "交换化求 H₁",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。",
+    +   },
+    +   Object {
+    +     "id": "dehn-filling-group",
+    +     "text": "无穷斜率：为什么会回到 S³",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "平凡结零手术得到S²×S¹",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "单分支纽结 · S³ · 首选纬线",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "交换化求 H₁",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。",
+    +   },
+    +   Object {
+    +     "id": "dehn-homology-examples",
+    +     "text": "平凡结零手术为什么是 S¹×S²",
+    +   },
+    +   Object {
+    +     "id": "framed-link-homology",
+    +     "text": "手术后的 H₁：零、无穷、透镜空间",
+    +   },
+    +   Object {
+    +     "id": "framed-link-homology",
+    +     "text": "自由 ℤ²",
+    +   },
+    +   Object {
+    +     "id": "framed-link-homology",
+    +     "text": "适用条件：S³ 中整数标架链环的手术。矩阵给出 H₁ 的有限表示；det(A) ≠ 0 时，|det(A)| 给出有限群的阶，不能代替 Smith 分解。矩阵合同、同调相等都不是一般 Kirby 等价的充分判据。",
+    +   },
+    + ]
+
+      61 |   save('course-dom-audit',rows);
+      62 |   expect(rows.flatMap(r=>r.katexErrors?[r.id]:[])).toEqual([]);
+    > 63 |   expect(rows.flatMap(r=>r.raw.map(text=>({id:r.id,text})))).toEqual([]);
+         |                                                              ^
+      64 | });
+      65 |
+      66 | for(const width of [1440,390])test(`preserves native reading and horizontally scrollable long mathematics at ${width}px`,async({page})=>{
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:63:62
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-keeps-all-con-dba44-ported-superscript-notation/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/curriculum05-math-first/math-reading-keeps-all-con-dba44-ported-superscript-notation/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-keeps-all-con-dba44-ported-superscript-notation/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/curriculum05-math-first/math-reading-keeps-all-con-dba44-ported-superscript-notation/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 1440px 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('.node-detail').locator('h2')
+    Expected: "交换化 Wirtinger–Fox 局部行"
+    Received: "Wirtinger关系的Fox矩阵行"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('.node-detail').locator('h2') with timeout 5000ms
+      - waiting for locator('.node-detail').locator('h2')
+        10 × locator resolved to <h2>Wirtinger关系的Fox矩阵行</h2>
+           - unexpected value "Wirtinger关系的Fox矩阵行"
+
+
+      78 |   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+      79 |   await changeHash(page,'#knowledge/fox-wirtinger-row');
+    > 80 |   const node=page.locator('.node-detail');await expect(node.locator('h2')).toHaveText('交换化 Wirtinger–Fox 局部行');
+         |                                                                            ^
+      81 |   await expect(node.locator('.statement-card .katex')).toHaveCount(5);
+      82 |   const reader=page.getByTestId('knowledge-reader');const top=await reader.evaluate(e=>e.scrollTop);
+      83 |   await page.mouse.move(width/2,500);await page.mouse.wheel(0,420);await expect.poll(()=>reader.evaluate(e=>e.scrollTop)).toBeGreaterThan(top+100);
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:80:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-preserves-nat-fa348--long-mathematics-at-1440px/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/curriculum05-math-first/math-reading-preserves-nat-fa348--long-mathematics-at-1440px/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-preserves-nat-fa348--long-mathematics-at-1440px/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/curriculum05-math-first/math-reading-preserves-nat-fa348--long-mathematics-at-1440px/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 390px 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('.node-detail').locator('h2')
+    Expected: "交换化 Wirtinger–Fox 局部行"
+    Received: "Wirtinger关系的Fox矩阵行"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('.node-detail').locator('h2') with timeout 5000ms
+      - waiting for locator('.node-detail').locator('h2')
+        10 × locator resolved to <h2>Wirtinger关系的Fox矩阵行</h2>
+           - unexpected value "Wirtinger关系的Fox矩阵行"
+
+
+      78 |   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width+1);
+      79 |   await changeHash(page,'#knowledge/fox-wirtinger-row');
+    > 80 |   const node=page.locator('.node-detail');await expect(node.locator('h2')).toHaveText('交换化 Wirtinger–Fox 局部行');
+         |                                                                            ^
+      81 |   await expect(node.locator('.statement-card .katex')).toHaveCount(5);
+      82 |   const reader=page.getByTestId('knowledge-reader');const top=await reader.evaluate(e=>e.scrollTop);
+      83 |   await page.mouse.move(width/2,500);await page.mouse.wheel(0,420);await expect.poll(()=>reader.evaluate(e=>e.scrollTop)).toBeGreaterThan(top+100);
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:80:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-preserves-nat-d027d-e-long-mathematics-at-390px/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/curriculum05-math-first/math-reading-preserves-nat-d027d-e-long-mathematics-at-390px/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/curriculum05-math-first/math-reading-preserves-nat-d027d-e-long-mathematics-at-390px/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/curriculum05-math-first/math-reading-preserves-nat-d027d-e-long-mathematics-at-390px/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    tests/e2e/math-reading.spec.ts:24:1 › renders LaTeX throughout all 85 knowledge bodies without raw authored formula delimiters 
+    tests/e2e/math-reading.spec.ts:39:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline 
+    tests/e2e/math-reading.spec.ts:53:1 › keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation 
+    tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 1440px 
+    tests/e2e/math-reading.spec.ts:66:31 › preserves native reading and horizontally scrollable long mathematics at 390px 

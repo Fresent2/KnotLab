@@ -1,0 +1,116 @@
+.surgery-layout { grid-template-columns: minmax(0,1fr) !important; }
+.surgery-layout > .workspace { width: 100%; max-width: 1300px; margin: 0 auto; }
+.lab-space-switch { display: flex; gap: .35rem; align-items: center; padding: .1rem 0 1rem; flex-wrap: wrap; }
+.lab-space-switch button { border-color: transparent; color: var(--muted); background: transparent; }
+.lab-space-switch button[aria-current] { color: var(--violet); background: var(--violet-wash); }
+.surgery-workspace { max-width: 1120px; margin: 0 auto; padding: .7rem 0 2rem; }
+.surgery-workspace-heading { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-bottom: 1.8rem; }
+.surgery-workspace-heading h1 { font-size: clamp(1.6rem,2.6vw,2.3rem); letter-spacing: -.045em; margin: .5rem 0 .7rem; font-weight: 650; }
+.surgery-workspace-heading p { color: var(--muted); }
+.eyebrow { font-size: .7rem; letter-spacing: .14em; font-weight: 650; }
+.surgery-tabs { display: flex; gap: .3rem; border-bottom: 1px solid var(--border); margin-bottom: 1.3rem; overflow-x: auto; }
+.surgery-tabs button { flex: 1; border: none; border-bottom: 2px solid transparent; border-radius: 0; background: none; padding: .8rem .6rem; white-space: nowrap; }
+.surgery-tabs button[aria-current] { color: var(--violet); border-bottom-color: var(--violet); }
+.surgery-experiment { min-width: 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+.experiment-eyebrow { display: flex; gap: .5rem; align-items: center; font-size: .73rem; color: var(--muted); margin-bottom: 1.2rem; }
+.experiment-eyebrow > span:last-child { margin-left: auto; }
+.surgery-experiment-heading { margin-bottom: 1.4rem; }
+.surgery-experiment-heading h3 { font-size: 1.2rem; font-weight: 650; margin-bottom: .5rem; }
+.surgery-experiment-heading p { color: var(--muted); font-size: .9rem; }
+.surgery-visual-grid { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr); gap: 1.7rem; align-items: start; }
+.surgery-diagram { min-width: 0; background: var(--canvas); border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
+.surgery-diagram > svg { max-width: 100%; display: block; width: 100%; }
+.slope-square { max-height: 425px; font: 13px system-ui,sans-serif; }
+.framed-link-figure { max-height: 345px; font: 13px system-ui,sans-serif; }
+.surgery-controls { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.surgery-controls > label { display: grid; gap: .45rem; color: var(--muted); font-size: .8rem; }
+.slope-inputs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+.slope-inputs label { display: grid; gap: .4rem; font-size: .8rem; color: var(--muted); }
+.slope-inputs input { width: 100%; padding: .55rem .7rem; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--panel); color: var(--ink); font-family: var(--mono); font-size: 1.1rem; min-height: 42px; }
+.surgery-chip-row { display: flex; flex-wrap: wrap; gap: .4rem; }
+.surgery-chip-row button { font-size: .78rem; min-height: 36px; }
+.surgery-chip-row button[aria-pressed=true] { background: var(--violet-wash); border-color: var(--violet); color: var(--violet); }
+.slope-validation { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; padding: .65rem .8rem; border-radius: 6px; background: var(--subtle); font-size: .84rem; }
+.slope-validation.valid { color: var(--good); }
+.slope-validation.invalid { color: var(--bad); background: var(--bad-bg); }
+.slope-validation p { flex-basis: 100%; }
+.slope-validation > .math { margin-left: auto; }
+.surgery-result { min-width: 0; border-top: 1px solid var(--border); padding-top: .85rem; }
+.surgery-result > span, .surgery-result > p { color: var(--muted); font-size: .8rem; }
+.surgery-result > span { display: block; font-weight: 650; }
+.surgery-result .math-block { margin: .6rem 0; }
+.surgery-result .katex { font-size: 1.15em; }
+.surgery-experiment .math-block { max-width: 100%; overflow-x: auto; }
+.surgery-steps { display: flex; margin-top: 1.7rem; border-block: 1px solid var(--border); gap: .1rem; }
+.surgery-steps button { flex: 1; padding: .8rem .35rem; border: 0; border-radius: 0; background: none; font-size: .81rem; }
+.surgery-steps button > span { font-size: .72rem; border: 1px solid var(--border-strong); border-radius: 50%; display: grid; place-items: center; width: 21px; height: 21px; flex-shrink: 0; }
+.surgery-steps button[aria-current] { color: var(--violet); background: var(--subtle); }
+.surgery-step-explanation { padding: 1rem .35rem; font-size: .91rem; min-width: 0; }
+.surgery-step-explanation p { line-height: 1.9; }
+.surgery-scope { margin-top: 1rem; padding-top: .85rem; border-top: 1px dashed var(--border-strong); font-size: .78rem; color: var(--muted); line-height: 1.8; }
+.surgery-error { background: var(--bad-bg); color: var(--bad); padding: .7rem; border-radius: 6px; font-size: .85rem; }
+.surgery-empty { min-height: 260px; display: grid; place-items: center; padding: 2rem; color: var(--muted); text-align: center; line-height: 1.8; }
+.surgery-drawing-progress { display: flex; gap: .5rem; padding: .55rem 1rem; font-size: .75rem; color: var(--muted); align-items: center; }
+.surgery-drawing-progress input { width: 100%; min-width: 0; }
+.diagram-note { padding: .4rem .9rem .8rem; font-size: .73rem; color: var(--muted); line-height: 1.6; }
+.experiment-open { margin-top: 1rem; font-size: .84rem; }
+.smith-trace { margin-top: 1.5rem; border: 1px solid var(--border); padding: 1rem; border-radius: 8px; }
+.smith-trace-heading { display: flex; align-items: center; gap: .7rem; font-size: .82rem; }
+.smith-trace-heading span { margin-left: auto; color: var(--muted); }
+.smith-trace p { font-size: .86rem; line-height: 1.8; }
+.smith-trace-controls { display: flex; gap: .8rem; align-items: center; margin-top: .85rem; }
+.smith-trace-controls input { flex: 1; width: 30px; }
+.smith-trace-controls button { flex-shrink: 0; font-size: .77rem; }
+.smith-trace details { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: .8rem; }
+.smith-trace details[open] > p { margin-top: .7rem; color: var(--muted); }
+.smith-verified { display: flex; gap: .5rem; align-items: center; color: var(--good); font-size: .8rem; margin-top: .8rem; }
+.surgery-relation-list { display: grid; gap: .45rem; }
+.surgery-relation-list button { width: 100%; text-align: left; justify-content: flex-start; min-width: 0; gap: .6rem; padding: .7rem; }
+.surgery-relation-list button[aria-pressed=true] { border-color: var(--violet); background: var(--violet-wash); }
+.surgery-derivation { border-top: 1px solid var(--border); padding-top: 1rem; margin-top: 1.3rem; font-size: .88rem; min-width: 0; }
+.surgery-derivation p { margin-top: .7rem; line-height: 1.85; }
+.surgery-wirtinger > h3 { margin-bottom: .6rem; }
+.surgery-wirtinger .surgery-visual-grid { margin-top: 1rem; }
+.surgery-wirtinger .surgery-diagram { padding: .35rem; }
+.surgery-wirtinger .diagram-view > svg { height: min(370px,40vw); }
+.surgery-wirtinger .surgery-result h4 { margin-bottom: .4rem; }
+.surgery-return { margin-top: 1.4rem; }
+.peripheral-diagram { margin: 1rem 0; background: var(--canvas); border-radius: 8px; }
+.peripheral-diagram svg { width: 100%; max-height: 330px; display: block; font: 13px system-ui,sans-serif; }
+@media(max-width:760px) {
+  .surgery-workspace { padding-top: 0; }
+  .surgery-layout .lab-space-switch { padding-bottom: .55rem; }
+  .surgery-workspace-heading { align-items: center; gap: .5rem; padding-bottom: .65rem; }
+  .surgery-workspace-heading h1 { font-size: 1.2rem; margin: .2rem 0; letter-spacing: -.025em; }
+  .surgery-workspace-heading .eyebrow, .surgery-workspace-heading p:not(.eyebrow) { display: none; }
+  .surgery-workspace-heading > button { font-size: .74rem; flex-shrink: 0; gap: .25rem; }
+  .surgery-tabs { margin-bottom: .7rem; }
+  .surgery-experiment { padding: .9rem; border-radius: 8px; }
+  .surgery-experiment-heading { margin-bottom: .85rem; }
+  .surgery-experiment-heading h3 { font-size: 1.05rem; }
+  .surgery-workspace .experiment-eyebrow { display: none; }
+  .surgery-visual-grid { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .surgery-controls { gap: .8rem; }
+  .slope-square { max-height: 290px; }
+  .surgery-wirtinger .diagram-view > svg { height: 250px; }
+  .surgery-steps { flex-wrap: wrap; }
+  .surgery-steps button { font-size: .7rem; }
+  .surgery-steps button > svg { display: none; }
+  .experiment-eyebrow > span:last-child { display: none; }
+  .surgery-tabs button { font-size: .78rem; }
+  .surgery-chip-row button { min-height: 42px; }
+}
+@media(prefers-reduced-motion:reduce) { .surgery-experiment * { scroll-behavior: auto; } }
+.lab-space-switch[hidden], .workspace-header[hidden] { display: none !important; }
+
+.surgery-wirtinger .diagram-caption { position:static; width:max-content; max-width:100%; margin:.35rem 0; }
+.surgery-wirtinger .diagram-caption svg { width:15px; height:15px; }
+.surgery-wirtinger, .surgery-workspace, .surgery-layout > .workspace { min-width:0; }
+.surgery-wirtinger .diagram-view { min-height:0; height:auto; }
+.surgery-workspace { width: 100%; min-width: 0; }
+
+.surgery-experiment .lean-source pre { max-height:none; max-width:100%; overflow-y:hidden; overflow-x:auto; }
+.surgery-lean-proof { min-width:0; padding-top:1rem; margin-top:1rem; border-top:1px solid var(--border); }
+.surgery-lean-proof > p { font-size:.8rem; color:var(--muted); line-height:1.85; margin:.8rem 0; }
+.surgery-lean-proof .lean-source { margin:.8rem 0 1.5rem; }
+.surgery-wirtinger .diagram-view .wirtinger-arc-handle:focus-visible { outline:2px solid var(--violet); outline-offset:3px; }

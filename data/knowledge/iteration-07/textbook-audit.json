@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "iteration": 7,
+  "baselineIteration": 6,
+  "baselineSectionCount": 351,
+  "baselineExercises": 143,
+  "preservedLessons": [
+    "free-groups",
+    "group-presentations",
+    "loops-and-gluing",
+    "abelianization-homology",
+    "read-diagram",
+    "follow-components",
+    "crossing-arrows",
+    "local-moves",
+    "braid-ports",
+    "invariant-test",
+    "four-ports",
+    "ab-smoothing",
+    "whole-state",
+    "loop-weight",
+    "state-sum",
+    "regular-isotopy",
+    "oriented-sign",
+    "writhe-sum",
+    "curl-correction",
+    "jones-normalize",
+    "jones-variable",
+    "mirror-jones",
+    "fox-calculus",
+    "alexander-module",
+    "fox-alexander-matrix",
+    "cut-braid",
+    "generator-block",
+    "row-column",
+    "burau-product",
+    "alex-minor",
+    "alex-unit",
+    "exterior-peripheral",
+    "diagram-wirtinger",
+    "wirtinger-trefoil",
+    "primitive-slopes",
+    "dehn-filling-group",
+    "dehn-homology-examples",
+    "framed-link-homology"
+  ],
+  "coreLessons": [
+    "read-diagram",
+    "local-moves",
+    "crossing-arrows",
+    "diagram-wirtinger",
+    "fox-calculus",
+    "alexander-module",
+    "fox-alexander-matrix",
+    "alex-unit"
+  ],
+  "newSectionCount": 35,
+  "sectionCount": 386,
+  "newExercises": 32,
+  "exercises": 175,
+  "workedExamples": 38,
+  "assessment": "结构与代理审查不代表真人教学效果；教师0、学生0、真人试用0。",
+  "lessons": [
+    {
+      "id": "read-diagram",
+      "newSectionIds": [
+        "iteration07-space-path-question",
+        "iteration07-space-path-definition",
+        "iteration07-space-midpoint-counterexample",
+        "iteration07-space-evidence-ladder"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+        "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+        "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+        "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。"
+      ],
+      "sectionCount": 17,
+      "exerciseCount": 13,
+      "lectureCharacters": 3774
+    },
+    {
+      "id": "local-moves",
+      "newSectionIds": [
+        "iteration07-motion-swept-triangle",
+        "iteration07-motion-barycentric-proof",
+        "iteration07-motion-safety-contract",
+        "iteration07-motion-local-global-boundary",
+        "iteration07-motion-lab-three-cases"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+        "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+        "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+        "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？"
+      ],
+      "sectionCount": 18,
+      "exerciseCount": 12,
+      "lectureCharacters": 4107
+    },
+    {
+      "id": "crossing-arrows",
+      "newSectionIds": [
+        "iteration07-projection-evidence-contract",
+        "iteration07-projection-local-hand-calculation",
+        "iteration07-projection-completeness",
+        "iteration07-projection-stability-boundary",
+        "iteration07-projection-evidence-lab"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：为什么一份交叉列表中的每条记录都正确，列表仍可能不是正确投影？",
+        "手算题（第七轮）：在局部有理交叉例中，求 $s,r$、深度差、正负号及从入射下穿端开始的端口顺序。",
+        "证明题（第七轮）：证明把四端口同时循环重标不会改变其数学交叉；为什么不能只改端口数字？",
+        "实验题（第七轮）：导出一个至少两交叉的真实投影，删除一条证据，再改变观察角度。应分别检验什么？"
+      ],
+      "sectionCount": 16,
+      "exerciseCount": 10,
+      "lectureCharacters": 3267
+    },
+    {
+      "id": "diagram-wirtinger",
+      "newSectionIds": [
+        "iteration07-wirtinger-handles",
+        "iteration07-wirtinger-actual-label-ledger",
+        "iteration07-wirtinger-completeness-checklist",
+        "iteration07-wirtinger-handle-experiment"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+        "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+        "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+        "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。"
+      ],
+      "sectionCount": 19,
+      "exerciseCount": 11,
+      "lectureCharacters": 4974
+    },
+    {
+      "id": "fox-calculus",
+      "newSectionIds": [
+        "iteration07-fox-negative-lift",
+        "iteration07-fox-translated-lifts",
+        "iteration07-fox-telescope-again",
+        "iteration07-fox-prefix-experiment"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+        "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+        "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+        "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。"
+      ],
+      "sectionCount": 25,
+      "exerciseCount": 12,
+      "lectureCharacters": 6313
+    },
+    {
+      "id": "alexander-module",
+      "newSectionIds": [
+        "iteration07-cover-choose-lifts",
+        "iteration07-cover-matrix-orientation",
+        "iteration07-cover-chain-zero",
+        "iteration07-cover-relative-to-absolute",
+        "iteration07-cover-identification-experiment"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+        "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+        "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+        "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。"
+      ],
+      "sectionCount": 22,
+      "exerciseCount": 11,
+      "lectureCharacters": 5843
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "newSectionIds": [
+        "iteration07-matrix-kernel-coordinates",
+        "iteration07-matrix-relator-change",
+        "iteration07-matrix-small-counterexample",
+        "iteration07-matrix-comparison-experiment"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+        "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+        "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+        "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。"
+      ],
+      "sectionCount": 23,
+      "exerciseCount": 13,
+      "lectureCharacters": 5895
+    },
+    {
+      "id": "alex-unit",
+      "newSectionIds": [
+        "iteration07-seifert-positive-normal",
+        "iteration07-seifert-pairing-provenance",
+        "iteration07-seifert-basis-change",
+        "iteration07-seifert-provenance-experiment"
+      ],
+      "newExerciseQuestions": [
+        "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+        "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+        "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+        "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+      ],
+      "sectionCount": 28,
+      "exerciseCount": 13,
+      "lectureCharacters": 6353
+    }
+  ]
+}

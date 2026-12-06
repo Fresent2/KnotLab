@@ -1,0 +1,273 @@
+{
+  "mode": "browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+  "startedUtc": "2026-12-06T06:47:54.518084+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-artifacts/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:47:56.138580+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-report-e2e.json"
+      },
+      "endedUtc": "2026-12-06T06:59:31.364890+00:00",
+      "seconds": 695.226,
+      "exitCode": 0
+    },
+    {
+      "label": "static",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-artifacts/static"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:59:31.366218+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/static.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-report-static.json"
+      },
+      "endedUtc": "2026-12-06T07:00:52.112139+00:00",
+      "seconds": 80.746,
+      "exitCode": 0
+    },
+    {
+      "label": "firefox",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:firefox",
+        "--",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-artifacts/firefox"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T07:00:52.113018+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/firefox.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/browser-report-firefox.json"
+      },
+      "endedUtc": "2026-12-06T07:01:21.665750+00:00",
+      "seconds": 29.553,
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-after-browser",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T07:01:21.666447+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/freeze-after-browser.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-06T07:01:21.933987+00:00",
+      "seconds": 0.267,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-06T07:01:21.934308+00:00",
+  "historicalEvidence": {
+    "inheritedFiles": 4913,
+    "changedOutputs": [
+      {
+        "path": "evidence/iteration-05/latex/course-dom-audit.json",
+        "inheritedSha256": "305dcd5b105fec99e1f89f5fa6b7c2c10e724688d43f3289c3cd48313095c17a",
+        "currentRunSha256": "c5de9bc8e6ef6d5171ecab610561ec4faad593a66c0e75532509d8816fc04fdf",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-dom-audit.json",
+        "inheritedSha256": "27866c99d124f2e66b90730e92cb287eab33fbcc269e2ec2ea5a458dc1c3a17c",
+        "currentRunSha256": "1c3b8806e5e5fc01b82b7c657dd5448e98190d6e6fac563b0af2cbee946f5602",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-1440.png",
+        "inheritedSha256": "b747f9385e6018b8378c6c5d03033ca7f2883c99428c361eff560982f3936fd6",
+        "currentRunSha256": "081142f99c73f3bc7ce6d1067b7086de8460023fba92ff935a876ec13629e964",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+        "inheritedSha256": "da27333ee606e268c163bd516574a634f296991a687570d7141459b449454acc",
+        "currentRunSha256": "a5dfe0b1d60403f062e191c6c7c19e24a3bfc5d5bbdf37e16a0ac2beca6fba7e",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-1440.png",
+        "inheritedSha256": "ece15ca31160d8787f616231587e1dc15b426603e6232009bf223123cfef39d2",
+        "currentRunSha256": "e45430b58809e46715f0cd124bec2d7d002b86cd5f750baeb7ad54220ad3bb9f",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-390-dark.png",
+        "inheritedSha256": "79e64eba514083f1fcdcba9cb1d21e3251b67049f8dd940b7bc55fc8fe79ed9b",
+        "currentRunSha256": "dc3a7be524b3d8e1aa12a5adfa977feb8e60e4950b00fed06b1e186ccbf7acec",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/theorem-dom-audit.json",
+        "inheritedSha256": "3dcf7e36b7f05a90a548c77eab2c2993f66effae5e4fd822eeac9da50af486f7",
+        "currentRunSha256": "c6050bc758d148cf72d4768f5d471c052dd275edc68dec3bae3d4b9fb4d045c2",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/projection-comparison-mobile-dark.png",
+        "inheritedSha256": "05a2f9d4b5c6e454ac5455c3d664d980a7b70e29ec1a173a6b253ded5a627a5c",
+        "currentRunSha256": "fe00d1ba1a14cc82a3fcfb60e8c1a7b291572db55ae61b5f5f19c547a8f61868",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+        "inheritedSha256": "48aee05c140d8c286d665abe38480c39f794c3dd7dbf4f579cad77dd99d6fa6e",
+        "currentRunSha256": "53e757cbb1be0f90c144b63287cfc255ba15398c726ee0ba81a4f0a1aca78e66",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/course-mobile-dark.png",
+        "inheritedSha256": "8bb4ded15e8c58f6878c5c475383bbb94db0d164cbac0a38e3ff53653deddad9",
+        "currentRunSha256": "e0b07fd89cd8647af963badf570309986c1dc0fab266f7a0408b65449c7790ef",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/evidence-mobile-dark.png",
+        "inheritedSha256": "e3d0b524b265aa05160a20cda7b0fac2ecb09978263580f52c346c6b02910c5e",
+        "currentRunSha256": "a0ec1f38606549595001f8d724723c56455e773b5c9fe3f101595c9c51ad8869",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/fallback-and-real-jones.png",
+        "inheritedSha256": "3fbc669b781be2c26df96908a2c4c5591c6b34ac39fcb95eb30d703579d4db6f",
+        "currentRunSha256": "0aa258aef1f8b958c8ca87271eb1f699dcffd9a067b1e7e75d9daa3c9b50f0a4",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+        "inheritedSha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+        "currentRunSha256": "1d87b291fe722e0ca85c278ad81a0245bd82674a15dab418481d22d572f2198c",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-mobile-390.png",
+        "inheritedSha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+        "currentRunSha256": "b844ec882832b5d48fcabff60b6d398019fe38dff91d500fbbbfc713a7ed9f4b",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-near-degenerate.png",
+        "inheritedSha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+        "currentRunSha256": "8237c349269c7aec60411ffb3ba948325a99c997b60377042c25fa118e086674",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+        "inheritedSha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+        "currentRunSha256": "70be52b995e13fadee04ce80b29efa021fe033d694f865efa17058352b865d04",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-complete-evidence.png",
+        "inheritedSha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+        "currentRunSha256": "1f627709ab1b5032adb936189a1813e59e571b7abd469949407ea048c8fa5142",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-mobile-390.png",
+        "inheritedSha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+        "currentRunSha256": "b352cb762ec76c93ec75c798774dd1d117ecee13f11df3ffbd3d193959ca5af1",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/late-fox-rejection.json",
+        "inheritedSha256": "bc8e3166768e2fc7709c7e929434fa6affe48c7cf3ad7b466812a6b42887a85d",
+        "currentRunSha256": "4c092c66c678920308e458253fbbef7558951803191386b5eda1b48ba6d1f882",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/firefox/kauffman-390.png",
+        "inheritedSha256": "b0bf94084a0955b6fe368187d4016e5808e222011a11ea5c53acbe99003190a3",
+        "currentRunSha256": "a57e09436c01eb5792a6a01dbcdd52f2771c330e96ae65f6ed40650b3551a5f5",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-root-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "1fc267f42c91e95760ef7dcd734f1649b5a6dd3f70021280943d197a01be714f",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-subpath-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "1fc267f42c91e95760ef7dcd734f1649b5a6dd3f70021280943d197a01be714f",
+        "currentOutputSaved": true
+      }
+    ],
+    "protectedIterations": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "currentOutputDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/current-evidence/browser",
+    "restorationFailures": [],
+    "originalBytesRestored": true
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "baseline": "KnotLab-Iteration-09.zip",
+  "baselineBytes": 321076679,
+  "baselineSha256": "6a9f5af7c24582493a12a2d01aed029a445a190fa52ff3a88ec85b8a5b1f8b27",
+  "baselinePayloadFiles": 5979,
+  "baselineManifestSha256": "8db6cd1c066f49475f2f3893f6dc41bebdbffbaa22049e5d309eab77efa4eba0",
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 207,
+    "lectureSections": 434,
+    "sources": 48,
+    "readSources": 47,
+    "auditedDeclarations": 497,
+    "auditedTheorems": 299,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "textbookFigures": 51,
+    "inheritedTextbookFigures": 47,
+    "computedTextbookFigures": 26,
+    "inherited08LocalFigures": 6,
+    "newTextbookFigures": 4,
+    "totalCataloguedSvgFigures": 57,
+    "figureScope": "Counts and additions are derived from the immutable supplied ZIP. Global textbook figures and the separate local Kauffman catalog retain separate counts.",
+    "teachingTheorems": 101,
+    "naturalProofs": 96,
+    "dualProofs": 49
+  },
+  "newObjects": {
+    "textbookFigureIds": [
+      "trefoil-mirror-information",
+      "cover-prefix-cycle",
+      "history-shadow-switch",
+      "history-bracket-span"
+    ],
+    "sourceIds": [
+      "thomson-vortex-atoms-1867",
+      "tait-on-knots-1877",
+      "alexander-briggs-knotted-curves-1927",
+      "seifert-genus-1935"
+    ],
+    "lectureSections": [
+      {
+        "lessonId": "read-diagram",
+        "sectionId": "iteration10-diagram-physical-question",
+        "title": "从涡旋原子动机到独立的数学问题"
+      },
+      {
+        "lessonId": "read-diagram",
+        "sectionId": "iteration10-diagram-crossing-number",
+        "title": "一张五交叉图，不一定是一个五交叉结"
+      },
+      {
+        "lessonId": "read-diagram",
+        "sectionId": "iteration10-diagram-reproducible-record",
+        "title": "把图表变成可复查的输入记录"
+      },
+      {
+        "lessonId": "local-moves",
+        "sectionId": "iteration10-moves-finite-rules",
+        "title": "有限局部规则为什么是一个方法上的改变"
+      },
+      {
+        "lessonId": "local-moves",
+        "sectionId": "iteration10-moves-current-r3-context",
+        "title": "把一条受限RIII连回完整当前输入"
+      },
+      {
+        "lessonId": "local-moves",
+        "sectionId": "iteration10-moves-height-counterexample",
+        "title": "一个不合法的三交叉窗口教会我们什么"
+      },
+      {
+        "lessonId": "invariant-test",
+        "sectionId": "iteration10-invariant-information-partitions",
+        "title": "理论年代与信息强弱是两条不同的轴"
+      },
+      {
+        "lessonId": "invariant-test",
+        "sectionId": "iteration10-invariant-mirror-information",
+        "title": "用同一份十二点输入比较三叶与镜像"
+      },
+      {
+        "lessonId": "invariant-test",
+        "sectionId": "iteration10-invariant-evaluation-loses-information",
+        "title": "把多项式代入一个数以后，又丢掉了什么"
+      },
+      {
+        "lessonId": "state-sum",
+        "sectionId": "iteration10-states-historical-route",
+        "title": "为什么把代数构造改写成图上的求和很有价值"
+      },
+      {
+        "lessonId": "state-sum",
+        "sectionId": "iteration10-states-compression-keeps-boundary",
+        "title": "压缩计算时，不能只留下一个数"
+      },
+      {
+        "lessonId": "state-sum",
+        "sectionId": "iteration10-states-ledger-completeness",
+        "title": "一态正确、整表完整和拓扑不变是三种不同检查"
+      },
+      {
+        "lessonId": "jones-normalize",
+        "sectionId": "iteration10-jones-three-kauffman-objects",
+        "title": "单变量括号、二元正则值与二元归一化值"
+      },
+      {
+        "lessonId": "jones-normalize",
+        "sectionId": "iteration10-jones-substitution-ring",
+        "title": "写出变量代换，还必须说它落在哪个环里"
+      },
+      {
+        "lessonId": "jones-normalize",
+        "sectionId": "iteration10-jones-common-diagram-capstone",
+        "title": "结业练习：给同一张图写三份不同的结论"
+      },
+      {
+        "lessonId": "alexander-module",
+        "sectionId": "iteration10-cover-order-of-operations",
+        "title": "先取指数核，再交换化：顺序决定观察到的对象"
+      },
+      {
+        "lessonId": "alexander-module",
+        "sectionId": "iteration10-cover-prefix-chain",
+        "title": "一条指数为零的字仍能给出非零循环"
+      },
+      {
+        "lessonId": "alexander-module",
+        "sectionId": "iteration10-cover-lift-basis-change",
+        "title": "换一个提升基，边界矩阵也必须一起换"
+      },
+      {
+        "lessonId": "alex-minor",
+        "sectionId": "iteration10-minor-historical-matrix-dictionary",
+        "title": "从Alexander的原图式到今天的Fox矩阵"
+      },
+      {
+        "lessonId": "alex-minor",
+        "sectionId": "iteration10-minor-row-sum-counterexample",
+        "title": "行和为零为什么不足以任意删行列"
+      },
+      {
+        "lessonId": "alex-minor",
+        "sectionId": "iteration10-minor-review-a-current-claim",
+        "title": "把一个正确余子式放回它的证明契约"
+      },
+      {
+        "lessonId": "diagram-wirtinger",
+        "sectionId": "iteration10-wirtinger-small-quotient",
+        "title": "先用一个六元素群观察三叶关系"
+      },
+      {
+        "lessonId": "diagram-wirtinger",
+        "sectionId": "iteration10-wirtinger-group-versus-representation",
+        "title": "呈示、表示和同构不能混称"
+      },
+      {
+        "lessonId": "diagram-wirtinger",
+        "sectionId": "iteration10-wirtinger-why-cover-next",
+        "title": "为什么普通交换化之后还要另造覆盖"
+      }
+    ],
+    "exercises": [
+      {
+        "lessonId": "read-diagram",
+        "position": 14,
+        "question": "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？"
+      },
+      {
+        "lessonId": "read-diagram",
+        "position": 15,
+        "question": "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？"
+      },
+      {
+        "lessonId": "local-moves",
+        "position": 13,
+        "question": "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。"
+      },
+      {
+        "lessonId": "local-moves",
+        "position": 14,
+        "question": "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？"
+      },
+      {
+        "lessonId": "invariant-test",
+        "position": 5,
+        "question": "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。"
+      },
+      {
+        "lessonId": "invariant-test",
+        "position": 6,
+        "question": "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？"
+      },
+      {
+        "lessonId": "state-sum",
+        "position": 7,
+        "question": "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？"
+      },
+      {
+        "lessonId": "state-sum",
+        "position": 8,
+        "question": "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？"
+      },
+      {
+        "lessonId": "jones-normalize",
+        "position": 7,
+        "question": "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。"
+      },
+      {
+        "lessonId": "jones-normalize",
+        "position": 8,
+        "question": "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。"
+      },
+      {
+        "lessonId": "alexander-module",
+        "position": 14,
+        "question": "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。"
+      },
+      {
+        "lessonId": "alexander-module",
+        "position": 15,
+        "question": "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。"
+      },
+      {
+        "lessonId": "alex-minor",
+        "position": 5,
+        "question": "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。"
+      },
+      {
+        "lessonId": "alex-minor",
+        "position": 6,
+        "question": "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？"
+      },
+      {
+        "lessonId": "diagram-wirtinger",
+        "position": 12,
+        "question": "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？"
+      },
+      {
+        "lessonId": "diagram-wirtinger",
+        "position": 13,
+        "question": "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。"
+      }
+    ]
+  },
+  "preservationChecks": [
+    {
+      "kind": "lesson IDs",
+      "originalCount": 38,
+      "currentCount": 38,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "chapter IDs",
+      "originalCount": 8,
+      "currentCount": 8,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original lesson sections IDs",
+      "originalCount": 410,
+      "currentCount": 434,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original exercise question texts at original lesson positions",
+      "originalCount": 191,
+      "changed": [],
+      "passed": true,
+      "scope": "Question text and original lesson position; hints and answers may contain documented mathematical corrections."
+    },
+    {
+      "kind": "full original exercise objects and order",
+      "originalCount": 191,
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original section ID order within every lesson",
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original structured worked examples",
+      "originalCount": 38,
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "all inherited textbook and local Kauffman SVG bytes",
+      "inheritedTextbookCount": 47,
+      "inheritedLocalKauffmanCount": 6,
+      "originalCount": 53,
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "learning route stages IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "learning route goals IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original textbook figure IDs",
+      "originalCount": 47,
+      "currentCount": 51,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original local Kauffman figure IDs",
+      "originalCount": 6,
+      "currentCount": 6,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "knowledge IDs",
+      "originalCount": 85,
+      "currentCount": 85,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "source IDs",
+      "originalCount": 44,
+      "currentCount": 48,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "theorem IDs",
+      "originalCount": 107,
+      "currentCount": 107,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "audited declaration names",
+      "originalCount": 497,
+      "currentCount": 497,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original graph edges",
+      "originalCount": 229,
+      "currentCount": 229,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original computation targets",
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified mathematical kernel bytes",
+      "originalFiles": 42,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified Lean module bytes",
+      "originalFiles": 45,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "fixed dependency and formal toolchain bytes",
+      "files": [
+        "package-lock.json",
+        "formalization/lean-toolchain",
+        "formalization/lake-manifest.json"
+      ],
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original theorem statements and hypotheses",
+      "changed": [],
+      "scope": "All original statement, formula, hypotheses and entryKind values must equal the supplied immutable baseline archive: KnotLab-Iteration-09.zip",
+      "passed": true
+    },
+    {
+      "kind": "original theorem ID order",
+      "originalCount": 107,
+      "passed": true
+    },
+    {
+      "kind": "all inherited iteration documentation and raw evidence bytes",
+      "inheritedIterations": [
+        "iteration-01",
+        "iteration-02",
+        "iteration-03",
+        "iteration-04",
+        "iteration-05",
+        "iteration-06",
+        "iteration-07",
+        "iteration-08",
+        "iteration-09"
+      ],
+      "originalFiles": 5085,
+      "changedOrMissing": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

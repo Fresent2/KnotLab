@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs
+
+file://<PROJECT_ROOT>/scripts/validate-data.mjs:16
+    throw new Error(`${schema}: ${ajv.errorsText()}`);
+          ^
+
+Error: curriculum: data/0/lessons/1/sections/9/formula must NOT have fewer than 1 characters, data/0/lessons/1/sections/11/formula must NOT have fewer than 1 characters
+    at validate (file://<PROJECT_ROOT>/scripts/validate-data.mjs:16:11)
+    at file://<PROJECT_ROOT>/scripts/validate-data.mjs:42:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

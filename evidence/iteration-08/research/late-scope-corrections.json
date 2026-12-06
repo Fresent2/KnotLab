@@ -1,0 +1,20 @@
+{
+  "observedAtUtc": "2026-12-05T07:18:31.044271+00:00",
+  "changes": [
+    "Only new Iteration08 experiment instructions now distinguish the fixed invariant workbench from the actual editable drawing studio.",
+    "Two Fox teaching steps use e_b rather than undefined e_beta; statements and hypotheses unchanged.",
+    "Current Fox relationship cites the existing official UZH Fox-calculus source; historical1928 example explicitly retains the general cofactor D gap."
+  ],
+  "old175ExercisesPreserved": true,
+  "newSectionCount": 12,
+  "totalSections": 398,
+  "newExercises": 8,
+  "totalExercises": 183,
+  "numericalFormulasChanged": false,
+  "actualRechecks": {
+    "independentAlgebra": 12,
+    "independentReference": 11,
+    "textbook08AndReadingMathTests": 10
+  },
+  "humanParticipants": 0
+}

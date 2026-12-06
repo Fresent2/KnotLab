@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-04",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "architecture": "x64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "scope": "One actual run on this execution environment; not a device-independent performance guarantee",
+  "input": {
+    "braid": {
+      "strands": 3,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "crossings": 12,
+    "components": 1,
+    "points": 376,
+    "sampling": "Fixture-only reduction checked against complete oriented rotation signature; no interactive smoothing"
+  },
+  "calculationMilliseconds": 267.862434,
+  "resultJsonBytes": 1045727,
+  "states": 4096,
+  "minorDimension": 11,
+  "mainDeterminantSubsets": 2048,
+  "jones": [
+    [
+      -64,
+      "-1"
+    ],
+    [
+      -60,
+      "1"
+    ],
+    [
+      -56,
+      "-1"
+    ],
+    [
+      -52,
+      "1"
+    ],
+    [
+      -48,
+      "-1"
+    ],
+    [
+      -44,
+      "1"
+    ],
+    [
+      -40,
+      "-1"
+    ],
+    [
+      -36,
+      "1"
+    ],
+    [
+      -32,
+      "-1"
+    ],
+    [
+      -28,
+      "1"
+    ],
+    [
+      -20,
+      "1"
+    ]
+  ],
+  "alexander": [
+    [
+      -5,
+      "1"
+    ],
+    [
+      -4,
+      "-1"
+    ],
+    [
+      -3,
+      "1"
+    ],
+    [
+      -2,
+      "-1"
+    ],
+    [
+      -1,
+      "1"
+    ],
+    [
+      0,
+      "-1"
+    ],
+    [
+      1,
+      "1"
+    ],
+    [
+      2,
+      "-1"
+    ],
+    [
+      3,
+      "1"
+    ],
+    [
+      4,
+      "-1"
+    ],
+    [
+      5,
+      "1"
+    ]
+  ],
+  "independentBurauAndMatchingAgree": true
+}

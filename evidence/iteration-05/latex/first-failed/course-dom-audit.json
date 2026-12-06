@@ -1,0 +1,298 @@
+[
+  {
+    "id": "free-groups",
+    "mathFragments": 80,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "group-presentations",
+    "mathFragments": 146,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "loops-and-gluing",
+    "mathFragments": 57,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianization-homology",
+    "mathFragments": 78,
+    "katexErrors": 0,
+    "raw": [
+      "用 C₂ 的 z = xyx⁻¹ 代入 C₁，再依次在右侧乘 y、乘 x：",
+      "C₃ 也由这个关系推出。保留三条交叉关系用于看图；消去 z 后得到二生成元表示。"
+    ]
+  },
+  {
+    "id": "read-diagram",
+    "mathFragments": 41,
+    "katexErrors": 0,
+    "raw": [
+      "完整读图例：正三叶结从闭辫到C₂的四个弧号",
+      "C₂四端口",
+      "在C₂读四端口"
+    ]
+  },
+  {
+    "id": "follow-components",
+    "mathFragments": 33,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "crossing-arrows",
+    "mathFragments": 41,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "local-moves",
+    "mathFragments": 48,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-ports",
+    "mathFragments": 30,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "invariant-test",
+    "mathFragments": 40,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "four-ports",
+    "mathFragments": 42,
+    "katexErrors": 0,
+    "raw": [
+      "完整手算：标准三叶C₁的四端口与PD"
+    ]
+  },
+  {
+    "id": "ab-smoothing",
+    "mathFragments": 79,
+    "katexErrors": 0,
+    "raw": [
+      "精讲：C₂从AAA切到ABA，为什么两圈合成一圈",
+      "C₁、C₂、C₃均取A；沿圈号分别追踪。",
+      "仅把C₂改成B，原来的两条回路被接通。",
+      "所有图均为项目原创几何：同一三叶结、同一C₂，其余交叉保持A。",
+      "只在C₂改连"
+    ]
+  },
+  {
+    "id": "whole-state",
+    "mathFragments": 49,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "loop-weight",
+    "mathFragments": 84,
+    "katexErrors": 0,
+    "raw": [
+      "完整展开δ²而不是把它写成两项"
+    ]
+  },
+  {
+    "id": "state-sum",
+    "mathFragments": 121,
+    "katexErrors": 0,
+    "raw": [
+      "完整追踪三叶的消失项A¹",
+      "AAA：两圈，项为−A⁵−A。"
+    ]
+  },
+  {
+    "id": "regular-isotopy",
+    "mathFragments": 84,
+    "katexErrors": 0,
+    "raw": [
+      "权重A²，留下E。",
+      "权重A⁻²，留下E。"
+    ]
+  },
+  {
+    "id": "oriented-sign",
+    "mathFragments": 31,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "writhe-sum",
+    "mathFragments": 49,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "curl-correction",
+    "mathFragments": 59,
+    "katexErrors": 0,
+    "raw": [
+      "B回接接法闭成一圈，贡献A⁻¹。"
+    ]
+  },
+  {
+    "id": "jones-normalize",
+    "mathFragments": 123,
+    "katexErrors": 0,
+    "raw": [
+      "C₁、C₂、C₃均为+1。"
+    ]
+  },
+  {
+    "id": "jones-variable",
+    "mathFragments": 92,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "mirror-jones",
+    "mathFragments": 53,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-calculus",
+    "mathFragments": 202,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-module",
+    "mathFragments": 121,
+    "katexErrors": 0,
+    "raw": [
+      "定义：把甲板作用保留在 H₁ 中",
+      "为何呈示复形足以计算这一个 H₁"
+    ]
+  },
+  {
+    "id": "fox-alexander-matrix",
+    "mathFragments": 120,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "cut-braid",
+    "mathFragments": 50,
+    "katexErrors": 0,
+    "raw": [
+      "为什么矩阵项含t和t⁻¹"
+    ]
+  },
+  {
+    "id": "generator-block",
+    "mathFragments": 68,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "row-column",
+    "mathFragments": 72,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "burau-product",
+    "mathFragments": 53,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alex-minor",
+    "mathFragments": 90,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alex-unit",
+    "mathFragments": 183,
+    "katexErrors": 0,
+    "raw": [
+      "α₁跨带1/2，α₂跨带2/3；箭头n⁺表示推离方向，αⱼ⁺是推离后用来算链接数的整条闭环。"
+    ]
+  },
+  {
+    "id": "exterior-peripheral",
+    "mathFragments": 103,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "diagram-wirtinger",
+    "mathFragments": 96,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "wirtinger-trefoil",
+    "mathFragments": 109,
+    "katexErrors": 0,
+    "raw": [
+      "用 C₂ 的 z = xyx⁻¹ 代入 C₁，再依次在右侧乘 y、乘 x：",
+      "C₃ 也由这个关系推出。保留三条交叉关系用于看图；消去 z 后得到二生成元表示。",
+      "完整算例：点击 C₂，再消去 z",
+      "从 C₂ 读局部关系",
+      "送到 C₁",
+      "核对 C₃"
+    ]
+  },
+  {
+    "id": "primitive-slopes",
+    "mathFragments": 78,
+    "katexErrors": 0,
+    "raw": [
+      "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+      "单分支纽结 · S³ · 首选纬线",
+      "交换化求 H₁",
+      "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+      "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。"
+    ]
+  },
+  {
+    "id": "dehn-filling-group",
+    "mathFragments": 103,
+    "katexErrors": 0,
+    "raw": [
+      "手术后的 H₁：零、无穷、透镜空间",
+      "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+      "单分支纽结 · S³ · 首选纬线",
+      "交换化求 H₁",
+      "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+      "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。",
+      "无穷斜率：为什么会回到 S³"
+    ]
+  },
+  {
+    "id": "dehn-homology-examples",
+    "mathFragments": 113,
+    "katexErrors": 0,
+    "raw": [
+      "手术后的 H₁：零、无穷、透镜空间",
+      "平凡结零手术得到S²×S¹",
+      "先猜测改变 q 会不会改变 H₁，再修改斜率。",
+      "单分支纽结 · S³ · 首选纬线",
+      "交换化求 H₁",
+      "适用条件：S³ 中的单分支纽结、首选纬线与本页 pμ+qλ 约定。此实验显示边界识别和精确代数，不重建任意手术后三维流形。相同 H₁ 不能推出同胚。",
+      "这些声明验证本原整数向量的补基、共同反向、以及假设首选纬线像为零后的代数商群。S³ 中纽结外部的同调识别、van Kampen 的拓扑粘合和屏幕图形尚未由本模块形式化；本实验没有为当前输入签发 Lean 证书。",
+      "平凡结零手术为什么是 S¹×S²"
+    ]
+  },
+  {
+    "id": "framed-link-homology",
+    "mathFragments": 121,
+    "katexErrors": 0,
+    "raw": [
+      "手术后的 H₁：零、无穷、透镜空间",
+      "自由 ℤ²",
+      "适用条件：S³ 中整数标架链环的手术。矩阵给出 H₁ 的有限表示；det(A) ≠ 0 时，|det(A)| 给出有限群的阶，不能代替 Smith 分解。矩阵合同、同调相等都不是一般 Kirby 等价的充分判据。"
+    ]
+  }
+]

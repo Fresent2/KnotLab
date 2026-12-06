@@ -1,0 +1,99 @@
+[
+  {
+    "id": "thomson-vortex-atoms-1867",
+    "authors": [
+      "William Thomson"
+    ],
+    "title": "On Vortex Atoms（1866–67会议；所读会议卷标1869）",
+    "year": "1867（会议时期）；1869（所读卷期）",
+    "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/4-on-vortex-atoms/12A04500F99264C9BFB6B029DF7F798E",
+    "doi": "10.1017/S0370164600045430",
+    "readStatus": "read",
+    "locators": [
+      "出版社开放的原文开篇摘录（Extract）；Proceedings of the Royal Society of Edinburgh 6，pp.94–105",
+      "页面分类 Proceedings 1866–67；卷年1869；p.98脚注注明April25,1867；数字上线2014不作历史刊年"
+    ],
+    "supports": [
+      "理想无黏流体的涡旋持续性被用作原子模型的历史动机",
+      "区分会议时期、卷期与数字上线日期"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "只链接一手原文，中文说明与SVG由本项目原创；未复制或随包分发论文全文、扫描页或原作者图。",
+    "readNote": "Iteration10于2026-12-06 UTC实际读取Cambridge出版商开放的原文开篇Extract与卷页/脚注元数据。read仅指这些原文摘录已核读，不表示已读取pp.94–105全文；未取得全文。Tait受其启发的因果陈述另由Tait本人1877论文p.273支持。"
+  },
+  {
+    "id": "tait-on-knots-1877",
+    "authors": [
+      "Peter Guthrie Tait"
+    ],
+    "title": "On Knots（原刊1877；Scientific Papers I再版）",
+    "year": 1877,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/knotsi.pdf",
+    "doi": "10.1017/S0080456800090633",
+    "readStatus": "read",
+    "locators": [
+      "原刊Transactions of the Royal Society of Edinburgh28(1),pp.145–190（1877）",
+      "实际所读再版Scientific Papers I,pp.273–275，对应原刊pp.145–147：引言与Part I开始"
+    ],
+    "supports": [
+      "Tait本人明确记述Thomson涡旋原子理论对其研究动机的影响",
+      "结投影、交叉与列举的研究问题",
+      "再版p.274讨论Listing1847的先行工作，不能把1867写成一切结研究的起点"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "只链接一手原文，中文说明与SVG由本项目原创；未复制或随包分发论文全文、扫描页或原作者图。",
+    "readNote": "Iteration10于2026-12-06 UTC实际读取Edinburgh原作再版扫描指定页，并核对Cambridge原刊卷期pp.145–190。图表的完备性、最小交叉与现代分类结论不从这三页过度外推；现代最小性条件另读Kauffman1987。PDF是再版而非1877页码版，所有定位明确区分。"
+  },
+  {
+    "id": "alexander-briggs-knotted-curves-1927",
+    "authors": [
+      "James Waddell Alexander",
+      "Garland Baird Briggs"
+    ],
+    "title": "On Types of Knotted Curves",
+    "year": 1927,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexbriggs.pdf",
+    "doi": "10.2307/1968399",
+    "readStatus": "read",
+    "locators": [
+      "Annals of Mathematics28(1/4),pp.562–586，卷标1926–1927；p.562注明ReceivedApril28,1927",
+      "§1 pp.562–563；§2 p.563；§3 p.564；§4 pp.565–567与Fig.2",
+      "§10 pp.577–580：有限分支循环覆盖的胞腔及同调解释"
+    ],
+    "supports": [
+      "空间折线三角形基本变形要求整个扫掠区域避开其余结",
+      "一般位置投影的局部基本变形及原作四类记号",
+      "补空间群、有限分支覆盖同调与可计算扭结系数的历史联系"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "只链接一手原文，中文说明与SVG由本项目原创；未复制或随包分发论文全文、扫描页或原作者图。",
+    "readNote": "Iteration10于2026-12-06 UTC实际核读Edinburgh镜像中原作指定段落。原作按自己的记号列四类投影变化，不把Fig.2直接称为现代三种Reidemeister编号。§10对象是有限分支覆盖，不冒充本项目的无限循环覆盖；引言报告Reidemeister群路线，不声称Alexander–Briggs首创Wirtinger。"
+  },
+  {
+    "id": "seifert-genus-1935",
+    "authors": [
+      "Herbert Seifert"
+    ],
+    "title": "Über das Geschlecht von Knoten",
+    "year": 1935,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/seifert.pdf",
+    "doi": "10.1007/BF01448044",
+    "readStatus": "read",
+    "locators": [
+      "Mathematische Annalen110,pp.571–592；核读pp.571–573，§1前部",
+      "Springer官方条目：Received27June1934；IssueDecember1935；https://link.springer.com/article/10.1007/BF01448044"
+    ],
+    "supports": [
+      "结的最小亏格定义与一张构造曲面亏格的区别",
+      "从有向投影分解圈并拼接曲面，h=(d−f+1)/2",
+      "收稿1934与卷期1935的日期区别"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "只链接一手原文，中文说明与SVG由本项目原创；未复制或随包分发论文全文、扫描页或原作者图。",
+    "readNote": "Iteration10于2026-12-06 UTC实际查看原作pp.571–573扫描，读取最小亏格定义、圈面构造及欧拉计数公式；本轮未以此声称审阅全篇Seifert–Alexander证明。官方Springer卷期明确1935且收稿1934，因此两日期分别保留。当前软件圈带构造不提供一般真实基环正推离配对。"
+  }
+]

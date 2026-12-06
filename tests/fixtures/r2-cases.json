@@ -1,0 +1,10 @@
+[
+  {"name":"正向插入","accepted":true,"certificate":{"version":1,"before":{"strands":2,"word":[1,1,1]},"after":{"strands":2,"word":[1,-1,1,1,1]},"move":{"kind":"r2.insert","offset":0,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}}}},
+  {"name":"反号消去","accepted":true,"certificate":{"version":1,"before":{"strands":3,"word":[1,-2,2,1]},"after":{"strands":3,"word":[1,1]},"move":{"kind":"r2.remove","offset":1,"generator":-2,"boundary":{"inner":2,"outer":3,"orientation":"forward"}}}},
+  {"name":"不同交叉符号","accepted":false,"certificate":{"version":1,"before":{"strands":2,"word":[1]},"after":{"strands":2,"word":[1,1,1]},"move":{"kind":"r2.insert","offset":0,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}}}},
+  {"name":"篡改窗口外的弧连接","accepted":false,"certificate":{"version":1,"before":{"strands":3,"word":[1,-2]},"after":{"strands":3,"word":[1,-1,2,-2]},"move":{"kind":"r2.insert","offset":0,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}}}},
+  {"name":"不相邻的局部窗口","accepted":false,"certificate":{"version":1,"before":{"strands":3,"word":[1,2,-1]},"after":{"strands":3,"word":[2]},"move":{"kind":"r2.remove","offset":0,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}}}},
+  {"name":"错误的边界股","accepted":false,"certificate":{"version":1,"before":{"strands":3,"word":[1]},"after":{"strands":3,"word":[1,-1,1]},"move":{"kind":"r2.insert","offset":0,"generator":1,"boundary":{"inner":1,"outer":3,"orientation":"forward"}}}},
+  {"name":"越界的窗口位置","accepted":false,"certificate":{"version":1,"before":{"strands":2,"word":[1]},"after":{"strands":2,"word":[1,1,-1]},"move":{"kind":"r2.insert","offset":2,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}}}},
+  {"name":"伪造验证状态字段","accepted":false,"certificate":{"version":1,"before":{"strands":2,"word":[]},"after":{"strands":2,"word":[1,-1]},"move":{"kind":"r2.insert","offset":0,"generator":1,"boundary":{"inner":1,"outer":2,"orientation":"forward"}},"verified":true}}
+]

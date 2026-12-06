@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 <WORKSPACE>/verification/KnotLab-Iteration-03
+
+
+ Test Files  8 passed (8)
+      Tests  102 passed (102)
+   Start at  14:35:10
+   Duration  2.98s (tests 55%, transform 33%, import 11%, worker 1%)
+

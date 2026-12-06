@@ -1,0 +1,698 @@
+{
+  "valid": false,
+  "errors": [
+    {
+      "instancePath": "/cases/0/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "diagramKey"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "componentCount"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "presentationLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "convention"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "scope"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/0/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "diagramKey"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "componentCount"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "presentationLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "convention"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "scope"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/1/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "diagramKey"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "componentCount"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "presentationLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "convention"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "scope"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/1",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/2",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/3",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/4",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/4",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/4",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/2/presentation/relations/4",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/3/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "diagramKey"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/3/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "componentCount"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/3/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "presentationLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/3/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "convention"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/3/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "scope"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "diagramKey"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "componentCount"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "presentationLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "convention"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "scope"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "wordLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "latex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedLatex"
+      },
+      "message": "must NOT have additional properties"
+    },
+    {
+      "instancePath": "/cases/4/presentation/relations/0",
+      "schemaPath": "#/additionalProperties",
+      "keyword": "additionalProperties",
+      "params": {
+        "additionalProperty": "abelianizedExponent"
+      },
+      "message": "must NOT have additional properties"
+    }
+  ]
+}

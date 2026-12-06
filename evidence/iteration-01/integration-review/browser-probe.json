@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-03T16:02:09.281Z",
+  "mode": "development server; no dist writes",
+  "checks": [
+    {
+      "case": "mobile preset closes library",
+      "focusBefore": {
+        "tag": "BODY",
+        "label": null
+      },
+      "afterPreset": {
+        "tag": "BODY",
+        "label": null,
+        "text": "[body]"
+      },
+      "nextTab": {
+        "tag": "BUTTON",
+        "label": "展开纽结库",
+        "text": "换一个结"
+      }
+    },
+    {
+      "case": "mobile inspector opens",
+      "afterInspector": {
+        "tag": "BODY",
+        "label": null,
+        "text": "\n    KnotLab纽结理论实验室 图与几何 多项式 知识图谱导入导出换一个结八字结4₁Figure-eight knot · 三股交替辫 · 最小交叉数 4镜像 RII 变换先读懂一个交叉点选图上的 C 标签，沿箭头辨认上下穿。下一步 · A/B 平滑 读图入门 三维视图空间曲线 拖动旋转 · 滚轮缩放 · 右键平移平面纽结图XY 顶投影倾斜投影 · 24°XZ 侧投影C1C2C3C4 下穿弧在交叉处断开数值检查通过已与闭辫组合图逐端口核对 投影与编码 操作历史 计算日志 证书 载入八字结4 个辫交叉 载入三叶结3 个辫交叉数学检查器4交叉1分支0Writhe组合编码3 股辫[1, -2, 1, -2]PD codeC1[3, 1, 4, 8]+C2[1, 6, 2, 7]−C3[7, 5, 8, 4]+C4[5, 2, 6, 3]−多项式不变量Jones V(t)V(t)V(t)t−2−t−1+1−t+t2t^{-2}-t^{-1}+1-t+t^{2}t−2−t−1+1−t+t2Kauffman bracketA8−A4+1−A−4+A−8A^{8}-A^{4}+1-A^{-4}+A^{-8}A8−A4+1−A−4+A−8Alexander Δ(t)\\Delta(t)Δ(t)−t−1+3−t-t^{-1}+3-t−t−1+3−t查看推导与状态 浏览器内精确计算Lean 4.24 · 静态声明审计已保存 · 实时核验需本机服务\n    \n  \n\n"
+      }
+    },
+    {
+      "case": "source filtered result then lesson and catalog",
+      "before": {
+        "url": "http://127.0.0.1:4192/#sources",
+        "count": 1,
+        "historyLength": 3
+      },
+      "after": {
+        "url": "http://127.0.0.1:4192/#course/read-diagram",
+        "historyLength": 3
+      },
+      "returned": {
+        "url": "http://127.0.0.1:4192/#sources",
+        "query": "",
+        "count": 32
+      }
+    },
+    {
+      "case": "browser back from a same-document course hash to home",
+      "url": "http://127.0.0.1:4192/",
+      "activeTab": "知识图谱",
+      "courseVisible": true,
+      "historyLength": 5
+    }
+  ],
+  "errors": []
+}

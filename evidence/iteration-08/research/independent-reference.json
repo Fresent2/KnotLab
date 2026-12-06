@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "source": "evidence/iteration-08/invariant-reference.json",
+  "inputSource": "makeDrawingExample(\"trefoil\")",
+  "drawingAndDiagramSha256": "9c27878c5c2da58503d3cf5f3449e877e8e07a20f71837f5b3f6579c888b26b6",
+  "scope": "Finite integer Laurent and graph checks of the exported same-Diagram ledger; no production engine import, no claim of current Lean acceptance or general invariant proof.",
+  "humanParticipants": 0,
+  "passed": 11,
+  "checks": [
+    {
+      "name": "one canonical twelve-point input",
+      "passed": true,
+      "result": {
+        "points": 12,
+        "crossings": 3,
+        "source": "makeDrawingExample(\"trefoil\")"
+      }
+    },
+    {
+      "name": "the Diagram is a single closed component",
+      "passed": true,
+      "result": 1
+    },
+    {
+      "name": "oriented crossing signs and writhe",
+      "passed": true,
+      "result": {
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "writhe": 3
+      }
+    },
+    {
+      "name": "all eight smoothing circle counts and shifts",
+      "passed": true,
+      "result": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "circles": 2,
+          "aMinusB": 3
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "circles": 1,
+          "aMinusB": 1
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "circles": 1,
+          "aMinusB": 1
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "circles": 2,
+          "aMinusB": -1
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "circles": 1,
+          "aMinusB": 1
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "circles": 2,
+          "aMinusB": -1
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "circles": 2,
+          "aMinusB": -1
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "circles": 3,
+          "aMinusB": -3
+        }
+      ]
+    },
+    {
+      "name": "all eight integer state contributions",
+      "passed": true,
+      "result": [
+        [
+          [
+            1,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-1"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-1"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-1"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -7,
+            "1"
+          ],
+          [
+            -3,
+            "2"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "all eight partial sums and final bracket",
+      "passed": true,
+      "result": [
+        [
+          -7,
+          "1"
+        ],
+        [
+          -3,
+          "-1"
+        ],
+        [
+          5,
+          "-1"
+        ]
+      ]
+    },
+    {
+      "name": "writhe normalization and exact Jones exponents",
+      "passed": true,
+      "result": {
+        "jonesInA": [
+          [
+            -16,
+            "-1"
+          ],
+          [
+            -12,
+            "1"
+          ],
+          [
+            -4,
+            "1"
+          ]
+        ],
+        "jonesInT": [
+          [
+            4,
+            "-1"
+          ],
+          [
+            3,
+            "1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "generators are the actual overpass-connected arcs",
+      "passed": true,
+      "result": [
+        [
+          3,
+          5,
+          7,
+          11
+        ],
+        [
+          1,
+          4,
+          8,
+          10
+        ],
+        [
+          0,
+          2,
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "each relator uses the actual over, incoming and outgoing generators",
+      "passed": true,
+      "result": [
+        [
+          {
+            "generator": 2,
+            "exponent": 1
+          },
+          {
+            "generator": 1,
+            "exponent": 1
+          },
+          {
+            "generator": 2,
+            "exponent": -1
+          },
+          {
+            "generator": 0,
+            "exponent": -1
+          }
+        ],
+        [
+          {
+            "generator": 0,
+            "exponent": 1
+          },
+          {
+            "generator": 2,
+            "exponent": 1
+          },
+          {
+            "generator": 0,
+            "exponent": -1
+          },
+          {
+            "generator": 1,
+            "exponent": -1
+          }
+        ],
+        [
+          {
+            "generator": 1,
+            "exponent": 1
+          },
+          {
+            "generator": 0,
+            "exponent": 1
+          },
+          {
+            "generator": 1,
+            "exponent": -1
+          },
+          {
+            "generator": 2,
+            "exponent": -1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Fox prefix rules reconstruct all three matrix rows",
+      "passed": true,
+      "result": {
+        "prefixHeights": [
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            1,
+            0
+          ]
+        ],
+        "matrix": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "default deleted row and column, determinant, and unit normalization",
+      "passed": true,
+      "result": {
+        "raw": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        "normalized": [
+          [
+            -1,
+            "1"
+          ],
+          [
+            0,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ]
+      }
+    }
+  ]
+}

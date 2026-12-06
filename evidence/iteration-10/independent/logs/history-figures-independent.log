@@ -1,0 +1,387 @@
+{
+  "format": "KnotLab-history-figure-independent-review",
+  "version": 1,
+  "passed": true,
+  "fixtureSha256": "4f1184f5698aa6f4f438ce7b5b3212ddc499931642608ca3778e212b3384bee4",
+  "figures": [
+    {
+      "id": "history-shadow-switch",
+      "number": 50,
+      "sha256": "186f100415bc929e93aa1cba5c92438f2aca19f433f7ef1feda30c402681fc6a",
+      "svgDataMatchesRecomputedLedger": true
+    },
+    {
+      "id": "history-bracket-span",
+      "number": 51,
+      "sha256": "549e6ad1192a8cada772bf607506d864ad9a868981bb00f2b232fc58a89e0f10",
+      "svgDataMatchesRecomputedLedger": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "original-trefoil",
+      "nonadjacentPairsExactlyChecked": 54,
+      "completeCrossingCount": 3,
+      "diagramReconstructed": true,
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "writhe": 3,
+      "states": 8,
+      "alternatingEncounterSequence": true,
+      "noLoopEdgeOrCutCrossing": true,
+      "bracket": [
+        [
+          -7,
+          "1"
+        ],
+        [
+          -3,
+          "-1"
+        ],
+        [
+          5,
+          "-1"
+        ]
+      ],
+      "jonesInA": [
+        [
+          -16,
+          "-1"
+        ],
+        [
+          -12,
+          "1"
+        ],
+        [
+          -4,
+          "1"
+        ]
+      ],
+      "statesRecomputed": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 2,
+          "contribution": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 3,
+          "contribution": [
+            [
+              -7,
+              "1"
+            ],
+            [
+              -3,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "switch-crossing-c1",
+      "nonadjacentPairsExactlyChecked": 54,
+      "completeCrossingCount": 3,
+      "diagramReconstructed": true,
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "writhe": 1,
+      "states": 8,
+      "alternatingEncounterSequence": false,
+      "noLoopEdgeOrCutCrossing": true,
+      "bracket": [
+        [
+          3,
+          "-1"
+        ]
+      ],
+      "jonesInA": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "statesRecomputed": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 2,
+          "contribution": [
+            [
+              -5,
+              "-1"
+            ],
+            [
+              -1,
+              "-1"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "onlyChangedCrossing": "c0:p0>p1|c0:p7>p8",
+  "bracketSpan": 12,
+  "scope": "Independent exact finite geometry and integer state arithmetic for these two drawings. General invariance/span theorems are cited classical inputs; no new general proof or Lean acceptance is claimed."
+}

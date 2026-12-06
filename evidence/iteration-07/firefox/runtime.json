@@ -1,0 +1,6 @@
+{
+  "browser": "Firefox",
+  "version": "159.0",
+  "webgl2": false,
+  "scope": "No native WebGL in this execution environment; real numeric/projection/Worker/fallback/reading paths tested, 3D mouse rendering untested"
+}

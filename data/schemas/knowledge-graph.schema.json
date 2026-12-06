@@ -1,0 +1,371 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/knowledge-graph/v1",
+  "type": "object",
+  "required": [
+    "version",
+    "auditSourceHash",
+    "nodes",
+    "edges"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "auditSourceHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/node"
+      }
+    },
+    "edges": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/edge"
+      }
+    },
+    "curriculum": {
+      "$ref": "https://knotlab.local/schema/curriculum/v1"
+    },
+    "sources": {
+      "$ref": "https://knotlab.local/schema/sources/v1"
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][-a-z0-9]*$"
+    },
+    "ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/definitions/id"
+      }
+    },
+    "nonempty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "panel": {
+      "$ref": "https://knotlab.local/schema/figure-panel/v1"
+    },
+    "teaching": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "aliases",
+        "figure",
+        "steps",
+        "uses"
+      ],
+      "properties": {
+        "aliases": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/nonempty"
+          }
+        },
+        "figure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "caption",
+            "panels"
+          ],
+          "properties": {
+            "caption": {
+              "$ref": "#/definitions/nonempty"
+            },
+            "panels": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 4,
+              "items": {
+                "$ref": "#/definitions/panel"
+              }
+            }
+          }
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "text"
+            ],
+            "properties": {
+              "title": {
+                "$ref": "#/definitions/nonempty"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 24
+              },
+              "formula": {
+                "$ref": "#/definitions/nonempty"
+              },
+              "basis": {
+                "$ref": "#/definitions/nonempty"
+              },
+              "references": {
+                "$ref": "https://knotlab.local/schema/sources/v1#/definitions/references"
+              }
+            }
+          }
+        },
+        "uses": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "summary",
+            "example",
+            "entry"
+          ],
+          "properties": {
+            "summary": {
+              "$ref": "#/definitions/nonempty"
+            },
+            "example": {
+              "$ref": "#/definitions/nonempty"
+            },
+            "entry": {
+              "$ref": "#/definitions/id"
+            }
+          }
+        },
+        "references": {
+          "$ref": "https://knotlab.local/schema/sources/v1#/definitions/references"
+        },
+        "proofScope": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "english",
+        "kind",
+        "topic",
+        "statement",
+        "intuition",
+        "formula",
+        "prerequisites",
+        "related",
+        "sources",
+        "lean",
+        "experiment",
+        "formalization"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "definition",
+            "theorem",
+            "proposition",
+            "lemma",
+            "construction",
+            "algorithm",
+            "example"
+          ]
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 12
+        },
+        "intuition": {
+          "type": "string",
+          "minLength": 12
+        },
+        "formula": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prerequisites": {
+          "$ref": "#/definitions/ids"
+        },
+        "related": {
+          "$ref": "#/definitions/ids"
+        },
+        "sources": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        },
+        "lean": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "experiment": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "teaching": {
+          "$ref": "#/definitions/teaching"
+        },
+        "formalization": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "source",
+                "kind",
+                "status",
+                "axioms"
+              ],
+              "properties": {
+                "source": {
+                  "type": "string",
+                  "pattern": "^formalization/.+\\.lean$"
+                },
+                "kind": {
+                  "enum": [
+                    "declaration",
+                    "theorem"
+                  ]
+                },
+                "status": {
+                  "const": "audited"
+                },
+                "axioms": {
+                  "type": "array",
+                  "uniqueItems": true,
+                  "items": {
+                    "enum": [
+                      "propext",
+                      "Classical.choice",
+                      "Quot.sound"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to",
+        "type",
+        "source"
+      ],
+      "properties": {
+        "from": {
+          "$ref": "#/definitions/id"
+        },
+        "to": {
+          "$ref": "#/definitions/id"
+        },
+        "type": {
+          "enum": [
+            "concept-prerequisite",
+            "theorem-dependency",
+            "construction",
+            "specialization",
+            "application",
+            "analogy",
+            "prerequisite",
+            "definition-of",
+            "used-in-proof",
+            "implies",
+            "generalizes",
+            "example-of",
+            "computed-by",
+            "applied-in",
+            "formal-dependency"
+          ]
+        },
+        "source": {
+          "enum": [
+            "curated",
+            "lean-elaborated"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "references": {
+          "$ref": "https://knotlab.local/schema/sources/v1#/definitions/references"
+        }
+      },
+      "if": {
+        "properties": {
+          "type": {
+            "enum": [
+              "theorem-dependency",
+              "formal-dependency"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source": {
+            "const": "lean-elaborated"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "source": {
+            "const": "curated"
+          }
+        }
+      }
+    }
+  }
+}

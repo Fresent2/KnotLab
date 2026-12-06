@@ -1,0 +1,375 @@
+{
+  "verifiedAt": "2026-12-06T06:45:41.913Z",
+  "backend": "actual compiled knotcheck stdin/stdout",
+  "mocked": false,
+  "executableSha256": "f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be",
+  "fixtureSha256": "51c443a99c9d9b48e5f520b7ea656118df77e63266fd3bd349a1369a7669df9d",
+  "accepted": 13,
+  "rejected": 12,
+  "receipts": [
+    {
+      "name": "height-0-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3406,
+      "elapsedMs": 121.544973,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":0,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-0-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":0,\\\"reverse\\\":false,\\\"heights\\\":[2,1,0],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 0,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-0-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3404,
+      "elapsedMs": 115.15648999999999,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":0,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-0-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":0,\\\"reverse\\\":true,\\\"heights\\\":[2,1,0],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 0,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":true,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-1-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3422,
+      "elapsedMs": 114.38916499999999,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":1,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-1-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,-1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,-2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":1,\\\"reverse\\\":false,\\\"heights\\\":[0,1,2],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 1,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":false,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-1-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3420,
+      "elapsedMs": 121.97324600000002,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":1,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-1-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,-2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,-1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":1,\\\"reverse\\\":true,\\\"heights\\\":[0,1,2],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 1,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":true,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-2-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3406,
+      "elapsedMs": 113.98064099999999,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":2,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-2-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,-1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,1,2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":2,\\\"reverse\\\":false,\\\"heights\\\":[2,0,1],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 2,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":false,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-2-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3404,
+      "elapsedMs": 116.70978500000001,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":2,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-2-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,1,2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,-1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":2,\\\"reverse\\\":true,\\\"heights\\\":[2,0,1],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 2,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":true,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-3-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3406,
+      "elapsedMs": 117.38111800000001,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":3,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-3-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,2,1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,-2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":3,\\\"reverse\\\":false,\\\"heights\\\":[1,2,0],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 3,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":false,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-3-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3404,
+      "elapsedMs": 112.79986599999995,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":3,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-3-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,-2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,2,1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":3,\\\"reverse\\\":true,\\\"heights\\\":[1,2,0],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":3,\\\"contribution\\\":[[1,\\\"1\\\"],[5,\\\"2\\\"],[9,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[5,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 3,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":true,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-4-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3422,
+      "elapsedMs": 109.08274099999994,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":4,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-4-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,-2,-1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":4,\\\"reverse\\\":false,\\\"heights\\\":[1,0,2],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,-2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 4,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":false,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-4-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3420,
+      "elapsedMs": 109.8052889999999,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":4,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-4-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,-2,-1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":4,\\\"reverse\\\":true,\\\"heights\\\":[1,0,2],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,-1,2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,1,-2,-1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 4,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":true,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-5-forward-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3422,
+      "elapsedMs": 111.46122700000001,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":5,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-5-forward-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,1,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,-1,-2,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":5,\\\"reverse\\\":false,\\\"heights\\\":[0,2,1],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,-1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 5,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":false,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "height-5-reverse-nonempty-context",
+      "expectedAccepted": true,
+      "inputBytes": 3420,
+      "elapsedMs": 110.14314400000012,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":5,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:height-5-reverse-nonempty-context\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,-1,-2,-2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,1,-2]},\\\"move\\\":{\\\"offset\\\":1,\\\"heightType\\\":5,\\\"reverse\\\":true,\\\"heights\\\":[0,2,1],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,2,-1,-2,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-1,-2,1,-2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":0},{\\\"from\\\":3,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":1}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":2,\\\"contribution\\\":[[3,\\\"-1\\\"],[7,\\\"-1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 5,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":true,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "twelve-crossing-existing-budget",
+      "expectedAccepted": true,
+      "inputBytes": 6214,
+      "elapsedMs": 1965.5002169999998,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":true,\"heightType\":0,\"inputKey\":\"{\\\"kind\\\":\\\"braid.r3\\\",\\\"version\\\":1,\\\"intent\\\":\\\"fixture:twelve-crossing-existing-budget\\\",\\\"before\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\\\"after\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\\\"move\\\":{\\\"offset\\\":5,\\\"heightType\\\":0,\\\"reverse\\\":false,\\\"heights\\\":[2,1,0],\\\"strandIds\\\":[1,0,2],\\\"orientation\\\":\\\"forward\\\"},\\\"beforeState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":21},{\\\"from\\\":23,\\\"to\\\":28},{\\\"from\\\":30,\\\"to\\\":32},{\\\"from\\\":34,\\\"to\\\":41},{\\\"from\\\":43,\\\"to\\\":44},{\\\"from\\\":46,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":25},{\\\"from\\\":27,\\\"to\\\":29},{\\\"from\\\":31,\\\"to\\\":36},{\\\"from\\\":38,\\\"to\\\":40},{\\\"from\\\":42,\\\"to\\\":45},{\\\"from\\\":47,\\\"to\\\":1},{\\\"from\\\":3,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":20},{\\\"from\\\":22,\\\"to\\\":24},{\\\"from\\\":26,\\\"to\\\":33},{\\\"from\\\":35,\\\"to\\\":37},{\\\"from\\\":39,\\\"to\\\":0}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[12,\\\"1\\\"]]},\\\"afterState\\\":{\\\"kind\\\":\\\"bracket.state\\\",\\\"version\\\":1,\\\"braid\\\":{\\\"strands\\\":3,\\\"word\\\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\\\"diagram\\\":{\\\"crossings\\\":[{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":1,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]},{\\\"over\\\":0,\\\"incoming\\\":[true,true,false,false]}],\\\"arcs\\\":[{\\\"from\\\":2,\\\"to\\\":4},{\\\"from\\\":6,\\\"to\\\":9},{\\\"from\\\":11,\\\"to\\\":13},{\\\"from\\\":15,\\\"to\\\":16},{\\\"from\\\":18,\\\"to\\\":20},{\\\"from\\\":22,\\\"to\\\":29},{\\\"from\\\":31,\\\"to\\\":32},{\\\"from\\\":34,\\\"to\\\":41},{\\\"from\\\":43,\\\"to\\\":44},{\\\"from\\\":46,\\\"to\\\":5},{\\\"from\\\":7,\\\"to\\\":8},{\\\"from\\\":10,\\\"to\\\":21},{\\\"from\\\":23,\\\"to\\\":25},{\\\"from\\\":27,\\\"to\\\":36},{\\\"from\\\":38,\\\"to\\\":40},{\\\"from\\\":42,\\\"to\\\":45},{\\\"from\\\":47,\\\"to\\\":1},{\\\"from\\\":3,\\\"to\\\":12},{\\\"from\\\":14,\\\"to\\\":17},{\\\"from\\\":19,\\\"to\\\":24},{\\\"from\\\":26,\\\"to\\\":28},{\\\"from\\\":30,\\\"to\\\":33},{\\\"from\\\":35,\\\"to\\\":37},{\\\"from\\\":39,\\\"to\\\":0}],\\\"isolatedCircles\\\":0},\\\"choices\\\":[\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\",\\\"A\\\"],\\\"circles\\\":1,\\\"contribution\\\":[[12,\\\"1\\\"]]}}\",\"strands\":3,\"theorem\":\"KnotLab.R3Check.check_sound\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": true,
+        "heightType": 0,
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:twelve-crossing-existing-budget\",\"before\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"after\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"move\":{\"offset\":5,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":21},{\"from\":23,\"to\":28},{\"from\":30,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":25},{\"from\":27,\"to\":29},{\"from\":31,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":20},{\"from\":22,\"to\":24},{\"from\":26,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":20},{\"from\":22,\"to\":29},{\"from\":31,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":21},{\"from\":23,\"to\":25},{\"from\":27,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":24},{\"from\":26,\"to\":28},{\"from\":30,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]}}",
+        "strands": 3,
+        "theorem": "KnotLab.R3Check.check_sound"
+      }
+    },
+    {
+      "name": "equal-height-strands",
+      "expectedAccepted": false,
+      "inputBytes": 3380,
+      "elapsedMs": 81.65162499999997,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-strand-identities",
+      "expectedAccepted": false,
+      "inputBytes": 3386,
+      "elapsedMs": 40.055087999999614,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-window-offset",
+      "expectedAccepted": false,
+      "inputBytes": 3378,
+      "elapsedMs": 50.627038000000084,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "different-exterior-with-valid-state",
+      "expectedAccepted": false,
+      "inputBytes": 3392,
+      "elapsedMs": 42.05030799999986,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "cyclic-height-window-with-valid-states",
+      "expectedAccepted": false,
+      "inputBytes": 3434,
+      "elapsedMs": 40.35923700000012,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-before-circle-count",
+      "expectedAccepted": false,
+      "inputBytes": 3390,
+      "elapsedMs": 79.41099699999995,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-after-coefficient",
+      "expectedAccepted": false,
+      "inputBytes": 3384,
+      "elapsedMs": 114.11018200000035,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "incomplete-before-state",
+      "expectedAccepted": false,
+      "inputBytes": 3376,
+      "elapsedMs": 42.34683599999971,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "state-ledger-for-another-input",
+      "expectedAccepted": false,
+      "inputBytes": 3390,
+      "elapsedMs": 41.04987399999982,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-orientation",
+      "expectedAccepted": false,
+      "inputBytes": 3376,
+      "elapsedMs": 37.34739999999965,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "invalid-height-type",
+      "expectedAccepted": false,
+      "inputBytes": 3378,
+      "elapsedMs": 43.35672999999997,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "unknown-version",
+      "expectedAccepted": false,
+      "inputBytes": 3370,
+      "elapsedMs": 42.216513000000305,
+      "processExitCode": 0,
+      "stdout": "{\"accepted\":false,\"reason\":\"the Lean checker rejected the RIII window, exterior, heights or state ledger\"}\n",
+      "stderr": "",
+      "decision": {
+        "accepted": false,
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    }
+  ]
+}

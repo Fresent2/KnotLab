@@ -1,0 +1,35 @@
+{
+  "recordedAtUTC": "2026-12-05 04:08:02 UTC",
+  "leanVersion": "4.24.0",
+  "mathlibVersion": "v4.24.0",
+  "commands": [
+    {
+      "command": "LEAN_NUM_THREADS=2 npm run formal:verify",
+      "log": "evidence/iteration-07/lean/formal-verify-development.log",
+      "exitCode": 0,
+      "sourceHash": "e4ab87d681bd83875c6bdc19e5fe3bfcfab121094d920e2bfc6e3bf20208c044",
+      "auditedDeclarations": 444,
+      "auditedTheorems": 271,
+      "lakeTasks": 3024
+    },
+    {
+      "command": "LEAN_NUM_THREADS=2 npm run formal:verify",
+      "log": "evidence/iteration-07/lean/formal-verify-layers-development.log",
+      "exitCode": 0,
+      "sourceHash": "91e10a0a958b825aa3d8986e899080f1ff7667850b51f3a3f6eca35ff043536d",
+      "auditedDeclarations": 470,
+      "auditedTheorems": 287,
+      "lakeTasks": 3027
+    }
+  ],
+  "checkerSHA256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+  "cli": {
+    "r2Cases": 8,
+    "smoothingAccepted": 9,
+    "smoothingRejected": 12,
+    "foxAccepted": 9,
+    "foxRejected": 33
+  },
+  "scope": "real six-port seam/circles, actual PortDiagram A/B layers, six legitimate height patterns, fixed three-strand contexts, full wiring state sums, finite outside matchings; no general geometric RIII/current-input checker",
+  "warning": "Lake tasks include cached dependencies and C objects; not a count of newly compiled project Lean modules."
+}

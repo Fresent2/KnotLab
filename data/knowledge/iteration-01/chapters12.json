@@ -1,0 +1,2020 @@
+{
+  "lessonUpdates": [
+    {
+      "id": "read-diagram",
+      "title": "怎样读一张结图",
+      "node": "projection",
+      "target": "diagram",
+      "body": "本课把“空间里的绳子”“投影的影子”和“加了上下穿信息的结图”分开。一幅普通影子不足以恢复结：每个横截双点还要记录哪一股在上。断口只表示下穿，绳子本身没有断。选一处交叉后，先读上下穿和方向，再沿相对端口继续；沿相邻端口转弯属于计算用的平滑，不是沿原绳行走。为避免野结的技术问题，本课程使用有限分段线性闭曲线。Roberts §2.2和Calegari §1给出这三个对象之间的关系。",
+      "question": "在图上遇到交叉，要转向旁边的弧吗？",
+      "answer": "沿着同一股走向对面的端口。改接相邻端口是后面计算 bracket 时才进行的平滑。",
+      "formula": "p\\longmapsto (p+2)\\bmod 4",
+      "basis": "四端口定理验证加二走到另一端，再加二回到起点。标准闭辫层的端口嵌入是单射。屏幕上的上下穿来自当前三维线段的数值投影。",
+      "lean": [
+        "KnotLab.LessonExamples.oppositePort",
+        "KnotLab.PortDiagram.layerPort_injective"
+      ],
+      "action": "读当前结图",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.1–2.2，pp.14–17",
+          "supports": "分段线性结、正则投影与图"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "§1.1–1.2，pp.1–8",
+          "supports": "空间对象与表示图的区分"
+        },
+        {
+          "sourceId": "radko-knot-course-2005",
+          "locator": "Lecture 1，PDF p.1",
+          "supports": "断口的上下穿含义"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "经典空间结与投影定义来自文献。现有Lean只覆盖所列端口声明；本课PD和追踪示例由项目组合程序复算。"
+      },
+      "pitfall": "看到平面上的交叉不能说两股绳实际相交。有效结图在空间保留不同高度；若深度相同，工作台应报告退化。",
+      "exercises": [
+        {
+          "question": "在C₂遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+          "hint": "先判断你是在读原结，还是在做平滑。",
+          "answer": "读原结走对面端口；在标准三叶C₂的PD (1,5,2,4) 中，沿下穿从弧1接到弧2。"
+        },
+        {
+          "question": "一条没有交叉的闭圆是否也叫纽结？",
+          "hint": "“结”指一个嵌入圆，不要求图必须有交叉。",
+          "answer": "是，它是平凡纽结。一个分支是定义条件，交叉数不是定义条件。"
+        }
+      ],
+      "workedExample": {
+        "title": "完整读图例：正三叶结从闭辫到C₂的四个弧号",
+        "input": "选择三叶结；数学投影设为XY；本例固定标准闭辫的弧编号。",
+        "steps": [
+          {
+            "title": "写下共同输入",
+            "text": "输入为两股闭辫[1,1,1]。每层都是正生成元；同列连接末端和起点。还未进行任何平滑。",
+            "formula": "\\beta=\\sigma_1^3",
+            "references": [
+              {
+                "sourceId": "birman-brendle-braids-2005",
+                "locator": "§1引言与§2.1，PDF pp.3、12–13",
+                "supports": "辫拼接与闭包的对象"
+              }
+            ]
+          },
+          {
+            "title": "沿同一股走到闭合",
+            "text": "从第一层的内股入口出发，连续遇到C₁上穿、C₂下穿、C₃上穿；绕环带一周后处于另一列，再经过C₁下穿、C₂上穿、C₃下穿才回到起点。因此只用了一条闭合绳。",
+            "formula": "(1\\ 2)^3=(1\\ 2),\\qquad c=1",
+            "basis": "braid-permutation-count"
+          },
+          {
+            "title": "给盘外弧编号",
+            "text": "把刚才顺着方向经过的六段盘外弧依次标1至6。标准组合图的三个PD元组依次如下。屏幕由几何投影生成弧时可以整体改编号；请核对连法，而不要要求数字碰巧相同。",
+            "formula": "\\operatorname{PD}(D)=\\big[(3,1,4,6),(1,5,2,4),(5,3,6,2)\\big]",
+            "basis": "pd-relabeling"
+          },
+          {
+            "title": "在C₂读四端口",
+            "text": "从入射下穿弧1开始逆时针读，依次是1、5、2、4。所以1与2是同一条下穿股的两端，4与5是上穿股的两端。沿方向走：下穿1→2，上穿4→5。",
+            "formula": "C_2:(1,5,2,4),\\qquad 1\\to2,\\quad4\\to5",
+            "basis": "pd"
+          },
+          {
+            "title": "验证读图结束条件",
+            "text": "全部六段弧都已走到，并且返回同一入射端。没有第二条尚未走过的分支，也没有独立无交叉圆。因此该闭辫是一个结；这一步没有用多项式来猜分支数。",
+            "formula": "c(\\widehat{\\sigma_1^3})=1",
+            "basis": "knot-link-components"
+          }
+        ],
+        "conclusion": "你现在可以从一幅图读出一条完整路线、一个交叉的四个弧号，并解释为何两股闭辫仍只有一个分支。",
+        "figure": {
+          "caption": "按方向追踪原股，交叉处走对面端口；右图的数字是本例固定编号。",
+          "panels": [
+            [
+              "原结与定向",
+              "trefoil-signs",
+              "三个正交叉，沿箭头经过六次交叉访问。"
+            ],
+            [
+              "C₂四端口",
+              "pd",
+              "从入射下穿端出发，逆时针读四个弧号。"
+            ],
+            [
+              "读原股",
+              "cross-positive",
+              "在交叉处保持同一股，接向相对端口。"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      }
+    },
+    {
+      "id": "follow-components",
+      "title": "沿绳子数分支",
+      "node": "braid",
+      "target": "components",
+      "body": "纽结是一个嵌入圆；链环允许有限多个彼此不相交的嵌入圆。分支数数的是完整绳子，不是纸面上围出的区域，也不是辫的股数。沿箭头走回起点只计一个分支，再从未访问的绳段继续。闭辫可以更快地核对：忽略正负号只记相邻股交换，一周后的股位置给出置换，闭包的每个分支正好对应该置换的一个循环。空辫的每股单独闭合，必须保留没有交叉的独立圆。",
+      "question": "为什么三叶结与 Hopf 都用两股辫，却有不同的分支数？",
+      "answer": "三次交换把两股互换，闭合后连成一条路线。两次交换回到原来的列，闭合后各自形成一圈。点分支编号可以在当前图上追踪。",
+      "formula": "c(\\widehat{\\beta})=\\#\\operatorname{cycles}(\\pi_\\beta)",
+      "basis": "文献给出闭辫与端点对应，新增条目以循环路线完整证明分支计数。图上的分支数由组合程序核对；KnotLab.Braid.Diagram仅定义闭辫输入对象。",
+      "lean": [],
+      "action": "在当前图追踪分支",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§1.1与§2.1，pp.3、14",
+          "supports": "结、链环及分支"
+        },
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§1引言与§2.1，PDF pp.3、12–13",
+          "supports": "辫端点与闭包"
+        },
+        {
+          "sourceId": "przytycki-elementary-1998",
+          "locator": "§0，pp.275–276",
+          "supports": "分支数是链环不变量"
+        }
+      ],
+      "evidence": {
+        "kind": "literature",
+        "scope": "分支循环计数的完整中文证明见“闭辫置换怎样数分支”，以文献中的辫闭包定义为依据。KnotLab.Braid.Diagram只定义输入对象，仍保留在知识图谱和审计索引，不冒充本命题的形式化证明。"
+      },
+      "pitfall": "两股不等于两个分支。也不能只检查有交叉的弧：三股输入[1]还有一条完全不参与交叉的独立圆。",
+      "exercises": [
+        {
+          "question": "两股正辫[1,1,1,1]的闭包有几个分支？",
+          "hint": "一次交换是(1 2)，先计算四次交换的置换。",
+          "answer": "(1 2)^4是恒等置换，有(1)、(2)两个循环，所以是两分支链环。"
+        },
+        {
+          "question": "三股辫[1]有几条分支？",
+          "hint": "把没参加交换的第三股也写成循环。",
+          "answer": "置换是(1 2)(3)，所以两条分支；其中第三股是独立无交叉圆。"
+        }
+      ],
+      "workedExample": {
+        "title": "完整对照例：平凡结、三叶结与Hopf链环",
+        "input": "依次选择平凡结、三叶结和Hopf；每次回到XY图追踪分支。",
+        "steps": [
+          {
+            "title": "平凡结",
+            "text": "一股空辫没有交叉，其末端按原列闭回起点。置换只有固定点1，图是一条圆。",
+            "formula": "\\beta=1\\in B_1,\\quad\\pi=(1),\\quad c=1",
+            "basis": "knot-link-components"
+          },
+          {
+            "title": "三叶结",
+            "text": "两股交换三次后互换起终位置。闭合连线使第一列接上第二列的整段路线，直到第二轮结束才返回。",
+            "formula": "\\pi=(1\\ 2)^3=(1\\ 2),\\quad c=1",
+            "basis": "braid-permutation-count"
+          },
+          {
+            "title": "Hopf链环",
+            "text": "两股交换两次后回到原位置。第一股一周闭合，第二股也单独一周闭合；两条路线仍在图中相互上下穿。",
+            "formula": "\\beta=\\sigma_1^2,\\quad\\pi=(1)(2),\\quad c=2",
+            "basis": "braid-permutation-count"
+          },
+          {
+            "title": "为什么分支数相同仍不够",
+            "text": "两条互不套住的圆也是两分支。对题中正Hopf，两个混合交叉都是正号，链接数为1；两平凡圈无混合交叉，链接数为0。这个额外数值可排除它们同痕。",
+            "formula": "\\operatorname{lk}(H)=\\tfrac12(1+1)=1,\\qquad\\operatorname{lk}(U_2)=0",
+            "references": [
+              {
+                "sourceId": "przytycki-elementary-1998",
+                "locator": "Definition 0.1与Example 0.4，pp.275–276",
+                "supports": "只求不同分支间交叉的符号和再除2"
+              }
+            ]
+          }
+        ],
+        "conclusion": "分支数能区分三叶结和Hopf；要区分Hopf与双平凡链环，需要再用链接数等不变量。",
+        "figure": {
+          "caption": "观察绳的条数与闭包对应；相同分支数并不自动给出相同链环。",
+          "panels": [
+            [
+              "一条圆",
+              "loop",
+              "一股空辫：一个分支。"
+            ],
+            [
+              "三次交换",
+              "trefoil-signs",
+              "两股三次交换后闭成一条路线。"
+            ],
+            [
+              "两股恒等闭包",
+              "closed-through",
+              "两个循环；是否互相链接还需另读交叉。"
+            ]
+          ]
+        },
+        "presetId": "hopf"
+      }
+    },
+    {
+      "id": "crossing-arrows",
+      "title": "上穿、下穿与方向",
+      "node": "pd",
+      "target": "crossing",
+      "body": "交叉符号使用两条有向切向量和投影平面的定向。先找连续画出的上穿股，再沿两股箭头取向量。项目约定正号是 det(v_over,v_under)>0；在标准正辫层，两个入射端是端口0、1，出射端是2、3。只翻转一条股的方向会反转符号，同时反转两条则符号不变。相机拖动改变观察角度，数学投影与其符号表保持原样；修改投影选项才会重新计算交点。不同书的图朝向可能不同，应先核对约定。",
+      "question": "PD 元组里从哪个端点开始读？",
+      "answer": "从入射的下穿端开始，逆时针读四个弧编号。第一、三项属于下穿股，第二、四项属于上穿股。",
+      "formula": "\\epsilon(c)=\\operatorname{sgn}\\det(v_{\\rm over},v_{\\rm under})",
+      "basis": "本节的符号规则来自文献并按conventions.md固定方向。当前数值投影按交点局部数据计算；端口单射声明不能替代交叉符号或浮点几何的正确性证明。",
+      "lean": [],
+      "action": "检查选中交叉的方向",
+      "references": [
+        {
+          "sourceId": "radko-knot-course-2005",
+          "locator": "Lecture 1，PDF p.4",
+          "supports": "定向交叉和writhe"
+        },
+        {
+          "sourceId": "przytycki-elementary-1998",
+          "locator": "Definition 0.1，p.275",
+          "supports": "交叉符号进入链接数的方式"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.2，p.17",
+          "supports": "投影与上下穿数据"
+        }
+      ],
+      "evidence": {
+        "kind": "literature",
+        "scope": "交叉符号使用经典定向图定义与项目明确的行列式约定。KnotLab.PortDiagram.layerPort_injective只证明端口互异，仍保留在审计与源码索引；它不证明浮点投影或本课的符号判定。"
+      },
+      "pitfall": "红色或蓝色不是数学定义。即使不看颜色，仍应能用断口、箭头和“上/下”文字判断；读符号时必须先固定谁上穿。",
+      "exercises": [
+        {
+          "question": "取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+          "hint": "计算二维行列式ad−bc。",
+          "answer": "行列式1，因此为+1。若只把下穿方向改为(0,−1)，则变为−1。"
+        },
+        {
+          "question": "同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+          "hint": "一个自交叉的两股方向都被反转。",
+          "answer": "不变，因为det(−u,−v)=det(u,v)。对链环只反转一个分支时，混合交叉可能变号。"
+        }
+      ]
+    },
+    {
+      "id": "local-moves",
+      "title": "同痕与三种局部变换",
+      "node": "r2-step",
+      "target": "moves",
+      "body": "一次Reidemeister变换必须发生在一个小圆盘内：两幅图在盘外完全相同，盘边的端点与方向一致，盘内也不能混入未画出的第三条弧。RI增删卷曲；RII增删局部可拉开的两个交叉；RIII把一股移过另外两股的交叉。经典Reidemeister定理说，分段线性结的同痕能用这三类变换和平面变形描述。本工作台目前可操作并提交证书的是闭辫非跨缝的相邻逆生成元RII，RI与RIII只有课程说明，不能把当前按钮范围当作经典定理全部范围。",
+      "question": "做一次 RII 后，交叉点数与 writhe 各怎样变？",
+      "answer": "插入一对时交叉点多两个，它们的符号相反，所以 writhe 不变。可在核对过的 XY 图上进入局部拖动窗口。",
+      "formula": "P\\,Q\\ \\longleftrightarrow\\ P\\,g\\,g^{-1}Q",
+      "basis": "项目的形式关系与证书可靠性覆盖闭辫非跨缝的相邻逆生成元对。RI、RIII 和一般空间同痕的形式化仍在推进。",
+      "lean": [
+        "KnotLab.Braid.ReidemeisterStep",
+        "KnotLab.Certificate.check_sound"
+      ],
+      "action": "检查当前结的 RII 窗口",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.3，pp.18–21",
+          "supports": "经典Reidemeister定理与定向版本"
+        },
+        {
+          "sourceId": "kauffman-diagrammatics-2004",
+          "locator": "§2，PDF pp.2–4",
+          "supports": "局部窗口不能含隐藏额外弧"
+        },
+        {
+          "sourceId": "polyak-reidemeister-2010",
+          "locator": "§1，PDF pp.1–4",
+          "supports": "changing disk与定向变换的范围"
+        },
+        {
+          "sourceId": "henrich-kauffman-unknotting-2014",
+          "locator": "§1，pp.379–380",
+          "supports": "无可减交叉变换并不判定非平凡"
+        },
+        {
+          "sourceId": "lackenby-elementary-2017",
+          "locator": "§2.4，PDF pp.6–7",
+          "supports": "未找到变换与等价判定的区别"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "经典RI/RII/RIII完备性只给文献证明路线。项目Lean核验范围是所列受限闭辫RII关系及可靠性，不能扩大成任意局部图。"
+      },
+      "pitfall": "两个相反符号交叉不一定能直接RII消去：必须是同一合法窗口且四端和窗外连接匹配。暂时没有可消去窗口，也不能宣布该结非平凡。",
+      "exercises": [
+        {
+          "question": "三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+          "hint": "将两条新交叉的符号相加。",
+          "answer": "交叉数3→5，writhe增加(+1)+(−1)=0，仍是3。"
+        },
+        {
+          "question": "两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+          "hint": "数值没有记录局部窗口及窗外拼接。",
+          "answer": "不足。还要核对完整两侧辫词、切口、相邻股、方向和窗外连接；Jones相等仅是结果比较。"
+        }
+      ],
+      "workedExample": {
+        "title": "完整局部例：3→5→3的合法RII窗口",
+        "input": "在三叶结短词[1,1,1]的offset=0处插入[1,−1]，然后沿同一窗口消去。",
+        "steps": [
+          {
+            "title": "固定两端和窗外",
+            "text": "选相邻两股与词首切口，令P为空、Q=[1,1,1]。窗口外必须仍是同一Q，边界方向不变。",
+            "formula": "PQ=[1,1,1]",
+            "basis": "r2-step"
+          },
+          {
+            "title": "精确重建长词",
+            "text": "插入g=1和−g=−1，长侧唯一确定为[1,−1,1,1,1]。若把最后一个1改成−1，即使局部看起来相似，也已改变窗外。",
+            "formula": "P[g,-g]Q=[1,-1,1,1,1]",
+            "basis": "certificate"
+          },
+          {
+            "title": "读符号与分支",
+            "text": "逆对交换两次，端点置换恢复原样；贡献的符号和为零。因此分支数仍为1、writhe仍为3。",
+            "formula": "\\Delta c_{\\rm crossings}=2,\\qquad\\Delta w=1-1=0",
+            "basis": "braid-permutation-count"
+          },
+          {
+            "title": "说明可核验的结论",
+            "text": "TypeScript先核对组合输入。只有本机knotcheck对这份当前证书实际返回接受后，界面才可称“Lean已验证当前证书”。服务离线时可以阅读已审计定理，但没有这一实例的接受回执。",
+            "basis": "certificate-sound"
+          },
+          {
+            "title": "反向回到短词",
+            "text": "沿相同端点和窗外消去词首[1,−1]，精确恢复[1,1,1]。这是有记录的变换见证；多项式保持性在第二章通过四态图解释。",
+            "formula": "[1,-1,1,1,1]\\longrightarrow[1,1,1]",
+            "basis": "r2-bracket"
+          }
+        ],
+        "conclusion": "合法性由窗口与完整拼接决定；数值计算可以核对结果，但不能替代该见证。",
+        "figure": {
+          "caption": "窗口内部可改变，窗外P、Q和边界方向保持相同。",
+          "panels": [
+            [
+              "短侧",
+              "through",
+              "两股贯通，箭头方向固定。"
+            ],
+            [
+              "插入逆对",
+              "inverse-braid",
+              "同一位置的g与−g。"
+            ],
+            [
+              "固定上下文",
+              "word-cut",
+              "P、Q是同一份完整窗外辫词。"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      }
+    },
+    {
+      "id": "braid-ports",
+      "title": "闭辫、端口与弧",
+      "node": "pd",
+      "target": "ports",
+      "body": "端口是交叉小圆盘边缘的四个位置，按逆时针编号0、1、2、3；弧是从一个出射端到下一处入射端的盘外段。读原股时连对径端口，做平滑时才改连相邻端口。项目PD从入射下穿端开始，逆时针记录四个弧号。弧号可整体改名，但每段弧的两个出现位置必须一起改，且上下穿、方向与圆周次序要保留。独立无交叉圆没有任何端口，所以PD表之外还要另存它的数量。其他软件的PD起点或方向约定可能不同，导入前必须转换；本版只接受闭辫与证书JSON。",
+      "question": "怎样从当前交叉读出同一股上的另一个端口？",
+      "answer": "沿圆周跳过一个端口。点原图的另一处交叉，比较它的 PD 元组和盘边连接。",
+      "formula": "p\\in\\{0,1,2,3\\},\\qquad \\bar p=(p+2)\\bmod 4",
+      "basis": "全局端口单射把交叉编号和局部端口嵌入完整的闭辫接线顶点。当前投影的 PD 由定向弧实际生成。",
+      "lean": [
+        "KnotLab.PortDiagram.globalPort_injective"
+      ],
+      "action": "查看当前交叉的四个端口",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.2，p.17",
+          "supports": "图式包含上下穿信息"
+        },
+        {
+          "sourceId": "bar-natan-topics-2020",
+          "locator": "Week 2 notes，PDF pp.1–2",
+          "supports": "PD式数据可用于bracket计算"
+        },
+        {
+          "sourceId": "spherogram-reference",
+          "locator": "Links: planar diagram notation / PD code",
+          "supports": "其他实现的PD约定须独立核对"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "全局端口嵌入的单射已有Lean声明；具体PD编号是项目表示约定。PD重标号命题在新增条目给出中文证明，未新增Lean声明。"
+      },
+      "pitfall": "空PD表可能表示一个、两个或更多独立圆，不能只看表就当作空图。端口号0–3是局部位置，弧号1–6是盘外连接标签，两者也不要混用。",
+      "exercises": [
+        {
+          "question": "把标准C₂的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+          "hint": "所有交叉中出现的弧1和6都要一起交换。",
+          "answer": "该元组变为(6,5,2,4)；另外两处交叉的1和6也同时交换，整个图保持同一连通结构。"
+        },
+        {
+          "question": "两股空辫的PD为空，是否说明没有任何结？",
+          "hint": "检查独立圆环计数，而非交叉表长度。",
+          "answer": "不是。闭包是两个独立圆：PD=[]且isolatedCircles=2。项目的空图（圆数0）是另一个不接受的对象。"
+        }
+      ]
+    },
+    {
+      "id": "invariant-test",
+      "title": "用不变量排除同痕",
+      "node": "mirror",
+      "target": "mirror",
+      "body": "先说清允许的等价关系，再谈不变量：如果I在每一步允许变换下保持，那么两端数值不同就排除等价。这是逆否命题，不是数值相同即可宣布同痕。分支数1和2已足以区分三叶结与Hopf；正三叶结与其镜像却同为一分支，且Alexander相同，需要Jones等别的证据。数值核对与合法变换见证承担不同任务。文献还给出多分支链环的Jones与相应平凡链环相同的例子；这个结论不能偷换成单分支结的V=1反例。",
+      "question": "两个结的 Alexander 相同，可以宣布它们同痕吗？",
+      "answer": "还需要别的证据。三叶结及其镜像共享对称 Alexander，Jones 的一个系数已经能区分它们。可以对照当前结与它的镜像。",
+      "formula": "(K\\sim L\\Rightarrow I(K)=I(L))\\quad\\Longrightarrow\\quad (I(K)\\ne I(L)\\Rightarrow K\\not\\sim L)",
+      "basis": "第一条定理给出反证所需的不变性前提。第二条将它用到正股数闭辫，bracket 不同可排除一次受支持的 RII。判断经典纽结还需相应不变量对环境同痕的保持定理。",
+      "lean": [
+        "KnotLab.LessonExamples.differentValuesExclude",
+        "KnotLab.LessonExamples.differentBracketsExcludeRII"
+      ],
+      "action": "比较当前结与镜像",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§3.2，pp.27–28",
+          "supports": "不变量用于排除等价的逻辑"
+        },
+        {
+          "sourceId": "przytycki-elementary-1998",
+          "locator": "§0–1，pp.275–278",
+          "supports": "分支数、链接数、三着色的用途"
+        },
+        {
+          "sourceId": "eliahou-kauffman-thistlethwaite-2003",
+          "locator": "§1，pp.155–156",
+          "supports": "多分支Jones相同的真实反例范围"
+        },
+        {
+          "sourceId": "lackenby-elementary-2017",
+          "locator": "§2.4，PDF pp.6–7",
+          "supports": "未找到等价见证不能当作不等价证明"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "differentValuesExclude形式化的是逆否逻辑。differentBracketsExcludeRII的前提是受支持RII关系；经典结判别还要使用文献中的完整不变性定理。"
+      },
+      "pitfall": "不能把“这次算得相等”“组合操作被接受”“Lean已验证当前证书”写成同一种成功状态。它们分别是数值、有限组合和当前实例的形式化证据。",
+      "exercises": [
+        {
+          "question": "三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+          "hint": "任何一个真正不变量不同都足够。",
+          "answer": "能。三叶结分支数1，Hopf分支数2；其余比较相同不影响这个反证。"
+        },
+        {
+          "question": "作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones=1”？",
+          "hint": "检查结论的量词和分支数假设。",
+          "answer": "没有。两分支链环的基准值不是单结的1，结论的对象也不是单分支结。"
+        }
+      ]
+    },
+    {
+      "id": "four-ports",
+      "title": "从交叉到四个端口",
+      "node": "port-local-smoothing",
+      "target": "ports",
+      "body": "先把问题缩到一个交叉的小圆盘。四个端口按0、1、2、3逆时针排列；原股沿(0,2)与(1,3)穿过。若擦掉交叉并要求盘内两条弧不相交，只有(0,3)(1,2)与(0,1)(2,3)两种配对：端口0要么连左邻居3，要么连右邻居1。余下两端随后被迫相连。为什么不能连对面？因为剩下两端在圆周上交替出现，两条盘内弧必相交。这个“盘内不交、盘外不动”的条件，是A/B展开的起点。",
+      "question": "为什么局部平滑只有两种接法？",
+      "answer": "选定一个端口，只能连向左右两个邻居之一。一旦选好，余下两个端口的接法也确定了。",
+      "formula": "(03)(12)\\quad\\text{或}\\quad(01)(23)",
+      "basis": "四端口的单射和标准平滑层的伙伴定理给出两种配对。图中小草图按当前交叉的上穿位置标出 A、B。",
+      "lean": [
+        "KnotLab.PortDiagram.layerPort_injective",
+        "KnotLab.PortDiagram.localSmoothing_partner"
+      ],
+      "action": "看当前交叉的两种配对",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Definition 2.1与Figure 2，pp.396–397",
+          "supports": "交叉的两种局部平滑"
+        },
+        {
+          "sourceId": "kauffman-tl-notes",
+          "locator": "手写PDF pp.1–2",
+          "supports": "无交错边界配对图式"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "§5，p.39",
+          "supports": "先固定局部消解再定义bracket"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "既有Lean核对标准四端口及局部平滑伙伴。圆盘中无交错配对的中文解释对应经典图式；没有把数值画图自动称为Lean证明。"
+      },
+      "pitfall": "原股的对径连接含一个上下穿交叉；平滑的邻接连接没有交叉。平滑是在态和中取计算分支，一般不保持原结的同痕类型。",
+      "exercises": [
+        {
+          "question": "端口0已与3相连，其余两个端口如何配？",
+          "hint": "每个端口恰好只用一次。",
+          "answer": "只能配1与2，即贯通配对(03)(12)。"
+        },
+        {
+          "question": "配对(02)(13)能否作为盘内无交叉平滑？",
+          "hint": "沿圆周看两对端点是否交替。",
+          "answer": "不能。两对端点交替出现，圆盘内两弧必相交；它是原交叉的股连接方式，不是平滑。"
+        }
+      ]
+    },
+    {
+      "id": "ab-smoothing",
+      "title": "A/B 平滑怎样选",
+      "node": "smoothing",
+      "target": "smooth",
+      "body": "A/B是由上下穿及投影平面方向决定的局部标签，不是永远固定的“横/竖”按钮。按项目标准正辫层，A给贯通配对(03)(12)，B给回接配对(01)(23)；负层两种配对换名。每个A选择乘A，每个B乘A⁻¹。计算单态前必须在所有交叉处选完。下面固定正三叶结，其余两处始终取A，只切C₂；请先预测圈数，再点击完整平滑图的圈号沿一圈核对。",
+      "question": "在正三叶结上，其他两处都选 A，只把 C₂ 换成 B，会怎样？",
+      "answer": "AAA 形成两圈，ABA 形成一圈。两次 A 与一次 B 留下权重 A，唯一的圈取值 1。",
+      "formula": "\\langle D\\rangle=A\\langle D_A\\rangle+A^{-1}\\langle D_B\\rangle",
+      "basis": "闭辫层定理核对 A/B 配对及指数。当前图经 XY 端口核对后，单态检查器可独立重算弧连通性、圈数和精确系数。",
+      "lean": [
+        "KnotLab.PortDiagram.localSmoothing_partner",
+        "KnotLab.PortDiagram.localSmoothing_exponent",
+        "KnotLab.SmoothingCheck.check_sound"
+      ],
+      "action": "在当前交叉切换 A/B",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Definition 2.1与Figure 2，pp.396–397",
+          "supports": "A/B标记跟随上下穿"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.3，p.53",
+          "supports": "三叶结八态与圈数"
+        },
+        {
+          "sourceId": "bae-morton-extreme-2003",
+          "locator": "§2，PDF pp.3–4",
+          "supports": "一次平滑可合圈或分圈"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "标准局部配对与指数有已有Lean声明。AAA/ABA单态须取得本次输入的真实检查器回执才可称当前态已Lean核验；这里的手算是精确示例。"
+      },
+      "pitfall": "不能把“只在C₂选择了B”当作完整状态。必须同时写出C₁、C₃的选择，ABA中的每个字母都占一个固定交叉位置。",
+      "exercises": [
+        {
+          "question": "正三叶结保持C₁、C₃为A，C₂由A改B后，a−b是多少？",
+          "hint": "数A与B各有几个，而不是把交叉符号加起来。",
+          "answer": "2−1=1，因此交叉权重是A；这与writhe=3是两个不同的数。"
+        },
+        {
+          "question": "如果把交叉上下穿翻转，A按钮还一定是原来的几何配对吗？",
+          "hint": "A/B由上穿方向定义，不是固定颜色或固定水平线。",
+          "answer": "不一定。标准正、负辫层的A/B几何配对交换；同一“贯通”配对在镜像处改叫B。"
+        }
+      ],
+      "workedExample": {
+        "title": "精讲：C₂从AAA切到ABA，为什么两圈合成一圈",
+        "input": "固定正三叶结strands=2, word=[1,1,1]，XY投影，选中C₂。",
+        "steps": [
+          {
+            "title": "把三处全设为A",
+            "text": "每层都是正层，故三个A都使用贯通配对。闭辫同列封口后，两列分别成圈；完整平滑图应能选择圈1与圈2。",
+            "formula": "AAA:\\quad a=3,\\ b=0,\\ k=2",
+            "basis": "smoothing-circle-change"
+          },
+          {
+            "title": "计算AAA这一行",
+            "text": "三个交叉提供A³。两个圈只有一个是额外圈，所以乘δ一次。逐项分配即可，不需要先求整个多项式。",
+            "formula": "A^3\\delta=A^3(-A^2-A^{-2})=-A^5-A",
+            "basis": "extra-loop-normalization"
+          },
+          {
+            "title": "只在C₂改连",
+            "text": "把C₂从贯通换为回接，其余两盘与所有盘外弧保持原样。原先两圈在这里被接成同一圈；点击唯一圈号追踪，沿着A/B配对和盘外弧交替走回起点。",
+            "formula": "ABA:\\quad a=2,\\ b=1,\\ k=1",
+            "basis": "smoothing-circle-change"
+          },
+          {
+            "title": "计算ABA这一行",
+            "text": "交叉权重变成A²A⁻¹=A。现在没有额外圈，δ的指数为0，所以该行正好是A。",
+            "formula": "A^{2-1}\\delta^{1-1}=A",
+            "basis": "extra-loop-normalization"
+          },
+          {
+            "title": "连接到总态和",
+            "text": "AAA和ABA只是八个不同状态中的两行。它们的A项可抵消，但还有另外六行，不能在两行相加后就宣布bracket已算完。",
+            "formula": "(-A^5-A)+A=-A^5",
+            "basis": "trefoil-eight-states"
+          }
+        ],
+        "conclusion": "你已经把局部选择、整张平滑图、圈数和一个Laurent项连成可核对的计算链。",
+        "figure": {
+          "caption": "所有图均为项目原创几何：同一三叶结、同一C₂，其余交叉保持A。",
+          "panels": [
+            [
+              "AAA：两圈",
+              "trefoil-aaa",
+              "C₁、C₂、C₃均取A；沿圈号分别追踪。"
+            ],
+            [
+              "ABA：一圈",
+              "trefoil-aba",
+              "仅把C₂改成B，原来的两条回路被接通。"
+            ],
+            [
+              "本态贡献",
+              "math",
+              "A^3\\delta=-A^5-A\\quad\\longrightarrow\\quad A"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      }
+    },
+    {
+      "id": "whole-state",
+      "title": "从选择走成一圈",
+      "node": "smoothing-state-check",
+      "target": "smooth",
+      "body": "一个完整状态是从所有交叉到{A,B}的函数；有n处交叉就有2ⁿ种函数。状态字按固定的C₁、C₂、…顺序写，AAB与ABA即使碰巧同值，也不是同一状态。沿完整平滑图数圈时，交替走“盘外弧—当前局部配对”，每条弧只归入一个闭环；已经没有端口的独立圆另加到圈数。只改变一处平滑会把两圈合为一圈，或把一圈分为两圈，因此圈数恰差1；这是检查点选与图解是否一致的一条很实用的局部规律。",
+      "question": "一个有 n 个交叉的图可以有多少个完整状态？",
+      "answer": "每一处独立地二选一，一共有 2ⁿ 个。不同的状态可以有相同圈数，仍各占求和中的一项。",
+      "formula": "\\#\\{s\\}=2^n,\\qquad k(s)=\\#\\{\\text{平滑后的闭环}\\}",
+      "basis": "圈数等式要求端口连通关系与完整骨架一致，并如实计入无端口分支。单态检查器重新构造骨架，再检查当前图是否满足这两个前提。",
+      "lean": [
+        "KnotLab.BraidState.length_stateProducts",
+        "KnotLab.PortDiagram.smoothedCircleCount_eq_annular",
+        "KnotLab.SmoothingCheck.portFit_sound"
+      ],
+      "action": "沿当前平滑态数圈",
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "Definition 4.3.1与Remark 4.3.3，p.53",
+          "supports": "状态总数及单处切换的圈数±1"
+        },
+        {
+          "sourceId": "bae-morton-extreme-2003",
+          "locator": "§1–2，PDF pp.2–4",
+          "supports": "状态圈、平滑弦与合圈/分圈"
+        },
+        {
+          "sourceId": "bar-natan-topics-2020",
+          "locator": "Week 2 notes，PDF pp.1–2",
+          "supports": "程序把所有局部选择递归展开"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "已有Lean证明抽象态列表长度和在明确前提下的圈数对应。浏览器当前单态的前提由实际证书逐份核验；完整浏览器枚举覆盖尚未获得总和回执。"
+      },
+      "pitfall": "原结分支数与平滑圈数不同：三叶结原来只有一条绳，AAA却有两圈，BBB有三圈。平滑改变了连接方式。",
+      "exercises": [
+        {
+          "question": "三叶结AAB、ABA、BAA各有一圈且各贡献A，可以只留一行吗？",
+          "hint": "状态由选择位置区分，求和包含重数。",
+          "answer": "不能。三个不同函数各计一次，合起来贡献3A。"
+        },
+        {
+          "question": "三股闭辫[1]的A态有几圈？",
+          "hint": "前两股A贯通形成两圈，第三股从未交叉。",
+          "answer": "一共3圈，包含第三股独立圆；其项为Aδ²。漏掉独立圆会把结果错成Aδ。"
+        }
+      ]
+    },
+    {
+      "id": "loop-weight",
+      "title": "为什么只有额外的圈乘 δ",
+      "node": "bracket",
+      "target": "smooth",
+      "body": "本项目对非空链环使用单圈值1：第一个无交叉圆给1，每增加一个独立圆乘δ=−A²−A⁻²。于是k圈状态的圈权是δ^(k−1)，再乘全部交叉给出的A^(a−b)。这项规则既包括平滑产生的圈，也包括输入里本来就没有交叉的圆。文献有时改用“每圈乘δ”的未归一化方括号记法；它的态权是δ^k，与这里相差整体δ。读公式时先看圆的取值，不能仅凭同一个bracket名称混用两套记法。",
+      "question": "三叶结 AAA 有两个圈，为什么乘一次 δ？",
+      "answer": "第一个圈已经按 1 计。三个 A 给 A³，额外的一个圈给 δ，所以本行是 −A⁵−A。",
+      "formula": "A^{a-b}\\delta^{k-1},\\qquad\\delta=-A^2-A^{-2}",
+      "basis": "δ 的定义给出额外一圈的因子。系数定理说明把 Laurent 指数分别移位两个单位、乘以 −1 再合并，精确等于乘一次 δ。单态检查器逐次执行这些更新。",
+      "lean": [
+        "KnotLab.TwoStrand.delta",
+        "KnotLab.SmoothingWeight.coefficients_value"
+      ],
+      "action": "核对当前状态的圈权",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Definition 2.1与Proposition 2.2，pp.396–397",
+          "supports": "单圈1与δ^(k−1)"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "Example 5.2，p.39",
+          "supports": "n个平凡圈的计算"
+        },
+        {
+          "sourceId": "kauffman-new-invariants-1988",
+          "locator": "§2，pp.203–205，Lemma 2.1",
+          "supports": "另一种每圈d的方括号约定"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "Lean定义δ并证明精确系数更新的语义；这里明确限定非空图。未新增关于空图或另一套归一化的形式化声明。"
+      },
+      "pitfall": "k=0不能在这里强行代入δ⁻¹：δ不是整数Laurent多项式环中的单位，空图也超出项目采用的非空链环定义域。",
+      "exercises": [
+        {
+          "question": "三股空辫没有交叉。按本项目约定bracket是多少？",
+          "hint": "有3个独立圆，交叉权重为A⁰。",
+          "answer": "δ²=A⁴+2+A⁻⁴。不要因为PD为空就得到1。"
+        },
+        {
+          "question": "某文献把一个圆记为δ，你能直接把它的三叶态和当成本项目的bracket吗？",
+          "hint": "比较同一状态的δ指数。",
+          "answer": "不能直接复制。先统一归一化：文献的每态δ^k比本项目δ^(k−1)多一个公共δ；应在定义层说明两者关系。"
+        }
+      ]
+    },
+    {
+      "id": "state-sum",
+      "title": "逐态相加与系数抵消",
+      "node": "bracket",
+      "target": "sum",
+      "body": "展开每行后按A的整数指数对齐，只合并同次幂的系数；状态行不能因为值相同就删除。完整求和与选哪个交叉先展开无关：任何展开顺序最终都恰好访问同一组2ⁿ个完整状态，每个状态的交叉权重和闭圈数也相同。三叶结可以把八行按B的数量分成1、3、3、1行；下面把每行、每组以及最终抵消都算出来。对一般图，某个状态出现的最高次幂可能在总和中抵消，所以应区分“可能次数”与最终多项式的次数。",
+      "question": "三叶结有三行贡献都是 A，合并后还要算几次？",
+      "answer": "三次。AAB、ABA、BAA 的选择位置不同。逐项走完八行，最后得到 −A⁵−A⁻³+A⁻⁷。",
+      "formula": "\\langle D\\rangle=\\sum_s A^{a(s)-b(s)}\\delta^{k(s)-1}",
+      "basis": "环带定理证明 Lean 接线模型的逐态和等于闭包求值。三叶结教学定理在圈权给定后证明四组贡献合并的等式。",
+      "lean": [
+        "KnotLab.AnnularBraid.bracket_eq_wiredBracket",
+        "KnotLab.LessonExamples.groupedBracket"
+      ],
+      "action": "在当前结图逐项累加",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Proposition 2.2，p.397",
+          "supports": "态和存在与唯一性"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.3，pp.53–54",
+          "supports": "三叶八态与展开树"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "Exercise 5.1与Lemma 5.10，pp.39、42",
+          "supports": "展开次序无关性"
+        },
+        {
+          "sourceId": "bae-morton-extreme-2003",
+          "locator": "§1，PDF pp.2–3",
+          "supports": "极端可能次数与实际次数的区别"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "Lean中的groupedBracket审计了给定圈权后四组代数和；环带态和定理覆盖Lean接线模型。屏幕全部TypeScript求和仍属于独立精确计算与交叉核对。"
+      },
+      "pitfall": "“同一个A项”可以来自不同状态，也可以在单行的δ展开里出现。先保留来源和系数，再做整数相加，才能从最终项追溯原来的状态。",
+      "exercises": [
+        {
+          "question": "三叶八态中，A¹的总系数是怎样抵消的？",
+          "hint": "分别看AAA、单B三行、双B三行和BBB。",
+          "answer": "−1+3−3+1=0。最后结果没有A¹项，但这不表示没有状态贡献过A¹。"
+        },
+        {
+          "question": "三叶八态中，A⁻³的最终系数为什么是−1？",
+          "hint": "双B组的三行各贡献−A⁻³；BBB贡献+2A⁻³。",
+          "answer": "−3+2=−1。它来自四个状态的合并，不是某一个状态的唯一标签。"
+        }
+      ],
+      "workedExample": {
+        "title": "精讲：完整八态、分组与系数账本",
+        "input": "固定正三叶结strands=2, word=[1,1,1]；状态字按C₁、C₂、C₃排序。",
+        "steps": [
+          {
+            "title": "列全八个状态",
+            "text": "先写完整字和圈数，再展开每行。相同B数在这个特定闭辫中有相同圈数；一般结不可未经检查就这样分组。",
+            "formula": "\\begin{array}{c|r|r|l}s&a-b&k&\\text{贡献}\\\\\\hline AAA&3&2&-A^5-A\\\\AAB&1&1&A\\\\ABA&1&1&A\\\\ABB&-1&2&-A-A^{-3}\\\\BAA&1&1&A\\\\BAB&-1&2&-A-A^{-3}\\\\BBA&-1&2&-A-A^{-3}\\\\BBB&-3&3&A+2A^{-3}+A^{-7}\\end{array}",
+            "basis": "trefoil-eight-states"
+          },
+          {
+            "title": "把双B与全B行算清",
+            "text": "双B行的权重是A⁻¹，两个圈给δ，所以每行是−A−A⁻³。BBB有三个圈，先把δ平方展开，再向下平移三个指数。",
+            "formula": "A^{-1}\\delta=-A-A^{-3},\\qquad A^{-3}\\delta^2=A+2A^{-3}+A^{-7}",
+            "basis": "extra-loop-normalization"
+          },
+          {
+            "title": "保留重数按四组相加",
+            "text": "零B有1行、一B有3行、二B有3行、三B有1行。把1、3、3、1的重数写出来，可避免漏掉相同值状态。",
+            "formula": "\\langle D\\rangle=A^3\\delta+3A+3A^{-1}\\delta+A^{-3}\\delta^2",
+            "basis": "state-expansion-order"
+          },
+          {
+            "title": "对齐指数做整数相加",
+            "text": "A⁵只来自AAA，系数−1。A¹的四组系数抵消为0。A⁻³从双B组得−3、从BBB得+2。A⁻⁷只来自BBB，系数+1。",
+            "formula": "\\begin{array}{c|rrrr} \\text{指数}&5&1&-3&-7\\\\\\hline\\text{总系数}&-1&-1+3-3+1&-3+2&1\\end{array}",
+            "basis": "bracket"
+          },
+          {
+            "title": "写下结果并作边界检查",
+            "text": "总和的最大指数5、最小指数−7。用全A的(3+2·2−2)=5和全B的(−3−2·3+2)=−7作候选界，可在本例核对；一般图候选端项仍可能抵消。",
+            "formula": "\\boxed{\\langle\\widehat{\\sigma_1^3}\\rangle=-A^5-A^{-3}+A^{-7}}",
+            "references": [
+              {
+                "sourceId": "bae-morton-extreme-2003",
+                "locator": "§1，PDF pp.2–3",
+                "supports": "全A/全B提供次数界而非无条件等号"
+              }
+            ]
+          }
+        ],
+        "conclusion": "完整八态的结果将成为第三章Jones归一化的输入；任何最后一项都应能追回这些整数系数。",
+        "figure": {
+          "caption": "原图、完整状态和逐层展开树共用同一组交叉标签。",
+          "panels": [
+            [
+              "零B组",
+              "trefoil-aaa",
+              "AAA：两圈，项为−A⁵−A。"
+            ],
+            [
+              "单B代表",
+              "trefoil-aba",
+              "ABA：一圈，与AAB、BAA分别各计一行。"
+            ],
+            [
+              "保留全部分支",
+              "state-tree-three",
+              "每层二选一，三层共有八个叶子。"
+            ]
+          ]
+        },
+        "presetId": "trefoil"
+      }
+    },
+    {
+      "id": "regular-isotopy",
+      "title": "正则同痕与卷曲因子",
+      "node": "r2-bracket",
+      "target": "normalize",
+      "body": "“正则同痕”允许RII、RIII和平面变形，不允许RI卷曲。Bracket取δ=−A²−A⁻²后，逆交叉的四态展开中三个回接项恰好抵消；RIII的经典保持性也成立，但本项目一般RIII的Lean证明与操作还未完成。RI却使正卷曲多出−A³、负卷曲多出−A⁻³。第三章将用writhe抵消这个变化。另一个名为二元Kauffman多项式的构造使用a,z与不同skein式，本节单变量bracket不可与它混用。",
+      "question": "未加卷曲的圆与加一个正卷曲的圆，bracket 可否不同？",
+      "answer": "可以。它们分别是 1 与 −A³。讨论允许 RI 的空间同痕时，接下来要用 writhe 作校正。",
+      "formula": "A^2+A^{-2}+\\delta=0,\\qquad A\\delta+A^{-1}=-A^3",
+      "basis": "局部 Laurent 恒等式证明 RII 抵消。一般 RIII、定向 RI 的上下文证明仍待补齐。当前计算可查看卷曲校正所用因子。",
+      "lean": [
+        "KnotLab.TL.r2_laurent",
+        "KnotLab.TwoStrand.normalization"
+      ],
+      "action": "查看当前图的校正因子",
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Lemma 2.3与Propositions 2.4–2.5，p.398",
+          "supports": "RII/RIII与RI的差别"
+        },
+        {
+          "sourceId": "kauffman-knots-essay",
+          "locator": "§V，Figure 28–29附近引理",
+          "supports": "四态RII的逐项说明"
+        },
+        {
+          "sourceId": "kauffman-tl-notes",
+          "locator": "手写PDF pp.1–3",
+          "supports": "回接平方产生圈"
+        },
+        {
+          "sourceId": "radko-knot-course-2005",
+          "locator": "Lecture 5，PDF p.4",
+          "supports": "卷曲与归一化"
+        },
+        {
+          "sourceId": "kauffman-regular-isotopy-1990",
+          "locator": "Abstract与§I，p.417",
+          "supports": "二元Kauffman构造的术语边界"
+        }
+      ],
+      "evidence": {
+        "kind": "mixed",
+        "scope": "r2_laurent是已审计的局部Laurent恒等式。把它放入当前完整闭辫的实例还需合法窗口与相容外部；一般RIII和经典Reidemeister完备性没有在本项目全部形式化。"
+      },
+      "pitfall": "不能用未归一化bracket不同直接排除允许RI的经典同痕：一个圆与加一个卷曲的圆同痕，bracket却分别是1与−A³。",
+      "exercises": [
+        {
+          "question": "正层后接负层的四态中，哪一态产生额外圈？",
+          "hint": "正层A=I、B=E；负层A=E、B=I。",
+          "answer": "BA态是E接E，在接缝形成一个额外圈，外边仍为E，贡献δE。"
+        },
+        {
+          "question": "把δ误设为+A²+A⁻²，RII还能抵消吗？",
+          "hint": "计算回接系数A²+A⁻²+δ。",
+          "answer": "不能。得到2A²+2A⁻²而非0，逆对展开不再等于贯通单位。"
+        }
+      ],
+      "workedExample": {
+        "title": "精讲：RII的四态图与唯一额外圈",
+        "input": "固定一个合法四端逆交叉窗口，先正层σ₁，再负层σ₁⁻¹；四端和整个外部保持相同。",
+        "steps": [
+          {
+            "title": "把两个层写成配对和",
+            "text": "正层A给I、B给E；负层A给E、B给I。I是贯通、E是回接，圆盘四端按同一方向标号。",
+            "formula": "X=AI+A^{-1}E,\\qquad X^{-1}=A^{-1}I+AE",
+            "basis": "port-local-smoothing"
+          },
+          {
+            "title": "逐个展开四态",
+            "text": "AB使用I·I，权重AA⁻¹=1，得I。AA使用I·E，得A²E。BB使用E·I，得A⁻²E。BA使用E·E，系数仍是1，但接缝多出一个圈。",
+            "formula": "XX^{-1}=I+A^2E+A^{-2}E+E^2",
+            "basis": "tl"
+          },
+          {
+            "title": "读出BA的圈因子",
+            "text": "回接的下杯与下一层的上帽在接缝闭合成圈；余下边界仍是同一E。因此E²=δE。该圈是窗口内先形成的额外圈，不能误当作最后的基准圆。",
+            "formula": "E^2=\\delta E",
+            "basis": "braid-turnback-square"
+          },
+          {
+            "title": "消去三个回接项",
+            "text": "把E的三个系数放在一起，再代入δ。贯通系数保持为1，回接系数变0，局部展开完全等于I。",
+            "formula": "I+(A^2+A^{-2}+\\delta)E=I",
+            "basis": "r2-bracket"
+          },
+          {
+            "title": "接回同一窗外",
+            "text": "用相同四端外部闭合两侧。闭包对配对和是线性的，因此相等的局部展开给相同bracket。若外部也改动，这一步就没有依据。",
+            "formula": "\\operatorname{cl}_{\\rm ext}(XX^{-1})=\\operatorname{cl}_{\\rm ext}(I)",
+            "basis": "r2-exterior-closure"
+          },
+          {
+            "title": "看清RI边界",
+            "text": "正卷曲的两个平滑分支分别多一圈或不多圈，得到Aδ+A⁻¹=−A³。RI不保持bracket，正是下一章要加入校正因子的原因。",
+            "formula": "A\\delta+A^{-1}=-A^3",
+            "references": [
+              {
+                "sourceId": "kauffman-state-models-1987",
+                "locator": "Proposition 2.5，p.398",
+                "supports": "正卷曲因子"
+              }
+            ]
+          }
+        ],
+        "conclusion": "这证明合法窗口内的RII局部抵消及固定外部下的bracket保持；它没有把任意两个相反符号交叉都变成可消去窗口。",
+        "figure": {
+          "caption": "字母顺序固定为上层、下层；只有BA对应E·E并产生内部圈。",
+          "panels": [
+            [
+              "AB：I·I",
+              "stack-ii",
+              "权重1，留下I。"
+            ],
+            [
+              "AA：I·E",
+              "stack-ie",
+              "权重A²，留下E。"
+            ],
+            [
+              "BB：E·I",
+              "stack-ei",
+              "权重A⁻²，留下E。"
+            ],
+            [
+              "BA：E·E",
+              "stack-loop",
+              "权重1，额外圈给δE。"
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "knot-link-components",
+      "name": "纽结、链环与分支数",
+      "english": "Knots, links and component count",
+      "kind": "definition",
+      "topic": "图与编码",
+      "statement": "在分段线性范畴中，本课程链环是m≥1个圆的不交并嵌入三维空间所得的像；一分支链环叫纽结。环境同痕下分支数保持不变。平凡纽结仍是纽结，空图不在工作台输入域。",
+      "intuition": "数完整的绳子，而非交叉点、平面区域或辫股数；沿每条绳从起点回到起点只计一次。",
+      "formula": "L:\\bigsqcup_{i=1}^{m}S^1\\hookrightarrow\\mathbb R^3,\\qquad c(L)=m,\\quad m\\ge1",
+      "prerequisites": [],
+      "related": [
+        "braid-permutation-count",
+        "projection",
+        "bracket"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+        "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots"
+      ],
+      "lean": null,
+      "experiment": "projection"
+    },
+    {
+      "id": "braid-permutation-count",
+      "name": "闭辫置换怎样数分支",
+      "english": "Components from the braid permutation",
+      "kind": "proposition",
+      "topic": "图与编码",
+      "statement": "给定n≥1股的合法有向辫β，并按同列连接末端与起点。若πβ记录每一股走过整段辫后到达的列，则闭包分支与πβ的不交循环一一对应，包括固定点。",
+      "intuition": "先走一整段辫，再沿闭合边开始下一段；回到最初列的周期就是一条闭合绳。",
+      "formula": "c(\\widehat\\beta)=\\#\\operatorname{cycles}(\\pi_\\beta)",
+      "prerequisites": [
+        "knot-link-components",
+        "braid"
+      ],
+      "related": [
+        "pd",
+        "extra-loop-normalization"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/math/0409205v2",
+        "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots"
+      ],
+      "lean": null,
+      "experiment": "projection"
+    },
+    {
+      "id": "pd-relabeling",
+      "name": "弧号重标不会改动结图",
+      "english": "Relabelling an oriented planar diagram",
+      "kind": "proposition",
+      "topic": "图与编码",
+      "statement": "给定一个合法定向平面端口图。对全部弧标签作同一双射，并保留每个端口的圆周顺序、入出方向、上下穿和独立圆数量，则得到同构的图；对应平滑态的圈数、bracket与Jones计算值相同。",
+      "intuition": "把每条路换一个名字不会改路网；若只改标签的一次出现，就不再是整体改名。",
+      "formula": "\\lambda:E\\overset{\\sim}{\\longrightarrow}E^\\prime",
+      "prerequisites": [
+        "pd",
+        "projection"
+      ],
+      "related": [
+        "state-expansion-order",
+        "braid-permutation-count"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://www.math.utoronto.ca/~drorbn/classes/20-1350-KnotTheory/"
+      ],
+      "lean": null,
+      "experiment": "projection"
+    },
+    {
+      "id": "projection-degeneracy",
+      "name": "退化投影为什么不能继续数交叉",
+      "english": "Why a degenerate projection is rejected",
+      "kind": "example",
+      "topic": "图与编码",
+      "statement": "对分段线性空间链环，只有投影边不塌缩、不重叠、双点位于边内部且横截、没有重合交叉，并能分辨上下深度时，本工作台才形成平面端口图。侧面看一个平圆会失去这些条件，不能继续输出旧交叉表。",
+      "intuition": "退化意味着这次影子不足以给出稳定图式；换一个数学投影可以恢复读图，并不代表原来的结坏了。",
+      "formula": "\\pi_{xz}(\\cos\\theta,\\sin\\theta,0)=(\\cos\\theta,0)",
+      "prerequisites": [
+        "projection"
+      ],
+      "related": [
+        "pd",
+        "knot-link-components"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf"
+      ],
+      "lean": null,
+      "experiment": "projection"
+    },
+    {
+      "id": "state-expansion-order",
+      "name": "态和为什么与展开顺序无关",
+      "english": "Order independence of the bracket expansion",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "对有n个交叉的非空平面链环图，固定A/B局部关系、单圈值1和额外圆环的乘子δ。无论以什么顺序展开交叉，每个完整状态恰好出现一次，得到相同的有限Laurent和；这些规则唯一决定bracket。",
+      "intuition": "不同的展开树只是用不同顺序询问同一组二选一问题；树叶仍是全部完整答案。",
+      "formula": "\\langle D\\rangle=\\sum_{s\\in\\{A,B\\}^{n}}A^{a(s)-b(s)}\\delta^{k(s)-1}",
+      "prerequisites": [
+        "smoothing",
+        "extra-loop-normalization"
+      ],
+      "related": [
+        "trefoil-eight-states",
+        "annular-state-sum"
+      ],
+      "sources": [
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf"
+      ],
+      "lean": null,
+      "experiment": "states"
+    },
+    {
+      "id": "extra-loop-normalization",
+      "name": "额外圆环与非空归一化",
+      "english": "Extra circles and the nonempty normalization",
+      "kind": "proposition",
+      "topic": "多项式",
+      "statement": "给定非空平面链环图D，采用单圈值1、添一个独立无交叉圆乘δ的bracket规则。则k≥1个无交叉圆的值为δ^(k−1)，每个完整状态贡献A^(a−b)δ^(k−1)；独立无端口圆也计入k。",
+      "intuition": "先留下一个值为1的基准圆，只给额外的k−1个圆乘因子；空图不能靠把k代0来处理。",
+      "formula": "\\langle O^{\\sqcup k}\\rangle=\\delta^{k-1},\\qquad\\delta=-A^2-A^{-2},\\quad k\\ge1",
+      "prerequisites": [
+        "smoothing"
+      ],
+      "related": [
+        "bracket",
+        "smoothing-circle-change",
+        "kauffman-two"
+      ],
+      "sources": [
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+        "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf"
+      ],
+      "lean": null,
+      "experiment": "states"
+    },
+    {
+      "id": "trefoil-eight-states",
+      "name": "正三叶结的八态账本",
+      "english": "The eight states of the positive trefoil",
+      "kind": "example",
+      "topic": "多项式",
+      "statement": "固定两股闭辫β=σ₁³、XY标准正交叉和本项目A/B约定。八个状态的圈数按AAA到BBB顺序为2,1,1,2,1,2,2,3；精确相加得到bracket=−A⁵−A⁻³+A⁻⁷。",
+      "intuition": "把每项记上出处：同次幂可来自不同状态，只有相加完全部八行才能丢弃抵消项。",
+      "formula": "\\langle\\widehat{\\sigma_1^3}\\rangle=A^3\\delta+3A+3A^{-1}\\delta+A^{-3}\\delta^2=-A^5-A^{-3}+A^{-7}",
+      "prerequisites": [
+        "state-expansion-order",
+        "extra-loop-normalization",
+        "smoothing-circle-change"
+      ],
+      "related": [
+        "jones",
+        "smoothing-state-check"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+      ],
+      "lean": null,
+      "experiment": "states"
+    },
+    {
+      "id": "smoothing-circle-change",
+      "name": "切换一处平滑，圈数恰差一",
+      "english": "A single smoothing switch changes the circle count by one",
+      "kind": "lemma",
+      "topic": "多项式",
+      "statement": "固定一个经典平面链环图的所有平滑，唯独保留一个交叉的A/B选择未定，并固定盘外连接。两种完整状态的圈数恰好相差1：一次切换合并两圈或把一圈分成两圈。",
+      "intuition": "擦去小圆盘内的两条平滑弧，看看四端在盘外如何接回；盘内改接只会把一条闭路劈开或把两条闭路接通。",
+      "formula": "|k(s_A)-k(s_B)|=1",
+      "prerequisites": [
+        "smoothing",
+        "boundary-matching"
+      ],
+      "related": [
+        "trefoil-eight-states",
+        "extra-loop-normalization"
+      ],
+      "sources": [
+        "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+        "https://arxiv.org/pdf/math/0012089v2"
+      ],
+      "lean": null,
+      "experiment": "states"
+    }
+  ],
+  "teaching": {
+    "knot-link-components": {
+      "aliases": [
+        "几根绳",
+        "分支",
+        "链环",
+        "link",
+        "component",
+        "平凡纽结",
+        "一个圆"
+      ],
+      "figure": {
+        "caption": "比较分支数：同为1分支的平凡纽结与三叶仍可能不同；交叉数也不是分支数。",
+        "panels": [
+          [
+            "平凡纽结",
+            "loop",
+            "一个嵌入圆，分支数1。"
+          ],
+          [
+            "两平凡圈",
+            "two-loops",
+            "两个不相交的嵌入圆，分支数2。"
+          ],
+          [
+            "三叶结",
+            "trefoil-signs",
+            "图有3个交叉，但沿箭头只需追一条完整闭绳。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "先规定对象",
+          "text": "先规定m≥1，每个圆分别作无自交的分段线性嵌入，不同圆的像也不能相交。有限分支和有限多边形数据使沿图追踪在有限步骤后结束。空图、开口绳或两段真正穿过的曲线不属于当前输入域。",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§2.1，pp.14–16",
+              "supports": "分段线性结的数学对象"
+            }
+          ]
+        },
+        {
+          "title": "沿方向读出连通分支",
+          "text": "在结图交叉处继续走相对端口，不能转向旁边的股。回到起点计一条；再从未访问部分开始。独立无交叉圆无需经过端口也各计一条。",
+          "basis": "pd"
+        },
+        {
+          "title": "为什么同痕保持条数",
+          "text": "环境同痕的每一个时刻给出三维空间的同胚。连续映射把一条连通分支送入一条连通分支，逆映射又把它完整送回；于是前后分支之间存在双射，数量相同。",
+          "formula": "c(H_1(L))=c(L)",
+          "references": [
+            {
+              "sourceId": "przytycki-elementary-1998",
+              "locator": "§0，p.275",
+              "supports": "分支数作为最简单不变量"
+            }
+          ]
+        },
+        {
+          "title": "做一个排除例",
+          "text": "正三叶结的闭辫置换只有一个循环，Hopf闭辫置换有两个循环。分支数不同，因此不存在把一者变成另一者的环境同痕。两平凡圈和Hopf同为两分支，这个量不能继续区分它们。",
+          "formula": "c(3_1)=1\\ne2=c(H)",
+          "basis": "braid-permutation-count"
+        }
+      ],
+      "uses": {
+        "summary": "先识别当前对象是一个结还是多分支链环，并给出最直接的不等价证据。",
+        "example": "三叶结有3个交叉却只有1个分支；Hopf只有2个交叉却有2个分支。交叉数与绳子条数不能混用。",
+        "entry": "braid-permutation-count"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§1.1与§2.1",
+          "supports": "定义与正例"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "§1.1",
+          "supports": "空间对象和图式的区别"
+        },
+        {
+          "sourceId": "przytycki-elementary-1998",
+          "locator": "§0，p.275",
+          "supports": "分支数的不变性"
+        }
+      ],
+      "proofScope": "本条给出经典定义和分支数保持性的完整中文论证。未为此条新增Lean声明；它也没有分类所有相同分支数的链环。"
+    },
+    "braid-permutation-count": {
+      "aliases": [
+        "股数不是分支数",
+        "置换循环",
+        "braid permutation",
+        "T(2,3)",
+        "Hopf分支",
+        "空辫"
+      ],
+      "figure": {
+        "caption": "每个生成元只交换相邻两列；闭合后沿置换循环继续。",
+        "panels": [
+          [
+            "置换循环(1 2)",
+            "swap",
+            "沿1→2→1回到起点；正负单生成元给出相同的端点换位。"
+          ],
+          [
+            "三次交换",
+            "math",
+            "(1\\ 2)^3=(1\\ 2)"
+          ],
+          [
+            "两次交换",
+            "math",
+            "(1\\ 2)^2=(1)(2)"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "定义一周后的列号",
+          "text": "对起点列i沿原股走完全部辫层，记终点列πβ(i)。每一层只是相邻换位，所以这张端点对应表是一个置换。正负只影响上下穿，不影响换到哪一列。",
+          "references": [
+            {
+              "sourceId": "birman-brendle-braids-2005",
+              "locator": "§1引言与§2.1，PDF pp.3、12–13",
+              "supports": "辫端点与闭包"
+            }
+          ]
+        },
+        {
+          "title": "沿闭合边继续",
+          "text": "末端列πβ(i)连接起点的同一列，所以第二周走到πβ²(i)，之后依此继续。第一次回到i时，恰好走过该置换循环中的全部列。",
+          "formula": "i\\to\\pi_\\beta(i)\\to\\pi_\\beta^2(i)\\to\\cdots\\to i",
+          "basis": "braid"
+        },
+        {
+          "title": "说明一一对应",
+          "text": "同一个循环内的任意起点都沿同一闭合绳移动。不同循环不能被同列闭合边接在一起。因此每个循环给且只给一条分支，所有列也都已计入。",
+          "formula": "\\{\\text{闭包分支}\\}\\longleftrightarrow\\{\\text{置换循环}\\}",
+          "basis": "knot-link-components"
+        },
+        {
+          "title": "完整算三叶、Hopf和空辫",
+          "text": "三叶词[1,1,1]得(1 2)，所以一分支；Hopf词[1,1]得(1)(2)，所以两分支。三股空辫的置换为(1)(2)(3)，没有交叉仍有三条独立圆。",
+          "formula": "c(\\widehat{\\sigma_1^3})=1,\\quad c(\\widehat{\\sigma_1^2})=2,\\quad c(\\widehat{1_{B_3}})=3",
+          "basis": "extra-loop-normalization"
+        }
+      ],
+      "uses": {
+        "summary": "用很小的置换表核对图上的分支追踪，并发现漏算的独立圆。",
+        "example": "三股辫[1]给(1 2)(3)，分支数2；第三股没有任何交叉，仍必须在后续态和中计入一圈。",
+        "entry": "smoothing-circle-change"
+      },
+      "references": [
+        {
+          "sourceId": "birman-brendle-braids-2005",
+          "locator": "§1引言与§2.1",
+          "supports": "端点与闭包定义"
+        },
+        {
+          "sourceId": "przytycki-elementary-1998",
+          "locator": "§0，p.275",
+          "supports": "分支数的判别作用"
+        }
+      ],
+      "proofScope": "本条完整证明闭包分支与端点置换循环的双射。它不声称置换能决定链环类型；正Hopf与两股空辫有同一置换但不是同一链环。本项目尚未形式化本条。"
+    },
+    "pd-relabeling": {
+      "aliases": [
+        "PD编号",
+        "弧编号",
+        "重标号",
+        "relabel",
+        "PD code",
+        "整体改名"
+      ],
+      "figure": {
+        "caption": "只改弧名，四端位置、箭头、上下穿和盘外连接同时保留。",
+        "panels": [
+          [
+            "原C₂",
+            "pd",
+            "固定从入射下穿端开始逆时针读。"
+          ],
+          [
+            "原元组",
+            "math",
+            "(1,5,2,4)"
+          ],
+          [
+            "交换弧名1与6",
+            "math",
+            "(6,5,2,4)"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "写清要保留的数据",
+          "text": "每条盘外弧有两个端点。给所有弧标签施加同一个双射，标签的每一次出现都一起改变；端口位置和其入出信息保持原样，独立圆仍另计。",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§2.2，p.17",
+              "supports": "图的连通与上下穿数据"
+            },
+            {
+              "sourceId": "bar-natan-topics-2020",
+              "locator": "Week 2 notes，PDF pp.1–2",
+              "supports": "PD标签记录连接"
+            }
+          ]
+        },
+        {
+          "title": "建立图同构",
+          "text": "新标签λ(e)连接的正是旧弧e的两个端口，所以旧图上的逐弧路径一一变成新图路径，反向用λ⁻¹即可恢复。是否闭合、属于哪一分支都不变。",
+          "formula": "e\\mapsto\\lambda(e),\\qquad\\lambda^{-1}(\\lambda(e))=e",
+          "basis": "pd"
+        },
+        {
+          "title": "核对每个平滑态",
+          "text": "对相同交叉选相同A/B。局部配对没有改变，盘外路径有刚才的双射，所以圈数k相同；A与B个数也相同，于是每一态的Laurent项逐项一致。",
+          "formula": "A^{a-b}\\delta^{k-1}=A^{a-b}\\delta^{k-1}",
+          "basis": "state-expansion-order"
+        },
+        {
+          "title": "由逐态相同得到多项式相同",
+          "text": "有限个对应状态具有相同贡献，故求和相同。交叉的方向和上下穿未变，所以writhe也相同，乘同一归一化因子后Jones值相同。",
+          "basis": "jones"
+        },
+        {
+          "title": "完整重标三叶例",
+          "text": "在标准PD中交换弧1和6，三个元组必须同时改变为下式。C₂仍把入射下穿弧6接向下穿出射弧2。只改第一行会破坏某些弧标签恰出现两次的约束。",
+          "formula": "[(3,1,4,6),(1,5,2,4),(5,3,6,2)]\\mapsto[(3,6,4,1),(6,5,2,4),(5,3,1,2)]",
+          "basis": "pd"
+        }
+      ],
+      "uses": {
+        "summary": "比较程序与文献的图编码时，先核对连接结构和约定，再看数字是否一致。",
+        "example": "标准三叶C₂可以写(1,5,2,4)，整体换名后可写(6,5,2,4)。它们的数字不同但来自同一个被严格指定的标签双射。",
+        "entry": "pd"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.2",
+          "supports": "图式与平面表示"
+        },
+        {
+          "sourceId": "bar-natan-topics-2020",
+          "locator": "Week 2 notes，PDF pp.1–2",
+          "supports": "程序中的PD记录"
+        }
+      ],
+      "proofScope": "证明范围：本条给出上述有限定义域内的完整中文论证。本条证明的是保留全部结构的标签双射，不是任意排列四元组分量都合法。文献对PD的起始端和旋向可能另有约定，需显式转换。未新增Lean声明。"
+    },
+    "projection-degeneracy": {
+      "aliases": [
+        "侧投影退化",
+        "重叠",
+        "相切",
+        "深度",
+        "一般位置失败",
+        "degenerate projection"
+      ],
+      "figure": {
+        "caption": "先分辨空间深度，再检查平面横截；一条塌缩的投影线不能给交叉表。",
+        "panels": [
+          [
+            "分层且横截",
+            "depth",
+            "空间两段深度不同。"
+          ],
+          [
+            "可读交叉",
+            "cross-positive",
+            "平面两方向线性无关，读出上下穿。"
+          ],
+          [
+            "退化",
+            "degenerate",
+            "顶点或重叠破坏一般位置。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "核对横截的正例",
+          "text": "取局部空间弧α(s)=(s,s,1)和β(s)=(−s,s,0)。XY投影只在s=0处交会，两个平面切向量的行列式为2；α深度1大于β深度0，所以α上穿。",
+          "formula": "\\det\\begin{pmatrix}1&-1\\\\1&1\\end{pmatrix}=2>0",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "Definition 2.2.1–2.2.2，p.17",
+              "supports": "正则投影和上下穿"
+            }
+          ]
+        },
+        {
+          "title": "写出确定的退化反例",
+          "text": "用连续平面圆写出直观参数式：投影到XZ平面后，影子落在x轴线段上，多处点有相同影子。实际内核使用有限多边形采样；同平面采样的侧投影同样重叠，不能作为横截双点的离散列表。",
+          "formula": "\\pi_{xz}(\\cos\\theta,\\sin\\theta,0)=(\\cos\\theta,0)",
+          "basis": "projection"
+        },
+        {
+          "title": "区分两种旋转",
+          "text": "旋转三维相机只改变你看模型的方式；它没有修改工作台选定的数学投影。要解决上例，需切回XY或另一个一般位置的数学投影，之后重新计算交叉和端口图。",
+          "basis": "projection"
+        },
+        {
+          "title": "结束这个例子的检查",
+          "text": "同一个平凡圆在XY下是一条无交叉闭环：PD为空、独立圈为1，bracket为1。侧投影退化时应停止该图的bracket显示；从闭辫独立算出的Alexander仍有自己的有效输入。",
+          "formula": "\\operatorname{PD}=[],\\quad k=1,\\quad\\langle O\\rangle=1",
+          "basis": "extra-loop-normalization"
+        }
+      ],
+      "uses": {
+        "summary": "理解退化提示，并知道是换数学投影还是旋转观察相机。",
+        "example": "选择平凡纽结→侧投影，应见退化提示；返回XY后看到独立圆计数1。过期的交叉、状态或当前证书回执不能冒充这次新投影结果。",
+        "entry": "projection"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§2.2，p.17",
+          "supports": "退化与一般位置"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "§1.2，pp.4–6",
+          "supports": "结图保留的几何信息"
+        }
+      ],
+      "proofScope": "证明范围：本条给出上述有限定义域内的完整中文论证。这是一个可直接算完的投影例。项目浮点阈值是保守的数值实现，不构成一般分段线性投影正确性的Lean证明。"
+    },
+    "state-expansion-order": {
+      "aliases": [
+        "良定义",
+        "选择无关",
+        "展开次序",
+        "递归唯一性",
+        "state sum",
+        "well-defined bracket"
+      ],
+      "figure": {
+        "caption": "同一完整状态集可按不同交叉次序遍历。",
+        "panels": [
+          [
+            "逐处二选一",
+            "state-tree-three",
+            "三处交叉共有八个完整状态。"
+          ],
+          [
+            "固定局部配对",
+            "through",
+            "盘外弧不随提问次序改变。"
+          ],
+          [
+            "最后数圈",
+            "two-loops",
+            "每个状态先确定全部连通，再计算圈权。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "展开一定结束",
+          "text": "每用一次局部关系，所选交叉被平滑，剩余交叉数减少1。起始为有限的n，因此每条计算分支至多展开n次就成为无交叉的圆集合。",
+          "references": [
+            {
+              "sourceId": "calegari-knot-theory-2025",
+              "locator": "Exercise 5.1，p.39",
+              "supports": "递归有限终止与良定义性"
+            }
+          ]
+        },
+        {
+          "title": "树叶与状态一一对应",
+          "text": "在某条分支上记下每个交叉被选为A还是B，就得到一个完整状态。反过来给定状态，可在每次遇到该交叉时沿指定分支走，唯一抵达对应树叶。即使圈数或贡献相同，叶子仍按状态区分。",
+          "formula": "\\{\\text{树叶}\\}\\simeq\\{A,B\\}^{n}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition 2.2，p.397",
+              "supports": "完整状态与展开终态的一一对应"
+            }
+          ]
+        },
+        {
+          "title": "每个叶子的权重不变",
+          "text": "该状态的n个局部权重相乘为A^(a−b)，整数Laurent乘法可交换，故与乘的先后无关。所有局部连接已被同一状态固定，盘外不变，因此最终圈数k也不随展开顺序改变。",
+          "formula": "\\prod_c A^{\\epsilon_s(c)}=A^{a(s)-b(s)}",
+          "basis": "smoothing"
+        },
+        {
+          "title": "说明存在与唯一",
+          "text": "用全部状态的有限和定义函数，按任一交叉把状态分成A类和B类就得到局部关系；无交叉时得到既定圈值，所以函数存在。任一满足这些规则的函数递归到底都必须给这个和，故唯一。",
+          "formula": "\\langle D\\rangle=A\\langle D_A\\rangle+A^{-1}\\langle D_B\\rangle",
+          "basis": "extra-loop-normalization"
+        },
+        {
+          "title": "把Hopf的四行完整算完",
+          "text": "正Hopf闭辫[1,1]的AA有两圈，AB、BA各一圈，BB有两圈。四项分别是−A⁴−1、1、1、−1−A⁻⁴，相加得−A⁴−A⁻⁴。先展开C₂只改变中间两行的访问顺序。",
+          "formula": "A^2\\delta+1+1+A^{-2}\\delta=-A^4-A^{-4}",
+          "basis": "bracket"
+        }
+      ],
+      "uses": {
+        "summary": "解释为什么点选先后不会改变最终精确结果，也说明重复值的状态不能被漏掉。",
+        "example": "Hopf四态按C₁→C₂或C₂→C₁展开，AA与BB的圈权相同，AB与BA交换位置，最终bracket仍为−A⁴−A⁻⁴。",
+        "entry": "trefoil-eight-states"
+      },
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Proposition 2.2",
+          "supports": "状态和与唯一性"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "Proposition 4.3.4，p.53",
+          "supports": "展开树"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "Exercise 5.1与Lemma 5.10",
+          "supports": "良定义性练习和公式"
+        }
+      ],
+      "proofScope": "本条在非空经典平面图范围给出完整中文证明。已有Lean环带态和定理使用自己的接线模型；浏览器枚举覆盖的普遍证明及总和实时回执仍另列待办。"
+    },
+    "extra-loop-normalization": {
+      "aliases": [
+        "为什么k减一",
+        "额外圈",
+        "独立圆",
+        "δ",
+        "delta",
+        "空图",
+        "圈权"
+      ],
+      "figure": {
+        "caption": "先固定一个圆为1，再计额外圆。",
+        "panels": [
+          [
+            "一个圆",
+            "loop",
+            "值为1。"
+          ],
+          [
+            "两个圆",
+            "two-loops",
+            "多一个圆，乘一次δ。"
+          ],
+          [
+            "三个圆的权重",
+            "math",
+            "\\delta^2=A^4+2+A^{-4}"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "起点是一个非空圆",
+          "text": "定义给单个无交叉圆值1。对于k个圆，先选一个作基准，其余k−1个按同一添圈规则处理；最终结果不依赖选了哪个基准圆。",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Definition 2.1，p.396",
+              "supports": "单圈归一化及添圈关系"
+            }
+          ]
+        },
+        {
+          "title": "用归纳证明指数",
+          "text": "k=1时δ⁰=1。若k个圆值为δ^(k−1)，再添一个圆乘δ，得到δ^k，正是k+1个圆的公式。这样覆盖所有k≥1。",
+          "formula": "\\langle O^{\\sqcup(k+1)}\\rangle=\\delta\\,\\delta^{k-1}=\\delta^k",
+          "basis": "bracket"
+        },
+        {
+          "title": "加入交叉权重",
+          "text": "完整状态中a个A与b个B给A^aA^(−b)。乘刚才的圈权就得到每态公式；一个原本完全不参与交叉的独立圆仍让k增加1，不能被PD空表漏掉。",
+          "formula": "\\langle D\\mid s\\rangle=A^{a-b}\\delta^{k-1}",
+          "basis": "smoothing"
+        },
+        {
+          "title": "算完三股空辫",
+          "text": "输入strands=3, word=[]，三个同列闭合圆且a=b=0。展开平方，两个交叉项都是1，因此中间系数是2。",
+          "formula": "\\delta^2=(-A^2-A^{-2})^2=A^4+2+A^{-4}",
+          "references": [
+            {
+              "sourceId": "calegari-knot-theory-2025",
+              "locator": "Example 5.2，p.39",
+              "supports": "unlink的圈权"
+            }
+          ]
+        },
+        {
+          "title": "说明边界和另一套约定",
+          "text": "空图不是本命题的输入，δ在整数Laurent环中也不能任意求逆。Kauffman另一篇文章的方括号给每圈d，态权是d^k；应先说明归一化差异，再比较其计算。",
+          "references": [
+            {
+              "sourceId": "kauffman-new-invariants-1988",
+              "locator": "§2，pp.203–205，Lemma 2.1",
+              "supports": "未归一化的每圈d记法"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "避免最常见的一圈幂次误差，并检查无交叉旁路股的贡献。",
+        "example": "三叶AAA的k=2，只乘一次δ，得A³δ=−A⁵−A；若错误地乘δ²，会多造出不属于该状态的一个圆。",
+        "entry": "trefoil-eight-states"
+      },
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Definition 2.1与Proposition 2.2",
+          "supports": "非空归一化"
+        },
+        {
+          "sourceId": "calegari-knot-theory-2025",
+          "locator": "Example 5.2",
+          "supports": "多圆例"
+        },
+        {
+          "sourceId": "kauffman-new-invariants-1988",
+          "locator": "Lemma 2.1",
+          "supports": "不同归一化的对照"
+        }
+      ],
+      "proofScope": "证明范围：本条给出上述有限定义域内的完整中文论证。证明仅使用本项目明确采用的非空链环规则。它不为δ添加逆元，也不把空图并入当前输入域；本条未新增Lean声明。"
+    },
+    "trefoil-eight-states": {
+      "aliases": [
+        "三叶八态",
+        "AAA",
+        "ABA",
+        "C₂",
+        "C2",
+        "系数抵消",
+        "同次幂来源",
+        "八态账本"
+      ],
+      "figure": {
+        "caption": "原图、完整状态和逐层展开树共用同一组交叉标签。",
+        "panels": [
+          [
+            "零B组",
+            "trefoil-aaa",
+            "AAA：两圈，项为−A⁵−A。"
+          ],
+          [
+            "单B代表",
+            "trefoil-aba",
+            "ABA：一圈，与AAB、BAA分别各计一行。"
+          ],
+          [
+            "保留全部分支",
+            "state-tree-three",
+            "每层二选一，三层共有八个叶子。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "固定输入和约定",
+          "text": "本例只指两股三个正生成元，正层A贯通、B回接，单圈值1。屏幕若选了别的结，应先载入本例；同名三叶镜像会反演A指数。",
+          "formula": "\\beta=\\sigma_1^3,\\quad\\delta=-A^2-A^{-2}",
+          "basis": "port-local-smoothing"
+        },
+        {
+          "title": "列全八个状态",
+          "text": "先按每张完整平滑图逐弧追踪圈数，写下完整字和圈数，再展开每行。相同B数在这个特定闭辫中有相同圈数；一般结不可未经检查就这样分组。",
+          "formula": "\\begin{array}{c|r|r|l}s&a-b&k&\\text{贡献}\\\\\\hline AAA&3&2&-A^5-A\\\\AAB&1&1&A\\\\ABA&1&1&A\\\\ABB&-1&2&-A-A^{-3}\\\\BAA&1&1&A\\\\BAB&-1&2&-A-A^{-3}\\\\BBA&-1&2&-A-A^{-3}\\\\BBB&-3&3&A+2A^{-3}+A^{-7}\\end{array}",
+          "basis": "state-expansion-order",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§4.3，印刷p.53，三叶八态树",
+              "supports": "固定三叶各完整态的圈数与树叶；本例依项目A/B、端口约定逐弧核对"
+            }
+          ]
+        },
+        {
+          "title": "把双B与全B行算清",
+          "text": "双B行的权重是A⁻¹，两个圈给δ，所以每行是−A−A⁻³。BBB有三个圈，先把δ平方展开，再向下平移三个指数。",
+          "formula": "A^{-1}\\delta=-A-A^{-3},\\qquad A^{-3}\\delta^2=A+2A^{-3}+A^{-7}",
+          "basis": "extra-loop-normalization"
+        },
+        {
+          "title": "保留重数按四组相加",
+          "text": "零B有1行、一B有3行、二B有3行、三B有1行。把1、3、3、1的重数写出来，可避免漏掉相同值状态。",
+          "formula": "\\langle D\\rangle=A^3\\delta+3A+3A^{-1}\\delta+A^{-3}\\delta^2",
+          "basis": "state-expansion-order"
+        },
+        {
+          "title": "对齐指数做整数相加",
+          "text": "A⁵只来自AAA，系数−1。A¹的四组系数抵消为0。A⁻³从双B组得−3、从BBB得+2。A⁻⁷只来自BBB，系数+1。",
+          "formula": "\\begin{array}{c|rrrr} \\text{指数}&5&1&-3&-7\\\\\\hline\\text{总系数}&-1&-1+3-3+1&-3+2&1\\end{array}",
+          "basis": "bracket"
+        },
+        {
+          "title": "写下结果并作边界检查",
+          "text": "总和的最大指数5、最小指数−7。用全A的(3+2·2−2)=5和全B的(−3−2·3+2)=−7作候选界，可在本例核对；一般图候选端项仍可能抵消。",
+          "formula": "\\boxed{\\langle\\widehat{\\sigma_1^3}\\rangle=-A^5-A^{-3}+A^{-7}}",
+          "references": [
+            {
+              "sourceId": "bae-morton-extreme-2003",
+              "locator": "§1，PDF pp.2–3",
+              "supports": "全A/全B提供次数界而非无条件等号"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "把三叶结的图、每态圈数、Laurent行与最终多项式完整对照。",
+        "example": "A⁻³总系数来自ABB、BAB、BBA各−1以及BBB的+2，所以最后是−1。A¹则由−1+3−3+1完全抵消。",
+        "entry": "jones"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§4.3，p.53",
+          "supports": "八态树及圈数；按原图核对负号"
+        },
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Proposition 2.2，p.397",
+          "supports": "每态权重公式"
+        }
+      ],
+      "proofScope": "证明范围：本条给出上述有限定义域内的完整中文论证。本条是固定输入的手算与程序复算例。既有groupedBracket只证明给定圈权下的代数合并；若要说当前某态已Lean核验，仍需它自己的真实接受回执。"
+    },
+    "smoothing-circle-change": {
+      "aliases": [
+        "合圈",
+        "分圈",
+        "圈数加一",
+        "圈数减一",
+        "单处切换",
+        "smoothing circle count"
+      ],
+      "figure": {
+        "caption": "同一C₂的局部改接，盘外曲线全部保持。",
+        "panels": [
+          [
+            "AAA：两条回路",
+            "trefoil-aaa",
+            "选中C₂前，两条状态圈分别闭合。"
+          ],
+          [
+            "ABA：一条回路",
+            "trefoil-aba",
+            "改接C₂后，两圈接成一圈。"
+          ],
+          [
+            "固定四端",
+            "planar",
+            "盘外平面配对只有两种无交错可能。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "把其他交叉全部平滑",
+          "text": "现在除选定盘外，图已没有交叉。盘外四个边界端点由两条互不相交的弧成对相连；此外还可能有m个完全不接触该盘的闭圈。",
+          "basis": "smoothing"
+        },
+        {
+          "title": "用平面性限制外部配对",
+          "text": "把平面加上无穷远点看成球面，所选圆盘的补集也是圆盘。两条外部弧不能相交，因此四端只能取两种无交错配对之一，不会出现第三种交替配对。",
+          "basis": "boundary-matching",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "Remark 4.3.3，p.53",
+              "supports": "一次切换只能合圈或分圈"
+            }
+          ]
+        },
+        {
+          "title": "比较相同与不同配对",
+          "text": "若盘内与外部使用同一种配对，每对端点各合成一圈，共m+2圈。换成另一种盘内配对后，从任一端出发会走过全部四端才闭合，共m+1圈；反向切换则从一圈分成两圈。",
+          "formula": "\\{k(s_A),k(s_B)\\}=\\{m+1,m+2\\}",
+          "references": [
+            {
+              "sourceId": "bae-morton-extreme-2003",
+              "locator": "§2，PDF pp.3–4",
+              "supports": "平滑弦两端与圈的合并/分裂"
+            }
+          ]
+        },
+        {
+          "title": "算完三叶C₂例",
+          "text": "其他两处取A时，盘外配对与C₂的A配对相同，所以AAA有两圈；改成B后ABA有一圈。这里m=0，圈数由2变1，交叉权重同时由A³变A。",
+          "formula": "k(AAA)=2,\\quad k(ABA)=1,\\quad A^3\\delta\\to A",
+          "basis": "extra-loop-normalization"
+        },
+        {
+          "title": "知道这条检查能做什么",
+          "text": "圈数差1是局部一致性检查，不是两态同痕的证明。若程序在只改一个A/B、盘外未变时显示圈数差0或2，应先检查状态与图是否过期或连接数据是否有误。",
+          "basis": "smoothing-state-check"
+        }
+      ],
+      "uses": {
+        "summary": "在点击A/B时预测圈数变化，并快速定位图解和计算状态不一致的问题。",
+        "example": "AAA→ABA应2圈→1圈；反向ABA→AAA应1圈→2圈。原三叶结仍是一分支，平滑圈数并非原结分支数。",
+        "entry": "trefoil-eight-states"
+      },
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "Remark 4.3.3，p.53",
+          "supports": "圈数±1"
+        },
+        {
+          "sourceId": "bae-morton-extreme-2003",
+          "locator": "§2，PDF pp.3–4",
+          "supports": "局部合圈/分圈的依据"
+        }
+      ],
+      "proofScope": "本条完整论证使用经典平面性与固定外部；不直接声称适用于任意正亏格旋转系统或虚结。尚无新增Lean声明。"
+    },
+    "r2-bracket": {
+      "aliases": [
+        "r2_laurent",
+        "R2",
+        "RⅡ",
+        "RII",
+        "Reidemeister II",
+        "第二类变换",
+        "消去逆交叉",
+        "Laurent 恒等式",
+        "局部恒等式"
+      ],
+      "figure": {
+        "caption": "先正交叉，后负交叉。两字母依次表示上、下层的 A/B 选择。只有 E·E 在接缝闭合出一圈。",
+        "panels": [
+          [
+            "AB · I 接 I",
+            "stack-ii",
+            "上层 A 与下层 B 的权重相乘，A·A⁻¹=1。"
+          ],
+          [
+            "AA · I 接 E",
+            "stack-ie",
+            "回接项 A²E。"
+          ],
+          [
+            "BB · E 接 I",
+            "stack-ei",
+            "回接项 A⁻²E。"
+          ],
+          [
+            "BA · E 接 E",
+            "stack-loop",
+            "权重相乘为 1，独立圈留下 δE。"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "title": "把每一层写成两项",
+          "text": "按项目的 A/B 约定，正层写成 AI+A⁻¹E，负层写成 A⁻¹I+AE。整数 Laurent 环中的 A 与 A⁻¹ 互逆。",
+          "basis": "KnotLab.TL.weight_inverse"
+        },
+        {
+          "title": "沿接缝逐态读出四项",
+          "text": "I·I 仍是 I。I·E、E·I 各留一个回接。E·E 的接缝先合一个内部圈，外侧仍是 E，因此它贡献 δE。",
+          "formula": "I+A^2E+A^{-2}E+\\delta E",
+          "basis": "tl",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Lemma 2.3，p.398",
+              "supports": "四种局部态与内生圆环"
+            }
+          ]
+        },
+        {
+          "title": "把回接系数合并",
+          "text": "令 δ=−A²−A⁻²，三个回接的同类系数相加为零，余下 I。Lean 通过给交换环恒等式代入这对 Laurent 单项式完成证明。",
+          "basis": "r2-algebra",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition 2.4，p.398",
+              "supports": "B=A⁻¹和δ=−A²−A⁻²的特化"
+            }
+          ]
+        }
+      ],
+      "uses": {
+        "summary": "在能合法消去逆交叉的窗口先化简局部展开，然后与相同的四端外部闭合。",
+        "example": "三叶结插入一对合法逆交叉后可枚举 32 个状态。先把局部对化为贯通，再与相同外部接回，只需按原图的 8 个状态求得同一个 bracket。",
+        "entry": "r2-exterior-closure"
+      },
+      "references": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Lemma 2.3与Proposition 2.4，p.398",
+          "supports": "合法四端RII的四态抵消"
+        },
+        {
+          "sourceId": "kauffman-tl-notes",
+          "locator": "手写PDF pp.1–3",
+          "supports": "回接平方的额外圈"
+        },
+        {
+          "sourceId": "kauffman-knots-essay",
+          "locator": "§V，Figure 28附近引理",
+          "supports": "四种状态与固定外部"
+        }
+      ],
+      "proofScope": "局部Laurent恒等式已有审计声明KnotLab.TL.r2_laurent。用于完整图还须有合法窗口、相同有向边界与相同外部；对当前证书的Lean接受状态另由真实回执决定。"
+    }
+  }
+}

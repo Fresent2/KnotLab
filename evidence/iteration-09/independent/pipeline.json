@@ -1,0 +1,52 @@
+{
+  "candidate": {
+    "archive": "KnotLab-Iteration-09-candidate-02.zip",
+    "bytes": 305160383,
+    "sha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+    "payloadFiles": 5813,
+    "normalizedTextFiles": []
+  },
+  "startedUtc": "2026-12-05T16:26:23.428444+00:00",
+  "runs": [
+    {
+      "mode": "build",
+      "argv": [
+        "python3",
+        "scripts/run-release-gates.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09",
+        "--logs",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09/evidence/iteration-09/independent/logs",
+        "--chromium",
+        "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "--mode",
+        "build",
+        "--dependency-cache",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/formalization/.lake/packages"
+      ],
+      "startedUtc": "2026-12-05T16:26:23.428468+00:00",
+      "exitCode": 0,
+      "endedUtc": "2026-12-05T16:31:29.507756+00:00"
+    },
+    {
+      "mode": "browser",
+      "argv": [
+        "python3",
+        "scripts/run-release-gates.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09",
+        "--logs",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09/evidence/iteration-09/independent/logs",
+        "--chromium",
+        "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "--mode",
+        "browser"
+      ],
+      "startedUtc": "2026-12-05T16:31:29.512063+00:00",
+      "exitCode": 0,
+      "endedUtc": "2026-12-05T16:47:22.495814+00:00"
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-05T16:47:22.499919+00:00"
+}

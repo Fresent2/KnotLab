@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "iteration": 10,
+  "title": "沿历史问题深化八门旧课",
+  "scope": "只追加教学解释、明确范围的有限手算和学习任务；保留旧课程、小节、原题及顺序，不升级教学定理或新增Lean声明。",
+  "baseline": {
+    "path": "evidence/iteration-10/curriculum/baseline-curriculum.json",
+    "sha256": "90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80",
+    "chapterCount": 8,
+    "lessonCount": 38,
+    "sectionCount": 410,
+    "exerciseCount": 191
+  },
+  "lessons": [
+    {
+      "lessonId": "read-diagram",
+      "motivation": "一张十九世纪的结图既可能服务于物理猜想，也可能只是分类记录。先区分研究动机、数学对象和证明证据，后面的不变量才有明确的用途。",
+      "historyMilestones": [
+        "history-vortex-1867",
+        "history-tables-1877"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-diagram-physical-question",
+          "title": "从涡旋原子动机到独立的数学问题",
+          "kind": "explanation",
+          "body": "十九世纪的一个动机是：如果理想流体中的涡旋线能够保持缠结形态，是否可以用不同结型解释不同原子？Thomson在1866–67会议时期的涡旋原子论文讨论了这种物理设想（本轮所读会议卷标1869）；Tait随后把结图的整理变成具体工作。读这段历史时应分开两个判断：物理模型是否描述自然，以及给定嵌入和允许变形后能否建立一致的数学理论。前者即使失去物理解释力，也不使后者的定义和证明失效。\n\n因此本课研究的是有明确等价关系的嵌入圆。图表提供待比较的对象，局部变换提供允许的操作，不变量提供能够核对的区别。历史动机解释“为什么有人开始问”，数学论证解释“为什么结论成立”；两者不能互相代替。",
+          "references": [
+            {
+              "sourceId": "thomson-vortex-atoms-1867",
+              "locator": "原文开篇公开excerpt；Proceedings会议1866–67、卷6标1869，pp.94–105；本轮未把摘录记为全文阅读",
+              "supports": "物理动机与其条件性，不作为现代环境同痕定理的证明"
+            },
+            {
+              "sourceId": "tait-on-knots-1877",
+              "locator": "Collected Scientific Papers再版pp.273–274，对应原刊pp.145–146",
+              "supports": "Tait说明涡旋原子动机并承认Listing先行；不声称研究始于此文"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-diagram-crossing-number",
+          "title": "一张五交叉图，不一定是一个五交叉结",
+          "kind": "explanation",
+          "body": "把图上的双点数记作$c(D)$，把同一结型所有正则图的交叉数最小值记作$c(K)$。前者是当前输入的可数数据；后者要求在全部表示图中取最小。给三叶的一张三交叉图加入两个合法RI卷曲，得到五交叉图，但结型未变。因此“目前画了五个交叉”不能作为“五交叉新结”的命名依据。\n\n一份结表要同时面对两项任务：证明列出的候选互不等价，以及说明所限定范围内没有漏项。一个不变量成功区分两个条目只完成第一类任务中的一次比较；一次搜索没有找到简化也不证明当前图已经最小。把这两个量词写清，才能读懂历史结表为什么需要后来的不变量和交叉数理论。",
+          "formula": "c(K)=\\min\\{c(D)\\mid D\\text{ 是 }K\\text{ 的正则图}\\}\\le c(D)",
+          "references": [
+            {
+              "sourceId": "lackenby-elementary-2017",
+              "locator": "§2，正则图、Reidemeister变换与结表的讨论；此前核读",
+              "supports": "当前图复杂度与结型判断的区分"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-diagram-reproducible-record",
+          "title": "把图表变成可复查的输入记录",
+          "kind": "explanation",
+          "body": "在本项目中，图表中的一个名字还不是一次可复现计算。请先记录使用的是固定十二点三叶、自由绘图当前输入，还是三十六点空间三叶；它们可以描述同一结型，却没有相同的边号、端口号或生成弧号。接着记录方向、全部上下穿和实际Diagram身份，再记录采用的定义与证明范围。\n\n进入自由绘图区，载入一个案例并点击“送入同图推导”。页面的输入点数、交叉数、分支数和发送身份给出了可核对的对象；Jones与Fox接收同一个Diagram。历史文献中的图若没有完成编号和约定的对应，不能仅凭名称相同就把它的矩阵条目贴到当前图上。现在可以沿分支读图；下一步再问哪些改变属于允许的变形。",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§2.1–2.3，pp.14–21；此前核读",
+              "supports": "结图保存的组合资料与允许变形"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 概念辨析：涡旋原子模型未被采用，是否会使“两个给定嵌入圆不环境同痕”的数学命题失去意义？",
+          "hint": "先分别写出物理假说、数学对象和数学等价关系，再检查结论究竟依赖哪一项。",
+          "answer": "不会。物理假说讨论自然界的原子是否由某类流体运动描述；数学命题在指定环境空间、嵌入和环境同痕的定义后独立成立或不成立。某个研究动机过时，不会推翻不依赖该物理假说的数学证明。反过来，数学结型很多也不能证明原子必须具有这些结型。"
+        },
+        {
+          "question": "Iteration10 · 手算与量词：某三交叉三叶图经过两个合法RI插入变为五交叉图。能否由此把该输入登记为交叉数最小值为5的新结型？",
+          "hint": "区分当前图的双点数与同痕类所有图的最小双点数；旧图仍是同一类的一个候选。",
+          "answer": "新图有$c(D)=5$，但已有同一结型的三交叉图，所以$c(K)\\le3$，不能得到$c(K)=5$。仅用这段论证也还没有证明$c(K)=3$：等号还需要排除交叉数小于3的表示。登记时应记“某结型的五交叉表示”，并保存两次合法RI的来源。"
+        }
+      ]
+    },
+    {
+      "lessonId": "local-moves",
+      "motivation": "从结图目录走向可验证推导，需要把“看起来能拉开”写成规则。有限规则、具体变换证书和全局完备性分别解决什么问题？",
+      "historyMilestones": [
+        "history-moves-1927",
+        "history-tait-minimality-1987"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-moves-finite-rules",
+          "title": "有限局部规则为什么是一个方法上的改变",
+          "kind": "explanation",
+          "body": "把一段空间运动记录成若干局部图变换后，别人可以逐步检查盘内模板和盘外接线。Reidemeister理论的重要作用在于连接空间同痕与这套有限种类的局部事件；它不只是为三幅小图取名字。\n\n但“只需三种类型”不等于“任意输入都能在三步内判断”，也不提供找到最短变换序列的算法。一个有限序列是等价的正证据；长时间没有找到序列不是不等价的证据。这正说明为何下一课仍需要不变量：它们可能在没有完整运动序列时给出排除结果。项目的一般Reidemeister完备性仍登记为D，已有受限证书不能把这一缺口隐藏起来。",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§2.3，pp.18–21；此前核读",
+              "supports": "经典Reidemeister连接的范围"
+            },
+            {
+              "sourceId": "lackenby-elementary-2017",
+              "locator": "§2.4，PDF pp.6–7；此前核读",
+              "supports": "变换搜索与结识别的区别"
+            }
+          ],
+          "theoremId": "reidemeister-theorem"
+        },
+        {
+          "id": "iteration10-moves-current-r3-context",
+          "title": "把一条受限RIII连回完整当前输入",
+          "kind": "explanation",
+          "body": "工作台的“RIII 当前输入”提供完整词$[1,1,2,1,-2]$。取零基位置1开始的窗口，盘内词为$[1,2,1]$，前缀为$[1]$，后缀为$[-2]$；替换后得到$[1,2,1,2,-2]$。检查局部恒等式时不能丢掉这些窗外部分，因为它们决定局部端点怎样闭合。\n\n当前协议还由前缀跟踪入窗的原始股身份，核对六种严格高度型，并核验两侧各自的完整单态账本。真正的原生接受才使“应用已核验 RIII”可用；接受推出这两个提交闭辫的全部态和相等。两个附带的全A态不是RIII态的逐项双射，一般平面图的局部盘识别也仍未因此完成。",
+          "formula": "P[1,2,1]Q\\longleftrightarrow P[2,1,2]Q,\\qquad P=[1],\\quad Q=[-2]",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，局部括号关系与正则同痕；此前核读",
+              "supports": "局部接线恒等式必须在共同窗外中使用"
+            }
+          ],
+          "theoremId": "bracket-r3-invariance"
+        },
+        {
+          "id": "iteration10-moves-height-counterexample",
+          "title": "一个不合法的三交叉窗口教会我们什么",
+          "kind": "explanation",
+          "body": "将入窗三条物理股记为$a,b,c$，并假定一个固定严格高度次序在窗口中保持。词$[1,-2,1]$要求：第一处$a$高于$b$；交换位置后第二处$c$高于$a$；第三处$b$高于$c$。于是得到$a>b>c>a$，与严格次序的传递性矛盾。\n\n这不是说该辫词本身非法，也不是说它没有其他同痕；它只是不能使用当前“来自一个严格高度次序”的RIII协议。拒绝原因必须对应这条具体前提，不能笼统写成“不是一个结”或“多项式不同”。本机核验中的错误高度、错误窗外和错误系数也分别检验不同义务。",
+          "formula": "a>b,\\ c>a,\\ b>c\\quad\\Longrightarrow\\quad a>b>c>a",
+          "references": [
+            {
+              "sourceId": "polyak-reidemeister-2010",
+              "locator": "§1，changing disk与定向局部变换；此前核读",
+              "supports": "局部模板必须具有相容的实际几何数据"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 证明与反例：依次跟踪三股在窗口$[1,-2,1]$中的位置，证明它不满足一个固定严格高度次序，但解释为什么这不等于拒绝整个辫输入。",
+          "hint": "起点位置为$(a,b,c)$。每遇一个生成元，先判断哪条物理股在上，再交换相邻位置。",
+          "answer": "第一步正1给$a>b$，位置变为$(b,a,c)$；第二步负2给$c>a$，位置变为$(b,c,a)$；第三步正1给$b>c$。三式构成严格循环，故不能赋予协议要求的固定高度。每个生成元仍是合法三股辫生成元，所以完整词可作为普通输入；不能使用这一个受限RIII窗口，与整个模型非法是不同判断。"
+        },
+        {
+          "question": "Iteration10 · 实验与证据：在本机模式载入三股RIII示例，分别提交正确账本、改动前态系数、恢复真实态账本。哪些状态允许应用？普通静态版应显示什么？",
+          "hint": "使用面板中实际的“用 Lean 核验当前 RIII 证书”“改动前态系数”“恢复真实态账本”和“应用已核验 RIII”按钮。",
+          "answer": "正确且仍属于当前输入的原生接受允许应用。改系数后旧接受立即失效；重新提交应由Lean拒绝，不能应用。恢复真实账本仍须重新取得当前接受。普通静态版显示本机核验不可用，不能伪造接受；它仍可展示有限组合输入和已审计声明。完成应用后使用撤销，核对完整旧词恢复，旧历史接受不得自动变成新提交的接受。"
+        }
+      ]
+    },
+    {
+      "lessonId": "invariant-test",
+      "motivation": "历史上增加新不变量，不意味着旧理论作废。把每个不变量看成一种信息保留方式，才能解释为何同一对结需要多条理论路线。",
+      "historyMilestones": [
+        "history-alexander-1928",
+        "history-jones-1985",
+        "history-invariant-limits-2003"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-invariant-information-partitions",
+          "title": "理论年代与信息强弱是两条不同的轴",
+          "kind": "explanation",
+          "body": "设$I$和$J$都是同一种等价关系的不变量。它们把对象分别分成等值类；组合$(I,J)$的每个等值类是两种等值条件的交集。因此联合记录至少保留各自已有的区别，但这不证明其中一个能由另一个恢复，也不证明组合已经完全分类。\n\n历史页的“先于”只表示时间关系；“由某构造归一化得到”需要公式和定理；“两种方法用于同一输入”只表示可比较。给历史图中的箭头写出含义，是防止把年代顺序误读成数学特化链的第一步。尤其不能因为Alexander早于Jones、Kauffman较晚，就默认存在任意两个多项式之间的变量代换。",
+          "formula": "(I(K),J(K))=(I(L),J(L))\\iff I(K)=I(L)\\land J(K)=J(L)",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "pp.103–105；此前核读",
+              "supports": "新多项式构造的原始背景，不声称任意不变量间存在特化"
+            },
+            {
+              "sourceId": "kauffman-regular-isotopy-1990",
+              "locator": "Definition2.2–2.4与后续特化讨论；此前核读",
+              "supports": "特化关系需要对应约定与额外论证"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-invariant-mirror-information",
+          "title": "用同一份十二点输入比较三叶与镜像",
+          "kind": "explanation",
+          "body": "本轮图示从固定十二点三叶重新计算，再对全部上下穿取镜像并重新计算。两者的归一Alexander值同为$t^{-1}-1+t$；Jones分别为$t+t^3-t^4$与$t^{-1}+t^{-3}-t^{-4}$。这一个实例说明：此处Alexander的等值不能消除Jones给出的区别。\n\n图中横轴是幂指数，纵向标记是精确整数系数；不是把两根绳子的空间距离画成不变量值。镜像关系的解释仍使用本项目约定和Jones不变性。项目内Jones拓扑不变性的自然依赖经过尚为D的一般Reidemeister定理，所以固定算例的可信计算与整条形式证明链应分别阅读。",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "pp.103–105，镜像变量反演与例子；此前核读",
+              "supports": "Jones的镜像判别用途"
+            },
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，括号归一化；此前核读",
+              "supports": "本图Jones值采用的括号约定"
+            }
+          ],
+          "figures": [
+            "trefoil-mirror-information"
+          ],
+          "theoremId": "jones-chirality-test"
+        },
+        {
+          "id": "iteration10-invariant-evaluation-loses-information",
+          "title": "把多项式代入一个数以后，又丢掉了什么",
+          "kind": "explanation",
+          "body": "前述两个Jones多项式在$t=1$都等于1，在$t=-1$都等于$-3$，但它们并不相等。评价映射把许多不同的多项式送到同一个数，不能把几个数值点的相等当作符号式相等。反过来，只要在允许代入的同一个非零数处得到不同值，就足以证明两个Laurent多项式不同。\n\n例如$t=2$时，正三叶给$-6$，镜像给$9/16$。这是一个有限代数反证，不需要靠浮点近似辨认系数。本页可显示精确多项式，手算评价只是帮助读者理解“压缩信息”的又一层；它不提供任意结的完备判别器。",
+          "formula": "V(2)=-6,\\qquad V_{\\rm mirror}(2)=\\frac12+\\frac18-\\frac1{16}=\\frac9{16}",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "原多项式的例子与变换性质，pp.103–105；此前核读",
+              "supports": "本节采用的多项式来源；评价比较由本节直接计算"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 证明题：若$I,J$均为不变量，证明$(I,J)$也是不变量；再解释为何这一证明不说明$(I,J)$是完全不变量。",
+          "hint": "先写出等价输入分别满足的两个等式；检验是否曾证明反方向。",
+          "answer": "若$K\\sim L$，分别有$I(K)=I(L)$和$J(K)=J(L)$，故有序对相等。证明仅建立这个方向。要完全分类还需证明有序对相等推出$K\\sim L$；原有两个保持性假设没有提供这一逆命题。两个常值不变量的组合就是直接反例。"
+        },
+        {
+          "question": "Iteration10 · 精确手算：把本课三叶和镜像的Jones分别代入$1,-1,2$。两个前值相同而第三值不同，各自允许推出什么？",
+          "hint": "负指数用有理数计算，保留分数；不要把小数近似作为多项式相等的判据。",
+          "answer": "在1处均为1，在$-1$处均为$-3$；在2处分别为$-6$和$9/16$。前两次相等只说明这些评价不能区分这两个多项式。第三次不同严格证明符号多项式不相等；结合Jones在所选拓扑等价关系下的不变性，才得到结型区别。它不证明任意两个不同结都能由Jones区分。"
+        }
+      ]
+    },
+    {
+      "lessonId": "diagram-wirtinger",
+      "motivation": "结群把问题从线条移到外部空间，但写出群呈示后仍要选择可理解的观察方式。一个很小的非交换商，能解释为何只看普通同调会太粗。",
+      "historyMilestones": [
+        "history-complement-group-1927",
+        "history-fox-1954"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-wirtinger-small-quotient",
+          "title": "先用一个六元素群观察三叶关系",
+          "kind": "explanation",
+          "body": "三叶群的已有消元得到$G=\\langle u,v\\mid uvu=vuv\\rangle$。在本段有限代数计算中，置换乘法取右边先作用，令$u=(12)$、$v=(23)$。逐点计算得$uvu=vuv=(13)$，所以赋值满足关系，诱导一个到$S_3$的群同态；两个换位生成$S_3$，故它是满射。\n\n又有$uv(1)=2$而$vu(1)=3$，像不交换，因此$G$不交换。这个小证据已经能把它与平凡结的群$\\mathbb Z$区分。然而我们只构造了一个商，绝不能据此声称三叶群就是六元素群。这里的置换计算约定不改动程序经线、路径连接或Fox的符号约定。",
+          "formula": "\\langle u,v\\mid uvu=vuv\\rangle\\twoheadrightarrow S_3,\\qquad u\\mapsto(12),\\quad v\\mapsto(23)",
+          "references": [
+            {
+              "sourceId": "calegari-three-manifolds-ch0-2024",
+              "locator": "§2.5，Example2.11，pp.21–22；此前核读",
+              "supports": "三叶群呈示；本段有限商为直接手算"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-wirtinger-group-versus-representation",
+          "title": "呈示、表示和同构不能混称",
+          "kind": "explanation",
+          "body": "一份Wirtinger呈示通过生成元和完整关系列表定义群；一次把生成元赋给矩阵或置换，只构造这个群的一个表示。关系在某个目标群里成立，是赋值能下降为同态的条件，不保证映射单射。不同闭路可能在这个表示中已经被压成同一个元素。\n\n因此检查局部交叉关系、证明这些关系完整地描述外部群、计算某个有限商，是三项不同任务。07已给出Wirtinger呈示与冗余关系的完整自然证明；有限目标中的计算可作为进一步观察群的方式，却不能反向代替那个拓扑识别。Fox也会把群字转成另一种有限代数记录，但它保留的是覆盖中的前缀层号，下一课将解释这项额外记忆。",
+          "references": [
+            {
+              "sourceId": "hatcher-algebraic-topology-2002",
+              "locator": "§1.2，Theorem1.20及Proposition1.26，pp.43–50；此前核读",
+              "supports": "完整关系与空间粘合的对应"
+            },
+            {
+              "sourceId": "fox-free-differential-calculus-ii-1954",
+              "locator": "§2，交换化矩阵与初等理想；此前核读",
+              "supports": "从群呈示转向可计算的矩阵资料"
+            }
+          ],
+          "theoremId": "wirtinger-presentation"
+        },
+        {
+          "id": "iteration10-wirtinger-why-cover-next",
+          "title": "为什么普通交换化之后还要另造覆盖",
+          "kind": "explanation",
+          "body": "对标准单结呈示，每个交叉在交换化中只留下$[u]=[v]$，沿唯一分支把所有经线连成同一个无限阶类。因此三叶和平凡结的普通外部第一同调都为$\\mathbb Z$，而上段的小商已经看见它们的基本群不同。问题不是“交换化计算错了”，而是我们选择的观察方式主动丢掉了非交换信息。\n\nAlexander路线换一种顺序：先利用到$\\mathbb Z$的指数映射选择无限循环覆盖，再对覆盖的基本群交换化，并保留甲板平移。得到的模不等于原外部的普通$H_1$。把“先取核，再交换化”写在纸上，会让下一课的无限层与变量$t$有明确目的，而不只是给矩阵换一个名字。",
+          "formula": "G\\longrightarrow\\mathbb Z,\\qquad \\ker\\phi\\longrightarrow(\\ker\\phi)_{\\rm ab}\\cong H_1(\\widetilde E;\\mathbb Z)",
+          "references": [
+            {
+              "sourceId": "hatcher-algebraic-topology-2002",
+              "locator": "§1.3，覆盖分类；Theorem2A.1，p.166；此前核读",
+              "supports": "覆盖基本群与一阶同调的解释"
+            },
+            {
+              "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+              "locator": "§11.5，绝对覆盖Alexander模；此前核读",
+              "supports": "保留甲板作用的Alexander模"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 手算题：逐点核验$u=(12),v=(23)$满足$uvu=vuv$，并用一个元素的像证明$uv\\ne vu$。这证明三叶群的哪一项性质？",
+          "hint": "置换取右边先作用；只证明了一个满射，不要把定义域与像认作同一个群。",
+          "answer": "$uvu$与$vuv$均交换1和3、固定2，故两者都为$(13)$。但$uv(1)=2$，$vu(1)=3$，所以不交换。关系满足给出从三叶呈示群到$S_3$的满射；若原群交换，其所有同态像都交换，矛盾。因此三叶群非交换。这并未证明原群有限或该满射是同构。"
+        },
+        {
+          "question": "Iteration10 · 概念与构造：同学认为：“三叶和平凡结的外部$H_1$都为$\\mathbb Z$，所以两者所有覆盖的$H_1$也一样。”指出推理缺失，并写出Alexander路线实际先做的构造。",
+          "hint": "覆盖由原基本群中的子群决定；普通交换化没有给出其指数核的内部结构。",
+          "answer": "相同的$G_{\\rm ab}$不决定$\\ker\\phi$，因此也不决定$(\\ker\\phi)_{\\rm ab}$及甲板作用。应从原外部与选定指数映射$\\phi:G\\to\\mathbb Z$构造对应覆盖，再计算$H_1(\\widetilde E)$并保留$t$的作用。平凡结的指数映射核为平凡群，绝对Alexander模为0；三叶的具体非零模由本项目后续呈示计算说明。"
+        }
+      ]
+    },
+    {
+      "lessonId": "alexander-module",
+      "motivation": "普通交换化为什么太粗，覆盖又怎样保存额外信息？用一条具体闭字的提升和一次真实换基，把“层号”和“单位自由度”变成可以手算的对象。",
+      "historyMilestones": [
+        "history-fox-1954",
+        "history-alexander-1928"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-cover-order-of-operations",
+          "title": "先取指数核，再交换化：顺序决定观察到的对象",
+          "kind": "explanation",
+          "body": "原外部的普通第一同调是$G_{\\rm ab}$；无限循环覆盖的第一同调则是$(\\ker\\phi)_{\\rm ab}$，并带由甲板变换给出的$t$作用。知道前者为$\\mathbb Z$，只告诉我们指数记录的输出是什么，不能恢复指数为零的闭路如何彼此相交、拼接或成为二维边界。\n\n这一点可先在自由两生成元图的覆盖中看见。字$xyx^{-1}y^{-1}$的总指数为零，所以从第0层提升后回到第0层；然而四条经过的提升边并不作为一链互相完全抵消。这是一条非零循环。若随后附加关系二维胞腔，循环也可能变成边界。因此“提升闭合”“非零一链”“非零同调类”仍是三个不同判断。下一图刻意只画一骨架，不把它称作某个结的完整Alexander模。",
+          "formula": "H_1(E;\\mathbb Z)=G_{\\rm ab},\\qquad H_1(\\widetilde E;\\mathbb Z)=(\\ker\\phi)_{\\rm ab}",
+          "references": [
+            {
+              "sourceId": "hatcher-algebraic-topology-2002",
+              "locator": "§1.3及Theorem2A.1，p.166；此前核读",
+              "supports": "覆盖子群与一阶同调"
+            },
+            {
+              "sourceId": "ozsvath-stipsicz-szabo-grid-book",
+              "locator": "§11.5，Alexander模的覆盖定义；此前核读",
+              "supports": "甲板作用与绝对覆盖同调"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-cover-prefix-chain",
+          "title": "一条指数为零的字仍能给出非零循环",
+          "kind": "explanation",
+          "body": "把两个正生成边都规定为从第$k$层走到第$k+1$层。字$xyx^{-1}y^{-1}$依次经过层号$0,1,2,1,0$：第一步贡献$e_x$，第二步贡献$te_y$，第三步逆向经过从第1层出发的$x$边，贡献$-te_x$，最后贡献$-e_y$。合并后得到$(1-t)e_x+(t-1)e_y$。\n\n负字母必须使用下降后的层号。这解释了Fox逆字母项中的前缀指数为何减1。对该一链作用边界$(t-1,t-1)$得到0；但两个不同生成边类型的系数分别非零，所以它不是零一链。图中只显示这次提升实际经过的第0至2层，其余整数层仍存在。",
+          "formula": "\\partial_1\\big((1-t)e_x+(t-1)e_y\\big)=(t-1)\\big((1-t)+(t-1)\\big)=0",
+          "references": [
+            {
+              "sourceId": "fox-free-differential-calculus-ii-1954",
+              "locator": "§2，pp.199–202；此前核读",
+              "supports": "Fox矩阵与交换化资料；本图逐字链由固定定义直接计算"
+            },
+            {
+              "sourceId": "hatcher-algebraic-topology-2002",
+              "locator": "§1.3，图的覆盖与提升；此前核读",
+              "supports": "自由图循环覆盖的一骨架解释"
+            }
+          ],
+          "figures": [
+            "cover-prefix-cycle"
+          ]
+        },
+        {
+          "id": "iteration10-cover-lift-basis-change",
+          "title": "换一个提升基，边界矩阵也必须一起换",
+          "kind": "explanation",
+          "body": "设原提升基为$e_j$、$f_i$，分别改取$e^{\\prime}_j=t^{k_j}e_j$、$f^{\\prime}_i=t^{\\ell_i}f_i$。因为这里是同一个链群的换基，二维边界矩阵从$J^{\\mathsf T}$变为$D_1^{-1}J^{\\mathsf T}D_2$，其中两个对角矩阵由这些$t$幂组成。边界$\\partial_1$也要在新一链基中改写，不能继续机械套用旧的全$(t-1)$行。\n\n例如旧循环$e_1-e_2$在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中的坐标为$(t^{-1},-1)$。新边界行是$(t(t-1),t-1)$，故仍送到0。若错用旧边界，会得到$(t-1)(t^{-1}-1)$而误判它不是循环。单位自由度来自相容的坐标变化；它不允许任意改系数后宣称同一个模。",
+          "formula": "[\\partial_2]^{\\prime}=D_1^{-1}J^{\\mathsf T}D_2,\\qquad [\\partial_1]^{\\prime}=[\\partial_1]D_1",
+          "references": [
+            {
+              "sourceId": "fox-free-differential-calculus-ii-1954",
+              "locator": "§1–2，初等变换与矩阵；此前核读",
+              "supports": "呈示变化的代数背景；本节明确计算提升基换元"
+            },
+            {
+              "sourceId": "stacks-fitting-ideals",
+              "locator": "Lemma15.8.2，Tag07Z8；此前核读",
+              "supports": "呈示变化与Fitting理想的独立性"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 手算提升：在同一自由图覆盖中提升$x^2y^{-2}$：写层号序列、完整一链和边界，并说明为什么“边界为零”尚不代表某个结的非零同调类。",
+          "hint": "两次逆向$y$边分别从第2层下降到第1层，再下降到第0层。",
+          "answer": "层号为$0,1,2,1,0$，一链为$e_x+te_x-te_y-e_y=(1+t)e_x-(1+t)e_y$。边界是$(t-1)((1+t)-(1+t))=0$。它在自由图的一骨架中是非零循环；若为某个结呈示附加二维关系，必须继续模去$\\operatorname{im}\\partial_2$，才知道它是否代表非零同调类。"
+        },
+        {
+          "question": "Iteration10 · 换基检验：在$e^{\\prime}_1=te_1,e^{\\prime}_2=e_2$中重写循环$e_1-e_2$，同时重写边界。指出保持旧边界行会造成的具体错误。",
+          "hint": "先用新基表达旧向量，再分别计算$\\partial_1(e^{\\prime}_1)$与$\\partial_1(e^{\\prime}_2)$。",
+          "answer": "新坐标为$(t^{-1},-1)$，新边界为$(t(t-1),t-1)$，乘积等于$(t-1)-(t-1)=0$。错用旧边界会给出非零的$(t-1)(t^{-1}-1)$。这是不相容的坐标表达导致的错误，不是换提升改变了原循环或覆盖空间。"
+        }
+      ]
+    },
+    {
+      "lessonId": "alex-minor",
+      "motivation": "Alexander的图式矩阵和现代Fox矩阵有不同出发点。真正把余子式称为结不变量，需要说明它呈示哪个模，以及为什么不同选择属于同一个单位类。",
+      "historyMilestones": [
+        "history-alexander-1928",
+        "history-fox-1954"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-minor-historical-matrix-dictionary",
+          "title": "从Alexander的原图式到今天的Fox矩阵",
+          "kind": "explanation",
+          "body": "Alexander的1928年论文从结图组织矩阵和子式。现代Fox路径则从带基点经线的关系字出发，用提升前缀给出覆盖链的边界。两种路线在课程中相遇，不能只因为它们都出现$t$和行列式，就把原论文的每一列解释成当前程序的同一生成弧。\n\n阅读原图式时，先查清行列标记的是区域、弧还是胞腔；再查变量方向、删去的对象和单位约定。本项目关系作行，二维边界为$J^{\\mathsf T}$，且程序生成元是几何正经线的逆。把原矩阵与当前矩阵相连的是明确的数学识别；有限算例一致只核对其中一部分。这样的字典也解释了为何Burau闭包与Seifert公式仍有各自独立的证明义务。",
+          "references": [
+            {
+              "sourceId": "alexander-invariants-1928",
+              "locator": "§3–4，pp.278–281；此前核读",
+              "supports": "原图式矩阵、删列和单位类的历史构造"
+            },
+            {
+              "sourceId": "fox-free-differential-calculus-ii-1954",
+              "locator": "§4，pp.204–205，(4.1)；此前核读",
+              "supports": "Fox矩阵与Alexander型初等理想"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-minor-row-sum-counterexample",
+          "title": "行和为零为什么不足以任意删行列",
+          "kind": "explanation",
+          "body": "考虑$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$。它的每一行和都为零，完整行列式也为零；可是删第一行第一列得到$2$，删第二行第二列得到$1$。在整数Laurent环中，$2$不是单位，所以两个子式不属于同一$\\pm t^k$单位类。\n\n标准单结的结论还使用了真实的Wirtinger关系冗余、边界核的差基，以及它们对同一个绝对Alexander模的呈示。仅有一条形式相似的矩阵恒等式，不能取代这些对象条件。遇到一个新矩阵算法，应先指出缺了哪项几何或模论前提，再决定余子式究竟表示什么。",
+          "formula": "M\\binom11=0,\\qquad \\det M=0,\\qquad 2\\notin\\{\\pm t^k:k\\in\\mathbb Z\\}",
+          "references": [
+            {
+              "sourceId": "stacks-fitting-ideals",
+              "locator": "Definition15.8.3与Lemma15.8.2，Tags07Z6/07Z8；此前核读",
+              "supports": "理想附着于同一个有限呈示模；本节反例直接计算"
+            }
+          ],
+          "theoremId": "alexander-cofactor-theorem"
+        },
+        {
+          "id": "iteration10-minor-review-a-current-claim",
+          "title": "把一个正确余子式放回它的证明契约",
+          "kind": "explanation",
+          "body": "在当前三叶的Alexander路线中，先选关系字和矩阵，再记录被删的最后关系行与最后生成元列。实时Fox证书固定核验这一选择；一般自然余子式命题则允许标准单结呈示中的任意合法删行列。软件只提供一个选择，并不缩小数学定理的量词；数学定理允许更多选择，也不会自动扩大运行时证书协议。\n\n评审可以分两次提问：第一，当前提交的字、矩阵、行列式和单位倍是否被检查器接受？第二，为什么这些字来自真实结外部，且余子式代表同一个Alexander模阶？第一问由当前有限证书与实际类型回答；第二问由既有Wirtinger、覆盖链及09已闭合的自然余子式证明回答，完整Lean仍缺。把两问分别记录，才不会把绿色接受标记看成全部拓扑链已经形式化。",
+          "references": [
+            {
+              "sourceId": "fox-free-differential-calculus-ii-1954",
+              "locator": "§1–2与§4；此前核读",
+              "supports": "呈示、矩阵与初等理想的不同环节"
+            },
+            {
+              "sourceId": "stacks-fitting-ideals",
+              "locator": "§15.8，定义与呈示不变性；此前核读",
+              "supports": "从具体矩阵到模的理想"
+            }
+          ],
+          "theoremId": "alexander-cofactor-theorem"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 反例手算：计算$M=\\left(\\begin{smallmatrix}1&-1\\\\-2&2\\end{smallmatrix}\\right)$的四个一阶余子式，指出哪个推理因此被否定。",
+          "hint": "这里的“删行列余子式”先不乘代数余子式的$(-1)^{r+c}$符号；允许的单位仍仅为$\\pm t^k$。",
+          "answer": "按删$(1,1),(1,2),(2,1),(2,2)$的顺序，结果是$2,-2,-1,1$。其中$2$与$1$不相差Laurent单位，因此“每行和为零即可推出任意删行列单位等价”是错误的。加上传统代数余子式符号也不能把因子2变成单位。该反例不否定标准单结定理，因为它没有提供那个定理的几何呈示条件。"
+        },
+        {
+          "question": "Iteration10 · 评审实验：在本机模式取得当前三叶Fox接受后，分别找到“固定删末行末列”的协议限制和一般余子式命题的完整量词。若有人据此宣布一般余子式已经Lean化，应要求哪两份不同证据？",
+          "hint": "从接受面板进入实际声明类型，再打开原ID的余子式自然证明；静态版只检查阅读链，不编造接受。",
+          "answer": "一份证据是当前证书的真实接受回执及$\\mathrm{check}\\ c=\\mathrm{true}$对应的有限代数结论；另一份应是覆盖几何、绝对模呈示、Fitting理想与任意合法余子式的一般Lean声明链。项目已有第一份，以及第二问的自然证明C，尚无完整匹配Lean。软件预算6交叉、5阶、256KiB也应与一般数学假设分别记录。"
+        }
+      ]
+    },
+    {
+      "lessonId": "state-sum",
+      "motivation": "Jones最初的构造与Kauffman的图式态和不是同一段发现史。理解新的图式语言怎样让计算变得可追踪，也要理解“完整状态”和“完整证明”的不同含义。",
+      "historyMilestones": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-tait-minimality-1987"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-states-historical-route",
+          "title": "为什么把代数构造改写成图上的求和很有价值",
+          "kind": "explanation",
+          "body": "Jones在1985年的原始论文从算子代数背景和辫表示得到新的链环多项式；Kauffman在1987年的态模型论文给出括号的局部图式计算。后一条路线使读者可以从每个交叉的两个平滑出发，追踪每一项来自哪条闭合状态，而不必先掌握原始构造的全部背景。\n\n这是一种新的计算和解释入口，不意味着Jones最初就是按今天这张平滑表发现的。反过来，能按规则展开也只得到候选图值；仍须证明局部关系、处理卷曲，并说明怎样接到环境同痕。历史顺序帮助我们理解问题的来源，课程顺序则选择适合当前读者的证明入口，两者可以不同。",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "pp.103–105；此前核读",
+              "supports": "原始新不变量构造的代数背景"
+            },
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，Definition2.1至Theorem2.6，pp.396–399；此前核读",
+              "supports": "括号态模型与归一化的图式入口"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-states-compression-keeps-boundary",
+          "title": "压缩计算时，不能只留下一个数",
+          "kind": "explanation",
+          "body": "逐态展开保留每个完整A/B选择；逐层算法可以把同一种开放边界配对的系数相加。合并依据是剩余边界接线相同，而不是当前系数恰好相同。因为后续层仍要沿端点粘合，丢掉配对就会丢掉最后闭环数。\n\n两股时记贯通为$I$、回接为$E$。固定同一种环带闭包，$I$闭成两圈、$E$闭成一圈，因此闭包线性值为$\\delta x+y$。若两个中间项都具有配对$I$，可以先相加其系数再闭包；若一个为$I$、另一个为$E$，即使系数相同也不能合成同一种状态。几何身份与代数系数必须一起传递。",
+          "formula": "\\operatorname{cl}(xI+yE)=\\delta x+y,\\qquad \\delta=-A^2-A^{-2}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，局部平滑和额外圈权；此前核读",
+              "supports": "同一窗外中图式线性组合的含义"
+            },
+            {
+              "sourceId": "kauffman-tl-notes",
+              "locator": "Temperley–Lieb图式及乘法；此前核读",
+              "supports": "开放边界配对是逐层计算必须保留的资料"
+            }
+          ],
+          "theoremId": "annular-state-sum"
+        },
+        {
+          "id": "iteration10-states-ledger-completeness",
+          "title": "一态正确、整表完整和拓扑不变是三种不同检查",
+          "kind": "explanation",
+          "body": "一份单态证书核对一个完整选择的接线、圈数和系数；它不核对其他状态是否被列出。整张表还要包含全部$2^n$个选择，且合并每个Laurent指数的全部贡献。固定三叶的全A态有两圈，贡献为$A^3\\delta=-A^5-A$；仅看这一态会遗漏其他七态造成的抵消。\n\n当前12交叉上限对应4096态。页面每次最多呈现32行是阅读分页，完整下载仍须含4096态，不能把第一页当作完整态和。最后，即使账本穷尽且算术正确，把它称作拓扑不变量还需对应的局部保持性和Reidemeister桥梁。检查“没有漏态”解决计算完备性，不等于已经证明所有结图之间的拓扑结论。",
+          "formula": "\\langle D\\rangle=\\sum_{s\\in\\{A,B\\}^{n}}A^{a(s)-b(s)}\\delta^{k(s)-1}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，Definition2.1与Theorem2.6；此前核读",
+              "supports": "完整态和与拓扑不变性之间的证明环节"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 手算与结构：两个开放两股图项的系数都为1，一个边界配对是$I$，另一个是$E$。如果直接记成“系数2”，闭包时会丢掉什么？",
+          "hint": "分别比较$\\operatorname{cl}(I+E)$、$\\operatorname{cl}(2I)$和$\\operatorname{cl}(2E)$。",
+          "answer": "真实闭包为$\\delta+1$；若误当$2I$得到$2\\delta$，误当$2E$得到2。两者通常都不同于真实值。丢掉的是端点怎样连接以及闭包后的圈数，而非仅一个显示标签。只有相同边界配对的项才可通过系数相加合并。"
+        },
+        {
+          "question": "Iteration10 · 实验与完整性：一个12交叉输入的态表每页32行。需要多少页才能逐行查看全部状态？若第一页的和恰好等于最终显示值，是否足以验证整张表？",
+          "hint": "先算$2^{12}/32$，再区分“其余项总和为零”和“其余项不存在”。",
+          "answer": "共有4096态，需要128页。第一页的和碰巧相等只可能说明其余贡献合计为零，不能证明其余状态已经正确列出。应核对完整下载含4096个不同的完整A/B选择，并核对每态圈数、系数和合并总和；分页不改变数学对象。这仍是固定输入的计算检查，不独自完成一般拓扑不变性证明。"
+        }
+      ]
+    },
+    {
+      "lessonId": "jones-normalize",
+      "motivation": "同一个“卷曲校正”想法贯穿两条Kauffman路线，但对象、变量和前提不同。学会在同一张图上分别陈述它们，才能安全地使用历史上的特化关系。",
+      "historyMilestones": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-kauffman-1988",
+        "history-kauffman-existence-1990"
+      ],
+      "sections": [
+        {
+          "id": "iteration10-jones-three-kauffman-objects",
+          "title": "单变量括号、二元正则值与二元归一化值",
+          "kind": "explanation",
+          "body": "本课的$\\langle D\\rangle$是单变量括号，额外圈权为$-A^2-A^{-2}$，正负卷曲分别带来$-A^3$和$-A^{-3}$。二元原始和式的正则图值则记为$\\Lambda_D(a,z)$，满足四图关系$\\Lambda_++\\Lambda_-=z(\\Lambda_0+\\Lambda_\\infty)$，卷曲因子为$a$与$a^{-1}$。最后对有向图用同图writhe定义$F_D=a^{-w(D)}\\Lambda_D$。\n\n三个符号不是同一个算法的三个名字。二元四图先固定公共盘外接线；不能把单变量的两平滑状态求和直接改名为一般二元$F$。本项目二元页面有规则、单圆与卷曲实例及文献三叶参考，尚未实现编辑后任意输入的通用二元求值器。",
+          "formula": "f_D(A)=(-A^3)^{-w(D)}\\langle D\\rangle,\\qquad F_D(a,z)=a^{-w(D)}\\Lambda_D(a,z)",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，pp.396–399；此前核读",
+              "supports": "单变量括号与Jones校正"
+            },
+            {
+              "sourceId": "kauffman-regular-isotopy-1990",
+              "locator": "Definition2.2/Theorem2.3，p.421；Definition2.4/Proposition2.5，p.422；此前核读",
+              "supports": "原始和式二元正则值与归一化"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-jones-substitution-ring",
+          "title": "写出变量代换，还必须说它落在哪个环里",
+          "kind": "explanation",
+          "body": "把$a=-A^3$、$z=A+A^{-1}$代入二元规则，可以与单变量括号的规则比较。但原始二元表达可能含$z^{-1}$；而$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$的单位，不能在这个环里无说明地作逆。应先进入$\\mathbb Q(A)$或局部化$\\mathbb Z[A^{\\pm1},(A+A^{-1})^{-1}]$。\n\n在这个共同目标环里，还要证明局部关系、卷曲律、单圆规范一致，并使用一般存在唯一性，才能识别一般图值。一个固定三叶代入后相等，验证了该例的代数换算，没有代替一般识别。本项目的Lean条件归一化只以卷曲律为显式前提，不包含一般二元存在唯一性；也没有由这套换元给出一般$F$到Alexander的特化。",
+          "formula": "a=-A^3,\\quad z=A+A^{-1},\\quad A=t^{-1/4}",
+          "references": [
+            {
+              "sourceId": "kauffman-regular-isotopy-1990",
+              "locator": "Proposition3.2，p.432；存在唯一性证明§VI，pp.452–465；此前核读",
+              "supports": "一般特化与存在唯一性输入"
+            },
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Theorem2.6，p.399；此前核读",
+              "supports": "单变量归一化后Jones变量约定"
+            }
+          ]
+        },
+        {
+          "id": "iteration10-jones-common-diagram-capstone",
+          "title": "结业练习：给同一张图写三份不同的结论",
+          "kind": "explanation",
+          "body": "先在“固定 12 点三叶参考”中完成Jones与Alexander两条路线：记录一个状态、一个Fox矩阵格，以及它们如何回到同一份Diagram。再阅读二元页面，标出哪些量来自规则直接计算，哪些是文献的固定三叶公式。最后返回自由绘图，修改后重新发送，观察当前Jones/Fox随输入重算，而固定二元参考不能改称新输入的答案。\n\n交付一张三列表：对象与约定、当前有限计算、通向一般结论的证明。Jones列写局部括号保持性与writhe校正；Alexander列写覆盖模和余子式单位类；二元列写给定卷曲律下的条件归一化及尚缺的一般接口。历史页把这些路线放回原问题；证明页说明项目内各步骤到底完成到了哪里。",
+          "references": [
+            {
+              "sourceId": "alexander-invariants-1928",
+              "locator": "§3–4，pp.278–281；此前核读",
+              "supports": "Alexander图式路线"
+            },
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "pp.103–105；此前核读",
+              "supports": "Jones原始路线"
+            },
+            {
+              "sourceId": "kauffman-regular-isotopy-1990",
+              "locator": "§II–III及§VI；此前核读",
+              "supports": "二元规则、特化及存在唯一性的文献范围"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Iteration10 · 条件归一化手算：设$a$是交换环中的单位。若旧writhe为$-2$且正卷曲律给$\\lambda_+=a\\lambda$，逐步比较归一化值；再处理旧writhe为3的负卷曲。",
+          "hint": "分别使用新writhe$-1$和2；卷曲律是本题前提，不是在计算中自动证明的几何事实。",
+          "answer": "正卷曲后为$a^{-(-1)}(a\\lambda)=a^2\\lambda$，等于旧值$a^{-(-2)}\\lambda$。负卷曲后为$a^{-2}(a^{-1}\\lambda)=a^{-3}\\lambda$，等于旧值。用到$a$可逆及明确的卷曲律；不需要$z$可逆，也没有由此证明任意图一定存在满足全部二元规则的$\\Lambda$。"
+        },
+        {
+          "question": "Iteration10 · 证明与定义域：证明$A+A^{-1}$不是$\\mathbb Z[A^{\\pm1}]$中的单位，并说明代换含$z^{-1}$的二元表达时应怎样修正目标环。",
+          "hint": "非零Laurent多项式在整环上相乘，最高与最低指数分别相加，因此指数宽度相加。",
+          "answer": "$A+A^{-1}$的指数宽度为2。若与非零Laurent多项式$q$相乘得到1，乘积宽度应为$2+\\operatorname{width}(q)\\ge2$，却又必须等于1的宽度0，矛盾。可进入$\\mathbb Q(A)$或把$A+A^{-1}$显式倒置的局部化。改变目标环只是让代换有定义；一般图值的识别仍需相容规则和存在唯一性。"
+        }
+      ]
+    }
+  ],
+  "humanParticipants": {
+    "teachers": 0,
+    "students": 0,
+    "reviewers": 0,
+    "sessions": 0
+  },
+  "reviewScope": "作者代理编写；独立代理及实际浏览器复核另存，不冒称真人教学反馈。"
+}

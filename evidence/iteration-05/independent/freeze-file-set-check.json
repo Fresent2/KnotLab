@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-04T15:05:37.776020+00:00",
+  "groups": {
+    "runtime": {
+      "actualCount": 322,
+      "expectedCount": 322,
+      "missing": [],
+      "extra": []
+    },
+    "dist": {
+      "actualCount": 115,
+      "expectedCount": 115,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "passed": true
+}

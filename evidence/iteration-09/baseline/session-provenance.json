@@ -1,0 +1,19 @@
+{
+  "turnStartedUtc": "2026-12-05T14:49:06+00:00",
+  "recordedUtc": "2026-12-05T15:29:52.747022+00:00",
+  "inputWasRecoveredFromActualLibraryFile": true,
+  "immutableInputDirectory": "KnotLab-Iteration-08",
+  "baselineExecutionDirectory": "iteration09-baseline/KnotLab-Iteration-08",
+  "activeDirectory": "KnotLab-Iteration-09",
+  "dependencyPins": {
+    "nodeRequirement": ">=22.12.0",
+    "observedNode": "24.22.3",
+    "npm": "11.13.0",
+    "Lean": "4.24.0",
+    "Mathlib": "4.24.0"
+  },
+  "npmRunnerCorrection": "Fixed npm11.13.0 was used for installation. Some initial development test/build calls used the host npm11.19.1 wrapper; the complete separate08 baseline was subsequently rerun with npm exec --yes --package=npm@11.13.0 -- npm. All release gates also pin this runner. Both original and corrected logs are retained.",
+  "firstFifteenMinutes": "Dependency restoration and JS baseline were executed first; cold third-party native Lean compilation extended the formal baseline beyond15minutes. No prior reference count was substituted for actual execution.",
+  "clock": "Python datetime(timezone.utc) agrees with the authoritative session clock. Host shell log labels show the execution environment time zone; raw logs are retained without rewriting.",
+  "humanParticipants": 0
+}

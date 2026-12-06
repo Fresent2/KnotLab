@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-12-03T16:07:51.003Z",
+  "mutatedInMemoryOnly": true,
+  "mutation": "curriculum[0].lessons[0].workedExample.figure.panels[0][1] = nonexistent-art",
+  "accepted": true,
+  "errors": null
+}

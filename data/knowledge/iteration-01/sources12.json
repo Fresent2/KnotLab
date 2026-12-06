@@ -1,0 +1,460 @@
+[
+  {
+    "id": "roberts-knotes-2015",
+    "authors": [
+      "Justin Roberts"
+    ],
+    "title": "Knots Knotes",
+    "year": 2015,
+    "url": "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.1–2.3，印刷页14–21",
+      "§3.2，印刷页27–28",
+      "§4.1与§4.3，印刷页47–54",
+      "§4.2，印刷页52，Definition 4.2.1、Theorem 4.2.4",
+      "§4.4，印刷页55–57，Definition 4.4.1、Theorem 4.4.2及Example 4.4.3"
+    ],
+    "supports": [
+      "一般位置投影与Reidemeister定理",
+      "用不变量排除等价的逻辑",
+      "态和的选择无关性与三叶八态",
+      "正负RI因子与writhe归一化",
+      "A=t⁻¹⁄⁴换元、Jones不变性、正Hopf与正三叶的具体值"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "braid-ports",
+      "crossing-arrows",
+      "curl-correction",
+      "follow-components",
+      "invariant-test",
+      "local-moves",
+      "oriented-sign",
+      "read-diagram",
+      "state-sum",
+      "whole-state",
+      "writhe-sum"
+    ],
+    "nodeIds": [
+      "crossing-sign-reversal",
+      "curl-normalization",
+      "knot-link-components",
+      "pd-relabeling",
+      "projection-degeneracy",
+      "smoothing-circle-change",
+      "state-expansion-order",
+      "trefoil-eight-states"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读UCSD作者站149页PDF，首页日期2015-01-27；不是Dartmouth镜像的1999版。读取正文并检查印刷页53的八态图原图，确认OCR漏出的负号不能用于抄录例值。 第3–4章写作及同行复核又实际核读§4.2印刷p52与§4.4印刷pp55–57的定义、归一化证明、半整数幂论证和Hopf/三叶算例；同一作者稿仍只计一份作品。"
+  },
+  {
+    "id": "kauffman-state-models-1987",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "State Models and the Jones Polynomial",
+    "year": 1987,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，Definition 2.1与Proposition 2.2，pp.396–397",
+      "§2，Lemma 2.3、Propositions 2.4–2.5，p.398"
+    ],
+    "supports": [
+      "非空单圈归一化",
+      "全部状态一一对应与唯一性",
+      "RII四态抵消和RI卷曲因子"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "four-ports",
+      "loop-weight",
+      "regular-isotopy",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization",
+      "r2-bracket",
+      "state-expansion-order",
+      "trefoil-eight-states"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读原始Topology排印稿§2的定义、态和、局部RII公式及RI关系；重述使用本项目conventions.md的端口方向，未将论文画法直接当作项目端口编号。",
+    "doi": "10.1016/0040-9383(87)90009-7"
+  },
+  {
+    "id": "calegari-knot-theory-2025",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "Introduction to Knot Theory",
+    "year": 2025,
+    "url": "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1.1–1.2，pp.1–8",
+      "§5，Exercise 5.1、Example 5.2、Exercise 5.4、Lemma 5.10，pp.39–42"
+    ],
+    "supports": [
+      "空间结与图的区别",
+      "无交叉圆环和态和递归",
+      "卷曲的bracket因子"
+    ],
+    "lessonIds": [
+      "four-ports",
+      "loop-weight",
+      "read-diagram",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization",
+      "knot-link-components",
+      "projection-degeneracy",
+      "state-expansion-order"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03通过大学原URL的已索引正文核读，首页标2025-05-06；直接URL首次抓取失败，随后打开同URL检索结果获得正文。仅核读所列段落，不声称核读全部Seifert或结群章节。"
+  },
+  {
+    "id": "radko-knot-course-2005",
+    "authors": [
+      "Olga Radko"
+    ],
+    "title": "Math 191: Introduction to Knot Theory — Lecture Notes",
+    "year": 2005,
+    "url": "https://www.math.ucla.edu/~radko/191.1.05w/index.html",
+    "readStatus": "read",
+    "locators": [
+      "Lecture 1，PDF pp.1、4：图式、上下穿、writhe",
+      "Lecture 5，PDF pp.1、4：bracket公理、卷曲归一化"
+    ],
+    "supports": [
+      "断口表示下穿与沿股追踪",
+      "bracket局部关系",
+      "正卷曲的校正需要"
+    ],
+    "lessonIds": [
+      "crossing-arrows",
+      "read-diagram",
+      "regular-isotopy"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从UCLA课程页打开lecture1.pdf、lecture5.pdf，并实际查看扫描页图像；按同一2005冬季课程合并成一个作品，不将两讲计作两份。课程页题录与页内手写公式一起核对。"
+  },
+  {
+    "id": "bar-natan-topics-2020",
+    "authors": [
+      "Dror Bar-Natan"
+    ],
+    "title": "MAT1350F: Topics in Knot Theory — Course Notes and Computations",
+    "year": 2020,
+    "url": "https://www.math.utoronto.ca/~drorbn/classes/20-1350-KnotTheory/",
+    "readStatus": "read",
+    "locators": [
+      "Week 2 notes，2020-09-14，PDF pp.1–2：PD表示、bracket递归和计算"
+    ],
+    "supports": [
+      "把PD的连通数据与平滑展开相连",
+      "bracket可由程序递归实现并逐项核对"
+    ],
+    "lessonIds": [
+      "braid-ports",
+      "whole-state"
+    ],
+    "nodeIds": [
+      "pd-relabeling"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从Toronto课程页打开Week02手写PDF并查看前两页图像。Week01直链访问失败，未把Week01记为已核读；整套课程只计一个作品。这里只借鉴计算流程，不移植其不同的圆环归一化或PD约定。"
+  },
+  {
+    "id": "kauffman-knots-essay",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Knots",
+    "year": null,
+    "url": "https://homepages.math.uic.edu/~kauffman/Tots/Knots.htm",
+    "readStatus": "read",
+    "locators": [
+      "§II：Knot Tying and the Reidemeister Moves",
+      "§V：The Bracket State Sum，Figure 28附近的四态引理"
+    ],
+    "supports": [
+      "局部RII四态中的额外圆环",
+      "正则同痕与RI卷曲的区别"
+    ],
+    "lessonIds": [
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03实际核读作者UIC网页§II与§V，尤其Figure28旁四态证明。网页未标可靠出版年份，year保留null；网页镜像Knots无扩展名与本HTML合并，不重复计数。"
+  },
+  {
+    "id": "kauffman-tl-notes",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Temperley–Lieb Algebra — Introductory Notes",
+    "year": null,
+    "url": "https://homepages.math.uic.edu/~kauffman/TLCat.pdf",
+    "readStatus": "read",
+    "locators": [
+      "手写PDF pp.1–3：TL图式、圈因子、平方与相邻关系"
+    ],
+    "supports": [
+      "贯通与回接基底",
+      "回接平方产生一个圈因子"
+    ],
+    "lessonIds": [
+      "four-ports",
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从作者课程页“Introductory notes on Temperley Lieb Algebra”打开并逐页查看前3页扫描图；内页只有标题、未标年份。记录网页标题而不猜测发表年；用于两股拼接图的阅读依据。"
+  },
+  {
+    "id": "kauffman-new-invariants-1988",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "New Invariants in the Theory of Knots",
+    "year": 1988,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，pp.203–205（扫描PDF pp.10–12），状态模型与Lemma 2.1"
+    ],
+    "supports": [
+      "未归一化圈值与本项目单圈归一化须区分",
+      "态和项来自每个交叉的局部选择"
+    ],
+    "lessonIds": [
+      "loop-weight"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03实际查看原American Mathematical Monthly稿的扫描页203–205与封面题录；95(3)，195–242，1988。UIC Bracket.pdf是同一49页作品，已合并。原文此处用每圈乘d的方括号记法，不能直接替换项目的δ^(k−1)。"
+  },
+  {
+    "id": "kauffman-diagrammatics-2004",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Knot Diagrammatics",
+    "year": 2004,
+    "url": "https://homepages.math.uic.edu/~kauffman/Diagram.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，PDF pp.2–5：Reidemeister窗口及无额外弧要求"
+    ],
+    "supports": [
+      "局部变换必须固定窗外并保持盘内无额外弧",
+      "图上的平面同痕与空间同痕的区分"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者PDF§2正文与图的说明。arXiv math/0410329v5官方提交史为2004-11-19；作者PDF扉页另标2006-05-23排印日期，索引年份按arXiv版本记2004。仅此处局部图式论证被引用。",
+    "doi": "10.48550/arXiv.math/0410329"
+  },
+  {
+    "id": "henrich-kauffman-unknotting-2014",
+    "authors": [
+      "Allison Henrich",
+      "Louis H. Kauffman"
+    ],
+    "title": "Unknotting Unknots",
+    "year": 2014,
+    "url": "https://homepages.math.uic.edu/~kauffman/henrichkauffman.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，pp.379–380：Culprit图与先增交叉再解结的说明"
+    ],
+    "supports": [
+      "当前没有可消去的局部窗口不能推出非平凡",
+      "一般解结过程可能先增加交叉数"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者公开的Monthly原稿前两页及Figure2–3对应正文。本文给出的特定困难平凡结说明局部贪心化简的边界；项目没有声称实现该图的完整解结。",
+    "doi": "10.4169/amer.math.monthly.121.05.379"
+  },
+  {
+    "id": "eliahou-kauffman-thistlethwaite-2003",
+    "authors": [
+      "Shalom Eliahou",
+      "Louis H. Kauffman",
+      "Morwen B. Thistlethwaite"
+    ],
+    "title": "Infinite Families of Links with Trivial Jones Polynomial",
+    "year": 2003,
+    "url": "https://homepages.math.uic.edu/~kauffman/ekt.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，pp.155–156：多分支反例范围与归一化约定"
+    ],
+    "supports": [
+      "Jones相等不足以判断链环等价",
+      "多分支反例不可冒充单结V=1反例"
+    ],
+    "lessonIds": [
+      "invariant-test"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Topology原稿§1两页，特别确认结论是每个分支数至少2的链环族。只在边界提示中引用存在性，不宣称本文证明了单分支Jones平凡结检测问题。",
+    "doi": "10.1016/S0040-9383(02)00012-5"
+  },
+  {
+    "id": "polyak-reidemeister-2010",
+    "authors": [
+      "Michael Polyak"
+    ],
+    "title": "Minimal Generating Sets of Reidemeister Moves",
+    "year": 2010,
+    "url": "https://polyak.net.technion.ac.il/files/2021/05/Minimal-generating-sets-of-Reidemeister-moves.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，作者PDF pp.1–4：changing disk、定向版本、Theorem 1.1",
+      "§2，作者PDF pp.6–8：Lemma 2.1–2.6的局部合成思路"
+    ],
+    "supports": [
+      "定向局部变换要核对边界",
+      "RII子系统不等同全部Reidemeister变换"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Technion作者PDF所列正文，版本页码与期刊399–411不同。期刊EMS页面核对2010年与DOI。课程仅采用窗口定义、范围说明和证明路线，不重绘完整生成集证明。",
+    "doi": "10.4171/QT/10"
+  },
+  {
+    "id": "lackenby-elementary-2017",
+    "authors": [
+      "Marc Lackenby"
+    ],
+    "title": "Elementary Knot Theory",
+    "year": 2017,
+    "url": "https://people.maths.ox.ac.uk/lackenby/ekt11214.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.4，PDF pp.6–7：搜索变换与等价判定",
+      "§4.1，PDF p.16：交叉数差给出的步数下界"
+    ],
+    "supports": [
+      "未找到变换不能判定不同",
+      "局部变换每步交叉数最多改变2"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Oxford作者稿§2.4与§4.1；年份按作者发表列表的Lectures on Geometry，2017。只引用稳定的有限搜索逻辑和交叉数下界，不把稿中当年的算法界称为最新结果。"
+  },
+  {
+    "id": "przytycki-elementary-1998",
+    "authors": [
+      "Józef H. Przytycki"
+    ],
+    "title": "3-Coloring and Other Elementary Invariants of Knots",
+    "year": 1998,
+    "url": "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots",
+    "readStatus": "read",
+    "locators": [
+      "§0，pp.275–276：分支数、linking number和Reidemeister定理",
+      "§1，pp.277–278：三着色及三叶结例"
+    ],
+    "supports": [
+      "分支数是不变量",
+      "Hopf与双平凡链环的链接数比较",
+      "不同不变量值可排除等价"
+    ],
+    "lessonIds": [
+      "crossing-arrows",
+      "follow-components",
+      "invariant-test"
+    ],
+    "nodeIds": [
+      "braid-permutation-count",
+      "knot-link-components"
+    ],
+    "licenseNote": "出版社页面标注CC-BY；本项目本轮只链接原文并原创解释，不随包分发其全文或原图。",
+    "readNote": "2026-12-03经同一科学院PDF的索引正文核读pp.275–278；直链初次失败后打开检索结果取得原文。出版社页面明确CC-BY，但本包仍只附原创解释与链接，不附原图或全文。 交付链接复核时原PDF直链对HTTP HEAD返回403，因此主URL改为可访问的出版机构作品落地页；本轮上述核读实际来自 https://matwbn.icm.edu.pl/ksiazki/bcp/bcp42/bcp42120.pdf 的正文获取，未声称从当前主URL重新阅读全文。",
+    "doi": "10.4064/-42-1-275-295"
+  },
+  {
+    "id": "kauffman-regular-isotopy-1990",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "An Invariant of Regular Isotopy",
+    "year": 1990,
+    "url": "https://homepages.math.uic.edu/~kauffman/IRH.pdf",
+    "readStatus": "read",
+    "locators": [
+      "Abstract与§I，印刷p.417（PDF p.2）：二元不变量的skein与卷曲约定"
+    ],
+    "supports": [
+      "单变量Kauffman bracket与二元Kauffman多项式是不同构造",
+      "正则同痕的定义与writhe校正原则"
+    ],
+    "lessonIds": [
+      "regular-isotopy"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03查看作者站原Transactions AMS扫描稿印刷p.417，核对这是二变量L_K及加式skein。仅用于术语边界，不把其a,z公式混入本项目A态和。"
+  },
+  {
+    "id": "bae-morton-extreme-2003",
+    "authors": [
+      "Yongju Bae",
+      "Hugh R. Morton"
+    ],
+    "title": "The Spread and Extreme Terms of Jones Polynomials",
+    "year": 2003,
+    "url": "https://arxiv.org/pdf/math/0012089v2",
+    "readStatus": "read",
+    "locators": [
+      "§1，PDF pp.2–3：每态极端次数",
+      "§2，PDF pp.3–4：一次平滑改变圈数及极端系数"
+    ],
+    "supports": [
+      "一个交叉切换平滑可合圈或分圈",
+      "最大可能次数与求和后的实际次数有区别"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "state-sum",
+      "whole-state"
+    ],
+    "nodeIds": [
+      "smoothing-circle-change",
+      "trefoil-eight-states"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者公开PDF的§1–2并以arXiv记录核对版本及2003期刊年。UIC镜像扉页排印日期2008不能当出版年。正文仅采用圈数±1及次数界，不扩张到未讲授的弦交图定理。",
+    "doi": "10.1142/S0218216503002512"
+  }
+]

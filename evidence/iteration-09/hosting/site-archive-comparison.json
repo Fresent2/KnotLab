@@ -1,0 +1,9 @@
+{
+  "archive": "KnotLab-Iteration-09-site.tar.gz",
+  "archiveBytes": 2338483,
+  "archiveSha256": "1504d5890cfaf88e4d32e1bb54f311f44dd7ad1bfd4ebfad65cb7811bb5aa7b1",
+  "comparedDistFiles": 189,
+  "errors": [],
+  "passed": true,
+  "scope": "Every frozen dist file is present with identical bytes in the helper-produced deployment archive. This is not deployment status."
+}

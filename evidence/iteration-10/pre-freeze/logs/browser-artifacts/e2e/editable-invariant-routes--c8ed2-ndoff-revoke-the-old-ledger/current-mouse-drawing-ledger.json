@@ -1,0 +1,1106 @@
+{
+  "format": "KnotLab-invariant-route-ledger",
+  "version": 1,
+  "input": {
+    "format": "knotlab-drawing",
+    "version": 1,
+    "name": "我的纽结",
+    "components": [
+      {
+        "id": "c0",
+        "closed": true,
+        "points": [
+          {
+            "id": "pmxbgnhz8_1",
+            "x": 0.493403,
+            "y": -0.809481
+          },
+          {
+            "id": "pmxbgni0h_2",
+            "x": 2.137233,
+            "y": 0.196012
+          },
+          {
+            "id": "pmxbgni1y_3",
+            "x": 2.015731,
+            "y": 1.504369
+          },
+          {
+            "id": "pmxbgni36_4",
+            "x": 0.450009,
+            "y": 1.554446
+          },
+          {
+            "id": "pmxbgni4j_5",
+            "x": -0.947732,
+            "y": -0.022559
+          },
+          {
+            "id": "pmxbgni63_6",
+            "x": -0.898865,
+            "y": -1.948905
+          },
+          {
+            "id": "pmxbgni7f_7",
+            "x": 0.294956,
+            "y": -2.497858
+          },
+          {
+            "id": "pmxbgni8o_8",
+            "x": 1.121186,
+            "y": -1.166942
+          },
+          {
+            "id": "pmxbgnia5_9",
+            "x": 0.454329,
+            "y": 0.83204
+          },
+          {
+            "id": "pmxbgnibh_10",
+            "x": -1.238368,
+            "y": 1.752893
+          },
+          {
+            "id": "pmxbgnidh_11",
+            "x": -2.310687,
+            "y": 0.99349
+          },
+          {
+            "id": "pmxbgniev_12",
+            "x": -1.571194,
+            "y": -0.387504
+          }
+        ]
+      }
+    ],
+    "choices": {
+      "c0:pmxbgnhz8_1>pmxbgni0h_2|c0:pmxbgni8o_8>pmxbgnia5_9": "c0:pmxbgnhz8_1>pmxbgni0h_2",
+      "c0:pmxbgni36_4>pmxbgni4j_5|c0:pmxbgnia5_9>pmxbgnibh_10": "c0:pmxbgnia5_9>pmxbgnibh_10",
+      "c0:pmxbgni4j_5>pmxbgni63_6|c0:pmxbgniev_12>pmxbgnhz8_1": "c0:pmxbgni4j_5>pmxbgni63_6"
+    }
+  },
+  "diagram": {
+    "crossings": [
+      {
+        "over": 0,
+        "incoming": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "over": 1,
+        "incoming": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "over": 0,
+        "incoming": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "arcs": [
+      {
+        "from": 2,
+        "to": 6
+      },
+      {
+        "from": 4,
+        "to": 10
+      },
+      {
+        "from": 8,
+        "to": 1
+      },
+      {
+        "from": 3,
+        "to": 5
+      },
+      {
+        "from": 7,
+        "to": 11
+      },
+      {
+        "from": 9,
+        "to": 0
+      }
+    ],
+    "isolatedCircles": 0
+  },
+  "inputKey": "[[[\"c0\",true,[[\"pmxbgnhz8_1\",0.493403,-0.809481],[\"pmxbgni0h_2\",2.137233,0.196012],[\"pmxbgni1y_3\",2.015731,1.504369],[\"pmxbgni36_4\",0.450009,1.554446],[\"pmxbgni4j_5\",-0.947732,-0.022559],[\"pmxbgni63_6\",-0.898865,-1.948905],[\"pmxbgni7f_7\",0.294956,-2.497858],[\"pmxbgni8o_8\",1.121186,-1.166942],[\"pmxbgnia5_9\",0.454329,0.83204],[\"pmxbgnibh_10\",-1.238368,1.752893],[\"pmxbgnidh_11\",-2.310687,0.99349],[\"pmxbgniev_12\",-1.571194,-0.387504]]]],[[\"c0:pmxbgnhz8_1>pmxbgni0h_2|c0:pmxbgni8o_8>pmxbgnia5_9\",\"c0:pmxbgnhz8_1>pmxbgni0h_2\"],[\"c0:pmxbgni36_4>pmxbgni4j_5|c0:pmxbgnia5_9>pmxbgnibh_10\",\"c0:pmxbgnia5_9>pmxbgnibh_10\"],[\"c0:pmxbgni4j_5>pmxbgni63_6|c0:pmxbgniev_12>pmxbgnhz8_1\",\"c0:pmxbgni4j_5>pmxbgni63_6\"]],[[0,[true,true,false,false]],[1,[false,true,true,false]],[0,[false,false,true,true]]],[[2,6],[4,10],[8,1],[3,5],[7,11],[9,0]],0]",
+  "result": {
+    "bracket": {
+      "states": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 2,
+          "contribution": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 3,
+          "contribution": [
+            [
+              -7,
+              "1"
+            ],
+            [
+              -3,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ]
+        }
+      ],
+      "partialSums": [
+        [
+          [
+            1,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-2"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -3,
+            "-3"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ],
+        [
+          [
+            -7,
+            "1"
+          ],
+          [
+            -3,
+            "-1"
+          ],
+          [
+            5,
+            "-1"
+          ]
+        ]
+      ],
+      "writhe": 3,
+      "bracket": [
+        [
+          -7,
+          "1"
+        ],
+        [
+          -3,
+          "-1"
+        ],
+        [
+          5,
+          "-1"
+        ]
+      ],
+      "normalization": [
+        [
+          -9,
+          "-1"
+        ]
+      ],
+      "jones": [
+        [
+          -16,
+          "-1"
+        ],
+        [
+          -12,
+          "1"
+        ],
+        [
+          -4,
+          "1"
+        ]
+      ]
+    },
+    "alexander": {
+      "algorithm": "wirtinger-fox",
+      "componentCount": 1,
+      "presentation": {
+        "diagramKey": "[0,[1,1,1],[[1,4],[2,7],[5,8],[6,11],[9,0],[10,3]]]",
+        "componentCount": 1,
+        "generators": [
+          {
+            "index": 0,
+            "id": "x_{1}",
+            "arcIndices": [
+              3,
+              4
+            ],
+            "ports": [
+              3,
+              5,
+              7,
+              11
+            ],
+            "startCrossing": 0,
+            "endCrossing": 2
+          },
+          {
+            "index": 1,
+            "id": "x_{2}",
+            "arcIndices": [
+              1,
+              2
+            ],
+            "ports": [
+              4,
+              10,
+              8,
+              1
+            ],
+            "startCrossing": 1,
+            "endCrossing": 0
+          },
+          {
+            "index": 2,
+            "id": "x_{3}",
+            "arcIndices": [
+              5,
+              0
+            ],
+            "ports": [
+              9,
+              0,
+              2,
+              6
+            ],
+            "startCrossing": 2,
+            "endCrossing": 1
+          }
+        ],
+        "relations": [
+          {
+            "crossing": 0,
+            "over": 2,
+            "underIn": 1,
+            "underOut": 0,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{3}x_{2}x_{3}^{-1}x_{1}^{-1}",
+            "latex": "x_{1}=x_{3}x_{2}x_{3}^{-1}",
+            "abelianizedLatex": "[x_{1}]=[x_{2}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 1,
+            "over": 0,
+            "underIn": 2,
+            "underOut": 1,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{1}x_{3}x_{1}^{-1}x_{2}^{-1}",
+            "latex": "x_{2}=x_{1}x_{3}x_{1}^{-1}",
+            "abelianizedLatex": "[x_{2}]=[x_{3}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 2,
+            "over": 1,
+            "underIn": 0,
+            "underOut": 2,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{2}x_{1}x_{2}^{-1}x_{3}^{-1}",
+            "latex": "x_{3}=x_{2}x_{1}x_{2}^{-1}",
+            "abelianizedLatex": "[x_{3}]=[x_{1}]",
+            "abelianizedExponent": 0
+          }
+        ],
+        "generatorOfArc": [
+          2,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        "generatorOfPort": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "presentationLatex": "\\langle x_{1},x_{2},x_{3}\\mid x_{1}=x_{3}x_{2}x_{3}^{-1},\\ x_{2}=x_{1}x_{3}x_{1}^{-1},\\ x_{3}=x_{2}x_{1}x_{2}^{-1}\\rangle",
+        "convention": "端口逆时针排列；正交叉满足下穿出弧 = 上穿弧 · 下穿入弧 · 上穿弧⁻¹。所有经线在交换化下送到 t。",
+        "scope": "经一般位置、定向和平面旋转系统检查的单分支图；给出标准 Wirtinger 表示，不判定群同构，也不计算首选纬线群字。"
+      },
+      "derivatives": [
+        {
+          "derivatives": [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          "steps": [
+            {
+              "position": 0,
+              "generator": 2,
+              "letterExponent": 1,
+              "prefixExponent": 0,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 1,
+              "generator": 1,
+              "letterExponent": 1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 2,
+              "contribution": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 2,
+              "generator": 2,
+              "letterExponent": -1,
+              "prefixExponent": 2,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "position": 3,
+              "generator": 0,
+              "letterExponent": -1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 0,
+              "contribution": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            }
+          ],
+          "exponentSum": 0
+        },
+        {
+          "derivatives": [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          "steps": [
+            {
+              "position": 0,
+              "generator": 0,
+              "letterExponent": 1,
+              "prefixExponent": 0,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 1,
+              "generator": 2,
+              "letterExponent": 1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 2,
+              "contribution": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 2,
+              "generator": 0,
+              "letterExponent": -1,
+              "prefixExponent": 2,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "position": 3,
+              "generator": 1,
+              "letterExponent": -1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 0,
+              "contribution": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            }
+          ],
+          "exponentSum": 0
+        },
+        {
+          "derivatives": [
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ],
+          "steps": [
+            {
+              "position": 0,
+              "generator": 1,
+              "letterExponent": 1,
+              "prefixExponent": 0,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 1,
+              "generator": 0,
+              "letterExponent": 1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 2,
+              "contribution": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "position": 2,
+              "generator": 1,
+              "letterExponent": -1,
+              "prefixExponent": 2,
+              "nextPrefixExponent": 1,
+              "contribution": [
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "position": 3,
+              "generator": 2,
+              "letterExponent": -1,
+              "prefixExponent": 1,
+              "nextPrefixExponent": 0,
+              "contribution": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            }
+          ],
+          "exponentSum": 0
+        }
+      ],
+      "matrix": [
+        [
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "rowSums": [
+        [],
+        [],
+        []
+      ],
+      "deletedRow": 2,
+      "deletedColumn": 2,
+      "minor": [
+        [
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ]
+      ],
+      "determinant": {
+        "algorithm": "subset-dynamic-programming",
+        "dimension": 2,
+        "subsetCount": 4,
+        "transitionCount": 4,
+        "subsets": [
+          {
+            "columns": [],
+            "rows": 0,
+            "value": [
+              [
+                0,
+                "1"
+              ]
+            ]
+          },
+          {
+            "columns": [
+              0
+            ],
+            "rows": 1,
+            "value": [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          },
+          {
+            "columns": [
+              1
+            ],
+            "rows": 1,
+            "value": [
+              [
+                1,
+                "1"
+              ]
+            ]
+          },
+          {
+            "columns": [
+              0,
+              1
+            ],
+            "rows": 2,
+            "value": [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ],
+              [
+                2,
+                "1"
+              ]
+            ]
+          }
+        ],
+        "expansion": [
+          {
+            "column": 0,
+            "sign": 1,
+            "entry": [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            "minorDeterminant": [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            "contribution": [
+              [
+                0,
+                "1"
+              ]
+            ]
+          },
+          {
+            "column": 1,
+            "sign": -1,
+            "entry": [
+              [
+                1,
+                "1"
+              ]
+            ],
+            "minorDeterminant": [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            "contribution": [
+              [
+                1,
+                "-1"
+              ],
+              [
+                2,
+                "1"
+              ]
+            ]
+          }
+        ]
+      },
+      "raw": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ],
+        [
+          2,
+          "1"
+        ]
+      ],
+      "normalized": [
+        [
+          -1,
+          "1"
+        ],
+        [
+          0,
+          "-1"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "shift": -1,
+      "sign": 1,
+      "atOne": "1",
+      "normalizedAtOne": "1",
+      "scope": "单分支、最多 12 交叉的有效有向平面图；完整整数 Laurent 运算。至多 6 交叉可另行提交本机 Fox 检查器，只有当前输入的实际接受回执才表示相应代数计算已获 Lean 核验。"
+    }
+  },
+  "identity": {
+    "source": "current-drawing",
+    "intent": 1,
+    "sourceRevision": 16,
+    "diagramKey": "[0,[1,1,1],[[1,4],[2,7],[5,8],[6,11],[9,0],[10,3]]]"
+  },
+  "conventionClarification": "程序选定生成元 x_i=μ_i⁻¹；μ_i 是上方基点约定的几何正经线。程序交换化 x_i→t，因此几何正经线 μ_i→t⁻¹。原 presentation.convention 字段忠实保留为旧核输出，其“经线”不另指几何正向。",
+  "scope": "Jones 与 Fox 使用这份输入在同一次 Worker 调用中的同一个 Diagram 计算；多分支只提供 Jones。导出文件不代表 Lean 已接受。"
+}

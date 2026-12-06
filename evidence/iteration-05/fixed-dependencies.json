@@ -1,0 +1,32 @@
+[
+  {
+    "path": "package.json",
+    "inputSha256": "e913f36dd3931f8af105f5085913a480d53f88ad7aeef3a7923793bafe663d24",
+    "currentSha256": "e913f36dd3931f8af105f5085913a480d53f88ad7aeef3a7923793bafe663d24",
+    "identical": true
+  },
+  {
+    "path": "package-lock.json",
+    "inputSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+    "currentSha256": "15b01a95e0ddda817b0f7645e47b0fbe13520025f64cb8fb4b0a6db4180f11b0",
+    "identical": true
+  },
+  {
+    "path": "formalization/lean-toolchain",
+    "inputSha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "currentSha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "identical": true
+  },
+  {
+    "path": "formalization/lake-manifest.json",
+    "inputSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+    "currentSha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+    "identical": true
+  },
+  {
+    "path": "formalization/lakefile.toml",
+    "inputSha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+    "currentSha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+    "identical": true
+  }
+]

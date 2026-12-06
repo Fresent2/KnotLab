@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "originalComponents": 1,
+  "pd": [
+    [
+      3,
+      1,
+      4,
+      6
+    ],
+    [
+      1,
+      5,
+      2,
+      4
+    ],
+    [
+      5,
+      3,
+      6,
+      2
+    ]
+  ],
+  "states": [
+    {
+      "state": "AAA",
+      "circles": 2,
+      "contribution": [
+        [
+          1,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ]
+    },
+    {
+      "state": "AAB",
+      "circles": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "state": "ABA",
+      "circles": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "state": "ABB",
+      "circles": 2,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "state": "BAA",
+      "circles": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "state": "BAB",
+      "circles": 2,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "state": "BBA",
+      "circles": 2,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "state": "BBB",
+      "circles": 3,
+      "contribution": [
+        [
+          -7,
+          1
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "bracket": [
+    [
+      -7,
+      1
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      5,
+      -1
+    ]
+  ],
+  "singleSwitchComparisons": 24
+}

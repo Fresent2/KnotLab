@@ -1,0 +1,52 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs && node scripts/validate-proof-traces.mjs --write && node scripts/export-invariant-reference.mjs && node scripts/export-invariant-figures.mjs && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs && node scripts/export-alexander-cofactor-cases.mjs
+
+Validated 85 knowledge nodes, 229 edges, 497 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 43 read works; 43 cited in lesson/entry text; 1 metadata-only.
+{
+  "summary": {
+    "registryRecords": 107,
+    "independentTeachingTheorems": 101,
+    "instanceRecords": 6,
+    "naturalComplete": 96,
+    "leanComplete": 49,
+    "dualComplete": 49,
+    "partialFormalization": 13,
+    "awaitingFormalization": 34,
+    "proofIncomplete": 5,
+    "byStatus": {
+      "A": 49,
+      "B": 13,
+      "C": 34,
+      "D": 5,
+      "E": 6
+    },
+    "dualCoveragePercent": 48.51,
+    "naturalProofsWithOpenDependencies": 3
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 1,
+    "newDualProofs": 0,
+    "naturalCompletionsWithExistingLean": [],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 18,
+    "newLeanTheorems": 6
+  },
+  "courseClaims": 143
+}
+file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/scripts/write-theorem-report.mjs:14
+ if(JSON.stringify(t[key])!==JSON.stringify(byId.get(t.id)[key]))throw new Error('Original claim changed: '+t.id+'/'+key);
+                                                                       ^
+
+Error: Original claim changed: fox-relator-consequence/formula
+    at file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/scripts/write-theorem-report.mjs:14:72
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/scripts/build-theorem-registry.mjs:193:1
+
+Node.js v24.22.3

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "iteration": 10,
+  "generator": "scripts/export-course-figures-10.py",
+  "figures": [
+    {
+      "id": "trefoil-mirror-information",
+      "number": 48,
+      "title": "同一影子的全镜像：哪些信息被保留？",
+      "caption": "同一份十二点折线保留点序与分支取向，只互换所有交叉的上下穿。两次真实计算给出 $V_D(t)=t+t^3-t^4$ 与 $V_{D^*}(t)=t^{-1}+t^{-3}-t^{-4}$；居中归一化的 Alexander 多项式相同。每根线表示一个非零整数系数，横坐标是 $t$ 的指数。本图只比较这一对明确输入，不宣称 Jones 总比 Alexander 更强。",
+      "lessonIds": [
+        "invariant-test"
+      ],
+      "theoremIds": [
+        "jones-chirality-test",
+        "alexander-unit-normalization"
+      ],
+      "path": "figures/iteration-10/trefoil-mirror-information.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "$A=t^{-1/4}$；Jones 用 $(-A^3)^{-w(D)}$ 校正。Alexander 在 $\\pm t^k$ 单位类中取当前程序的居中、在 $1$ 为正的代表。全镜像切换全部上下穿，不反转分支取向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "jones-original-1985",
+          "kauffman-state-models-1987",
+          "alexander-invariants-1928"
+        ],
+        "note": "原创程序化 SVG。精确有限输入与计算账本来自 course-experiments.json；位置参数及显示数据保存在 course-figure-fixtures.json。生成器和独立检查器均随包提供。"
+      },
+      "width": 1040,
+      "height": 620,
+      "sha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d"
+    },
+    {
+      "id": "cover-prefix-cycle",
+      "number": 49,
+      "title": "负字母为什么使用下降后的层号？",
+      "caption": "图是二生成元玫瑰图的无限循环覆盖的有限窗口，两个正向生成元都将层号加一；它尚未附加任何二胞腔。闭路 $xyx^{-1}y^{-1}$ 的层号依次为 $0,1,2,1,0$，链为 $(1-t)e_x+(t-1)e_y$。负向遍历采用被反向走过的正边的起层号，因此 $x^{-1}$ 给 $-t e_x$，而非 $-t^2 e_x$。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-10/cover-prefix-cycle.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "左 $\\mathbb Z[t,t^{-1}]$ 模，正向边 $t^k e_g$ 的边界是 $t^{k+1}v-t^k v$。示意坐标只表达层号与方向，所有字母、层号、贡献及链条件均为精确整数数据；不是结补空间的完整细胞分解。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "fox-free-differential-calculus-ii-1954",
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "原创程序化 SVG。精确有限输入与计算账本来自 course-experiments.json；位置参数及显示数据保存在 course-figure-fixtures.json。生成器和独立检查器均随包提供。"
+      },
+      "width": 1040,
+      "height": 650,
+      "sha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978"
+    }
+  ]
+}

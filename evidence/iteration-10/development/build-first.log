@@ -1,0 +1,736 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 build
+> npm run data:validate && npm run typecheck && vite build apps/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/apply-course-enrichment.mjs --check && node scripts/export-iteration10-learning.mjs --check && node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check && node scripts/export-textbook-figures-07.mjs --check && node scripts/export-spatial-witnesses.mjs --check && node scripts/validate-proof-traces.mjs && node scripts/export-invariant-reference.mjs --check && node scripts/export-invariant-figures.mjs --check && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs --check && node scripts/export-alexander-cofactor-cases.mjs --check && python3 scripts/export-cofactor-figures.py --check && node scripts/validate-knot-history.mjs && python3 scripts/check-course-enrichment.py && node scripts/export-course-history-experiments.mjs --check && python3 scripts/export-course-figures-10.py --check && node scripts/export-knot-history-figures.mjs --check && python3 scripts/check-course-figures-10.py && python3 scripts/check-knot-history-figures.py
+
+{"mode":"check","baselineSha256":"90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80","lessonsEnriched":8,"addedSections":24,"addedExercises":16,"preservedLessons":38,"totalSections":434,"totalExercises":207}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Stale learning export: data/knowledge/textbook-figures.json
+
+... Skipped lines
+'{\n' +
+  '  "version": 1,\n' +
+  '  "figures": [\n' +
+  '    {\n' +
+  '      "id": "geometry-projection",\n' +
+  '      "number": 1,\n' +
+  '      "title": "一条空间三叶结与它的正交投影",\n' +
+  '      "caption": "同一环带三叶PL坐标由斜视图和xy正交图展示。左图只用于观察；右图的上下穿及Diagram由真实空间深度重新提取。",\n' +
+  '      "lessonIds": [\n' +
+  '        "read-diagram",\n' +
+  '        "crossing-arrows"\n' +
+  '      ],\n' +
+  '      "theoremIds": [],\n' +
+  '      "path": "figures/iteration-06/geometry-projection.svg",\n' +
+  '      "kind": "computed-diagram",\n' +
+  '      "computed": true,\n' +
+  '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+  '      "source": {\n' +
+  '        "kind": "original",\n' +
+  '        "author": "KnotLab Iteration06",\n' +
+  '        "license": "MIT",\n' +
+  '        "referenceIds": [\n' +
+  '          "roberts-knotes-2015"\n' +
+  '        ],\n' +
+  '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+  '      },\n' +
+  '      "width": 900,\n' +
+  '      "height": 340,\n' +
+  '      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"\n' +
+  '    },\n' +
+  '    {\n' +
+  '      "id": "crossing-versus-collision",\n' +
+  '      "number": 2,\n' +
+  '      "title": "影子交叉不等于空间碰撞",\n' +
+  '      "caption": "左为两段在同一投影点的深度剖面，右为真正相交的空间线段示意。投影允许交叉，嵌入不允许不同参数点重合。",\n' +
+  '      "lessonIds": [\n' +
+  '        "read-diagram"\n' +
+  '      ],\n' +
+  '      "theoremIds": [],\n' +
+  '      "path": "figures/iteration-06/crossing-versus-collision.svg",\n' +
+  '      "kind": "teaching-schematic",\n' +
+  '      "computed": false,\n' +
+  '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+  '      "source": {\n' +
+  '        "kind": "original",\n' +
+  '        "author": "KnotLab Iteration06",\n' +
+  '        "license": "MIT",\n' +
+  '        "referenceIds": [\n' +
+  '          "roberts-knotes-2015"\n' +
+  '        ],\n' +
+...}
+
+    at emit (file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/export-iteration10-learning.mjs:12:21)
+    at file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/export-iteration10-learning.mjs:30:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '{\n' +
+    '  "version": 1,\n' +
+    '  "figures": [\n' +
+    '    {\n' +
+    '      "id": "geometry-projection",\n' +
+    '      "number": 1,\n' +
+    '      "title": "一条空间三叶结与它的正交投影",\n' +
+    '      "caption": "同一环带三叶PL坐标由斜视图和xy正交图展示。左图只用于观察；右图的上下穿及Diagram由真实空间深度重新提取。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram",\n' +
+    '        "crossing-arrows"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/geometry-projection.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 340,\n' +
+    '      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "crossing-versus-collision",\n' +
+    '      "number": 2,\n' +
+    '      "title": "影子交叉不等于空间碰撞",\n' +
+    '      "caption": "左为两段在同一投影点的深度剖面，右为真正相交的空间线段示意。投影允许交叉，嵌入不允许不同参数点重合。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/crossing-versus-collision.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "6b7f8938143427e2a054aa2d09588bdef42bea164e3fd60e90251d4b263cfac6"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "spatial-workplanes",\n' +
+    '      "number": 3,\n' +
+    '      "title": "工作平面只决定新点的位置",\n' +
+    '      "caption": "工作平面偏移是屏幕到空间的明确映射。切换平面或高度不移动已经保存的控制点；连接到新点的边仍是空间直线。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/spatial-workplanes.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "3460ab5d7d614641e98f6129f401949add122d861ed8de00ea7652eebc5f5413"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "regular-projection-degeneracies",\n' +
+    '      "number": 4,\n' +
+    '      "title": "合法空间曲线也可能产生不可计算的投影",\n' +
+    '      "caption": "四种应当拒绝的局部投影示意。顶点、切触、重叠与三重交点不能直接当作一般位置的四端口交叉；换观察方向不修改空间曲线。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/regular-projection-degeneracies.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "36ee69ec48715d36f446d83d1007525e02a3379c2c73af804f1026880285ff4b"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "mirror-trefoil",\n' +
+    '      "number": 5,\n' +
+    '      "title": "真正镜像与观察角度变化不同",\n' +
+    '      "caption": "同一实际三叶影子翻转所有上下穿，全部交叉符号变号。它展示空间镜像的结果，不是简单把相机旋转180度。",\n' +
+    '      "lessonIds": [\n' +
+    '        "jones-normalize",\n' +
+    '        "mirror-jones"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "mirror",\n' +
+    '        "crossing-sign-reversal"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/mirror-trefoil.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 335,\n' +
+    '      "sha256": "0986c13d00f52cbb1bc36b0e6b731cd463d8d8d9d541bfd250a55dcaed57fa4f"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "link-comparison",\n' +
+    '      "number": 6,\n' +
+    '      "title": "同样两个分支，空间套接不同",\n' +
+    '      "caption": "实际Hopf图与分裂双环图由固定PL数据重新提取。混合交叉符号和的一半给两分支链接数；没有把图层位置当作空间链接。",\n' +
+    '      "lessonIds": [\n' +
+    '        "follow-components",\n' +
+    '        "alex-unit"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/link-comparison.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "przytycki-elementary-1998"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 355,\n' +
+    '      "sha256": "d16dda629c75883e8d593ffd8b6306ddf89126664a0da03206ce34d46c0fe873"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "crossing-signs",\n' +
+    '      "number": 7,\n' +
+    '      "title": "由有向切向量决定交叉符号",\n' +
+    '      "caption": "数学坐标y向上，SVG显示纵轴向下。连续的绿色股上穿并向右；下股在左图向上、右图向下，行列式分别为正、负。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "oriented-sign",\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "crossing-sign-reversal",\n' +
+    '        "crossing-determinant-identity"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/crossing-signs.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "正号为$\\\\det(v_{\\\\rm over},v_{\\\\rm under})>0$，显示坐标的y反转已显式处理。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "radko-knot-course-2005"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "9ef07b817f2ad527f0f6c014d66f042590302bd3891e1766dc64bd410a2239bb"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "oriented-ports",\n' +
+    '      "number": 8,\n' +
+    '      "title": "逆时针端口与原绳、平滑的两种走法",\n' +
+    '      "caption": "四端口按数学平面的逆时针排列。原股连接对径端口，平滑连接相邻端口；具体哪组为A取决于上穿对的约定。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "four-ports"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "opposite-port-involution"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/oriented-ports.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "kauffman-state-models-1987"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "889541c0674d1318cf0fb2957b896d9ce76b3fad51451601b7735a224151be36"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "pd-encoding",\n' +
+    '      "number": 9,\n' +
+    '      "title": "PD来自当前Diagram的盘外弧",\n' +
+    '      "caption": "左图弧号与右图PD由同一真实Diagram生成。重标弧号会改变编码文本，不会因此改变结；编码须与完整定向约定一起理解。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "braid-ports"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "pd-relabeling"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/pd-encoding.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 345,\n' +
+    '      "sha256": "2b1b9fa9b3923f57b1b10ec150359aa8c709eb5f4978f506e8d7987f5139607e"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "reidemeister-moves",\n' +
+    '      "number": 10,\n' +
+    '      "title": "三种局部变换：端点与盘外保持一致",\n' +
+    '      "caption": "RI示意、两股逆交叉对和三股辫关系。局部圆盘边界端点与盘外弧固定，RII中同一股必须在两处都上穿。",\n' +
+    '      "lessonIds": [\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "reidemeister-theorem",\n' +
+    '        "bracket-r3-invariance"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/reidemeister-moves.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015",\n' +
+    '          "polyak-reidemeister-2010"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 590,\n' +
+    '      "sha256": "65db0e8948b6dca98aa4adc78753d05795c4082cf332ea39d7b4d86360aabe20"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "empty-local-disk",\n' +
+    '      "number": 11,\n' +
+    '      "title": "局部变换需要真正空的操作圆盘",\n' +
+    '      "caption": "RI空圆盘条件的原创示意。窗外曲线靠近但不进入可允许；额外曲线进入时不能按单弧模板操作。",\n' +
+    '      "lessonIds": [\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/empty-local-disk.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "kauffman-diagrammatics-2004"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "a7f7ff40d3504cc79abf11691275ade4f00c06b0a01888a68b5c719f1bef28ea"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "smoothing-ab",\n' +
+    '      "number": 12,\n' +
+    '      "title": "同一交叉的A/B平滑",\n' +
+    '      "caption": "本图直接调用当前内核的smoothing配对，标准上穿端口为0与2。两种相邻端口配对不能脱离上穿约定孤立记忆。",\n' +
+    '      "lessonIds": [\n' +
+    '        "ab-smoothing",\n' +
+    '        "state-sum"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "port-local-smoothing"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/smoothing-ab.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iterati'... 36644 more characters,
+  expected: '{\n' +
+    '  "version": 1,\n' +
+    '  "figures": [\n' +
+    '    {\n' +
+    '      "id": "geometry-projection",\n' +
+    '      "number": 1,\n' +
+    '      "title": "一条空间三叶结与它的正交投影",\n' +
+    '      "caption": "同一环带三叶PL坐标由斜视图和xy正交图展示。左图只用于观察；右图的上下穿及Diagram由真实空间深度重新提取。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram",\n' +
+    '        "crossing-arrows"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/geometry-projection.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 340,\n' +
+    '      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "crossing-versus-collision",\n' +
+    '      "number": 2,\n' +
+    '      "title": "影子交叉不等于空间碰撞",\n' +
+    '      "caption": "左为两段在同一投影点的深度剖面，右为真正相交的空间线段示意。投影允许交叉，嵌入不允许不同参数点重合。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/crossing-versus-collision.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "6b7f8938143427e2a054aa2d09588bdef42bea164e3fd60e90251d4b263cfac6"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "spatial-workplanes",\n' +
+    '      "number": 3,\n' +
+    '      "title": "工作平面只决定新点的位置",\n' +
+    '      "caption": "工作平面偏移是屏幕到空间的明确映射。切换平面或高度不移动已经保存的控制点；连接到新点的边仍是空间直线。",\n' +
+    '      "lessonIds": [\n' +
+    '        "read-diagram"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/spatial-workplanes.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "3460ab5d7d614641e98f6129f401949add122d861ed8de00ea7652eebc5f5413"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "regular-projection-degeneracies",\n' +
+    '      "number": 4,\n' +
+    '      "title": "合法空间曲线也可能产生不可计算的投影",\n' +
+    '      "caption": "四种应当拒绝的局部投影示意。顶点、切触、重叠与三重交点不能直接当作一般位置的四端口交叉；换观察方向不修改空间曲线。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/regular-projection-degeneracies.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "36ee69ec48715d36f446d83d1007525e02a3379c2c73af804f1026880285ff4b"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "mirror-trefoil",\n' +
+    '      "number": 5,\n' +
+    '      "title": "真正镜像与观察角度变化不同",\n' +
+    '      "caption": "同一实际三叶影子翻转所有上下穿，全部交叉符号变号。它展示空间镜像的结果，不是简单把相机旋转180度。",\n' +
+    '      "lessonIds": [\n' +
+    '        "jones-normalize",\n' +
+    '        "mirror-jones"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "mirror",\n' +
+    '        "crossing-sign-reversal"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/mirror-trefoil.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 335,\n' +
+    '      "sha256": "0986c13d00f52cbb1bc36b0e6b731cd463d8d8d9d541bfd250a55dcaed57fa4f"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "link-comparison",\n' +
+    '      "number": 6,\n' +
+    '      "title": "同样两个分支，空间套接不同",\n' +
+    '      "caption": "实际Hopf图与分裂双环图由固定PL数据重新提取。混合交叉符号和的一半给两分支链接数；没有把图层位置当作空间链接。",\n' +
+    '      "lessonIds": [\n' +
+    '        "follow-components",\n' +
+    '        "alex-unit"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/link-comparison.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "przytycki-elementary-1998"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 355,\n' +
+    '      "sha256": "d16dda629c75883e8d593ffd8b6306ddf89126664a0da03206ce34d46c0fe873"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "crossing-signs",\n' +
+    '      "number": 7,\n' +
+    '      "title": "由有向切向量决定交叉符号",\n' +
+    '      "caption": "数学坐标y向上，SVG显示纵轴向下。连续的绿色股上穿并向右；下股在左图向上、右图向下，行列式分别为正、负。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "oriented-sign",\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "crossing-sign-reversal",\n' +
+    '        "crossing-determinant-identity"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/crossing-signs.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "正号为$\\\\det(v_{\\\\rm over},v_{\\\\rm under})>0$，显示坐标的y反转已显式处理。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "radko-knot-course-2005"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "9ef07b817f2ad527f0f6c014d66f042590302bd3891e1766dc64bd410a2239bb"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "oriented-ports",\n' +
+    '      "number": 8,\n' +
+    '      "title": "逆时针端口与原绳、平滑的两种走法",\n' +
+    '      "caption": "四端口按数学平面的逆时针排列。原股连接对径端口，平滑连接相邻端口；具体哪组为A取决于上穿对的约定。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "four-ports"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "opposite-port-involution"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/oriented-ports.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "kauffman-state-models-1987"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "889541c0674d1318cf0fb2957b896d9ce76b3fad51451601b7735a224151be36"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "pd-encoding",\n' +
+    '      "number": 9,\n' +
+    '      "title": "PD来自当前Diagram的盘外弧",\n' +
+    '      "caption": "左图弧号与右图PD由同一真实Diagram生成。重标弧号会改变编码文本，不会因此改变结；编码须与完整定向约定一起理解。",\n' +
+    '      "lessonIds": [\n' +
+    '        "crossing-arrows",\n' +
+    '        "braid-ports"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "pd-relabeling"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/pd-encoding.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 345,\n' +
+    '      "sha256": "2b1b9fa9b3923f57b1b10ec150359aa8c709eb5f4978f506e8d7987f5139607e"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "reidemeister-moves",\n' +
+    '      "number": 10,\n' +
+    '      "title": "三种局部变换：端点与盘外保持一致",\n' +
+    '      "caption": "RI示意、两股逆交叉对和三股辫关系。局部圆盘边界端点与盘外弧固定，RII中同一股必须在两处都上穿。",\n' +
+    '      "lessonIds": [\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "reidemeister-theorem",\n' +
+    '        "bracket-r3-invariance"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/reidemeister-moves.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "roberts-knotes-2015",\n' +
+    '          "polyak-reidemeister-2010"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 590,\n' +
+    '      "sha256": "65db0e8948b6dca98aa4adc78753d05795c4082cf332ea39d7b4d86360aabe20"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "empty-local-disk",\n' +
+    '      "number": 11,\n' +
+    '      "title": "局部变换需要真正空的操作圆盘",\n' +
+    '      "caption": "RI空圆盘条件的原创示意。窗外曲线靠近但不进入可允许；额外曲线进入时不能按单弧模板操作。",\n' +
+    '      "lessonIds": [\n' +
+    '        "local-moves"\n' +
+    '      ],\n' +
+    '      "theoremIds": [],\n' +
+    '      "path": "figures/iteration-06/empty-local-disk.svg",\n' +
+    '      "kind": "teaching-schematic",\n' +
+    '      "computed": false,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iteration06",\n' +
+    '        "license": "MIT",\n' +
+    '        "referenceIds": [\n' +
+    '          "kauffman-diagrammatics-2004"\n' +
+    '        ],\n' +
+    '        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"\n' +
+    '      },\n' +
+    '      "width": 900,\n' +
+    '      "height": 330,\n' +
+    '      "sha256": "a7f7ff40d3504cc79abf11691275ade4f00c06b0a01888a68b5c719f1bef28ea"\n' +
+    '    },\n' +
+    '    {\n' +
+    '      "id": "smoothing-ab",\n' +
+    '      "number": 12,\n' +
+    '      "title": "同一交叉的A/B平滑",\n' +
+    '      "caption": "本图直接调用当前内核的smoothing配对，标准上穿端口为0与2。两种相邻端口配对不能脱离上穿约定孤立记忆。",\n' +
+    '      "lessonIds": [\n' +
+    '        "ab-smoothing",\n' +
+    '        "state-sum"\n' +
+    '      ],\n' +
+    '      "theoremIds": [\n' +
+    '        "port-local-smoothing"\n' +
+    '      ],\n' +
+    '      "path": "figures/iteration-06/smoothing-ab.svg",\n' +
+    '      "kind": "computed-diagram",\n' +
+    '      "computed": true,\n' +
+    '      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",\n' +
+    '      "source": {\n' +
+    '        "kind": "original",\n' +
+    '        "author": "KnotLab Iterati'... 36644 more characters,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

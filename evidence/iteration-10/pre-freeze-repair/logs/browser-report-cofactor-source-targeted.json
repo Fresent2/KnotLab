@@ -1,0 +1,200 @@
+{
+  "config": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/node_modules/.bin/playwright",
+      "test",
+      "tests/e2e/cofactor-proof-iteration09.spec.ts",
+      "--reporter=list,json",
+      "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/cofactor"
+    ],
+    "configFile": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/playwright.config.ts",
+    "rootDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/cofactor",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/cofactor",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/e2e",
+        "snapshotDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview -- --port 4173 --strictPort",
+      "url": "http://127.0.0.1:4173",
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "cofactor-proof-iteration09.spec.ts",
+      "file": "cofactor-proof-iteration09.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "reads the completed cofactor argument, its actual formal gap and the old cover lemma with a return path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6364,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:12.502Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b81c712b6d0b2d26c250-12ee7cab48225ee0dede",
+          "file": "cofactor-proof-iteration09.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "reads the four deepened lessons and exact new diagrams, primary locators and answered activities at 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:18.963Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Actual cofactor reading observations",
+                      "contentType": "application/json",
+                      "body": "ewogICJjaGVja2VkQXQiOiAiMjAyNi0xMi0wNlQwNjozODozMy4wMzlaIiwKICAiYnJvd3NlciI6ICJjaHJvbWl1bSIsCiAgImJhc2VVUkwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTczIiwKICAicHJvZHVjdGlvblByZXZpZXciOiB0cnVlLAogICJodW1hblBhcnRpY2lwYW50cyI6IDAsCiAgIm1vY2tlZExlYW4iOiBmYWxzZSwKICAic2NvcGUiOiAiUmVhbCByZW5kZXJlZCBwcm9vZi9jb3Vyc2Uvc291cmNlIGxpbmtzLCBTVkcgbG9hZGluZyBhbmQgZG93bmxvYWRzLCBsb2NhbCBlbmxhcmdlbWVudCBhbmQgbmV3IGFuc3dlciBkaXNjbG9zdXJlcy4gTm8gbmV3IExlYW4gdGhlb3JlbSBpcyBjbGFpbWVkLiIsCiAgIm9ic2VydmF0aW9ucyI6IFsKICAgIHsKICAgICAgImxlc3NvbiI6ICJmb3gtY2FsY3VsdXMiLAogICAgICAic2VjdGlvbklkIjogIml0ZXJhdGlvbjA5LWZveC1ub3JtYWwtY29uc2VxdWVuY2UiLAogICAgICAiYWN0dWFsU291cmNlVGV4dCI6ICLmnaXmupAgRnJlZSBEaWZmZXJlbnRpYWwgQ2FsY3VsdXMuIElJLiBUaGUgSXNvbW9ycGhpc20gUHJvYmxlbSBvZiBHcm91cHNcbsKnMSBwcC4xOTfigJMxOTjvvIxUaGVvcmVtICgxLjEp77ybwqcyIHBwLjE5OeKAkzIwMu+8jFRoZW9yZW0gKDIuMSnvvJvCpzQgcHAuMjA04oCTMjA177yMKDQuMSlcblxu5a6e6ZmFVGlldHpl5pON5L2c55qERm946KGM44CB5Lqk5o2i5YyW55+p6Zi15LiO5Yid562J55CG5oOz5LiL5qCH77yb5pys5p2h57uZ5Ye65b2T5YmN5bem5qih57qm5a6a5LiL55qE6Ieq6Laz5pyJ6ZmQ5o6o5a+844CCXG5cblJhbHBoIEguIEZveCDCtyAxOTU0XG5cbuaJk+W8gOWOn+aWhyDCtyDCpzEgcHAuMTk34oCTMTk477yMVGhlb3JlbSAoMS4xKe+8m8KnMiBwcC4xOTnigJMyMDLvvIxUaGVvcmVtICgyLjEp77ybwqc0IHBwLjIwNOKAkzIwNe+8jCg0LjEpXG7lt7LmoLjor7vmiYDliJfmrrXokL3jgIIyMDI2LTEyLTA15a6e6ZmF6K+75Y+W5aSn5a2m5omY566h55qE5Y6f6K665paH5omr5o+P5LmL5paH5pys5o+Q5Y+W77yM5qC45a+5QW5uYWxzIDU5KDIpLCBNYXJjaCAxOTU0LCBwcC4xOTbigJMyMTDjgILlrp7pmYXnlKjkuo7mjqjlr7znmoTpmIXor7vojIPlm7TkuLrkuIrov7DCpzHjgIHCpzLlj4rCpzTmjIflrprpobXvvJvmsqHmnInlo7Dnp7DpgJror7vlhajpg6jorrrmlofjgIJGb3jljp/nn6npmLXooYzmoIflhbPns7vvvIzmnKzpobnnm67pk77mmKDlsITkuLrlhbbovaznva7vvJvljp/lvI/nmoTkuIDoiKznvqTnjq/lt6bns7vmlbDlnKjmnKzpobnnm67kuqTmjaLljJbkuLrmlbTmlbBMYXVyZW5057O75pWw44CCIiwKICAgICAgIm5ld0Fuc3dlcmVkQWN0aXZpdGllcyI6IDIKICAgIH0sCiAgICB7CiAgICAgICJsZXNzb24iOiAiYWxleGFuZGVyLW1vZHVsZSIsCiAgICAgICJzZWN0aW9uSWQiOiAiaXRlcmF0aW9uMDktbW9kdWxlLWZpdHRpbmctY29tbW9uLWdlbmVyYXRvcnMiLAogICAgICAiYWN0dWFsU291cmNlVGV4dCI6ICLmnaXmupAgRnJlZSBEaWZmZXJlbnRpYWwgQ2FsY3VsdXMuIElJLiBUaGUgSXNvbW9ycGhpc20gUHJvYmxlbSBvZiBHcm91cHNcbsKnMSBwcC4xOTfigJMxOTjvvIxUaGVvcmVtICgxLjEp77ybwqcyIHBwLjE5OeKAkzIwMu+8jFRoZW9yZW0gKDIuMSnvvJvCpzQgcHAuMjA04oCTMjA177yMKDQuMSlcblxu5a6e6ZmFVGlldHpl5pON5L2c55qERm946KGM44CB5Lqk5o2i5YyW55+p6Zi15LiO5Yid562J55CG5oOz5LiL5qCH77yb5pys5p2h57uZ5Ye65b2T5YmN5bem5qih57qm5a6a5LiL55qE6Ieq6Laz5pyJ6ZmQ5o6o5a+844CCXG5cblJhbHBoIEguIEZveCDCtyAxOTU0XG5cbuaJk+W8gOWOn+aWhyDCtyDCpzEgcHAuMTk34oCTMTk477yMVGhlb3JlbSAoMS4xKe+8m8KnMiBwcC4xOTnigJMyMDLvvIxUaGVvcmVtICgyLjEp77ybwqc0IHBwLjIwNOKAkzIwNe+8jCg0LjEpXG7lt7LmoLjor7vmiYDliJfmrrXokL3jgIIyMDI2LTEyLTA15a6e6ZmF6K+75Y+W5aSn5a2m5omY566h55qE5Y6f6K665paH5omr5o+P5LmL5paH5pys5o+Q5Y+W77yM5qC45a+5QW5uYWxzIDU5KDIpLCBNYXJjaCAxOTU0LCBwcC4xOTbigJMyMTDjgILlrp7pmYXnlKjkuo7mjqjlr7znmoTpmIXor7vojIPlm7TkuLrkuIrov7DCpzHjgIHCpzLlj4rCpzTmjIflrprpobXvvJvmsqHmnInlo7Dnp7DpgJror7vlhajpg6jorrrmlofjgIJGb3jljp/nn6npmLXooYzmoIflhbPns7vvvIzmnKzpobnnm67pk77mmKDlsITkuLrlhbbovaznva7vvJvljp/lvI/nmoTkuIDoiKznvqTnjq/lt6bns7vmlbDlnKjmnKzpobnnm67kuqTmjaLljJbkuLrmlbTmlbBMYXVyZW5057O75pWw44CCIiwKICAgICAgIm5ld0Fuc3dlcmVkQWN0aXZpdGllcyI6IDIKICAgIH0sCiAgICB7CiAgICAgICJsZXNzb24iOiAiZm94LWFsZXhhbmRlci1tYXRyaXgiLAogICAgICAic2VjdGlvbklkIjogIml0ZXJhdGlvbjA5LW1hdHJpeC11bmRlcmFyYy1jeWNsZSIsCiAgICAgICJhY3R1YWxTb3VyY2VUZXh0IjogIuadpea6kCBGcmVlIERpZmZlcmVudGlhbCBDYWxjdWx1cy4gSUkuIFRoZSBJc29tb3JwaGlzbSBQcm9ibGVtIG9mIEdyb3Vwc1xuwqcxIHBwLjE5N+KAkzE5OO+8jFRoZW9yZW0gKDEuMSnvvJvCpzIgcHAuMTk54oCTMjAy77yMVGhlb3JlbSAoMi4xKe+8m8KnNCBwcC4yMDTigJMyMDXvvIwoNC4xKVxuXG7lrp7pmYVUaWV0emXmk43kvZznmoRGb3jooYzjgIHkuqTmjaLljJbnn6npmLXkuI7liJ3nrYnnkIbmg7PkuIvmoIfvvJvmnKzmnaHnu5nlh7rlvZPliY3lt6bmqKHnuqblrprkuIvnmoToh6rotrPmnInpmZDmjqjlr7zjgIJcblxuUmFscGggSC4gRm94IMK3IDE5NTRcblxu5omT5byA5Y6f5paHIMK3IMKnMSBwcC4xOTfigJMxOTjvvIxUaGVvcmVtICgxLjEp77ybwqcyIHBwLjE5OeKAkzIwMu+8jFRoZW9yZW0gKDIuMSnvvJvCpzQgcHAuMjA04oCTMjA177yMKDQuMSlcbuW3suaguOivu+aJgOWIl+auteiQveOAgjIwMjYtMTItMDXlrp7pmYXor7vlj5blpKflrabmiZjnrqHnmoTljp/orrrmlofmiavmj4/kuYvmlofmnKzmj5Dlj5bvvIzmoLjlr7lBbm5hbHMgNTkoMiksIE1hcmNoIDE5NTQsIHBwLjE5NuKAkzIxMOOAguWunumZheeUqOS6juaOqOWvvOeahOmYheivu+iMg+WbtOS4uuS4iui/sMKnMeOAgcKnMuWPisKnNOaMh+Wumumhte+8m+ayoeacieWjsOensOmAmuivu+WFqOmDqOiuuuaWh+OAgkZveOWOn+efqemYteihjOagh+WFs+ezu++8jOacrOmhueebrumTvuaYoOWwhOS4uuWFtui9rOe9ru+8m+WOn+W8j+eahOS4gOiIrOe+pOeOr+W3puezu+aVsOWcqOacrOmhueebruS6pOaNouWMluS4uuaVtOaVsExhdXJlbnTns7vmlbDjgIIiLAogICAgICAibmV3QW5zd2VyZWRBY3Rpdml0aWVzIjogMgogICAgfSwKICAgIHsKICAgICAgImxlc3NvbiI6ICJhbGV4LW1pbm9yIiwKICAgICAgInNlY3Rpb25JZCI6ICJpdGVyYXRpb24wOS1taW5vci1lbXB0eS1hbmQtb25lLWNyb3NzaW5nIiwKICAgICAgImFjdHVhbFNvdXJjZVRleHQiOiAi5p2l5rqQIEZyZWUgRGlmZmVyZW50aWFsIENhbGN1bHVzLiBJSS4gVGhlIElzb21vcnBoaXNtIFByb2JsZW0gb2YgR3JvdXBzXG7CpzEgcHAuMTk34oCTMTk477yMVGhlb3JlbSAoMS4xKe+8m8KnMiBwcC4xOTnigJMyMDLvvIxUaGVvcmVtICgyLjEp77ybwqc0IHBwLjIwNOKAkzIwNe+8jCg0LjEpXG5cbuWunumZhVRpZXR6ZeaTjeS9nOeahEZveOihjOOAgeS6pOaNouWMluefqemYteS4juWIneetieeQhuaDs+S4i+agh++8m+acrOadoee7meWHuuW9k+WJjeW3puaooee6puWumuS4i+eahOiHqui2s+aciemZkOaOqOWvvOOAglxuXG5SYWxwaCBILiBGb3ggwrcgMTk1NFxuXG7miZPlvIDljp/mlocgwrcgwqcxIHBwLjE5N+KAkzE5OO+8jFRoZW9yZW0gKDEuMSnvvJvCpzIgcHAuMTk54oCTMjAy77yMVGhlb3JlbSAoMi4xKe+8m8KnNCBwcC4yMDTigJMyMDXvvIwoNC4xKVxu5bey5qC46K+75omA5YiX5q616JC944CCMjAyNi0xMi0wNeWunumZheivu+WPluWkp+WtpuaJmOeuoeeahOWOn+iuuuaWh+aJq+aPj+S5i+aWh+acrOaPkOWPlu+8jOaguOWvuUFubmFscyA1OSgyKSwgTWFyY2ggMTk1NCwgcHAuMTk24oCTMjEw44CC5a6e6ZmF55So5LqO5o6o5a+855qE6ZiF6K+76IyD5Zu05Li65LiK6L+wwqcx44CBwqcy5Y+Kwqc05oyH5a6a6aG177yb5rKh5pyJ5aOw56ew6YCa6K+75YWo6YOo6K665paH44CCRm945Y6f55+p6Zi16KGM5qCH5YWz57O777yM5pys6aG555uu6ZO+5pig5bCE5Li65YW26L2s572u77yb5Y6f5byP55qE5LiA6Iis576k546v5bem57O75pWw5Zyo5pys6aG555uu5Lqk5o2i5YyW5Li65pW05pWwTGF1cmVudOezu+aVsOOAgiIsCiAgICAgICJuZXdBbnN3ZXJlZEFjdGl2aXRpZXMiOiAyCiAgICB9LAogICAgewogICAgICAiZmlndXJlIjogImFsZXhhbmRlci11bmRlcmFyYy1jeWNsZSIsCiAgICAgICJtZWFzdXJlZCI6IHsKICAgICAgICAibG9jYWxXaWR0aCI6IDM0NCwKICAgICAgICAiY29udGVudFdpZHRoIjogOTAwLAogICAgICAgICJwYWdlV2lkdGgiOiAzOTAsCiAgICAgICAgInZpZXdwb3J0IjogMzkwCiAgICAgIH0sCiAgICAgICJhY3R1YWxEb3dubG9hZGVkU2hhMjU2IjogImI5MGVkMmYwMjMyNDEwZTg3Y2QyNTEwM2VlOGJkNmFkNzQ5Y2JhODVlOTJmY2E3ZTg3YmJjODJlNTFjMTZiODMiLAogICAgICAidGhlbWUiOiAibGlnaHQiCiAgICB9LAogICAgewogICAgICAiZmlndXJlIjogImZpdHRpbmctZ2VuZXJhdG9yLXN0YWJpbGl6YXRpb24iLAogICAgICAibWVhc3VyZWQiOiB7CiAgICAgICAgImxvY2FsV2lkdGgiOiAzNDQsCiAgICAgICAgImNvbnRlbnRXaWR0aCI6IDkwMCwKICAgICAgICAicGFnZVdpZHRoIjogMzkwLAogICAgICAgICJ2aWV3cG9ydCI6IDM5MAogICAgICB9LAogICAgICAiYWN0dWFsRG93bmxvYWRlZFNoYTI1NiI6ICI2ZDE2N2QxMzk5ZmNiNTU5OGQ0NDg2MGEwOTdjNzgwMWQ2M2M1ODQ1ZGY2YTI1ZWZiZjU0OWFjOTBmMDM4M2NiIiwKICAgICAgInRoZW1lIjogImRhcmsiCiAgICB9CiAgXQp9Cg=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b81c712b6d0b2d26c250-48446b8973c5edfda081",
+          "file": "cofactor-proof-iteration09.spec.ts",
+          "line": 51,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-06T06:38:10.996Z",
+    "duration": 22126.737,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

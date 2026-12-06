@@ -1,0 +1,9 @@
+{
+  "unknot": {"jonesA":[[0,"1"]],"alexanderT":[[0,"1"]],"alexanderConvention":"symmetric", "source":"https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf", "note":"圆环归一化与空矩阵行列式。"},
+  "trefoil": {"jonesA":[[-16,"-1"],[-12,"1"],[-4,"1"]],"alexanderT":[[-1,"1"],[0,"-1"],[1,"1"]],"alexanderConvention":"symmetric","source":"https://knotinfo.org/results.php?desktopmode=0&mobilemode=0&searchmode=singleknot&singleknot=3_1&submittype=singleknot","note":"按 t=A⁻⁴ 转换 Jones。"},
+  "trefoil-mirror": {"jonesA":[[4,"1"],[12,"1"],[16,"-1"]],"alexanderT":[[-1,"1"],[0,"-1"],[1,"1"]],"alexanderConvention":"symmetric","source":"https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf","note":"由参考三叶结值作变量反演。"},
+  "figure-eight": {"jonesA":[[-8,"1"],[-4,"-1"],[0,"1"],[4,"-1"],[8,"1"]],"alexanderT":[[-1,"-1"],[0,"3"],[1,"-1"]],"alexanderConvention":"symmetric","source":"https://knotinfo.org/results.php?desktopmode=0&mobilemode=0&searchmode=singleknot&singleknot=4_1&submittype=singleknot","note":"对称化后调整 Δ(1) 的符号。"},
+  "cinquefoil": {"jonesA":[[-28,"-1"],[-24,"1"],[-20,"-1"],[-16,"1"],[-8,"1"]],"alexanderT":[[-2,"1"],[-1,"-1"],[0,"1"],[1,"-1"],[2,"1"]],"alexanderConvention":"symmetric","source":"https://katlas.org/wiki/5_1","note":"Jones 在这里采用库中正二股辫的手性，对应参考式中 q=t⁻¹。"},
+  "twist": {"jonesA":[[-24,"-1"],[-20,"1"],[-16,"-1"],[-12,"2"],[-8,"-1"],[-4,"1"]],"alexanderT":[[-1,"2"],[0,"-3"],[1,"2"]],"alexanderConvention":"symmetric","source":"https://knotinfo.org/results.php?desktopmode=0&mobilemode=0&searchmode=singleknot&singleknot=5_2&submittype=singleknot","note":"使用参考的 5₂ 手性与单分支规范。"},
+  "hopf": {"jonesA":[[-10,"-1"],[-2,"-1"]],"alexanderT":[[0,"1"],[1,"-1"]],"alexanderConvention":"up-to-unit","source":"https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf","note":"Kauffman 的 Hopf bracket 经正定向归一化。单变量 Alexander 的单位类可由 Hopf 链环群交换子表示或多变量 Alexander 特化独立核对。"}
+}

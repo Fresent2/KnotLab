@@ -1,0 +1,33 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 build
+> npm run data:validate && npm run typecheck && vite build apps/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Lean audit is stale. Run npm run formal:verify.
++ actual - expected
+
++ 'f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975'
+- '7f0c35a2ddad328b84a645e3fc0e6c8fef59265a39ecc3ca5a468a004cf99678'
+
+    at file://<PROJECT_ROOT>/scripts/validate-data.mjs:22:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975',
+  expected: '7f0c35a2ddad328b84a645e3fc0e6c8fef59265a39ecc3ca5a468a004cf99678',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

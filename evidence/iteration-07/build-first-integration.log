@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 build
+> npm run data:validate && npm run typecheck && vite build apps/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check && node scripts/export-textbook-figures-07.mjs --check && node scripts/export-spatial-witnesses.mjs --check
+
+Validated 85 knowledge nodes, 229 edges, 444 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 41 read works; 41 cited in lesson/entry text; 1 metadata-only.
+Validated theorem registry: 100 teaching theorems, 48 complete dual proofs, 6 separately counted instances.
+Validated 8 geometric drawing files, schema, full round trips and exact casebook ledgers.
+{"mode":"checked","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+11:59:51 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+{"mode":"check","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"9c5c08b594fa7f24fb7f927c8c1bdd105efb5aa43fec95dad6619638367cbd44"}
+11:59:53 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","newFigures":10,"computed":8,"schematic":2,"totalFigures":45,"ids":["motion-swept-safe","motion-intermediate-collision","motion-boundary-uncertain","projection-evidence-ports","projection-pair-completeness","meridian-handle-change","lifted-cell-boundary","fox-prefix-lift","alexander-kernel-basis","seifert-normal-push-off"]}
+{"mode":"check","motion":[["safe","certified"],["blocked","blocked"],["uncertain","uncertain"]],"projectionCrossings":3,"enumeratedPairs":630,"rejectedOmission":true,"finitePerturbations":9,"neighbourhoodCertificate":false,"files":7}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+tests/unit/proof-audit-iteration06.test.ts(77,70): error TS2339: Property 'basisRole' does not exist on type '{ id: string; title: string; text: string; basis: string; } | { id: string; title: string; text: string; basis?: undefined; } | { id: string; title: string; text: string; formula: string; } | { id: string; title: string; text: string; formula?: undefined; } | { ...; } | { ...; }'.
+  Property 'basisRole' does not exist on type '{ id: string; title: string; text: string; basis: string; }'.

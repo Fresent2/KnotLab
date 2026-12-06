@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "roberts-knotes-2015",
+    "authors": [
+      "Justin Roberts"
+    ],
+    "title": "Knots Knotes",
+    "year": 2015,
+    "url": "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.1–2.3，印刷页14–21",
+      "§3.2，印刷页27–28",
+      "§4.1与§4.3，印刷页47–54",
+      "§4.2，印刷页52，Definition 4.2.1、Theorem 4.2.4",
+      "§4.4，印刷页55–57，Definition 4.4.1、Theorem 4.4.2及Example 4.4.3",
+      "§8.3，Exercises8.3.15–8.3.16，p.124",
+      "§8.4，Theorem8.4.4及证明，pp.125–126；Exercise8.4.25，p.129",
+      "§8.4“ The knot group ”开头，p.125"
+    ],
+    "supports": [
+      "一般位置投影与Reidemeister定理",
+      "用不变量排除等价的逻辑",
+      "态和的选择无关性与三叶八态",
+      "正负RI因子与writhe归一化",
+      "A=t⁻¹⁄⁴换元、Jones不变性、正Hopf与正三叶的具体值",
+      "本轮补读：Wirtinger 群表示及交换化"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "abelianization-homology",
+      "braid-ports",
+      "crossing-arrows",
+      "curl-correction",
+      "diagram-wirtinger",
+      "follow-components",
+      "fox-alexander-matrix",
+      "free-groups",
+      "group-presentations",
+      "invariant-test",
+      "jones-normalize",
+      "local-moves",
+      "oriented-sign",
+      "read-diagram",
+      "state-sum",
+      "whole-state",
+      "wirtinger-trefoil",
+      "writhe-sum"
+    ],
+    "nodeIds": [
+      "alexander-cofactor-theorem",
+      "crossing-sign-reversal",
+      "curl-normalization",
+      "group-presentation",
+      "knot-link-components",
+      "pd-relabeling",
+      "projection-degeneracy",
+      "smoothing-circle-change",
+      "state-expansion-order",
+      "trefoil-abelianization",
+      "trefoil-eight-states",
+      "trefoil-group",
+      "wirtinger-presentation"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读UCSD作者站149页PDF，首页日期2015-01-27；不是Dartmouth镜像的1999版。读取正文并检查印刷页53的八态图原图，确认OCR漏出的负号不能用于抄录例值。 第3–4章写作及同行复核又实际核读§4.2印刷p52与§4.4印刷pp55–57的定义、归一化证明、半整数幂论证和Hopf/三叶算例；同一作者稿仍只计一份作品。 Iteration03 实际补读作者2015稿§8.3–8.4指定段落；web PDF读取成功，单独下载一度返回503。仅新增核读范围，不重复计为另一作品。 Iteration07于2026-12-05复核Theorem8.4.4印刷pp.125–126的canopy/pavilion论证及作者对图为mirror的说明；本项目独立以yz截面重算几何正经线与当前程序字母的逆元字典，不照抄其交叉符号。"
+  },
+  {
+    "id": "kauffman-state-models-1987",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "State Models and the Jones Polynomial",
+    "year": 1987,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，Definition 2.1与Proposition 2.2，pp.396–397",
+      "§2，Lemmas 2.3–2.4、Proposition 2.5，p.398",
+      "Lemma2.3、Lemma2.4、Proposition2.5，p.398；Theorem2.6、Proposition2.7，p.399；Theorem2.8，p.400",
+      "Definition 2.1，p.396；Proposition 2.2，p.397；Lemmas 2.3–2.4、Proposition 2.5，p.398；Theorem 2.6与Proposition 2.7，p.399；Theorem 2.8，p.400"
+    ],
+    "supports": [
+      "非空单圈归一化",
+      "全部状态一一对应与唯一性",
+      "RII四态抵消和RI卷曲因子",
+      "Jones变量A=t^(-1/4)及单圈归一化的准确来源"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "curl-correction",
+      "four-ports",
+      "invariant-test",
+      "jones-normalize",
+      "jones-variable",
+      "loop-weight",
+      "read-diagram",
+      "regular-isotopy",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "curl-normalization",
+      "extra-loop-normalization",
+      "jones-term-trace",
+      "r2-bracket",
+      "state-expansion-order",
+      "trefoil-eight-states"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读原始Topology排印稿§2的定义、态和、局部RII公式及RI关系；重述使用本项目conventions.md的端口方向，未将论文画法直接当作项目端口编号。 Iteration03 实际重读原始论文 pp.397–400；纠正旧 r2-bracket 条目把 Lemma2.4 写成 Proposition2.4 的定位笔误。 Iteration08（2026-12-05 UTC）重读pp.396–400并目视pp.398–400的卷曲及换元段落。再次清除课程/来源定位中残留的“Proposition 2.4”：原文编号为Lemma 2.4。未改变既有定理ID或证明状态。",
+    "doi": "10.1016/0040-9383(87)90009-7"
+  },
+  {
+    "id": "calegari-knot-theory-2025",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "Introduction to Knot Theory",
+    "year": 2025,
+    "url": "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1.1–1.2，pp.1–8",
+      "§5，Exercise 5.1、Example 5.2、Exercise 5.4、Lemma 5.10，pp.39–42"
+    ],
+    "supports": [
+      "空间结与图的区别",
+      "无交叉圆环和态和递归",
+      "卷曲的bracket因子"
+    ],
+    "lessonIds": [
+      "four-ports",
+      "loop-weight",
+      "read-diagram",
+      "state-sum"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization",
+      "knot-link-components",
+      "projection-degeneracy",
+      "state-expansion-order"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03通过大学原URL的已索引正文核读，首页标2025-05-06；直接URL首次抓取失败，随后打开同URL检索结果获得正文。仅核读所列段落，不声称核读全部Seifert或结群章节。"
+  },
+  {
+    "id": "radko-knot-course-2005",
+    "authors": [
+      "Olga Radko"
+    ],
+    "title": "Math 191: Introduction to Knot Theory — Lecture Notes",
+    "year": 2005,
+    "url": "https://www.math.ucla.edu/~radko/191.1.05w/index.html",
+    "readStatus": "read",
+    "locators": [
+      "Lecture 1，PDF pp.1、4：图式、上下穿、writhe",
+      "Lecture 5，PDF pp.1、4：bracket公理、卷曲归一化"
+    ],
+    "supports": [
+      "断口表示下穿与沿股追踪",
+      "bracket局部关系",
+      "正卷曲的校正需要"
+    ],
+    "lessonIds": [
+      "crossing-arrows",
+      "read-diagram",
+      "regular-isotopy"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从UCLA课程页打开lecture1.pdf、lecture5.pdf，并实际查看扫描页图像；按同一2005冬季课程合并成一个作品，不将两讲计作两份。课程页题录与页内手写公式一起核对。"
+  },
+  {
+    "id": "bar-natan-topics-2020",
+    "authors": [
+      "Dror Bar-Natan"
+    ],
+    "title": "MAT1350F: Topics in Knot Theory — Course Notes and Computations",
+    "year": 2020,
+    "url": "https://www.math.utoronto.ca/~drorbn/classes/20-1350-KnotTheory/",
+    "readStatus": "read",
+    "locators": [
+      "Week 2 notes，2020-09-14，PDF pp.1–2：PD表示、bracket递归和计算"
+    ],
+    "supports": [
+      "把PD的连通数据与平滑展开相连",
+      "bracket可由程序递归实现并逐项核对"
+    ],
+    "lessonIds": [
+      "braid-ports",
+      "four-ports",
+      "whole-state"
+    ],
+    "nodeIds": [
+      "pd-relabeling"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从Toronto课程页打开Week02手写PDF并查看前两页图像。Week01直链访问失败，未把Week01记为已核读；整套课程只计一个作品。这里只借鉴计算流程，不移植其不同的圆环归一化或PD约定。"
+  },
+  {
+    "id": "kauffman-knots-essay",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Knots",
+    "year": null,
+    "url": "https://homepages.math.uic.edu/~kauffman/Tots/Knots.htm",
+    "readStatus": "read",
+    "locators": [
+      "§II：Knot Tying and the Reidemeister Moves",
+      "§V：The Bracket State Sum，Figure 28附近的四态引理"
+    ],
+    "supports": [
+      "局部RII四态中的额外圆环",
+      "正则同痕与RI卷曲的区别"
+    ],
+    "lessonIds": [
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03实际核读作者UIC网页§II与§V，尤其Figure28旁四态证明。网页未标可靠出版年份，year保留null；网页镜像Knots无扩展名与本HTML合并，不重复计数。"
+  },
+  {
+    "id": "kauffman-tl-notes",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Temperley–Lieb Algebra — Introductory Notes",
+    "year": null,
+    "url": "https://homepages.math.uic.edu/~kauffman/TLCat.pdf",
+    "readStatus": "read",
+    "locators": [
+      "手写PDF pp.1–3：TL图式、圈因子、平方与相邻关系"
+    ],
+    "supports": [
+      "贯通与回接基底",
+      "回接平方产生一个圈因子"
+    ],
+    "lessonIds": [
+      "four-ports",
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "r2-bracket"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03从作者课程页“Introductory notes on Temperley Lieb Algebra”打开并逐页查看前3页扫描图；内页只有标题、未标年份。记录网页标题而不猜测发表年；用于两股拼接图的阅读依据。"
+  },
+  {
+    "id": "kauffman-new-invariants-1988",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "New Invariants in the Theory of Knots",
+    "year": 1988,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，pp.203–205（扫描PDF pp.10–12），状态模型与Lemma 2.1",
+      "§V，pp.220–223（作者Bracket.pdf第27–30页）：HOMFLY与原始二元Kauffman的区分、和式/卷曲/单圆及Jones特化"
+    ],
+    "supports": [
+      "未归一化圈值与本项目单圈归一化须区分",
+      "态和项来自每个交叉的局部选择",
+      "1988年原始二元和式介绍及准确刊年；不能把同标题Astérisque作品混作同一篇"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "loop-weight",
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "extra-loop-normalization",
+      "kauffman-two"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03实际查看原American Mathematical Monthly稿的扫描页203–205与封面题录；95(3)，195–242，1988。UIC Bracket.pdf是同一49页作品，已合并。原文此处用每圈乘d的方括号记法，不能直接替换项目的δ^(k−1)。 Iteration08（2026-12-05 UTC）实际取回作者UIC Bracket.pdf并核读封面及§V pp.220–223，关键规则在p.222。正式刊载American Mathematical Monthly 95(3),195–242,March 1988；作者主页列表的1987不作为刊年。此URL是既有同一作品的镜像，不另计来源，也未混同1988年Astérisque同名作品。",
+    "doi": "10.2307/2323625"
+  },
+  {
+    "id": "kauffman-diagrammatics-2004",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "Knot Diagrammatics",
+    "year": 2004,
+    "url": "https://homepages.math.uic.edu/~kauffman/Diagram.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2，PDF pp.2–5：Reidemeister窗口及无额外弧要求"
+    ],
+    "supports": [
+      "局部变换必须固定窗外并保持盘内无额外弧",
+      "图上的平面同痕与空间同痕的区分"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者PDF§2正文与图的说明。arXiv math/0410329v5官方提交史为2004-11-19；作者PDF扉页另标2006-05-23排印日期，索引年份按arXiv版本记2004。仅此处局部图式论证被引用。",
+    "doi": "10.48550/arXiv.math/0410329"
+  },
+  {
+    "id": "henrich-kauffman-unknotting-2014",
+    "authors": [
+      "Allison Henrich",
+      "Louis H. Kauffman"
+    ],
+    "title": "Unknotting Unknots",
+    "year": 2014,
+    "url": "https://homepages.math.uic.edu/~kauffman/henrichkauffman.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，pp.379–380：Culprit图与先增交叉再解结的说明"
+    ],
+    "supports": [
+      "当前没有可消去的局部窗口不能推出非平凡",
+      "一般解结过程可能先增加交叉数"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者公开的Monthly原稿前两页及Figure2–3对应正文。本文给出的特定困难平凡结说明局部贪心化简的边界；项目没有声称实现该图的完整解结。",
+    "doi": "10.4169/amer.math.monthly.121.05.379"
+  },
+  {
+    "id": "eliahou-kauffman-thistlethwaite-2003",
+    "authors": [
+      "Shalom Eliahou",
+      "Louis H. Kauffman",
+      "Morwen B. Thistlethwaite"
+    ],
+    "title": "Infinite Families of Links with Trivial Jones Polynomial",
+    "year": 2003,
+    "url": "https://homepages.math.uic.edu/~kauffman/ekt.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，pp.155–156：多分支反例范围与归一化约定"
+    ],
+    "supports": [
+      "Jones相等不足以判断链环等价",
+      "多分支反例不可冒充单结V=1反例"
+    ],
+    "lessonIds": [
+      "invariant-test"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Topology原稿§1两页，特别确认结论是每个分支数至少2的链环族。只在边界提示中引用存在性，不宣称本文证明了单分支Jones平凡结检测问题。",
+    "doi": "10.1016/S0040-9383(02)00012-5"
+  },
+  {
+    "id": "polyak-reidemeister-2010",
+    "authors": [
+      "Michael Polyak"
+    ],
+    "title": "Minimal Generating Sets of Reidemeister Moves",
+    "year": 2010,
+    "url": "https://polyak.net.technion.ac.il/files/2021/05/Minimal-generating-sets-of-Reidemeister-moves.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1，作者PDF pp.1–4：changing disk、定向版本、Theorem 1.1",
+      "§2，作者PDF pp.6–8：Lemma 2.1–2.6的局部合成思路"
+    ],
+    "supports": [
+      "定向局部变换要核对边界",
+      "RII子系统不等同全部Reidemeister变换"
+    ],
+    "lessonIds": [
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Technion作者PDF所列正文，版本页码与期刊399–411不同。期刊EMS页面核对2010年与DOI。课程仅采用窗口定义、范围说明和证明路线，不重绘完整生成集证明。",
+    "doi": "10.4171/QT/10"
+  },
+  {
+    "id": "lackenby-elementary-2017",
+    "authors": [
+      "Marc Lackenby"
+    ],
+    "title": "Elementary Knot Theory",
+    "year": 2017,
+    "url": "https://people.maths.ox.ac.uk/lackenby/ekt11214.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.4，PDF pp.6–7：搜索变换与等价判定",
+      "§4.1，PDF p.16：交叉数差给出的步数下界"
+    ],
+    "supports": [
+      "未找到变换不能判定不同",
+      "局部变换每步交叉数最多改变2"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "local-moves"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读Oxford作者稿§2.4与§4.1；年份按作者发表列表的Lectures on Geometry，2017。只引用稳定的有限搜索逻辑和交叉数下界，不把稿中当年的算法界称为最新结果。"
+  },
+  {
+    "id": "przytycki-elementary-1998",
+    "authors": [
+      "Józef H. Przytycki"
+    ],
+    "title": "3-Coloring and Other Elementary Invariants of Knots",
+    "year": 1998,
+    "url": "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots",
+    "readStatus": "read",
+    "locators": [
+      "§0，pp.275–276：分支数、linking number和Reidemeister定理",
+      "§1，pp.277–278：三着色及三叶结例"
+    ],
+    "supports": [
+      "分支数是不变量",
+      "Hopf与双平凡链环的链接数比较",
+      "不同不变量值可排除等价"
+    ],
+    "lessonIds": [
+      "crossing-arrows",
+      "follow-components",
+      "invariant-test"
+    ],
+    "nodeIds": [
+      "braid-permutation-count",
+      "knot-link-components"
+    ],
+    "licenseNote": "出版社页面标注CC-BY；本项目本轮只链接原文并原创解释，不随包分发其全文或原图。",
+    "readNote": "2026-12-03经同一科学院PDF的索引正文核读pp.275–278；直链初次失败后打开检索结果取得原文。出版社页面明确CC-BY，但本包仍只附原创解释与链接，不附原图或全文。 交付链接复核时原PDF直链对HTTP HEAD返回403，因此主URL改为可访问的出版机构作品落地页；本轮上述核读实际来自 https://matwbn.icm.edu.pl/ksiazki/bcp/bcp42/bcp42120.pdf 的正文获取，未声称从当前主URL重新阅读全文。",
+    "doi": "10.4064/-42-1-275-295"
+  },
+  {
+    "id": "kauffman-regular-isotopy-1990",
+    "authors": [
+      "Louis H. Kauffman"
+    ],
+    "title": "An Invariant of Regular Isotopy",
+    "year": 1990,
+    "url": "https://homepages.math.uic.edu/~kauffman/IRH.pdf",
+    "readStatus": "read",
+    "locators": [
+      "Abstract与§I，印刷p.417（PDF p.2）：二元不变量的skein与卷曲约定",
+      "Lemma 2.1，pp.420–421；Definition 2.2与Theorem 2.3，p.421；Definition 2.4与Proposition 2.5，p.422",
+      "Figure 4(1)–(3)，p.423；Propositions 3.1–3.2，pp.431–432",
+      "§VI，pp.452–465：Definition 6.4–6.5与Lemmas 6.6–6.11的构造、选择独立及RII/RIII段落",
+      "§VII，p.466：Dubrovnik差式与转换；原文省略一般转换证明"
+    ],
+    "supports": [
+      "单变量Kauffman bracket与二元Kauffman多项式是不同构造",
+      "正则同痕的定义与writhe校正原则",
+      "原始和式一般存在唯一性的明确原文定理与证明位置",
+      "F=a^(-w)Λ的正负RI代数；准确Jones特化；原始和式与Dubrovnik区别",
+      "额外圈因子减1及原文p.422末段局部排印不一致"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "jones-variable",
+      "regular-isotopy"
+    ],
+    "nodeIds": [
+      "kauffman-two"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03查看作者站原Transactions AMS扫描稿印刷p.417，核对这是二变量L_K及加式skein。仅用于术语边界，不把其a,z公式混入本项目A态和。 Iteration08（2026-12-05 UTC）从作者站IRH.pdf实际核读pp.420–423、431–432、452–466。对§VI使用扫描页OCR辅助逐段阅读，并目视关键规则、Figure 4与§VII公式；阅读范围见research/reading-ledger.json，不宣称重新独立完成整个几何存在性证明。正式刊年1990（Trans. AMS318(2),417–471,April）；1988是收稿年。PDF含JSTOR封页，PDF页码=印刷页码−415。p.422末段圈因子印成加1，而p.423 Figure 4(1)及axioms给减1；本项目采用后者并保留勘误记录。",
+    "doi": "10.1090/S0002-9947-1990-0958895-7"
+  },
+  {
+    "id": "bae-morton-extreme-2003",
+    "authors": [
+      "Yongju Bae",
+      "Hugh R. Morton"
+    ],
+    "title": "The Spread and Extreme Terms of Jones Polynomials",
+    "year": 2003,
+    "url": "https://arxiv.org/pdf/math/0012089v2",
+    "readStatus": "read",
+    "locators": [
+      "§1，PDF pp.2–3：每态极端次数",
+      "§2，PDF pp.3–4：一次平滑改变圈数及极端系数"
+    ],
+    "supports": [
+      "一个交叉切换平滑可合圈或分圈",
+      "最大可能次数与求和后的实际次数有区别"
+    ],
+    "lessonIds": [
+      "ab-smoothing",
+      "state-sum",
+      "whole-state"
+    ],
+    "nodeIds": [
+      "smoothing-circle-change",
+      "trefoil-eight-states"
+    ],
+    "licenseNote": "仅链接原文并用原创中文解释；未获得可随本项目再分发全文或原图的明确许可，因此不附原文或原图。",
+    "readNote": "2026-12-03核读作者公开PDF的§1–2并以arXiv记录核对版本及2003期刊年。UIC镜像扉页排印日期2008不能当出版年。正文仅采用圈数±1及次数界，不扩张到未讲授的弦交图定理。",
+    "doi": "10.1142/S0218216503002512"
+  },
+  {
+    "id": "jones-original-1985",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "A Polynomial Invariant for Knots via von Neumann Algebras",
+    "year": 1985,
+    "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+    "readStatus": "read",
+    "locators": [
+      "pp. 103–105, Theorems 1–3",
+      "p. 107, Theorem 15",
+      "Figure 2，p.106；Theorem 12及Theorem 15，p.107：历史skein画法与分支数检查"
+    ],
+    "supports": [
+      "Jones 的经典不变性、链环指数奇偶与镜像变量反演",
+      "V_L(1)=(-2)^(分支数-1)的检查值",
+      "1985年的迹构造与1987年的bracket状态模型是不同历史步骤"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "jones-variable",
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读大学公开镜像 pp.103–105 的定义及定理1–3，另核对p.107定理15；原文猜想4是历史猜想，不能当作现行定理。AMS原站本次无法抓取，使用ETH相同作品镜像，不重复计数. Iteration08（2026-12-05 UTC）重新读pp.103–107的定义、Theorems 1–3、Figure 2、Theorems 12与15；本项目变量和交叉约定由1987/1990的bracket特化固定，不把1985原图的正负下标未经转换直接移植。AMS原站未取回，实际读取ETH同一原始论文镜像。",
+    "doi": "10.1090/S0273-0979-1985-15304-2"
+  },
+  {
+    "id": "jones-hecke-1987",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "Hecke Algebra Representations of Braid Groups and Link Polynomials",
+    "year": 1987,
+    "url": "https://ymsc.tsinghua.edu.cn/__local/3/3F/62/1293A0A1D1BE2BC710A48385251_F41A5764_34E7A6.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§5, Theorem 5.1, pp. 343–344",
+      "§6, Definition 6.1 and Proposition 6.2, p. 348"
+    ],
+    "supports": [
+      "辫代数构造需要满足闭包条件的特定迹与归一化，不能用任意矩阵的普通迹替代"
+    ],
+    "lessonIds": [
+      "cut-braid",
+      "jones-normalize"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读Ocneanu迹的三个性质、归纳证明开头和链接不变量定义；只用于解释算法选择边界，不声称本项目实现Hecke迹算法。",
+    "doi": "10.2307/1971403"
+  },
+  {
+    "id": "jones-survey-2005",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "The Jones Polynomial",
+    "year": 2005,
+    "url": "https://math.berkeley.edu/~vfr/jones.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 1–4",
+      "§2, pp. 5–6"
+    ],
+    "supports": [
+      "三叶结和八字结的Jones值",
+      "bracket、writhe校正、镜像关系与辫表示背景"
+    ],
+    "lessonIds": [
+      "jones-normalize",
+      "jones-variable"
+    ],
+    "nodeIds": [
+      "jones-term-trace"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读2005-08-18作者稿§1及§2 pp.5–6，实际渲染查看pp.1–6；最终三叶和八字t式作比较。bracket的单圈基准、A变量与交叉画法须依本项目conventions.md固定，中间A式不从本稿直接抄入；不把稿中2005年的开放问题描述当作2026年最新结论。"
+  },
+  {
+    "id": "bnv-polynomial-time-2019",
+    "authors": [
+      "Dror Bar-Natan",
+      "Roland van der Veen"
+    ],
+    "title": "A Polynomial Time Knot Polynomial",
+    "year": 2019,
+    "url": "https://arxiv.org/pdf/1708.04853",
+    "readStatus": "read",
+    "locators": [
+      "arXiv v3 (18 March 2018), §4.2, pp. 8–9"
+    ],
+    "supports": [
+      "未约化Burau正块[[1-t,t],[1,0]]",
+      "I-B删第一行第一列的Alexander余子式公式及单位歧义"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit",
+      "alexander-module",
+      "burau-product",
+      "generator-block",
+      "row-column"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector",
+      "alexander-unit-normalization",
+      "burau-inverse-block"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§4.2中生成元矩阵、det₁(I−βₜ(b))及Theorem4。题录年取Proc. AMS147(2019),377–397；本次实际读取arXiv v3 2018，不把2017首次预印本年混成发表年。",
+    "doi": "10.1090/proc/14166"
+  },
+  {
+    "id": "birman-brendle-braids-2005",
+    "authors": [
+      "Joan S. Birman",
+      "Tara E. Brendle"
+    ],
+    "title": "Braids: A Survey",
+    "year": 2005,
+    "url": "https://arxiv.org/pdf/math/0409205",
+    "readStatus": "read",
+    "locators": [
+      "§1.1–1.2, pp. 3–5",
+      "§2.1, pp. 12–13",
+      "§4.2, pp. 46–47"
+    ],
+    "supports": [
+      "闭辫、辫乘积与闭包",
+      "未约化/约化Burau须区分；约化行列式附有分母因子"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "burau-product",
+      "cut-braid",
+      "follow-components",
+      "generator-block",
+      "read-diagram"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector",
+      "braid-permutation-count"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读作者提交v2的闭辫段和§4.2公式(15)。前两章代理也核读§1.1/§2.1；同一作品在来源总表只计一次。",
+    "doi": "10.1016/B978-044451452-3/50003-4"
+  },
+  {
+    "id": "morton-alexander-1998",
+    "authors": [
+      "H. R. Morton"
+    ],
+    "title": "The Multivariable Alexander Polynomial for a Closed Braid",
+    "year": 1998,
+    "url": "https://arxiv.org/pdf/math/9803138",
+    "readStatus": "read",
+    "locators": [
+      "§1, p. 1",
+      "§2 and §2.1, pp. 2–3, Theorem 1"
+    ],
+    "supports": [
+      "约化Burau的闭包公式含(1-t)/(1-t^n)",
+      "多变量需给各分支记录颜色变量，单变量计算不自动提供完整多变量信息"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "fox-alexander-matrix"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读1998作者预印本，特别区分带辫轴的链接与单独闭辫、约化矩阵与项目未约化矩阵。未把约化公式的分母套入项目主余子式。"
+  },
+  {
+    "id": "rolfsen-braids-2010",
+    "authors": [
+      "Dale Rolfsen"
+    ],
+    "title": "Tutorial on the Braid Groups",
+    "year": 2010,
+    "url": "https://arxiv.org/pdf/1010.4051",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 4–6",
+      "The Burau representation, pp. 20–21, Exercise 3.11"
+    ],
+    "supports": [
+      "Burau矩阵由穿孔圆盘覆盖的同调作用得到",
+      "同一块可按行向量右乘解释；交叉约定必须固定"
+    ],
+    "lessonIds": [
+      "burau-product",
+      "cut-braid",
+      "generator-block",
+      "row-column"
+    ],
+    "nodeIds": [
+      "burau-inverse-block"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读作者预印本2010（讲授于2007）pp.20–21的覆盖同调解释、公式和练习3.11；仅将这些内容作为几何来源和块公式依据。"
+  },
+  {
+    "id": "collins-seifert-2007",
+    "authors": [
+      "Julia Collins"
+    ],
+    "title": "An Algorithm for Computing the Seifert Matrix of a Link from a Braid Representation",
+    "year": 2007,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+    "readStatus": "read",
+    "locators": [
+      "2013-07-30 corrected version, §2.1, pp. 3–5",
+      "§2.2, pp. 6–7",
+      "§3.1–3.3, pp. 8–11"
+    ],
+    "supports": [
+      "Seifert曲面、正推离和链接数矩阵",
+      "从三叶辫[1,1,1]得到两个基环和S=[[-1,0],[1,-1]]",
+      "det(S-tSᵀ)与单变量Alexander单位类"
+    ],
+    "lessonIds": [
+      "alex-unit",
+      "oriented-sign"
+    ],
+    "nodeIds": [
+      "crossing-sign-reversal",
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读2007稿的2013更正本，按§3.2正交叉对给对角−1、§3.3共享正交叉给s12=0,s21=1，独立手推三叶矩阵；记录的是矩阵取值推导，不将示意曲面图单独当作链接数证明。 Iteration05 重新核读同一2013更正本 §2.1 pp.3–5（Theorem 2.3、Lemma 2.6、Corollary 2.7、Definition 2.10），支持有向平滑、圈盘扭带及构造曲面亏格；不据此声称任意输入的正推离和链接数已实现。"
+  },
+  {
+    "id": "akveld-eth-2019",
+    "authors": [
+      "Meike Akveld",
+      "Tommaso Goldhirsch"
+    ],
+    "title": "Introduction to Knot Theory, Spring 2019 — Lecture Summaries and Exercises",
+    "year": 2019,
+    "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/",
+    "readStatus": "read",
+    "locators": [
+      "Weeks 5–6: Jones polynomial",
+      "Weeks 12–14: Seifert matrices and Alexander",
+      "Example_Seifertmatrix.pdf p. 1",
+      "Knot_Examples.pdf pp. 1–3"
+    ],
+    "supports": [
+      "由bracket到Jones再到镜像比较的教学顺序",
+      "用Seifert矩阵核对Alexander，比较不变量相同与不同的例子"
+    ],
+    "lessonIds": [
+      "curl-correction",
+      "mirror-jones"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读课程各周说明，并将Seifert矩阵示例及Knot_Examples三页PDF本地渲染查看：例页展示非平凡结的Alexander为1、相同Jones却不同Alexander，以及两种多项式都相同仍不同结的边界。全部课程材料作为一份作品，不把每页单独增加作品数。"
+  },
+  {
+    "id": "watson-ubc-2023",
+    "authors": [
+      "Liam Watson"
+    ],
+    "title": "Math 309: Topics in Geometry — Introduction to Knot Theory (Winter 2023)",
+    "year": 2023,
+    "url": "https://personal.math.ubc.ca/~liam/Courses/2022/Math309/",
+    "readStatus": "read",
+    "locators": [
+      "Lectures 17–20",
+      "Lectures 27–30",
+      "Assignment 4, problems 1–2",
+      "Assignment 6, problems 1–3"
+    ],
+    "supports": [
+      "正负卷曲校正和三叶镜像的计算任务",
+      "Seifert曲面到矩阵的次序，分裂链环Alexander为零"
+    ],
+    "lessonIds": [
+      "alex-unit",
+      "mirror-jones",
+      "writhe-sum"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "页面明确Winter2023，虽然URL含2022。核读课程讲述及Assignment4/6，习题采用原创变式，不转录原题图片；同课程合并计数。"
+  },
+  {
+    "id": "gardner-seifert-notes",
+    "authors": [
+      "Robert (Bob) Gardner"
+    ],
+    "title": "Introduction to Knot Theory Class Notes — Sections 6.1 and 6.2 (after Livingston)",
+    "year": 2021,
+    "url": "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+    "readStatus": "read",
+    "locators": [
+      "§6.1, pp. 3–4: positive push-off and matrix",
+      "§6.2, Theorem 6.2.1 and Corollaries 6.2.2, 6.2.4, pp. 1, 5"
+    ],
+    "supports": [
+      "Seifert矩阵定义依赖曲面、基和正法向",
+      "det(V-tVᵀ)给Alexander单位类，S等价导致±t^k歧义"
+    ],
+    "lessonIds": [
+      "alex-unit",
+      "alexander-module",
+      "fox-alexander-matrix"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization",
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读两份同一课程PDF；§6.2页末修订日期为2021-04-11。讲义明确完整几何定理不在该节证明，本项目同样区分经典输入与本节完成的行列式核算。"
+  },
+  {
+    "id": "sage-knots-reference",
+    "authors": [
+      "SageMath developers",
+      "Miguel Angel Marco Buzunariz",
+      "Amit Jamadagni",
+      "Sebastian Oehms"
+    ],
+    "title": "SageMath Reference Manual: Links — Knot Theory",
+    "year": null,
+    "url": "https://doc.sagemath.org/html/en/reference/knots/sage/knots/link.html",
+    "readStatus": "read",
+    "locators": [
+      "Version 10.10, alexander_polynomial examples",
+      "jones_polynomial examples and conventions",
+      "Link construction: unused braid strands warning"
+    ],
+    "supports": [
+      "同辫词[1,-2,1,-2]的Alexander为−t⁻¹+3−t",
+      "单位归一化及独立实现核对的边界",
+      "不能忽略Sage Link构造删除闲置股的行为"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit",
+      "jones-variable",
+      "row-column"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "2026-12-03核读在线10.10文档中的实际示例；本轮未声称运行Sage。用其公开示例核对值，并单列A展示约定及闲置股差异。"
+  },
+  {
+    "id": "spherogram-reference",
+    "authors": [
+      "Spherogram and SnapPy developers"
+    ],
+    "title": "SnapPy Documentation: Links — Planar Diagrams and Invariants",
+    "year": null,
+    "url": "https://snappy.computop.org/spherogram.html",
+    "readStatus": "read",
+    "locators": [
+      "SnapPy 3.3.2, Tutorial: figure-eight braid",
+      "alexander_polynomial example for 4_1",
+      "seifert_matrix and sage_link examples"
+    ],
+    "supports": [
+      "八字结辫[1,-2,1,-2]",
+      "独立算法给4_1的Alexander代表t²−3t+1；单位变换后与项目一致",
+      "Seifert矩阵可提供另一条验证链"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit",
+      "braid-ports",
+      "cut-braid"
+    ],
+    "nodeIds": [
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "2026-12-03核读官方文档。只引用已发布示例而未声称本地安装并执行SnapPy；文档展示单变量单位不同和用Seifert矩阵独立核对的API。"
+  },
+  {
+    "id": "alexander-invariants-1928",
+    "authors": [
+      "J. W. Alexander"
+    ],
+    "title": "Topological Invariants of Knots and Links",
+    "year": 1928,
+    "url": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+    "readStatus": "read",
+    "locators": [
+      "p. 275, introduction and trefoil value",
+      "§3–4, pp. 278–281: region equations, deleted-column determinant and trefoil calculation",
+      "§4，p.281：3×5区域矩阵、两个删列行列式与未编号不变量定理"
+    ],
+    "supports": [
+      "Alexander原始图式矩阵构造与三叶结1−t+t²",
+      "不同图式矩阵和Burau实现可以给同一单位类",
+      "1928年区域矩阵与现代弧生成元Fox矩阵应分别解释"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit",
+      "fox-alexander-matrix",
+      "invariant-test"
+    ],
+    "nodeIds": [
+      "kauffman-two"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读大学公开扫描的PDF第2、5–8页（印刷pp.275,278–281）图像。§3给区域方程，§4从矩阵删相邻指数的两列并说明±xᵏ歧义，p.281完成三叶计算。只使用这些指定段落，不宣称本轮通读全文。 Iteration08（2026-12-05 UTC）重新目视核读p.275及pp.278–281，尤其p.281三叶矩阵，并用独立整数Laurent置换展开核对两种3×3行列式。仅核读上述段落；后续§6、§10一般不变性证明未在本轮通读。",
+    "doi": "10.1090/S0002-9947-1928-1501429-1"
+  },
+  {
+    "id": "ramadevi-chirality-1994",
+    "authors": [
+      "P. Ramadevi",
+      "T. R. Govindarajan",
+      "R. K. Kaul"
+    ],
+    "title": "Chirality of Knots 9₄₂ and 10₇₁ and Chern–Simons Theory",
+    "year": 1994,
+    "url": "https://arxiv.org/pdf/hep-th/9401095",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 1–2",
+      "§2, p. 3, equation (1)"
+    ],
+    "supports": [
+      "Jones变量反演判据只有一个方向",
+      "9₄₂有手性却有对称Jones，是不可逆推的具体反例"
+    ],
+    "lessonIds": [
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§1逻辑说明和§2式(1)：V_9₄₂=q⁻³−q⁻²+q⁻¹−1+q−q²+q³，逐项检验反演对称。只取固定反例，不复述论文当年“known”多项式范围为现行综述结论。"
+  },
+  {
+    "id": "cimasoni-seifert-2004",
+    "authors": [
+      "David Cimasoni"
+    ],
+    "title": "Studying the Multivariable Alexander Polynomial by Means of Seifert Surfaces",
+    "year": 2004,
+    "url": "https://arxiv.org/pdf/math/0406150",
+    "readStatus": "read",
+    "locators": [
+      "§2, pp. 1–3, Proposition 2.1"
+    ],
+    "supports": [
+      "多分支的一元Alexander与多变量等值代换相差额外(t−1)因子",
+      "单变量计算不能仅凭改变量标签就升级成多变量不变量"
+    ],
+    "lessonIds": [
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§2的模块单位类和命题2.1及证明。对所有分支权重m_i=1的多分支情形，项目的一元对象与多变量对角特化相差t−1（单位意义），解释Hopf一元1−t与多变量单位代表1的区别。"
+  },
+  {
+    "id": "hatcher-algebraic-topology-2002",
+    "authors": [
+      "Allen Hatcher"
+    ],
+    "title": "Algebraic Topology — Chapters 1 and 2",
+    "year": 2002,
+    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+    "readStatus": "read",
+    "locators": [
+      "§1.1，pp.25–28、34；§1.2，pp.43–46、50",
+      "§2.2，Mayer–Vietoris，pp.149–152",
+      "§2.A，Theorem 2A.1 及证明，pp.166–168",
+      "§1.2，pp.40–42：Free Products of Groups（Iteration04补读）",
+      "§1.3，Theorem1.38 p.67、Proposition1.39 p.71（Iteration04补读）",
+      "§2.1，Proposition2.21，pp.119–123：小链、重心细分直径、锥算子与迭代细分（Iteration06补读）",
+      "§1.3，印刷pp.64–68：路径类覆盖构造、Proposition1.36、Theorem1.38（Iteration07补读）",
+      "§2.2，印刷pp.137–141：Lemma2.34、Theorem2.35、Cellular Boundary Formula（Iteration07补读）"
+    ],
+    "supports": [
+      "基点闭路、van Kampen 与胞腔附加",
+      "环面与实心环面群的桥接计算",
+      "第一同调、交换化及 Mayer–Vietoris"
+    ],
+    "lessonIds": [
+      "abelianization-homology",
+      "alexander-module",
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "diagram-wirtinger",
+      "exterior-peripheral",
+      "free-groups",
+      "group-presentations",
+      "loops-and-gluing",
+      "read-diagram",
+      "wirtinger-trefoil"
+    ],
+    "nodeIds": [
+      "abelianization-h-one",
+      "based-loops",
+      "free-group",
+      "group-presentation",
+      "meridian-longitude",
+      "surgery-group",
+      "surgery-homology",
+      "torus-boundary",
+      "trefoil-abelianization",
+      "van-kampen"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读 Cornell 作者站独立 Chapter1/2 PDF 的所列段落，尤其实际检查 Theorem2A.1 的满射与核证明；不是通读整书。章节 PDF 未给本次修订日期，按原书2002年记录。 Iteration04实际补读作者Cornell ATch1.pdf §1.2印刷pp.40–42，核对自由积、约化字与自由群定义。 本轮形式化审阅方向实际补读§1.3的Theorem1.38（p.67，覆盖与基本群子群分类）及Proposition1.39（p.71，正规覆盖与Deck商）；只声明这两处核读，不声称通读§1.3。 Iteration06于2026-12-04补读作者Cornell ATch2.pdf的Proposition2.21印刷pp.119–123中小链定义、n/(n+1)直径估计、锥边界公式、支撑保持链同伦和迭代细分段落；复核pp.149–150的Mayer–Vietoris构造、Theorem2A.1及ATch1.pdf的Proposition1.39。仅声明这些段落核读，不声称通读章节。 Iteration07于2026-12-05实际打开Cornell作者Chapter1/2 PDF并核读印刷pp.64–68的路径片层、任意子群构造及基点/共轭分类，pp.137–141的胞腔同调与边界公式。新增的是这些指定段落的阅读，未通读全书；覆盖链证明另给提升图生成树的低维推导。"
+  },
+  {
+    "id": "calegari-three-manifolds-ch0-2024",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "3-Manifolds — Chapter 0: Constructions and Examples",
+    "year": 2024,
+    "url": "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.3–2.4，pp.16–20",
+      "§2.5，pp.21–22，Figures20–21 与 Example2.11"
+    ],
+    "supports": [
+      "链接数、经纬坐标与 p/q 手术",
+      "平凡结手术和透镜空间命名",
+      "Wirtinger 三叶例及外围曲线"
+    ],
+    "lessonIds": [
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "exterior-peripheral",
+      "primitive-slopes",
+      "wirtinger-trefoil"
+    ],
+    "nodeIds": [
+      "dehn-filling",
+      "knot-exterior",
+      "primitive-slope",
+      "torus-boundary",
+      "trefoil-group",
+      "wirtinger-presentation"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读作者当前下载的 Chapter0，首页版本2024-11-19。实际读取所列正文及三叶关系；课程把其 a,c,b 重标为本项目 x,y,z。未沿用不同版本的页码。"
+  },
+  {
+    "id": "calegari-floer-2023",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "3-Manifolds — Chapter 6: Floer Theories (classical preliminaries)",
+    "year": 2023,
+    "url": "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1.1.1–1.1.3，pp.1–3",
+      "§1.1.4，Lemma1.5 及证明，pp.3–4",
+      "§1.1.5，p.4"
+    ],
+    "supports": [
+      "纽结外部与边界同调",
+      "手术的循环同调及同调球边界例",
+      "整数标架、二柄、交叉形式与柄滑动"
+    ],
+    "lessonIds": [
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "exterior-peripheral",
+      "framed-link-homology",
+      "primitive-slopes"
+    ],
+    "nodeIds": [
+      "handle-slide",
+      "hopf-surgery-homology",
+      "knot-exterior",
+      "linking-matrix",
+      "meridian-longitude",
+      "primitive-slope",
+      "singular-surgery-homology",
+      "surgery-homology",
+      "surgery-trace"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 实际核读 UChicago 作者链接下载的42页 PDF pp.1–4；PDF首页日期为2023-11-08。课程目录网页仍显示旧版本日期2020-02-25，故这里按下载文件实际日期记录，不声称核读 Floer 理论其余章节。"
+  },
+  {
+    "id": "martelli-geometric-topology-2025",
+    "authors": [
+      "Bruno Martelli"
+    ],
+    "title": "An Introduction to Geometric Topology — Version 4",
+    "year": 2025,
+    "url": "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§10.1.1，pp.305–306",
+      "§11.2.3，pp.348–349",
+      "§11.3.1–11.3.3，pp.355–358",
+      "§11.3.5–11.3.6，pp.359–360"
+    ],
+    "supports": [
+      "外部同调与首选纬线",
+      "Dehn 填充、零与无穷斜率",
+      "手术同调与 Lickorish–Wallace 证明路线"
+    ],
+    "lessonIds": [
+      "alex-unit",
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "exterior-peripheral",
+      "framed-link-homology"
+    ],
+    "nodeIds": [
+      "dehn-filling",
+      "knot-exterior",
+      "linking-matrix",
+      "meridian-longitude",
+      "surgery-group",
+      "surgery-homology",
+      "surgery-trace"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读 Pisa 作者 PDF，版权页标 Version4 of September2025；496个PDF页，印刷正文488页。实际读取本记录列出的段落，不把主页旧页数当作版本证据。课程只内化低维构造部分，不声称覆盖全书几何化。"
+  },
+  {
+    "id": "sage-matrices-smith-reference",
+    "authors": [
+      "SageMath Developers"
+    ],
+    "title": "SageMath Reference Manual — Integer matrices: smith_form",
+    "year": "10.10",
+    "url": "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form",
+    "readStatus": "read",
+    "locators": [
+      "Matrix_integer_dense.smith_form()：接口、UAV=D 与3×3示例"
+    ],
+    "supports": [
+      "整数 Smith 输出约定与独立标准形算例"
+    ],
+    "lessonIds": [
+      "framed-link-homology"
+    ],
+    "nodeIds": [
+      "hopf-surgery-homology",
+      "singular-surgery-homology",
+      "smith-normal-form"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读官方在线矩阵文档的 smith_form 方法及 range(9) 的3×3示例；本项目另给出奇异情形的自由部分证明，不照搬文档中对“finite”一词的泛化表述。"
+  },
+  {
+    "id": "uzh-fox-calculus-2018",
+    "authors": [
+      "苏黎世大学 MAT723 课程讲义"
+    ],
+    "title": "Introduction to Knot Theory — 4.1 Fox calculus",
+    "year": 2018,
+    "url": "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§4.1，Definitions 4.1、4.4、Example 4.5、Proposition 4.6，PDF pp.1–2",
+      "Definition 4.9，pp.3–4；Observation 4.17，pp.8–9"
+    ],
+    "supports": [
+      "群环、Fox导数与关系矩阵的标准定义",
+      "正负共轭关系的微分；符号依本项目重新推导"
+    ],
+    "lessonIds": [
+      "alexander-module",
+      "diagram-wirtinger",
+      "fox-alexander-matrix",
+      "fox-calculus"
+    ],
+    "nodeIds": [
+      "alexander-matrix",
+      "alexander-module",
+      "fox-derivative",
+      "fox-fundamental-identity",
+      "fox-product-rule",
+      "fox-wirtinger-row",
+      "group-ring"
+    ],
+    "licenseNote": "仅链接原文；课程、证明与排版为原创组织，不随包分发该PDF或其图片。",
+    "readNote": "2026-12-04实际核读所列PDF正文。扉页日期为16/04/2018，URL位于fs19课程目录；官方2019课程名录显示任课教师Krzysztof Putyra，但此PDF未单独署名，作者栏不推断个人作者。原文存在若干排印/索引笔误，项目按关系字独立推导而不逐字照录。未声称运行第三方软件。"
+  },
+  {
+    "id": "ozsvath-stipsicz-szabo-grid-book",
+    "authors": [
+      "Peter S. Ozsváth",
+      "András I. Stipsicz",
+      "Zoltán Szabó"
+    ],
+    "title": "Grid Homology for Knots and Links — author preliminary version",
+    "year": null,
+    "url": "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.4.1，印刷 pp.29–30，Theorem 2.4.16",
+      "§11.5–11.5.1，印刷 pp.199–202，Theorem 11.5.5、Corollary 11.5.6"
+    ],
+    "supports": [
+      "Fox矩阵、子式与Alexander不变量的联系",
+      "甲板作用与绝对/相对Alexander模的区别"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit",
+      "alexander-module",
+      "fox-alexander-matrix",
+      "fox-calculus",
+      "read-diagram"
+    ],
+    "nodeIds": [
+      "alexander-cofactor-theorem",
+      "alexander-matrix",
+      "alexander-module"
+    ],
+    "licenseNote": "作者公开预版声明禁止未经许可改编或转载原稿；这里只链接来源并提供独立原创数学讲解，不附第三方全文或图片。",
+    "readNote": "2026-12-04实际核读作者Princeton公开预版的题名、作者及指定段落。只记录本次读取版本的章节和印刷页，不猜测PDF发布日期，也不把书中未证明而转引的结论声称为本项目完整机证。书中Jacobi矩阵有行列转置约定；本项目始终行标关系、列标生成元，链映射用Jᵀ。"
+  },
+  {
+    "id": "cha-geometric-topology-2026",
+    "authors": [
+      "Jae Choon Cha"
+    ],
+    "title": "Math 422 Introduction to Geometric Topology — Spring 2026",
+    "year": 2026,
+    "url": "https://gt.postech.ac.kr/~jccha/intro-geom-top-2026-spring/",
+    "readStatus": "metadata-only",
+    "locators": [
+      "官方索引：Chapter6自由群与表示；Chapter7 van Kampen；Chapter10 Wirtinger；Chapter11 Alexander"
+    ],
+    "supports": [
+      "列为后续逐章补读路线，不作为尚未核读证明的依据"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "仅链接官方课程，不分发讲义或图片。",
+    "readNote": "2026-12-04官方搜索索引核对章节目录和春季版本；直接打开课程首页及Chapter6/10/11正文返回访问错误，故本记录仅题录，不计已核读，不在证明正文作为依据。不能把其Chapter11默认说成Fox–Laurent余子式路线。"
+  },
+  {
+    "id": "bar-natan-van-der-veen-gaussian-2023",
+    "authors": [
+      "Dror Bar-Natan",
+      "Roland van der Veen"
+    ],
+    "title": "Perturbed Gaussian generating functions for universal knot invariants — author draft",
+    "year": 2023,
+    "url": "https://katlas.math.toronto.edu/drorbn/AcademicPensieve/Projects/PG/PG@240212.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§8.4，印刷pp.43–44：八字结固定Seifert矩阵；p.44 Equation(22)"
+    ],
+    "supports": [
+      "八字结固定Seifert矩阵[[-1,0],[-1,1]]及规范Alexander值−t+3−t⁻¹"
+    ],
+    "lessonIds": [
+      "alex-minor"
+    ],
+    "nodeIds": [],
+    "licenseNote": "仅链接作者稿；本项目手算、中文讲解与排版为原创，不随包分发原PDF或图片。",
+    "readNote": "2026-12-04实际核读作者稿标题、作者、扉页日期December16,2023及§8.4pp.43–44。文件快照名PG@240212与稿内日期分别记录，不混作出版日期。只将本次核读用于固定八字Seifert例，不声称已核读或验证整篇新的量子拓扑构造。"
+  },
+  {
+    "id": "cha-knot-theory-ch10-2026",
+    "authors": [
+      "Jae Choon Cha"
+    ],
+    "title": "POSTECH Math 422 Lecture Notes — Chapter 10: Knots",
+    "year": 2026,
+    "url": "https://gt.postech.ac.kr/~jccha/math422-chapter-10-2026-spring/",
+    "readStatus": "read",
+    "locators": [
+      "Theorem10.1：Wirtinger presentation及上半空间补空间证明",
+      "One of the Wirtinger relators can always be eliminated；穿孔盘切开及共轭关系身份、Addendum to Theorem10.1"
+    ],
+    "supports": [
+      "正则图Wirtinger呈示的实际补空间分解",
+      "任一标准交叉关系在其余关系正规闭包中的一般证明"
+    ],
+    "lessonIds": [],
+    "nodeIds": [
+      "wirtinger-presentation"
+    ],
+    "licenseNote": "只链接作者POSTECH机构页面；本项目证明、图与代码原创，不附原文全文、截图或第三方原图。",
+    "readNote": "2026-12-05使用官方作者页面的网页索引正文实际核读Theorem10.1证明、figure-eight关系身份及其后一般穿孔盘证明至Addendum。直接open该URL失败，搜索服务返回了上述完整指定段落；没有声称直接下载成功或通读全部课程。2026课程主页与Teaching页交叉确认课程/作者。2018同作者相关讲义只作版本辨识，不重复计为另一核读作品。"
+  }
+]

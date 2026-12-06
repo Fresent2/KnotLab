@@ -1,0 +1,313 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 9 tests using 1 worker
+
+(node:30) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/editable-invariant-routes.spec.ts:16:1 › a mouse-drawn knot supplies both current routes, and edit, undo, redo and a new same-geometry handoff revoke the old ledger (474ms)
+(node:122) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  2 tests/e2e/editable-invariant-routes.spec.ts:67:1 › current zero-crossing and one-crossing diagrams expose their actual empty minors, while a link keeps only Jones (366ms)
+(node:214) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 tests/e2e/editable-invariant-routes.spec.ts:92:1 › a real 12-crossing upload renders bounded pages, all original labels and a certificate limit at 390px in both themes (307ms)
+(node:306) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  4 tests/e2e/editable-invariant-routes.spec.ts:123:1 › unknown crossings never create a current route input, and later real file reads cannot overwrite a newer import (449ms)
+(node:398) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  5 tests/e2e/editable-invariant-routes.spec.ts:159:1 › cancellation and a new equal-geometry intent cannot receive a held old real Worker result (408ms)
+(node:490) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  6 tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance (385ms)
+(node:583) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  7 tests/e2e/invariant-routes.spec.ts:25:1 › Fox words, negative prefixes and matrix/minor cells locate the same actual crossing and generator arc (405ms)
+(node:675) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  8 tests/e2e/invariant-routes.spec.ts:52:1 › the four Kauffman panels preserve exact outside wiring and distinguish rule calculations from a general evaluator (404ms)
+(node:767) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  9 tests/e2e/invariant-routes.spec.ts:72:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit (325ms)
+
+
+  1) tests/e2e/editable-invariant-routes.spec.ts:16:1 › a mouse-drawn knot supplies both current routes, and edit, undo, redo and a new same-geometry handoff revoke the old ledger 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#draw
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#draw", waiting until "load"
+
+
+      16 | test('a mouse-drawn knot supplies both current routes, and edit, undo, redo and a new same-geometry handoff revoke the old ledger', async ({ page }, info) => {
+      17 |   test.setTimeout(90_000);
+    > 18 |   await page.goto('/#draw');
+         |              ^
+      19 |   await drawTrefoilByMouse(page);
+      20 |   const curve = await drawingStudio(page).getByTestId('drawing-curve').getAttribute('d');
+      21 |   await send(page);
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/editable-invariant-routes.spec.ts:18:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--c8ed2-ndoff-revoke-the-old-ledger/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--c8ed2-ndoff-revoke-the-old-ledger/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--c8ed2-ndoff-revoke-the-old-ledger/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--c8ed2-ndoff-revoke-the-old-ledger/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/editable-invariant-routes.spec.ts:67:1 › current zero-crossing and one-crossing diagrams expose their actual empty minors, while a link keeps only Jones 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#draw?example=unknot
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#draw?example=unknot", waiting until "load"
+
+
+      66 |
+      67 | test('current zero-crossing and one-crossing diagrams expose their actual empty minors, while a link keeps only Jones', async ({ page }, info) => {
+    > 68 |   await page.goto('/#draw?example=unknot'); await send(page);
+         |              ^
+      69 |   await expect(routes(page).getByTestId('ir-jones-result').locator('annotation')).toHaveText('1');
+      70 |   await expect(routes(page).getByRole('group', { name: '定位原图交叉' }).getByRole('button')).toHaveCount(0);
+      71 |   await expect(routes(page).getByText('空选择', { exact: false }).first()).toBeVisible();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/editable-invariant-routes.spec.ts:68:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests/e2e/editable-invariant-routes.spec.ts:92:1 › a real 12-crossing upload renders bounded pages, all original labels and a certificate limit at 390px in both themes 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#draw
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#draw", waiting until "load"
+
+
+      93 |   test.setTimeout(90_000);
+      94 |   await page.setViewportSize({ width: 390, height: 844 });
+    > 95 |   await page.goto('/#draw');
+         |              ^
+      96 |   await drawingStudio(page).getByLabel('导入自定义纽结文件').setInputFiles({ name: 'twelve-crossings.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(twelveCrossingDrawing())) });
+      97 |   await expect(drawingStudio(page).getByTestId('drawing-validation')).toContainText('图已通过检查'); await send(page);
+      98 |   await expect(routes(page).getByTestId('ir-jones-result')).toBeVisible();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/editable-invariant-routes.spec.ts:95:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests/e2e/editable-invariant-routes.spec.ts:123:1 › unknown crossings never create a current route input, and later real file reads cannot overwrite a newer import 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#draw?example=trefoil
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#draw?example=trefoil", waiting until "load"
+
+
+      130 |     File.prototype.text = async function () { const text = await actual.call(this); await new Promise<void>(resolve => queued.push(resolve)); return text; };
+      131 |   });
+    > 132 |   await page.goto('/#draw?example=trefoil'); await send(page);
+          |              ^
+      133 |   await expect(routes(page).getByTestId('ir-jones-result')).toBeVisible(); await edit(page);
+      134 |   const input = drawingStudio(page).getByLabel('导入自定义纽结文件');
+      135 |   const unknown = { ...makeDrawingExample('trefoil'), choices: {} };
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/editable-invariant-routes.spec.ts:132:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--944cc-ot-overwrite-a-newer-import/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--944cc-ot-overwrite-a-newer-import/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--944cc-ot-overwrite-a-newer-import/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--944cc-ot-overwrite-a-newer-import/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) tests/e2e/editable-invariant-routes.spec.ts:159:1 › cancellation and a new equal-geometry intent cannot receive a held old real Worker result 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#draw?example=trefoil
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#draw?example=trefoil", waiting until "load"
+
+
+      174 |   const count = () => page.evaluate(() => (window as unknown as { __routeWorkers: { keys: string[] } }).__routeWorkers.keys.length);
+      175 |   const release = (index: number) => page.evaluate(index => (window as unknown as { __routeWorkers: { release: (index: number) => void } }).__routeWorkers.release(index), index);
+    > 176 |   await page.goto('/#draw?example=trefoil'); await send(page); await expect.poll(count).toBe(1);
+          |              ^
+      177 |   await routes(page).getByRole('button', { name: '取消计算', exact: true }).click(); await release(0);
+      178 |   await expect(routes(page)).toContainText('计算已取消'); await expect(routes(page).getByTestId('ir-jones-result')).toHaveCount(0);
+      179 |   await routes(page).getByRole('button', { name: '重新计算', exact: true }).click(); await expect.poll(count).toBe(2);
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/editable-invariant-routes.spec.ts:176:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--09fc8-held-old-real-Worker-result/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--09fc8-held-old-real-Worker-result/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--09fc8-held-old-real-Worker-result/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/editable-invariant-routes--09fc8-held-old-real-Worker-result/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#invariants
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#invariants", waiting until "load"
+
+
+      2 |
+      3 | test('one original trefoil supplies eight clickable Jones states and exact term provenance', async ({ page }, testInfo) => {
+    > 4 |   await page.goto('/#invariants');
+        |              ^
+      5 |   const app = page.getByTestId('invariant-routes');
+      6 |   await expect(app.getByTestId('ir-jones-result')).toBeVisible();
+      7 |   await expect(app.getByTestId('ir-alexander-result')).toBeVisible();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/invariant-routes.spec.ts:4:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) tests/e2e/invariant-routes.spec.ts:25:1 › Fox words, negative prefixes and matrix/minor cells locate the same actual crossing and generator arc 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#invariants
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#invariants", waiting until "load"
+
+
+      24 |
+      25 | test('Fox words, negative prefixes and matrix/minor cells locate the same actual crossing and generator arc', async ({ page }, testInfo) => {
+    > 26 |   await page.goto('/#invariants');
+         |              ^
+      27 |   const app = page.getByTestId('invariant-routes');
+      28 |   await app.getByRole('navigation', { name: '不变量路线' }).getByRole('button', { name: 'Alexander 路线', exact: true }).click();
+      29 |   const steps = app.getByRole('navigation', { name: 'Alexander步骤' });
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/invariant-routes.spec.ts:26:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) tests/e2e/invariant-routes.spec.ts:52:1 › the four Kauffman panels preserve exact outside wiring and distinguish rule calculations from a general evaluator 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#invariants
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#invariants", waiting until "load"
+
+
+      51 |
+      52 | test('the four Kauffman panels preserve exact outside wiring and distinguish rule calculations from a general evaluator', async ({ page }, testInfo) => {
+    > 53 |   await page.goto('/#invariants');
+         |              ^
+      54 |   const app = page.getByTestId('invariant-routes');
+      55 |   await app.getByRole('navigation', { name: '不变量路线' }).getByRole('button', { name: '二元 Kauffman', exact: true }).click();
+      56 |   const panels = app.locator('.ir-four-diagrams svg');
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/invariant-routes.spec.ts:53:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) tests/e2e/invariant-routes.spec.ts:72:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4193/#invariants
+    Call log:
+      - navigating to "http://127.0.0.1:4193/#invariants", waiting until "load"
+
+
+      72 | test('mobile routes contain their formulas and preserve the selected Fox cell across a proof visit', async ({ page }, testInfo) => {
+      73 |   await page.setViewportSize({ width: 390, height: 844 });
+    > 74 |   await page.goto('/#invariants');
+         |              ^
+      75 |   const app = page.getByTestId('invariant-routes');
+      76 |   await app.getByRole('navigation', { name: '不变量路线' }).getByRole('button', { name: 'Alexander 路线', exact: true }).click();
+      77 |   await app.getByRole('navigation', { name: 'Alexander步骤' }).getByRole('button', { name: /Alexander 矩阵/ }).click();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/invariant-routes.spec.ts:74:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/editable-route-dev/current-input-v2/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9 failed
+    tests/e2e/editable-invariant-routes.spec.ts:16:1 › a mouse-drawn knot supplies both current routes, and edit, undo, redo and a new same-geometry handoff revoke the old ledger 
+    tests/e2e/editable-invariant-routes.spec.ts:67:1 › current zero-crossing and one-crossing diagrams expose their actual empty minors, while a link keeps only Jones 
+    tests/e2e/editable-invariant-routes.spec.ts:92:1 › a real 12-crossing upload renders bounded pages, all original labels and a certificate limit at 390px in both themes 
+    tests/e2e/editable-invariant-routes.spec.ts:123:1 › unknown crossings never create a current route input, and later real file reads cannot overwrite a newer import 
+    tests/e2e/editable-invariant-routes.spec.ts:159:1 › cancellation and a new equal-geometry intent cannot receive a held old real Worker result 
+    tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance 
+    tests/e2e/invariant-routes.spec.ts:25:1 › Fox words, negative prefixes and matrix/minor cells locate the same actual crossing and generator arc 
+    tests/e2e/invariant-routes.spec.ts:52:1 › the four Kauffman panels preserve exact outside wiring and distinguish rule calculations from a general evaluator 
+    tests/e2e/invariant-routes.spec.ts:72:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit 

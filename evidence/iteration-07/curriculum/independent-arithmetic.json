@@ -1,0 +1,163 @@
+{
+  "scope": "Independent finite example arithmetic; no TypeScript production calls, no universal theorem or human trial claim.",
+  "input": "data/knowledge/iteration-07/figure-fixtures.json",
+  "inputSha256": "19164685c9315ccae3ccf9d01abfc7d2b90670e7a4da59ffcd27624b0849a8f2",
+  "checks": [
+    {
+      "name": "actual intermediate collision",
+      "time": "1/2",
+      "point": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "name": "actual near-degenerate rational margin",
+      "sineSquaredExact": "24519928653854220747377622193441/12259964326927110866866800737131127323170660355091010849",
+      "threshold": "1/100000000000000000000",
+      "isCollisionClaim": false
+    },
+    {
+      "name": "barycentric time recovery",
+      "exerciseSolution": {
+        "s": "1/2",
+        "time": "3/4"
+      }
+    },
+    {
+      "name": "local rational crossing parameters, depths and CCW ports",
+      "result": {
+        "kind": "crossing",
+        "parameters": [
+          "1/2",
+          "1/2"
+        ],
+        "xy": [
+          "0",
+          "0"
+        ],
+        "depthDifference": "2",
+        "determinant": "16"
+      }
+    },
+    {
+      "name": "complete local pair enumeration",
+      "pairs": [
+        {
+          "pair": [
+            "a",
+            "b"
+          ],
+          "kind": "crossing",
+          "parameters": [
+            "1/4",
+            "1/2"
+          ],
+          "xy": [
+            "-1",
+            "0"
+          ],
+          "depthDifference": "2",
+          "determinant": "8"
+        },
+        {
+          "pair": [
+            "a",
+            "c"
+          ],
+          "kind": "crossing",
+          "parameters": [
+            "3/4",
+            "1/2"
+          ],
+          "xy": [
+            "1",
+            "0"
+          ],
+          "depthDifference": "2",
+          "determinant": "8"
+        },
+        {
+          "pair": [
+            "b",
+            "c"
+          ],
+          "kind": "parallel-disjoint"
+        }
+      ]
+    },
+    {
+      "name": "lifted-cell-boundary independent word-chain computation",
+      "heights": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "row": [
+        {
+          "0": -1
+        },
+        {
+          "1": 1
+        },
+        {
+          "0": 1,
+          "1": -1
+        }
+      ]
+    },
+    {
+      "name": "fox-prefix-lift independent word-chain computation",
+      "heights": [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "row": [
+        {
+          "0": -1
+        },
+        {
+          "-1": 1
+        },
+        {
+          "-1": -1,
+          "0": 1
+        }
+      ]
+    },
+    {
+      "name": "kernel coordinates and trefoil determinant",
+      "raw": {
+        "0": 1,
+        "1": -1,
+        "2": 1
+      },
+      "normalized": {
+        "-1": 1,
+        "0": -1,
+        "1": 1
+      }
+    },
+    {
+      "name": "given-matrix basis-change exercise only",
+      "newMatrix": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "geometricPairingComputed": false
+    }
+  ],
+  "passed": 9
+}

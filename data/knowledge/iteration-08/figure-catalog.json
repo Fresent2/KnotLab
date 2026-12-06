@@ -1,0 +1,588 @@
+{
+  "format": "KnotLab-invariant-figure-catalog",
+  "version": 1,
+  "generator": "scripts/export-invariant-figures.mjs",
+  "rendering": "Vite SSR loads the actual React component; rendering adds only standalone XML, dimensions, description and fixed light-theme drawing CSS.",
+  "sourceFiles": [
+    {
+      "path": "scripts/export-invariant-figures.mjs",
+      "sha256": "a0d76b85ccf1da0a8c0dfefc8c260305ab6ef6e75f53cf930ca19c55b7741380"
+    },
+    {
+      "path": "apps/web/src/components/InvariantRoutes.tsx",
+      "sha256": "884416e796cfd51aa82c93164f0c5902fae4c4bf47cac43c77f900b823f84b5d"
+    },
+    {
+      "path": "apps/web/src/components/invariant-route-model.ts",
+      "sha256": "36e4e4a0f8ac677759152c7a7f7ed836a06e845007498fb87d5e7af9a9624df5"
+    },
+    {
+      "path": "apps/web/src/components/invariant-routes.css",
+      "sha256": "8f99da12961a7c669944240d1c068d1a98a79b5793bf355695831ee4bcd396d8"
+    },
+    {
+      "path": "apps/web/src/style.css",
+      "sha256": "ce507e73e008681998fff72187edcf776c94144eb232551c4b0071eedcf1e269"
+    }
+  ],
+  "convention": {
+    "ports": "0 NE, 1 NW, 2 SW, 3 SE; counterclockwise in the mathematical plane, with SVG y reversed.",
+    "outsidePairs": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "crossingDirectionsWhenOriented": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "crossingSign": "det(v_over,v_under) in the mathematical plane; signs apply only after the stated directions are supplied.",
+    "relation": "Λ₊+Λ₋=z(Λ₀+Λ∞); this is the original sum convention, not the Dubrovnik difference convention.",
+    "normalization": "F=a^(−w)Λ, with explicit positive/negative curl laws for the coefficient examples."
+  },
+  "structuralReview": {
+    "count": 6,
+    "unoriented": 4,
+    "oriented": 2,
+    "identicalOutsideMarkup": true,
+    "arrowsOnlyWhenOriented": true,
+    "closureCounts": {
+      "crossing": 1,
+      "zero": 1,
+      "infinity": 2
+    },
+    "independentMathReview": "evidence/iteration-08/lean/route-math-finite-checks.json",
+    "limits": "These structural and finite-example checks do not prove a general geometric invariant or automatic natural-language/Lean semantic equivalence."
+  },
+  "figures": [
+    {
+      "id": "kauffman-local-over02",
+      "title": "二元 Kauffman：对径股 (0,2) 上穿",
+      "input": {
+        "kind": "over02",
+        "oriented": false
+      },
+      "path": "figures/iteration-08/kauffman-local-over02.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "closedComponents": 1,
+      "crossingOverPair": [
+        0,
+        2
+      ],
+      "orientation": null,
+      "mathematicalMeaning": "原始无向和式中的一种交叉；(0,2) 上穿、(1,3) 下穿。沿指定共同方向取向时符号为正；此无向图本身不附加取向。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "8fa0ca95f0c49aac97269608fef1bc7884898eb1ec2da65767e2fffd00e13467",
+      "sha256": "4237ca0825493271476eff5432970e123afd46ac34463d0b368981c729773708"
+    },
+    {
+      "id": "kauffman-local-over13",
+      "title": "二元 Kauffman：对径股 (1,3) 上穿",
+      "input": {
+        "kind": "over13",
+        "oriented": false
+      },
+      "path": "figures/iteration-08/kauffman-local-over13.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "closedComponents": 1,
+      "crossingOverPair": [
+        1,
+        3
+      ],
+      "orientation": null,
+      "mathematicalMeaning": "原始无向和式中的另一种交叉；(1,3) 上穿、(0,2) 下穿。沿指定共同方向取向时符号为负；此无向图本身不附加取向。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "ad31b147a28a9cbeba250f661a93c1bdef2d39ad365ae18ff570d4cbc5e782d1",
+      "sha256": "9085e481ec45af9f7893c8c54bf2b978bec6db71c2efc2137bdaa43f1a9bf2c9"
+    },
+    {
+      "id": "kauffman-local-zero",
+      "title": "二元 Kauffman：0 平滑",
+      "input": {
+        "kind": "zero",
+        "oriented": false
+      },
+      "path": "figures/iteration-08/kauffman-local-zero.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "closedComponents": 1,
+      "crossingOverPair": null,
+      "orientation": null,
+      "mathematicalMeaning": "盘内配对为 (0,1)、(2,3)，与相同盘外配对闭合后得到一个圆。平滑图不强加原交叉的入出箭头。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "4efbcde07987fb3731fe38be1342dcfe1e5fef927669abd44fb97dddbe935ed0",
+      "sha256": "18f673f43d3c9231933916adf065915a21d0d8dbbb05e319dd9ede28fa89e41e"
+    },
+    {
+      "id": "kauffman-local-infinity",
+      "title": "二元 Kauffman：∞ 平滑",
+      "input": {
+        "kind": "infinity",
+        "oriented": false
+      },
+      "path": "figures/iteration-08/kauffman-local-infinity.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "closedComponents": 2,
+      "crossingOverPair": null,
+      "orientation": null,
+      "mathematicalMeaning": "盘内配对为 (0,3)、(1,2)，与相同盘外配对闭合后得到两个圆。平滑图不强加原交叉的入出箭头。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "6dc91a15cee5e4fedbb00f5974d79499307917a6c78d6f1deaafe6a28bffe14f",
+      "sha256": "c4ef403c7bcf2856841e064e119e231efe06bbe750788a7300824c0859ba3428"
+    },
+    {
+      "id": "kauffman-curl-positive",
+      "title": "二元 Kauffman：有向正卷曲",
+      "input": {
+        "kind": "over02",
+        "oriented": true
+      },
+      "path": "figures/iteration-08/kauffman-curl-positive.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "closedComponents": 1,
+      "crossingOverPair": [
+        0,
+        2
+      ],
+      "orientation": {
+        "inside": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "outside": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "sign": 1
+      },
+      "mathematicalMeaning": "内部沿 2→0、3→1，外部沿 0→3、1→2 形成同一个有向圆；(0,2) 上穿，数学坐标 det(上穿,下穿)>0。所引卷曲律给定 Λ=a，w=1，条件归一化为 a⁻¹a=1。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "c540d8c8bea38c30b5616e440a55312ffa1d1b14db43e8a73c42b160eee82dd8",
+      "sha256": "be45cd9a15b29681fc0ee4ca55bc741128eee65c961c26d3f5d1b432cd4ebb84"
+    },
+    {
+      "id": "kauffman-curl-negative",
+      "title": "二元 Kauffman：有向负卷曲",
+      "input": {
+        "kind": "over13",
+        "oriented": true
+      },
+      "path": "figures/iteration-08/kauffman-curl-negative.svg",
+      "width": 720,
+      "height": 720,
+      "viewBox": [
+        0,
+        0,
+        180,
+        180
+      ],
+      "portCoordinates": [
+        [
+          136,
+          44
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          44,
+          136
+        ],
+        [
+          136,
+          136
+        ]
+      ],
+      "outsidePairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "insidePairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "closedComponents": 1,
+      "crossingOverPair": [
+        1,
+        3
+      ],
+      "orientation": {
+        "inside": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "outside": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "sign": -1
+      },
+      "mathematicalMeaning": "内部沿 2→0、3→1，外部沿 0→3、1→2 形成同一个有向圆；(1,3) 上穿，数学坐标 det(上穿,下穿)<0。所引卷曲律给定 Λ=a⁻¹，w=−1，条件归一化为 aa⁻¹=1。",
+      "generator": {
+        "script": "scripts/export-invariant-figures.mjs",
+        "component": "apps/web/src/components/InvariantRoutes.tsx",
+        "export": "KauffmanLocalFigure",
+        "renderer": "react-dom/server.renderToStaticMarkup"
+      },
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration08",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-regular-isotopy-1990"
+        ],
+        "note": "The original project component creates every path; no source figure or screenshot is traced."
+      },
+      "scope": "固定四端口教学闭合例。配对和箭头来自同一页面生成器；不构造任意图的二元 Kauffman 多项式，也不提供当前输入的二元 Lean 证书。",
+      "reactSvgSha256": "c933c09fc2db3f2e002545f1d094382a5778814c3904067e7ef6438358dbe016",
+      "sha256": "ed91528f32d57c8181fe3413314e6de864bb71b4acdce37542b4abd76bac0c41"
+    }
+  ]
+}

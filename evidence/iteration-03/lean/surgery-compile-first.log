@@ -1,0 +1,37 @@
+KnotLab/Surgery.lean:27:8: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]̵[̲m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+KnotLab/Surgery.lean:27:18: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [mul_comm,̵ ̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+KnotLab/Surgery.lean:40:4: error: Type mismatch: After simplification, term
+  h'
+ has type
+  x * (y * x) = y * (x * (y * (x⁻¹ * x)))
+but is expected to have type
+  x * (y * x) = y * (x * y)
+KnotLab/Surgery.lean:67:29: error: unexpected token 'λ'; expected ')'
+KnotLab/Surgery.lean:93:54: error: failed to synthesize
+  Decidable ¬Primitive 2 4
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+KnotLab/Surgery.lean:96:49: error: failed to synthesize
+  Decidable (Primitive 5 2)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+KnotLab/Surgery.lean:105:27: error: unexpected token 'λ'; expected ')'
+KnotLab/Surgery.lean:109:28: error: unexpected token 'λ'; expected ')'
+KnotLab/Surgery.lean:139:4: error: Type mismatch: After simplification, term
+  h'
+ has type
+  x = y + x + y - x - y
+but is expected to have type
+  x = y

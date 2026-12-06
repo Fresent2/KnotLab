@@ -1,0 +1,43 @@
+{
+  "phase": "source-directory release candidate",
+  "verifiedAt": "2026-12-04T15:02:25.600243+00:00",
+  "unit": {
+    "passed": 279,
+    "files": 19,
+    "skipped": 0
+  },
+  "productionBrowser": {
+    "passed": 123,
+    "failed": 0,
+    "skipped": 0
+  },
+  "staticBrowser": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0
+  },
+  "screenshots": 23,
+  "lean": {
+    "buildJobs": 3021,
+    "declarations": 410,
+    "theorems": 246,
+    "axiomWhitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "foxCLI": {
+    "accepted": 9,
+    "rejected": 33
+  },
+  "foxHTTP": {
+    "accepted": 9,
+    "leanRejected": 19,
+    "transportRejected": 14,
+    "mocked": false,
+    "productionPreview": true
+  },
+  "humanParticipants": 0,
+  "independentExtraction": "Not yet counted; recorded separately after actual completion"
+}

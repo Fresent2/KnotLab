@@ -1,0 +1,68 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs
+
+Validated 85 knowledge nodes, 229 edges, 416 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 40 read works; 40 cited in lesson/entry text; 1 metadata-only.
+{
+  "summary": {
+    "registryRecords": 106,
+    "independentTeachingTheorems": 100,
+    "instanceRecords": 6,
+    "naturalComplete": 90,
+    "leanComplete": 48,
+    "dualComplete": 48,
+    "partialFormalization": 13,
+    "awaitingFormalization": 29,
+    "proofIncomplete": 10,
+    "byStatus": {
+      "A": 48,
+      "B": 13,
+      "C": 29,
+      "D": 10,
+      "E": 6
+    },
+    "dualCoveragePercent": 48,
+    "naturalProofsWithOpenDependencies": 4
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 15,
+    "newDualProofs": 9,
+    "naturalCompletionsWithExistingLean": [
+      "seam-component-count",
+      "seam-boundary-partner",
+      "seam-planarity",
+      "seam-associativity",
+      "r2-universal-expansion",
+      "annular-state-sum",
+      "port-circle-count",
+      "port-annular-count",
+      "smoothing-state-check"
+    ],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 6,
+    "newLeanTheorems": 5
+  },
+  "courseClaims": 127
+}
+Wrote Iteration06 coverage: 100 teaching theorems, 90 natural, 48 dual; historical reports preserved.
+Wrote authored proof audit for 100 teaching records and exact Lean gaps.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 spatial:export
+> node scripts/export-spatial-casebook.mjs && node scripts/export-spatial-learning-cases.mjs
+
+1:00:56 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"exported","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+{"mode":"export","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"4d73e70499fc617c049b3d405a024f4a050e3af511ad22a76ad2daa64c4b7b81"}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 figures:export
+> node scripts/export-textbook-figures.mjs
+
+1:00:59 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}

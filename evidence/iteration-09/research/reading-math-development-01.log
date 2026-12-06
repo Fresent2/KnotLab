@@ -1,0 +1,118 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit --run tests/unit/reading-math.test.ts
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09
+
+ ❯ tests/unit/knowledge.test.ts (6 tests | 1 failed) 1415ms
+   ❯ published course and evidence contracts (6)
+     × every cited work is actually read and catalog page links match rendered citations 110ms
+ ❯ tests/unit/learning-paths.test.ts (8 tests | 2 failed) 192ms
+   ❯ seven-unit course contracts and actual case ledgers (8)
+     × provides the 14 content entry types and keeps incomplete topology proofs explicitly marked 11ms
+     × uses canonical theorem records and actually read source-to-section mappings 15ms
+ ❯ tests/unit/iteration09-preservation.test.ts (3 tests | 1 failed) 168ms
+   ❯ Iteration09 immutable08 preservation and honest scope (3)
+     × only improves the original cofactor claim, with no new teaching denominator or complete Lean claim 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/iteration09-preservation.test.ts > Iteration09 immutable08 preservation and honest scope > only improves the original cofactor claim, with no new teaching denominator or complete Lean claim
+AssertionError: expected [ 'mirror', 'r2-algebra', …(105) ] to deeply equal [ 'mirror', 'r2-algebra', …(105) ]
+
+- Expected
++ Received
+
+@@ -99,11 +99,11 @@
+    "free-word-normal-form",
+    "free-group-universal-property",
+    "presentation-universal-property",
+    "ambient-isotopy-complement-homeomorphism",
+    "writhe-regular-isotopy",
++   "fox-relator-consequence",
+    "alexander-cover-chain-model",
+    "alexander-boundary-kernel-basis",
+-   "fox-relator-consequence",
+    "laurent-integer-units",
+    "wirtinger-abelianization",
+  ]
+
+ ❯ tests/unit/iteration09-preservation.test.ts:23:43
+     21|   });
+     22|   test('only improves the original cofactor claim, with no new teachin…
+     23|     expect(registry.records.map(t=>t.id)).toEqual(previous.records.map…
+       |                                           ^
+     24|     for (const old of previous.records) {
+     25|       const current = registry.records.find(t=>t.id===old.id)!;
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every cited work is actually read and catalog page links match rendered citations
+AssertionError: fox-free-differential-calculus-ii-1954: expected [] to deeply equal [ 'alexander-cofactor-theorem', …(2) ]
+
+- Expected
++ Received
+
+- [
+-   "alexander-cofactor-theorem",
+-   "alexander-matrix",
+-   "fox-derivative",
+- ]
++ []
+
+ ❯ tests/unit/knowledge.test.ts:74:69
+     72|     for (const source of sources) {
+     73|       expect([...expected.get(source.id)!.lessons].sort(), source.id).…
+     74|       expect([...expected.get(source.id)!.nodes].sort(), source.id).to…
+       |                                                                     ^
+     75|     }
+     76|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  tests/unit/learning-paths.test.ts > seven-unit course contracts and actual case ledgers > provides the 14 content entry types and keeps incomplete topology proofs explicitly marked
+AssertionError: expected 'complete' to be 'conditional' // Object.is equality
+
+Expected: "conditional"
+Received: "complete"
+
+ ❯ tests/unit/learning-paths.test.ts:88:117
+     86|       expect(item.assessment).toContain('不认证所有数学证明完整');
+     87|       for (const id of item.markedOutlineSections) expect(lesson.secti…
+     88|       for (const id of item.markedConditionalSections) expect(lesson.s…
+       |                                                                                                                     ^
+     89|     }
+     90|     expect(byLesson.get('loops-and-gluing')!.sections!.find(s => s.id …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  tests/unit/learning-paths.test.ts > seven-unit course contracts and actual case ledgers > uses canonical theorem records and actually read source-to-section mappings
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/unit/learning-paths.test.ts:109:128
+    107|       }
+    108|       for (const title of map.workedExampleSteps) expect(lesson.worked…
+    109|       for (const question of map.exerciseQuestions) expect(lesson.exer…
+       |                                                                                                                                ^
+    110|       expect(map.supportScope).toContain('文献支持不等于形式化依赖');
+    111|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  3 failed | 29 passed (32)
+      Tests  4 failed | 397 passed (401)
+   Start at  23:16:01
+   Duration  6.84s (tests 73%, import 16%, transform 10%, worker 1%)
+
+    Isolate  32 workers spawned · ~310ms startup each (spawn + environment, per file)
+             at least ~929ms faster with isolate: false — reuses workers across files instead of one per file
+

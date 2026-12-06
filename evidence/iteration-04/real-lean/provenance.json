@@ -1,0 +1,25 @@
+{
+  "note": "The first production test used its inherited default Iteration-03 directory. Current artifacts were copied here and the four original Iteration-03 artifacts restored byte-for-byte from the input ZIP; test default now names Iteration-04.",
+  "files": [
+    {
+      "file": "http-receipts.json",
+      "iteration04Sha256": "81af53ccfb2a9609c151cda7571f327e526a65d8c7deaf2713b4b57ff99a9fb4",
+      "restoredIteration03Sha256": "5decd3c3310af04a3705eeef300586081c4c4b53b0960f9ebd56e05edc38cc01"
+    },
+    {
+      "file": "ui-smoothing-receipts.json",
+      "iteration04Sha256": "a99f675e81ecb9054dec04e894c7f478f9923c88a9963c1a77cc28faa87ec7d6",
+      "restoredIteration03Sha256": "a99f675e81ecb9054dec04e894c7f478f9923c88a9963c1a77cc28faa87ec7d6"
+    },
+    {
+      "file": "rii-accepted.png",
+      "iteration04Sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7",
+      "restoredIteration03Sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7"
+    },
+    {
+      "file": "aba-accepted.png",
+      "iteration04Sha256": "efbdc61f89e98c31da85bc7b50c72d213ad3c48c9ea68f7e67e15734bbe5aae5",
+      "restoredIteration03Sha256": "efbdc61f89e98c31da85bc7b50c72d213ad3c48c9ea68f7e67e15734bbe5aae5"
+    }
+  ]
+}

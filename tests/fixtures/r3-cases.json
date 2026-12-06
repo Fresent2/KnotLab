@@ -1,0 +1,7621 @@
+[
+  {
+    "name": "height-0-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-0-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "height-0-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-0-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": true,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":true,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "height-1-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-1-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          -2,
+          -1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 1,
+        "reverse": false,
+        "heights": [
+          0,
+          1,
+          2
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            -2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            -1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":false,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-1-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-1-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          -2,
+          -1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 1,
+        "reverse": true,
+        "heights": [
+          0,
+          1,
+          2
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            -1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            -2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":true,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-2-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-2-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          -1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 2,
+        "reverse": false,
+        "heights": [
+          2,
+          0,
+          1
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":false,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-2-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-2-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          -1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 2,
+        "reverse": true,
+        "heights": [
+          2,
+          0,
+          1
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":true,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-3-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-3-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          -2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 3,
+        "reverse": false,
+        "heights": [
+          1,
+          2,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":false,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-3-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-3-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          -2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 3,
+        "reverse": true,
+        "heights": [
+          1,
+          2,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":true,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "height-4-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-4-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          -2,
+          -1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          -1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 4,
+        "reverse": false,
+        "heights": [
+          1,
+          0,
+          2
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            -2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            -1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":false,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "height-4-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-4-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          -1,
+          2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          -2,
+          -1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 4,
+        "reverse": true,
+        "heights": [
+          1,
+          0,
+          2
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            -1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            -2,
+            -1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":true,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "height-5-forward-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-5-forward-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          -2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 5,
+        "reverse": false,
+        "heights": [
+          0,
+          2,
+          1
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            -2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            -1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":false,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "height-5-reverse-nonempty-context",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:height-5-reverse-nonempty-context",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          -1,
+          -2,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -1,
+          -2,
+          1,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 5,
+        "reverse": true,
+        "heights": [
+          0,
+          2,
+          1
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            -1,
+            -2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -1,
+            -2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":true,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "twelve-crossing-existing-budget",
+    "accepted": true,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:twelve-crossing-existing-budget",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          2,
+          1,
+          -1,
+          1,
+          2,
+          1,
+          -2,
+          -1,
+          2,
+          2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          2,
+          1,
+          -1,
+          2,
+          1,
+          2,
+          -2,
+          -1,
+          2,
+          2
+        ]
+      },
+      "move": {
+        "offset": 5,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            2,
+            1,
+            -1,
+            1,
+            2,
+            1,
+            -2,
+            -1,
+            2,
+            2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 21
+            },
+            {
+              "from": 23,
+              "to": 28
+            },
+            {
+              "from": 30,
+              "to": 32
+            },
+            {
+              "from": 34,
+              "to": 41
+            },
+            {
+              "from": 43,
+              "to": 44
+            },
+            {
+              "from": 46,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 25
+            },
+            {
+              "from": 27,
+              "to": 29
+            },
+            {
+              "from": 31,
+              "to": 36
+            },
+            {
+              "from": 38,
+              "to": 40
+            },
+            {
+              "from": 42,
+              "to": 45
+            },
+            {
+              "from": 47,
+              "to": 1
+            },
+            {
+              "from": 3,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 20
+            },
+            {
+              "from": 22,
+              "to": 24
+            },
+            {
+              "from": 26,
+              "to": 33
+            },
+            {
+              "from": 35,
+              "to": 37
+            },
+            {
+              "from": 39,
+              "to": 0
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            12,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            -2,
+            2,
+            1,
+            -1,
+            2,
+            1,
+            2,
+            -2,
+            -1,
+            2,
+            2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 20
+            },
+            {
+              "from": 22,
+              "to": 29
+            },
+            {
+              "from": 31,
+              "to": 32
+            },
+            {
+              "from": 34,
+              "to": 41
+            },
+            {
+              "from": 43,
+              "to": 44
+            },
+            {
+              "from": 46,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 21
+            },
+            {
+              "from": 23,
+              "to": 25
+            },
+            {
+              "from": 27,
+              "to": 36
+            },
+            {
+              "from": 38,
+              "to": 40
+            },
+            {
+              "from": 42,
+              "to": 45
+            },
+            {
+              "from": 47,
+              "to": 1
+            },
+            {
+              "from": 3,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 24
+            },
+            {
+              "from": 26,
+              "to": 28
+            },
+            {
+              "from": 30,
+              "to": 33
+            },
+            {
+              "from": 35,
+              "to": 37
+            },
+            {
+              "from": 39,
+              "to": 0
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            12,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:twelve-crossing-existing-budget\",\"before\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"after\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"move\":{\"offset\":5,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":21},{\"from\":23,\"to\":28},{\"from\":30,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":25},{\"from\":27,\"to\":29},{\"from\":31,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":20},{\"from\":22,\"to\":24},{\"from\":26,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":20},{\"from\":22,\"to\":29},{\"from\":31,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":21},{\"from\":23,\"to\":25},{\"from\":27,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":24},{\"from\":26,\"to\":28},{\"from\":30,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "equal-height-strands",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:equal-height-strands",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          2,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:equal-height-strands\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "wrong-strand-identities",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:wrong-strand-identities",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          0,
+          1,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:wrong-strand-identities\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[0,1,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "wrong-window-offset",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:wrong-window-offset",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 0,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:wrong-window-offset\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":0,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "different-exterior-with-valid-state",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:different-exterior-with-valid-state",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          -1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            -1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 1,
+        "contribution": [
+          [
+            5,
+            "1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:different-exterior-with-valid-state\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[-1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[-1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}"
+    }
+  },
+  {
+    "name": "cyclic-height-window-with-valid-states",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:cyclic-height-window-with-valid-states",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          -2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            -2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            1,
+            "1"
+          ],
+          [
+            5,
+            "2"
+          ],
+          [
+            9,
+            "1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:cyclic-height-window-with-valid-states\",\"before\":{\"strands\":3,\"word\":[1,1,-2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "wrong-before-circle-count",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:wrong-before-circle-count",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 3,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:wrong-before-circle-count\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "wrong-after-coefficient",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:wrong-after-coefficient",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:wrong-after-coefficient\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "incomplete-before-state",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:incomplete-before-state",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:incomplete-before-state\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "state-ledger-for-another-input",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:state-ledger-for-another-input",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:state-ledger-for-another-input\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "wrong-orientation",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:wrong-orientation",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "backward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:wrong-orientation\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"backward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "invalid-height-type",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 1,
+      "intent": "fixture:invalid-height-type",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 6,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:invalid-height-type\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":6,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  },
+  {
+    "name": "unknown-version",
+    "accepted": false,
+    "certificate": {
+      "kind": "braid.r3",
+      "version": 2,
+      "intent": "fixture:unknown-version",
+      "before": {
+        "strands": 3,
+        "word": [
+          1,
+          1,
+          2,
+          1,
+          -2
+        ]
+      },
+      "after": {
+        "strands": 3,
+        "word": [
+          1,
+          2,
+          1,
+          2,
+          -2
+        ]
+      },
+      "move": {
+        "offset": 1,
+        "heightType": 0,
+        "reverse": false,
+        "heights": [
+          2,
+          1,
+          0
+        ],
+        "strandIds": [
+          1,
+          0,
+          2
+        ],
+        "orientation": "forward"
+      },
+      "beforeState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            1,
+            2,
+            1,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "afterState": {
+        "kind": "bracket.state",
+        "version": 1,
+        "braid": {
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1,
+            2,
+            -2
+          ]
+        },
+        "diagram": {
+          "crossings": [
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 0,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "over": 1,
+              "incoming": [
+                true,
+                true,
+                false,
+                false
+              ]
+            }
+          ],
+          "arcs": [
+            {
+              "from": 2,
+              "to": 4
+            },
+            {
+              "from": 6,
+              "to": 13
+            },
+            {
+              "from": 15,
+              "to": 16
+            },
+            {
+              "from": 18,
+              "to": 5
+            },
+            {
+              "from": 7,
+              "to": 9
+            },
+            {
+              "from": 11,
+              "to": 0
+            },
+            {
+              "from": 3,
+              "to": 8
+            },
+            {
+              "from": 10,
+              "to": 12
+            },
+            {
+              "from": 14,
+              "to": 17
+            },
+            {
+              "from": 19,
+              "to": 1
+            }
+          ],
+          "isolatedCircles": 0
+        },
+        "choices": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "circles": 2,
+        "contribution": [
+          [
+            3,
+            "-1"
+          ],
+          [
+            7,
+            "-1"
+          ]
+        ]
+      },
+      "inputKey": "{\"kind\":\"braid.r3\",\"version\":2,\"intent\":\"fixture:unknown-version\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}"
+    }
+  }
+]

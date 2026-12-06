@@ -1,0 +1,12 @@
+{
+  "phase": "Staged only; not yet published",
+  "recordedUtc": "2026-12-06T06:43:34.712283+00:00",
+  "projectId": "appgprj_6b13b75d08a081919802535197bf4724",
+  "candidateSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "copiedDistFiles": 194,
+  "copiedDistBytes": 7978023,
+  "changedOrMissing": [],
+  "exactByteMatch": true,
+  "publicationClaimed": false
+}

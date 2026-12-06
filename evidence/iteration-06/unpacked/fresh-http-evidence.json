@@ -1,0 +1,67 @@
+{
+  "source": "independent v2 full production browser run",
+  "notCopiedFromBaseline": true,
+  "checkerBuiltDuringIndependentRun": true,
+  "files": [
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/http-receipts.json",
+      "originalMtimeUtc": "2026-12-04T17:36:33.833065+00:00",
+      "bytes": 89730,
+      "sha256": "759b8902864b23da22cf03b1e5e2238ab82ae7e65147e9ce92a19442f1a4afbc"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/mouse-unknot-receipt.json",
+      "originalMtimeUtc": "2026-12-04T17:36:35.709113+00:00",
+      "bytes": 3356,
+      "sha256": "0bc81513e8b8996e954e81431f8d1bfed8f85799a6d4629160e696a66b0a08a2"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/mouse-unknot-accepted.png",
+      "originalMtimeUtc": "2026-12-04T17:36:35.857117+00:00",
+      "bytes": 20522,
+      "sha256": "ca39a6311ce384f1bfad618eb2f410065f1a651239f194b1f30f5e6851e952e2"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/mouse-trefoil-accepted.png",
+      "originalMtimeUtc": "2026-12-04T17:36:38.321182+00:00",
+      "bytes": 94245,
+      "sha256": "3239da442fc5dcb53d088d244706cc83a3a32cc1c5d6dbfd8a2bb86893137066"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/mouse-trefoil-receipts.json",
+      "originalMtimeUtc": "2026-12-04T17:36:39.121202+00:00",
+      "bytes": 48112,
+      "sha256": "dfcf1152508054adae3bb4d8e601d239167803501b803a7092f11a072914b298"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/fox-http/mouse-ri-fox-receipts.json",
+      "originalMtimeUtc": "2026-12-04T17:36:41.377262+00:00",
+      "bytes": 7989,
+      "sha256": "751480fb5fe515a554a894104fb59b686d45039df009a44335e54884641274ed"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/real-lean-http/http-receipts.json",
+      "originalMtimeUtc": "2026-12-04T17:36:47.825430+00:00",
+      "bytes": 6314,
+      "sha256": "a255882255a89cf9204b8e4da4cd580c854543d78c154ecb6acbf35af9612c8f"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/real-lean-http/rii-accepted.png",
+      "originalMtimeUtc": "2026-12-04T17:36:51.013512+00:00",
+      "bytes": 23368,
+      "sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/real-lean-http/aba-accepted.png",
+      "originalMtimeUtc": "2026-12-04T17:36:53.501576+00:00",
+      "bytes": 48088,
+      "sha256": "a8e741b1442625cfef9d1d19341109bb38001d1f309d1b7482e0ced4975c7d94"
+    },
+    {
+      "path": "evidence/iteration-06/unpacked/real-lean-http/ui-smoothing-receipts.json",
+      "originalMtimeUtc": "2026-12-04T17:36:53.507457+00:00",
+      "bytes": 3575,
+      "sha256": "a99f675e81ecb9054dec04e894c7f478f9923c88a9963c1a77cc28faa87ec7d6"
+    }
+  ]
+}

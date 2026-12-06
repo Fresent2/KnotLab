@@ -1,0 +1,162 @@
+{
+  "mode": "pre-freeze-browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+  "startedUtc": "2026-12-05T15:27:47.719281+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/browser-artifacts/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T15:27:49.919438+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/current-evidence/pre-freeze-browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/current-evidence/pre-freeze-browser/r3-browser"
+      },
+      "endedUtc": "2026-12-05T15:42:19.783056+00:00",
+      "seconds": 869.864,
+      "exitCode": 1
+    }
+  ],
+  "passed": false,
+  "error": "production-e2e failed; raw output in /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/logs/production-e2e.log",
+  "endedUtc": "2026-12-05T15:42:19.786630+00:00",
+  "historicalEvidence": {
+    "inheritedFiles": 1961,
+    "changedOutputs": [
+      {
+        "path": "evidence/iteration-05/latex/course-dom-audit.json",
+        "inheritedSha256": "305dcd5b105fec99e1f89f5fa6b7c2c10e724688d43f3289c3cd48313095c17a",
+        "currentRunSha256": "286500dafe2755095acdcb049d7c74154f49e7738a5c421fc60d64b781348905",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-dom-audit.json",
+        "inheritedSha256": "27866c99d124f2e66b90730e92cb287eab33fbcc269e2ec2ea5a458dc1c3a17c",
+        "currentRunSha256": "1c3b8806e5e5fc01b82b7c657dd5448e98190d6e6fac563b0af2cbee946f5602",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-1440.png",
+        "inheritedSha256": "b747f9385e6018b8378c6c5d03033ca7f2883c99428c361eff560982f3936fd6",
+        "currentRunSha256": "46d300b8e06544882b74ed96484fac83739ea80ae1ee8e5e334db40dc916c6fd",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+        "inheritedSha256": "da27333ee606e268c163bd516574a634f296991a687570d7141459b449454acc",
+        "currentRunSha256": "e5765423daabfe7db956f1540203d7d347f1510e767c9c31a48bc199cd838537",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-1440.png",
+        "inheritedSha256": "ece15ca31160d8787f616231587e1dc15b426603e6232009bf223123cfef39d2",
+        "currentRunSha256": "4a52031555765684e28c2db16fefb4381cbe57d2ba71fe9e886219d02be0153d",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-390-dark.png",
+        "inheritedSha256": "79e64eba514083f1fcdcba9cb1d21e3251b67049f8dd940b7bc55fc8fe79ed9b",
+        "currentRunSha256": "d176bc5904810aa8ecdefb14aeeb6fab5b7dba71a49f2b2a440cb0367be06f8e",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/theorem-dom-audit.json",
+        "inheritedSha256": "3dcf7e36b7f05a90a548c77eab2c2993f66effae5e4fd822eeac9da50af486f7",
+        "currentRunSha256": "05470a72193b8c599d4908265cf36c6f1ff82b0aa3298bd2bc9867c5b1bc6e81",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/projection-comparison-mobile-dark.png",
+        "inheritedSha256": "05a2f9d4b5c6e454ac5455c3d664d980a7b70e29ec1a173a6b253ded5a627a5c",
+        "currentRunSha256": "fe00d1ba1a14cc82a3fcfb60e8c1a7b291572db55ae61b5f5f19c547a8f61868",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+        "inheritedSha256": "48aee05c140d8c286d665abe38480c39f794c3dd7dbf4f579cad77dd99d6fa6e",
+        "currentRunSha256": "0d65097ffd97f008b1ab2dc0e3769490947b84758f99fd9e14590163ff065721",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+        "inheritedSha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+        "currentRunSha256": "3b7b0c26a4c7528748ec1e769e2dbf2ae7140caacca802ec1e933f770793fbc0",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-mobile-390.png",
+        "inheritedSha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+        "currentRunSha256": "4cf7e3463b8d3cfff5053172078359b15f00f49eb6f3d12c9c9b29d43ce19fa8",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-near-degenerate.png",
+        "inheritedSha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+        "currentRunSha256": "69d748f76f7f7d7d61f29eaa441eb705831cbc6137c090b6bc70eeecc68c1972",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+        "inheritedSha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+        "currentRunSha256": "dc6494e7df38c8e75d0cd83cde3d51a1f2dff9ad29cb01f0be67e2c82618b0e1",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-complete-evidence.png",
+        "inheritedSha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+        "currentRunSha256": "0261113c4c6a5769a2de3c3cf167967587bd57169b97a96c582ad42b32d9ae92",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-mobile-390.png",
+        "inheritedSha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+        "currentRunSha256": "43f98e18ae7e81c3d2a865cd3d792241cc2f42c434a9f22a81f3a894cecc9262",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/history-390-light.png",
+        "inheritedSha256": "cf9e473c993452ce87abd1b150abc25bd10c1bdf9005ac6305c8b501f36d0bb6",
+        "currentRunSha256": "8b9e934d9464eba5696b63f83c2993f16aee7e5de2b6f485d86fe2c7a318839a",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/late-fox-rejection.json",
+        "inheritedSha256": "bc8e3166768e2fc7709c7e929434fa6affe48c7cf3ad7b466812a6b42887a85d",
+        "currentRunSha256": "ab681ed51549a05fdb891846fb3f744df04ec633ee622f38a8b7ab4614681d21",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/trefoil-accept-and-one-coefficient-reject.json",
+        "inheritedSha256": "cee35c19cd00fd33a610d6c499b9579f2a24135b30ada28b5a369554bae3057b",
+        "currentRunSha256": "470541807f9c95d3017a0d6a19da64376ccd3bc38d80edb7935148174742d2f5",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/trefoil-real-rejection.png",
+        "inheritedSha256": "4590822053c87feebd5a409da0173894bce2bc5575249eb26861dd67aa4f0236",
+        "currentRunSha256": "c761673153c32b43ad8d81e2d77665716c244beb71a5f50d753d94298322f0ce",
+        "currentOutputSaved": true
+      }
+    ],
+    "currentOutputDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze/current-evidence/pre-freeze-browser",
+    "originalBytesRestored": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "observed": "Increment extraction rejected 0 additions because the saved baseline had been overwritten with the current audit.",
+  "incorrectSavedBaselineDeclarations": 479,
+  "restoredFrom": "../KnotLab-Iteration-07/data/knowledge/lean-audit.json",
+  "restoredDeclarations": 470,
+  "restoredTheorems": 287,
+  "originalIteration07Modified": false
+}

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "node",
+    "node_modules/playwright/cli.js",
+    "install",
+    "firefox"
+  ],
+  "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+  "startedUtc": "2026-12-06T05:47:27.934877+00:00",
+  "exitCode": 0,
+  "seconds": 21.33,
+  "endedUtc": "2026-12-06T05:47:49.265126+00:00"
+}

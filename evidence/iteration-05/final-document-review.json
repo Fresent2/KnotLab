@@ -1,0 +1,9 @@
+{
+  "scope": "Read-only review of 23 current root/iteration-05 Markdown documents; runtime, math data and dist unchanged.",
+  "localMarkdownLinks": 250,
+  "missingLinkTargets": 0,
+  "statisticsMatchActualDataAndLogs": true,
+  "finding": "One old future-tense sentence in LATEX-REVIEW.md retained after successful independent rebuild.",
+  "resolution": "Reworded to distinguish completed source and independent runs before final packaging.",
+  "humanTrialParticipants": 0
+}

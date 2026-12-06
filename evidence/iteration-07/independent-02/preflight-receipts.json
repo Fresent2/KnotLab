@@ -1,0 +1,32 @@
+[
+  {
+    "label": "directory-before-install",
+    "argv": [
+      "python3",
+      "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/scripts/verify-archive.py",
+      "--root",
+      "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07"
+    ],
+    "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+    "exitCode": 0,
+    "startedUtc": "2026-12-05T04:55:53.708309+00:00",
+    "endedUtc": "2026-12-05T04:55:54.007764+00:00",
+    "seconds": 0.299,
+    "log": "directory-before-install.json"
+  },
+  {
+    "label": "freeze-before-install",
+    "argv": [
+      "python3",
+      "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/scripts/check-release-freeze.py",
+      "--root",
+      "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07"
+    ],
+    "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+    "exitCode": 0,
+    "startedUtc": "2026-12-05T04:55:54.008028+00:00",
+    "endedUtc": "2026-12-05T04:55:54.174898+00:00",
+    "seconds": 0.167,
+    "log": "freeze-before-install.json"
+  }
+]

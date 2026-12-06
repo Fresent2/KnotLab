@@ -1,0 +1,52 @@
+{
+  "recordedUtc": "2026-12-06T06:07:17.288Z",
+  "phase": "development-author-checks",
+  "candidate": false,
+  "commands": [
+    {
+      "id": "course-applied",
+      "command": "node scripts/apply-course-enrichment.mjs --check",
+      "chunk_id": "9cb11c",
+      "wall_time_seconds": 0.03711522,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "id": "course-preservation",
+      "command": "python3 scripts/check-course-enrichment.py",
+      "chunk_id": "3b9543",
+      "wall_time_seconds": 0.00185591,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "id": "course-experiments",
+      "command": "node scripts/export-course-history-experiments.mjs --check",
+      "chunk_id": "9a5d24",
+      "wall_time_seconds": 4.201215407,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "id": "course-svg-output",
+      "command": "python3 scripts/export-course-figures-10.py --check",
+      "chunk_id": "8f1467",
+      "wall_time_seconds": 0.000029631,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    },
+    {
+      "id": "course-figure-independent",
+      "command": "python3 scripts/check-course-figures-10.py",
+      "chunk_id": "7fdf18",
+      "wall_time_seconds": 0.000035022,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  ]
+}

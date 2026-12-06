@@ -1,0 +1,13 @@
+{
+  "candidate": "KnotLab-Iteration-04-candidate.zip",
+  "sha256": "5ea73f935008762f5929676456ffa13538431e88a752318856d7ce93b54052de",
+  "bytes": 55066253,
+  "payloadFiles": 1225,
+  "zipManifestPassed": true,
+  "cleanTreeManifestPassed": true,
+  "freshRoot": "<WORKSPACE>/verify-iteration-04/KnotLab-Iteration-04",
+  "initialFreezePassed": true,
+  "nodeModulesInitiallyAbsent": true,
+  "lakeInitiallyAbsent": true,
+  "seconds": 1.8051117110007908
+}

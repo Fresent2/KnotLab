@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/braid/v1",
+  "title": "KnotLab oriented braid word",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["strands", "word"],
+  "properties": {
+    "strands": { "type": "integer", "minimum": 1, "maximum": 6 },
+    "word": { "type": "array", "maxItems": 12, "items": { "type": "integer", "minimum": -5, "maximum": 5, "not": { "const": 0 } } }
+  }
+}

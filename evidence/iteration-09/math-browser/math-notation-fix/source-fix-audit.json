@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-05T15:37:22.943914+00:00",
+  "changes": [
+    {
+      "lessonId": "fox-calculus",
+      "exerciseIndex": 13,
+      "before": "Iteration09 · 概念与证明：新增y=x₁x₂时若也令y→t，会坏在哪里？",
+      "after": "Iteration09 · 概念与证明：新增$y=x_1x_2$时若也令$y\\mapsto t$，会坏在哪里？"
+    },
+    {
+      "lessonId": "fox-alexander-matrix",
+      "exerciseIndex": 15,
+      "before": "Iteration09 · 手算：十二点三叶删C₁行与x₂列得到什么？",
+      "after": "Iteration09 · 手算：十二点三叶删$C_1$行与$x_2$列得到什么？"
+    }
+  ],
+  "old183ExerciseObjectsAndOrderPreserved": true,
+  "onlyTwoCurriculumQuestionStringsChanged": true,
+  "beforeSha256": {
+    "data/knowledge/curriculum.json": "4a7af15071c2c92058b6b07f35cfb1ca27ca9a1ddb54898ec4153ef0d66f2df7",
+    "data/knowledge/iteration-09/author-cofactor-teaching.py": "747905630b35be19abdcaf82ab8ae6e200c919ff89bd9ec3a3b84baafddf09b6",
+    "evidence/iteration-09/research/curriculum-audit.json": "5365a46eed090b73be4cf48193506eec83d2247d5a7a2f9287c4eec4e970c562"
+  },
+  "afterSha256": {
+    "data/knowledge/curriculum.json": "90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80",
+    "data/knowledge/iteration-09/author-cofactor-teaching.py": "88a2c0b214566f32638a7b179c99efc596e4866bb25d62938cfd1a1c276ac99d",
+    "evidence/iteration-09/research/curriculum-audit.json": "dae2a0b5dcadcd46410d8f22ab8be111d3d4ae928046a72d0a1eeee719176c32"
+  },
+  "unchangedOriginalTest": "tests/e2e/math-reading.spec.ts:56",
+  "testSha256": "28f30afa6c050d9b0d7ab5de9aab39f7715a573c1d5436cc9ed201d19dc6fa87"
+}

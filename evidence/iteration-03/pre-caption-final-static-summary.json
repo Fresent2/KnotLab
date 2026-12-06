@@ -1,0 +1,35 @@
+{
+  "iteration": "03",
+  "phase": "frozen final release production static root and subpath",
+  "startedAt": "2026-12-04T06:20:57.362Z",
+  "node": "v24.22.3",
+  "npm": "11.13.0",
+  "chromium": "<BROWSER_EXECUTABLE>",
+  "command": "npm run test:static -- --reporter=line,json",
+  "distIndexSha256": "560bf33586680efad6c568c3cfeb3c4cee41dadd2e2414f34164cfa534ead8e0",
+  "ports": [
+    4187,
+    4188
+  ],
+  "endedAt": "2026-12-04T06:21:35.126Z",
+  "exitCode": 0,
+  "distIndexSha256After": "560bf33586680efad6c568c3cfeb3c4cee41dadd2e2414f34164cfa534ead8e0",
+  "stats": {
+    "startTime": "2026-12-04T06:20:59.017Z",
+    "duration": 36072.619,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "portsAfterTeardown": [
+    {
+      "port": 4187,
+      "free": true
+    },
+    {
+      "port": 4188,
+      "free": true
+    }
+  ]
+}

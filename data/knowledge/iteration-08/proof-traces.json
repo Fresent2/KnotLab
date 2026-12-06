@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-05",
+  "reviewer": "项目代理逐项数学审阅；未开展真人评审或教学试用。",
+  "method": "项目代理逐项核对中文的量词、假设、定义域和结论；Lean类型、位置、公理及直接依赖由实际构建导出。结构校验不冒称自动语义等价证明。",
+  "records": [
+    {
+      "theoremId": "fox-certificate-soundness",
+      "route": "Alexander",
+      "summary": "对解码为当前 `Claim` 的证书 $c$，在 Lean 检查器满足 `check c = true` 时，可推出所提交字列表的 Fox 矩阵、指定余子式、行列式及单位倍规范式正确，并由配套引理得到弧与端口地址的唯一归属。",
+      "definitions": [
+        {
+          "id": "KnotLab.FoxCheck.Claim",
+          "reason": "证书实际提交的有限对象与字段。"
+        },
+        {
+          "id": "fox-derivative",
+          "reason": "自由群字的 Fox 导数与交换化。"
+        },
+        {
+          "id": "KnotLab.FoxAlgebra.value",
+          "reason": "把整数项列表解释为 Laurent 多项式。"
+        },
+        {
+          "id": "KnotLab.FoxCheck.semanticMinor",
+          "reason": "固定删末行末列后用于 Mathlib.det 的矩阵。"
+        }
+      ],
+      "contracts": [
+        {
+          "name": "KnotLab.FoxCheck.check_sound",
+          "objects": "`∀ c : KnotLab.FoxCheck.Claim`；形式定理量化Lean中的有限结构体，不要求先提供其JSON解码来源；系数为 $\\mathbb Z[t,t^{-1}]$。",
+          "hypotheses": "唯一逻辑前提是 `KnotLab.FoxCheck.check c = true`。`check`包含版本、最多6交叉的组合图检查、重新追踪、删行列及代数/规范比较；JSON语法、256 KiB和HTTP几何绑定属于外层，不能混写成同一个形式前提。",
+          "conclusion": "四个合取：提交矩阵的值等于提交关系字的自由群交换化 Fox 值；提交 `minor` 的值等于 `semanticMinor`；`raw` 的值等于该矩阵的 `Matrix.det`；`normalized` 的值等于 $st^k$ 乘 `raw` 的值，其中 $s,k$ 分别表示 `c.sign`、`c.shift`。",
+          "stepIds": [
+            "fox-certificate-derivative",
+            "fox-certificate-determinant",
+            "fox-certificate-acceptance"
+          ],
+          "coverage": "完整覆盖这四个代数结论；不独自证明符号为 $\\pm1$ 或地址唯一性。"
+        },
+        {
+          "name": "KnotLab.FoxCheck.check_unit",
+          "objects": "`∀ c : Claim`；目标单位位于整数 Laurent 环。",
+          "hypotheses": "同一前提 `check c = true`。",
+          "conclusion": "`IsUnit (↑c.sign * LaurentPolynomial.T c.shift)`。",
+          "stepIds": [
+            "fox-certificate-unit"
+          ],
+          "coverage": "补充规范因子是单位；一般 Alexander 互反性不在结论中。"
+        },
+        {
+          "name": "KnotLab.FoxCheck.check_arc_owner",
+          "objects": "`∀ c : Claim`，`∀ a : Nat`；`a`是实际弧列表的自然数地址。",
+          "hypotheses": "`check c = true` 且 `a < c.diagram.arcs.length`。",
+          "conclusion": "`∃! g : Nat, (a,g) ∈ KnotLab.FoxDiagram.arcAssignments c.presentation`；唯一性针对归属表中的自然数标号，不把类型偷换为 `Fin`。",
+          "stepIds": [
+            "fox-certificate-finite-coverage"
+          ],
+          "coverage": "有限地址归属，不能识别几何补空间群。"
+        },
+        {
+          "name": "KnotLab.FoxCheck.check_port_owner",
+          "objects": "`∀ c : Claim`，`∀ a : Nat`；`a`是编码后的交叉端口自然数地址。",
+          "hypotheses": "`check c = true` 且 `a < 4 * c.diagram.crossings.length`。",
+          "conclusion": "`∃! g : Nat, (a,g) ∈ KnotLab.FoxDiagram.portAssignments c.presentation`；结论是实际成员关系中的标号存在唯一。",
+          "stepIds": [
+            "fox-certificate-finite-coverage"
+          ],
+          "coverage": "有限端口归属；同一 `check` 前提不可省略。"
+        }
+      ],
+      "stepDependencies": {
+        "fox-certificate-finite-coverage": [
+          {
+            "id": "KnotLab.FoxCoverage.unique_owner",
+            "reason": "等基数覆盖与无重复推出唯一归属。"
+          },
+          {
+            "id": "KnotLab.FoxCheck.check_presentation",
+            "reason": "把接受回执连接到实际重新追踪的呈示。"
+          }
+        ],
+        "fox-certificate-interpretation": [
+          {
+            "id": "KnotLab.FoxAlgebra.value_add",
+            "reason": "可执行列表加法保持数学值。"
+          },
+          {
+            "id": "KnotLab.FoxAlgebra.value_mul",
+            "reason": "可执行列表乘法保持数学值。"
+          }
+        ],
+        "fox-certificate-derivative": [
+          {
+            "id": "abelianized-fox-product-rule",
+            "reason": "逐字递归的乘积律。"
+          },
+          {
+            "id": "abelianized-fox-free-cancellation",
+            "reason": "导数下降到自由群元素。"
+          },
+          {
+            "id": "KnotLab.FoxAlgebra.derivative_freeGroup",
+            "reason": "连接列表执行结果与自由群导数。"
+          }
+        ],
+        "fox-certificate-determinant": [
+          {
+            "id": "KnotLab.FoxAlgebra.determinant_value",
+            "reason": "对维数归纳及 Mathlib 首行 Laplace 展开。"
+          }
+        ],
+        "fox-certificate-acceptance": [
+          {
+            "id": "KnotLab.FoxCheck.algebraCheck_sound",
+            "reason": "由布尔代数检查获得四个精确等式。"
+          }
+        ],
+        "fox-certificate-unit": [
+          {
+            "id": "KnotLab.FoxAlgebra.signed_monomial_isUnit",
+            "reason": "$(\\pm t^k)^{-1}=\\pm t^{-k}$，两处取相同符号。"
+          }
+        ],
+        "fox-certificate-scope": [
+          {
+            "id": "wirtinger-presentation",
+            "reason": "后续拓扑应用需要的另一个命题，不是 `check_sound` 的输入。"
+          },
+          {
+            "id": "alexander-cofactor-theorem",
+            "reason": "后续把余子式识别为拓扑不变量的缺口。"
+          }
+        ]
+      },
+      "softwareLimits": "HTTP/CLI 当前最多6交叉、5阶余子式、256 KiB、单分支，版本1固定删末行末列；一般精确工作台最多12交叉。这些是实现预算，不能写成任意空间结拓扑定理的假设。",
+      "gaps": [
+        {
+          "id": "wirtinger-presentation",
+          "statement": "对每张合法有向结图，证明当前端口追踪产生的生成元与关系呈示其补空间基本群，并符合 $x=\\mu^{-1}$ 的几何经线字典。",
+          "status": "经典自然证明已在 Iteration07 给出；同范围几何 Lean 桥与程序追踪识别仍缺。"
+        },
+        {
+          "id": "alexander-cover-chain-model",
+          "statement": "证明该呈示的循环覆盖胞腔边界为所列交换化 Fox 矩阵的转置，并以相同 deck 作用识别 Alexander 模。",
+          "status": "自然覆盖链模型已完成；完整拓扑 Lean 形式化仍缺。"
+        },
+        {
+          "id": "alexander-cofactor-theorem",
+          "statement": "在明确的单结 Wirtinger、模阶与初等理想条件下，证明所有合法删行删列所得非零余子式代表同一 $\\pm t^k$ 单位类，并等于 Alexander 模阶。",
+          "status": "一般自然证明仍为 D；有限算例相等不是证明。"
+        },
+        {
+          "id": "alexander-unit-normalization",
+          "statement": "将一般单结 Alexander 模阶的互反性与在1的取值接到所选对称规范代表。",
+          "status": "规范算术已实现；依赖的一般 Seifert 公式/互反结论仍有 D 缺口。"
+        }
+      ],
+      "demoHref": "#invariants",
+      "demoLabel": "同一张三叶图：关系字 → Fox矩阵 → 指定余子式 → 实际接受与改系数拒绝"
+    },
+    {
+      "theoremId": "fox-wirtinger-row",
+      "route": "Alexander",
+      "summary": "对任意可判等生成元标签和交换环中的互逆 $t,u$，四字母关系 $o^{\\varepsilon}a o^{-\\varepsilon}b^{-1}$ 的交换化 Fox 行等于 $(1-t^{\\varepsilon})e_o+t^{\\varepsilon}e_a-e_b$，且三个角色的标签可以重复。",
+      "definitions": [
+        {
+          "id": "fox-derivative",
+          "reason": "导数在字上的递归定义。"
+        },
+        {
+          "id": "KnotLab.FoxDerivative.derivative",
+          "reason": "实际 Lean 的 $R$ 值逐字导数。"
+        },
+        {
+          "id": "wirtinger-presentation",
+          "reason": "将抽象字用于结图时所需的几何解释。"
+        }
+      ],
+      "contracts": [
+        {
+          "name": "KnotLab.FoxDerivative.wirtinger_positive",
+          "objects": "任意类型 $\\alpha,R$，类型类 `DecidableEq α`、`CommRing R`；任意 `t u : R` 和 `o a b j : α`。",
+          "hypotheses": "$tu=1$；并不要求 $o,a,b$ 互异。",
+          "conclusion": "对 `[(o,true),(a,true),(o,false),(b,false)]` 的第 $j$ 列导数等于 $(1-t)[o=j]+t[a=j]-[b=j]$；方括号为 $R$ 中的 $0/1$ 指标，同名标签贡献相加。",
+          "stepIds": [
+            "fox-wirtinger-positive-proof",
+            "fox-wirtinger-repeated-label-proof"
+          ],
+          "coverage": "正四字母关系的完整代数等式。"
+        },
+        {
+          "name": "KnotLab.FoxDerivative.wirtinger_negative",
+          "objects": "同一 $\\alpha,R,t,u,o,a,b,j$ 的全称量化。",
+          "hypotheses": "$tu=1$；$u$ 表示 $t^{-1}$。",
+          "conclusion": "对 `[(o,false),(a,true),(o,true),(b,false)]` 的导数为 $(1-u)e_o+u e_a-e_b$。",
+          "stepIds": [
+            "fox-wirtinger-negative-proof",
+            "fox-wirtinger-repeated-label-proof"
+          ],
+          "coverage": "负四字母关系的完整代数等式；不是 Wirtinger 呈示完备性。"
+        }
+      ],
+      "stepDependencies": {
+        "fox-wirtinger-sign-dictionary-i07": [
+          {
+            "id": "wirtinger-presentation",
+            "reason": "只为应用到图说明 $x=\\mu^{-1}$ 的字典，不作为纯代数定理的前提。"
+          }
+        ],
+        "fox-wirtinger-positive-proof": [
+          {
+            "id": "abelianized-fox-generator-rules",
+            "reason": "正负单字母导数。"
+          },
+          {
+            "id": "abelianized-fox-product-rule",
+            "reason": "前缀乘积律。"
+          }
+        ],
+        "fox-wirtinger-negative-proof": [
+          {
+            "id": "abelianized-fox-generator-rules",
+            "reason": "逆元导数贡献 $-t^{-1}$。"
+          },
+          {
+            "id": "abelianized-fox-product-rule",
+            "reason": "四项按前缀加权。"
+          }
+        ],
+        "fox-wirtinger-repeated-label-proof": [
+          {
+            "id": "KnotLab.FoxDerivative.wirtinger_positive",
+            "reason": "实际类型没有标签互异假设。"
+          },
+          {
+            "id": "KnotLab.FoxDerivative.wirtinger_negative",
+            "reason": "同列指标函数相加。"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "id": "wirtinger-presentation",
+          "statement": "把任意合法图的交叉关系与补空间群对应，而不只验证给定四字母字的导数。",
+          "status": "本条代数命题已闭合；该几何应用仍须另行识别。"
+        }
+      ],
+      "demoHref": "#invariants",
+      "demoLabel": "在同一三叶图逐项查看关系字和前缀层号"
+    },
+    {
+      "theoremId": "annular-state-sum",
+      "route": "Jones / 单变量括号",
+      "summary": "对股数大于零且每个生成元合法的有限环带闭辫，配对代数中的逐层 bracket 求值等于保留完整接线、按所有平滑态闭圈数加权的态和。",
+      "definitions": [
+        {
+          "id": "bracket",
+          "reason": "$A/B$ 态权与单圈归一化。"
+        },
+        {
+          "id": "boundary-matching",
+          "reason": "平面边界无交错配对。"
+        },
+        {
+          "id": "KnotLab.StateWiring.wiredBracket",
+          "reason": "真实完整接线态和。"
+        },
+        {
+          "id": "KnotLab.AnnularBraid.bracket",
+          "reason": "配对代数中的线性闭合求值。"
+        }
+      ],
+      "contracts": [
+        {
+          "name": "KnotLab.AnnularBraid.bracket_eq_wiredBracket",
+          "objects": "`∀ d : KnotLab.Braid.Diagram`；对象为闭辫股数与有限字，不是任意空间模型或自由绘图的 `Diagram`。实际类型没有6股或12交叉的软件预算前提。",
+          "hypotheses": "`nonempty : 0 < d.strands`；`valid : ∀ g ∈ d.word, GeneratorValid d.strands g`。",
+          "conclusion": "`bracket d nonempty = wiredBracket nonempty (checkedWord d.word valid)`。",
+          "stepIds": [
+            "annular-state-sum-i06-1",
+            "annular-state-sum-i06-2",
+            "annular-state-sum-i06-3",
+            "annular-state-sum-i06-4"
+          ],
+          "coverage": "完整匹配合法非空环带闭辫的两种态和。任意自由绘图或xyz模型须另证其 `Diagram` 与该闭辫接线的表示对应，不能由一次计算相等直接借用此定理。"
+        }
+      ],
+      "stepDependencies": {
+        "annular-state-sum-i06-1": [
+          {
+            "id": "KnotLab.AnnularBraid.stateTerm_stack",
+            "reason": "拼接时圈权与配对乘法相容。"
+          },
+          {
+            "id": "matching-algebra",
+            "reason": "基配对乘法。"
+          }
+        ],
+        "annular-state-sum-i06-2": [
+          {
+            "id": "state-product-expansion",
+            "reason": "有限分配律按所有二进制状态展开。"
+          }
+        ],
+        "annular-state-sum-i06-3": [
+          {
+            "id": "seam-bracket-weight",
+            "reason": "闭合的圈权与内部圈权一致。"
+          },
+          {
+            "id": "KnotLab.StateWiring.annularCircles_eq",
+            "reason": "完整接线中的实际闭圈数。"
+          }
+        ],
+        "annular-state-sum-i06-4": [
+          {
+            "id": "KnotLab.AnnularBraid.bracket_eq_stateSum",
+            "reason": "线性求值等于压缩状态和。"
+          },
+          {
+            "id": "KnotLab.StateWiring.wiredBracket_eq",
+            "reason": "全接线态和与同一压缩状态和相等。"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "id": "bracket-r3-invariance",
+          "statement": "将任意合法平面图局部盘、六端口配对和程序 `Diagram` 的表示对应起来，覆盖完整几何 RIII。",
+          "status": "本条闭辫等式已完整；一般图几何接口仍部分形式化。"
+        },
+        {
+          "id": "reidemeister-theorem",
+          "statement": "证明任意两个表示同一空间结的正则图可由有限 Reidemeister 变换联系。",
+          "status": "仍为单独 D 命题；不是本态和等式的结论。"
+        }
+      ],
+      "demoHref": "#invariants",
+      "demoLabel": "同一三叶图的8态、闭圈数、writhe与Jones变量代换"
+    },
+    {
+      "theoremId": "curl-normalization",
+      "route": "Jones / 单变量括号",
+      "summary": "对在同一小盘外接线一致、盘内相差一次合法正或负 RI 卷曲的有向图，单圈归一化括号乘以 $-A^{\\pm3}$，writhe 改变 $\\pm1$，因此校正值保持。",
+      "definitions": [
+        {
+          "id": "smoothing",
+          "reason": "两种局部配对和 $A/B$ 权。"
+        },
+        {
+          "id": "bracket",
+          "reason": "额外圈因子 $\\delta=-A^2-A^{-2}$。"
+        },
+        {
+          "id": "writhe",
+          "reason": "由定向交叉符号求和。"
+        },
+        {
+          "id": "jones",
+          "reason": "先乘 $(-A^3)^{-w}$，再令 $A=t^{-1/4}$。"
+        }
+      ],
+      "contracts": [
+        {
+          "name": "KnotLab.ClassicalCourse.positive_curl_factor",
+          "objects": "整数 Laurent 环中的指定单项式。",
+          "hypotheses": "没有图参数；$\\delta$ 已展开为 $-A^2-A^{-2}$。",
+          "conclusion": "$A\\delta+A^{-1}=-A^3$。",
+          "stepIds": [
+            "curl-normalization-step-2"
+          ],
+          "coverage": "只覆盖局部 Laurent 等式，不证明一般图的盘外闭合识别。"
+        },
+        {
+          "name": "KnotLab.ClassicalCourse.negative_curl_factor",
+          "objects": "同一整数 Laurent 环。",
+          "hypotheses": "同一 $A/B$ 与圈因子约定。",
+          "conclusion": "$A^{-1}\\delta+A=-A^{-3}$。",
+          "stepIds": [
+            "curl-normalization-step-2"
+          ],
+          "coverage": "同上，覆盖负卷曲系数恒等式。"
+        },
+        {
+          "name": "KnotLab.ClassicalCourse.positive_curl_normalization",
+          "objects": "`∀ w : ℤ`，`∀ P : LaurentPolynomial ℤ`。",
+          "hypotheses": "$P$ 是任意多项式，不假设来自某个图。",
+          "conclusion": "$\\operatorname{normalization}(w+1)(-A^3P)=\\operatorname{normalization}(w)P$。",
+          "stepIds": [
+            "curl-normalization-step-3"
+          ],
+          "coverage": "完整证明正卷曲代数抵消；几何 $P$ 的身份仍需接口。"
+        },
+        {
+          "name": "KnotLab.ClassicalCourse.negative_curl_normalization",
+          "objects": "`∀ w : ℤ`，`∀ P : LaurentPolynomial ℤ`。",
+          "hypotheses": "负卷曲乘子作为表达式显式给定。",
+          "conclusion": "$\\operatorname{normalization}(w-1)(-A^{-3}P)=\\operatorname{normalization}(w)P$。",
+          "stepIds": [
+            "curl-normalization-step-3"
+          ],
+          "coverage": "完整证明负卷曲代数抵消；本教学命题仍为 B。"
+        }
+      ],
+      "stepDependencies": {
+        "curl-normalization-step-1": [
+          {
+            "id": "matching-closure",
+            "reason": "相同盘外接线允许将局部等式放入同一闭包。"
+          }
+        ],
+        "curl-normalization-step-2": [
+          {
+            "id": "extra-loop-normalization",
+            "reason": "单圈为1时增加一圈的因子。"
+          },
+          {
+            "id": "KnotLab.ClassicalCourse.positive_curl_factor",
+            "reason": "正因子展开。"
+          },
+          {
+            "id": "KnotLab.ClassicalCourse.negative_curl_factor",
+            "reason": "负因子展开。"
+          }
+        ],
+        "curl-normalization-step-3": [
+          {
+            "id": "ri-normalization-compensation",
+            "reason": "任意 $w$ 与 $P$ 的校正代数。"
+          },
+          {
+            "id": "writhe",
+            "reason": "新交叉的符号给 writhe 变化。"
+          }
+        ],
+        "curl-normalization-step-4": [
+          {
+            "id": "reidemeister-theorem",
+            "reason": "要从局部不变性推出环境同痕不变性仍需完备性。"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "id": "curl-normalization",
+          "statement": "对一般合法有向 `Diagram` 构造 RI 盘内外分解，证明两种平滑同一外闭合的括号值分别产生所列因子，并证明 writhe 改变 $\\pm1$。",
+          "status": "自然证明完成；Lean尚缺这个一般图几何接口，保持B。"
+        }
+      ],
+      "demoHref": "#invariants",
+      "demoLabel": "对照单变量Jones与二元Kauffman的两种卷曲校正"
+    },
+    {
+      "theoremId": "kauffman-ri-normalization",
+      "route": "二元 Kauffman",
+      "summary": "对任意交换环 $R$、单位 $a$、整数 $w$ 和系数值 $L$，在明确给定 $L_+=aL$ 或 $L_-=a^{-1}L$ 的卷曲律时，归一化值 $a^{-w}L$ 在相应的 $w\\pm1$ 后相等。",
+      "definitions": [
+        {
+          "id": "kauffman-two",
+          "reason": "原始和式 $\\Lambda$ 与 $F=a^{-w}\\Lambda$；区别于 Dubrovnik 差式。"
+        },
+        {
+          "id": "KnotLab.Kauffman.normalize",
+          "reason": "任意交换环上的单位整数幂归一化。"
+        },
+        {
+          "id": "KnotLab.Kauffman.SumSkein",
+          "reason": "四个值的和式关系定义；RI 两条证明没有拿它当未使用前提。"
+        },
+        {
+          "id": "writhe",
+          "reason": "把该代数结论用于有向图时的交叉符号和。"
+        }
+      ],
+      "contracts": [
+        {
+          "name": "KnotLab.Kauffman.positive_curl_normalization",
+          "objects": "任意 `{R : Type*}`、`[CommRing R]`，以及 `a : Rˣ`、`w : ℤ`、`base curled : R`。",
+          "hypotheses": "`curl : curled = ↑a * base`；这是前提，不是本模块已证明的几何卷曲律。",
+          "conclusion": "`normalize a (w+1) curled = normalize a w base`。",
+          "stepIds": [
+            "kauffman-ri-define",
+            "kauffman-ri-positive"
+          ],
+          "coverage": "完整条件代数命题；不量化图、$z$ 或环境同痕。"
+        },
+        {
+          "name": "KnotLab.Kauffman.negative_curl_normalization",
+          "objects": "相同 `R`、`a`、`w`、`base`、`curled`。",
+          "hypotheses": "`curl : curled = ↑(a⁻¹) * base`。",
+          "conclusion": "`normalize a (w-1) curled = normalize a w base`。",
+          "stepIds": [
+            "kauffman-ri-define",
+            "kauffman-ri-negative"
+          ],
+          "coverage": "负卷曲条件代数命题。"
+        }
+      ],
+      "stepDependencies": {
+        "kauffman-ri-define": [
+          {
+            "id": "KnotLab.Kauffman.normalize",
+            "reason": "使用单位群整数幂而非对任意环元素作除法。"
+          }
+        ],
+        "kauffman-ri-positive": [
+          {
+            "id": "KnotLab.Kauffman.positive_curl_normalization",
+            "reason": "正文直接用整数幂法则与给定 `curl` 等式；Mathlib直接依赖见机器提取表。"
+          }
+        ],
+        "kauffman-ri-negative": [
+          {
+            "id": "KnotLab.Kauffman.negative_curl_normalization",
+            "reason": "负指数相加；相应类型与证明项依赖自动提取。"
+          }
+        ],
+        "kauffman-ri-circle": [
+          {
+            "id": "KnotLab.Kauffman.circle_normalization",
+            "reason": "单圈赋值。"
+          },
+          {
+            "id": "KnotLab.Kauffman.positive_curled_circle",
+            "reason": "正卷曲赋值。"
+          },
+          {
+            "id": "KnotLab.Kauffman.negative_curled_circle",
+            "reason": "负卷曲赋值。"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "id": "kauffman-two",
+          "statement": "在所有无向链环图上构造满足单圈值、和式与正负卷曲律的唯一正则同痕不变量 $\\Lambda$，并证明其良定义与RII/RIII不变性。",
+          "status": "项目没有这条一般Lean证明；文献依据为Kauffman1990 Theorem2.3及§VI。"
+        },
+        {
+          "id": "kauffman-two",
+          "statement": "将具体有向图的RI操作、$\\Lambda$ 卷曲乘子与writhe变化接到本系数定理，进而构造 $F$ 的环境同痕不变性。",
+          "status": "经典文献Proposition2.5支持；本轮只编译系数级抵消。"
+        }
+      ],
+      "demoHref": "#invariants",
+      "demoLabel": "四个同盘外局部图、变量约定、单圆与正负卷曲验算"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-05T16:32:52.429Z",
+  "browser": "chromium",
+  "baseURL": "http://127.0.0.1:4173",
+  "productionPreview": true,
+  "humanParticipants": 0,
+  "mockedLean": false,
+  "scope": "Real rendered proof/course/source links, SVG loading and downloads, local enlargement and new answer disclosures. No new Lean theorem is claimed.",
+  "observations": [
+    {
+      "lesson": "fox-calculus",
+      "sectionId": "iteration09-fox-normal-consequence",
+      "actualSourceText": "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups\n§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n\n实际Tietze操作的Fox行、交换化矩阵与初等理想下标；本条给出当前左模约定下的自足有限推导。\n\nRalph H. Fox · 1954\n\n打开原文 · §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n已核读所列段落。2026-12-05实际读取大学托管的原论文扫描之文本提取，核对Annals 59(2), March 1954, pp.196–210。实际用于推导的阅读范围为上述§1、§2及§4指定页；没有声称通读全部论文。Fox原矩阵行标关系，本项目链映射为其转置；原式的一般群环左系数在本项目交换化为整数Laurent系数。",
+      "newAnsweredActivities": 2
+    },
+    {
+      "lesson": "alexander-module",
+      "sectionId": "iteration09-module-fitting-common-generators",
+      "actualSourceText": "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups\n§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n\n实际Tietze操作的Fox行、交换化矩阵与初等理想下标；本条给出当前左模约定下的自足有限推导。\n\nRalph H. Fox · 1954\n\n打开原文 · §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n已核读所列段落。2026-12-05实际读取大学托管的原论文扫描之文本提取，核对Annals 59(2), March 1954, pp.196–210。实际用于推导的阅读范围为上述§1、§2及§4指定页；没有声称通读全部论文。Fox原矩阵行标关系，本项目链映射为其转置；原式的一般群环左系数在本项目交换化为整数Laurent系数。",
+      "newAnsweredActivities": 2
+    },
+    {
+      "lesson": "fox-alexander-matrix",
+      "sectionId": "iteration09-matrix-underarc-cycle",
+      "actualSourceText": "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups\n§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n\n实际Tietze操作的Fox行、交换化矩阵与初等理想下标；本条给出当前左模约定下的自足有限推导。\n\nRalph H. Fox · 1954\n\n打开原文 · §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n已核读所列段落。2026-12-05实际读取大学托管的原论文扫描之文本提取，核对Annals 59(2), March 1954, pp.196–210。实际用于推导的阅读范围为上述§1、§2及§4指定页；没有声称通读全部论文。Fox原矩阵行标关系，本项目链映射为其转置；原式的一般群环左系数在本项目交换化为整数Laurent系数。",
+      "newAnsweredActivities": 2
+    },
+    {
+      "lesson": "alex-minor",
+      "sectionId": "iteration09-minor-empty-and-one-crossing",
+      "actualSourceText": "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups\n§1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n\n实际Tietze操作的Fox行、交换化矩阵与初等理想下标；本条给出当前左模约定下的自足有限推导。\n\nRalph H. Fox · 1954\n\n打开原文 · §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)\n已核读所列段落。2026-12-05实际读取大学托管的原论文扫描之文本提取，核对Annals 59(2), March 1954, pp.196–210。实际用于推导的阅读范围为上述§1、§2及§4指定页；没有声称通读全部论文。Fox原矩阵行标关系，本项目链映射为其转置；原式的一般群环左系数在本项目交换化为整数Laurent系数。",
+      "newAnsweredActivities": 2
+    },
+    {
+      "figure": "alexander-underarc-cycle",
+      "measured": {
+        "localWidth": 344,
+        "contentWidth": 900,
+        "pageWidth": 390,
+        "viewport": 390
+      },
+      "actualDownloadedSha256": "b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83",
+      "theme": "light"
+    },
+    {
+      "figure": "fitting-generator-stabilization",
+      "measured": {
+        "localWidth": 344,
+        "contentWidth": 900,
+        "pageWidth": 390,
+        "viewport": 390
+      },
+      "actualDownloadedSha256": "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb",
+      "theme": "dark"
+    }
+  ]
+}

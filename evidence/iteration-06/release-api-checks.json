@@ -1,0 +1,98 @@
+{
+  "humanReviewers": 0,
+  "checks": [
+    {
+      "case": "trefoil",
+      "orientation": -1,
+      "exportFormat": "knotlab-drawing",
+      "crossings": 3,
+      "oldDrawingRoundtrip": true
+    },
+    {
+      "case": "hopf",
+      "orientation": 1,
+      "exportFormat": "knotlab-drawing",
+      "crossings": 2,
+      "oldDrawingRoundtrip": true
+    },
+    {
+      "case": "5components_12points_each",
+      "geometryValid": true,
+      "crossings": 0,
+      "oldDrawingCompatible": false,
+      "exportFormat": "knotlab-spatial-diagram",
+      "reason": [
+        "当前有 5 分支；现有精确计算接口支持 4 分支。"
+      ]
+    },
+    {
+      "case": "1components_700points_each",
+      "geometryValid": true,
+      "crossings": 0,
+      "oldDrawingCompatible": false,
+      "exportFormat": "knotlab-spatial-diagram",
+      "reason": [
+        "当前空间模型有 700 点；现有精确计算接口支持 640 点。"
+      ]
+    }
+  ],
+  "bases": [
+    {
+      "azimuth": 0,
+      "elevation": 90,
+      "u": [
+        1,
+        0,
+        0
+      ],
+      "v": [
+        0,
+        1,
+        6.123233995736766e-17
+      ],
+      "n": [
+        0,
+        -6.123233995736766e-17,
+        1
+      ]
+    },
+    {
+      "azimuth": 0,
+      "elevation": 0,
+      "u": [
+        1,
+        0,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        1
+      ],
+      "n": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "azimuth": 90,
+      "elevation": 0,
+      "u": [
+        6.123233995736766e-17,
+        1,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        1
+      ],
+      "n": [
+        1,
+        -6.123233995736766e-17,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 build
+> npm run data:validate && npm run typecheck && vite build apps/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs
+
+Validated 85 knowledge nodes, 229 edges, 410 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 40 read works; 40 cited in lesson/entry text; 1 metadata-only.
+Validated theorem registry: 100 teaching theorems, 39 complete dual proofs, 6 separately counted instances.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Stale exact calculation ledger unknot
++ actual - expected
+... Skipped lines
+
+  {
+    alexander: {
+      algorithm: 'wirtinger-fox',
+      atOne: '1',
+      componentCount: 1,
+...
+      rowSums: [],
++     scope: '单分支、最多 12 交叉的有效有向平面图；完整整数 Laurent 运算。当前 TypeScript 执行结果没有新的实时 Lean 证书。',
+-     scope: '单分支、最多 12 交叉的有效有向平面图；完整整数 Laurent 运算。至多 6 交叉可另行提交本机 Fox 检查器，只有当前输入的实际接受回执才表示相应代数计算已获 Lean 核验。',
+      shift: 0,
+      sign: 1
+    },
+    bracket: {
+      bracket: [
+
+    at file://<PROJECT_ROOT>/scripts/validate-drawings.mjs:30:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    bracket: {
+      states: [
+        {
+          choices: [],
+          aMinusB: 0,
+          circles: 1,
+          contribution: [ [Array] ]
+        }
+      ],
+      partialSums: [ [ [ 0, '1' ] ] ],
+      writhe: 0,
+      bracket: [ [ 0, '1' ] ],
+      normalization: [ [ 0, '1' ] ],
+      jones: [ [ 0, '1' ] ]
+    },
+    alexander: {
+      algorithm: 'wirtinger-fox',
+      componentCount: 1,
+      presentation: {
+        diagramKey: '[1,[],[]]',
+        componentCount: 1,
+        generators: [
+          {
+            index: 0,
+            id: 'x_{1}',
+            arcIndices: [],
+            ports: [],
+            startCrossing: null,
+            endCrossing: null
+          }
+        ],
+        relations: [],
+        generatorOfArc: [],
+        generatorOfPort: [],
+        presentationLatex: '\\langle x_{1}\\mid\\ \\rangle\\cong\\mathbb Z',
+        convention: '端口逆时针排列；正交叉满足下穿出弧 = 上穿弧 · 下穿入弧 · 上穿弧⁻¹。所有经线在交换化下送到 t。',
+        scope: '经一般位置、定向和平面旋转系统检查的单分支图；给出标准 Wirtinger 表示，不判定群同构，也不计算首选纬线群字。'
+      },
+      derivatives: [],
+      matrix: [],
+      rowSums: [],
+      deletedRow: null,
+      deletedColumn: 0,
+      minor: [],
+      determinant: {
+        algorithm: 'subset-dynamic-programming',
+        dimension: 0,
+        subsetCount: 1,
+        transitionCount: 0,
+        subsets: [ { columns: [], rows: 0, value: [Array] } ],
+        expansion: []
+      },
+      raw: [ [ 0, '1' ] ],
+      normalized: [ [ 0, '1' ] ],
+      shift: 0,
+      sign: 1,
+      atOne: '1',
+      normalizedAtOne: '1',
+      scope: '单分支、最多 12 交叉的有效有向平面图；完整整数 Laurent 运算。当前 TypeScript 执行结果没有新的实时 Lean 证书。'
+    },
+    comparison: {
+      example: '平凡纽结',
+      scope: '未经编辑的固定教学案例与其已核对闭辫的独立算法对照；不适用于一般自定义绘图。',
+      burau: [ [ 0, '1' ] ],
+      matchingBracket: [ [ 0, '1' ] ],
+      alexanderAgrees: true,
+      bracketAgrees: true
+    }
+  },
+  expected: {
+    bracket: {
+      states: [
+        {
+          choices: [],
+          aMinusB: 0,
+          circles: 1,
+          contribution: [ [Array] ]
+        }
+      ],
+      partialSums: [ [ [ 0, '1' ] ] ],
+      writhe: 0,
+      bracket: [ [ 0, '1' ] ],
+      normalization: [ [ 0, '1' ] ],
+      jones: [ [ 0, '1' ] ]
+    },
+    alexander: {
+      algorithm: 'wirtinger-fox',
+      componentCount: 1,
+      presentation: {
+        diagramKey: '[1,[],[]]',
+        componentCount: 1,
+        generators: [
+          {
+            index: 0,
+            id: 'x_{1}',
+            arcIndices: [],
+            ports: [],
+            startCrossing: null,
+            endCrossing: null
+          }
+        ],
+        relations: [],
+        generatorOfArc: [],
+        generatorOfPort: [],
+        presentationLatex: '\\langle x_{1}\\mid\\ \\rangle\\cong\\mathbb Z',
+        convention: '端口逆时针排列；正交叉满足下穿出弧 = 上穿弧 · 下穿入弧 · 上穿弧⁻¹。所有经线在交换化下送到 t。',
+        scope: '经一般位置、定向和平面旋转系统检查的单分支图；给出标准 Wirtinger 表示，不判定群同构，也不计算首选纬线群字。'
+      },
+      derivatives: [],
+      matrix: [],
+      rowSums: [],
+      deletedRow: null,
+      deletedColumn: 0,
+      minor: [],
+      determinant: {
+        algorithm: 'subset-dynamic-programming',
+        dimension: 0,
+        subsetCount: 1,
+        transitionCount: 0,
+        subsets: [ { columns: [], rows: 0, value: [Array] } ],
+        expansion: []
+      },
+      raw: [ [ 0, '1' ] ],
+      normalized: [ [ 0, '1' ] ],
+      shift: 0,
+      sign: 1,
+      atOne: '1',
+      normalizedAtOne: '1',
+      scope: '单分支、最多 12 交叉的有效有向平面图；完整整数 Laurent 运算。至多 6 交叉可另行提交本机 Fox 检查器，只有当前输入的实际接受回执才表示相应代数计算已获 Lean 核验。'
+    },
+    comparison: {
+      example: '平凡纽结',
+      scope: '未经编辑的固定教学案例与其已核对闭辫的独立算法对照；不适用于一般自定义绘图。',
+      burau: [ [ 0, '1' ] ],
+      matchingBracket: [ [ 0, '1' ] ],
+      alexanderAgrees: true,
+      bracketAgrees: true
+    }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

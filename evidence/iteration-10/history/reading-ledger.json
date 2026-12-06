@@ -1,0 +1,423 @@
+{
+  "format": "KnotLab-history-reading-ledger",
+  "version": 1,
+  "iteration": "10",
+  "recordedUtc": "2026-12-06T06:09:15.416793+00:00",
+  "readDateLocal": "2026-12-05 America/Los_Angeles",
+  "description": "原文实际核读的页段与下载身份；read不是全篇阅读标记。原PDF和OCR仅作工作区阅读，不随交付包再分发。",
+  "works": [
+    {
+      "sourceId": "thomson-vortex-atoms-1867",
+      "newWorkInIteration10": true,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-vortex-1867"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/4-on-vortex-atoms/12A04500F99264C9BFB6B029DF7F798E",
+          "locator": "原文开篇摘录；Proceedings 卷6 pp.94–105；页面标 Proceedings 1866–67、卷年1869",
+          "readScope": "实际核读官方开放摘录与卷期元数据；未取得全文",
+          "supports": "理想流体、涡旋持续性与原子模型的动机"
+        }
+      ],
+      "retrievalReferences": [
+        "turn280438004view2"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": null,
+      "fullPaperRead": false,
+      "readGranularity": "publisher-original-excerpt"
+    },
+    {
+      "sourceId": "tait-on-knots-1877",
+      "newWorkInIteration10": true,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-vortex-1867",
+        "history-tables-1877"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/knotsi.pdf",
+          "locator": "再版 p.273 开头及 p.274（对应原刊 pp.145–146）",
+          "readScope": "实际核读原作扫描指定两页",
+          "supports": "Tait 本人说明 Thomson 的影响，并承认 Listing 的先行工作"
+        },
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/knotsi.pdf",
+          "locator": "再版 pp.273–275（对应原刊 pp.145–147），引言及 Part I 开始",
+          "readScope": "实际核读原作扫描指定段落",
+          "supports": "结型列举、投影交叉的组合研究动机"
+        }
+      ],
+      "retrievalReferences": [
+        "turn603304609view3",
+        "turn306160443view0"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "tait.pdf",
+        "bytes": 3761543,
+        "sha256": "a939b147e4e2d1a0a81f6bfa4236f72c05004bce3890f0d59b0102f87c284280",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "kauffman-state-models-1987",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-tables-1877",
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-tait-minimality-1987"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "locator": "§2，Theorem 2.10 与后续一般跨度上界，pp.402–403",
+          "readScope": "实际核读命题、证明与上界的条件",
+          "supports": "交叉数下界为何需要不变量及额外假设"
+        },
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "locator": "Proposition2.7 与 Theorem2.8，pp.399–400",
+          "readScope": "实际核读镜像取逆及 A=t⁻¹⁄⁴ 代换",
+          "supports": "当前变量规范与镜像比较"
+        },
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "locator": "Definition2.1 p.396；Proposition2.2 p.397；Lemmas2.3–2.4、Proposition2.5 p.398；Theorems2.6、2.8 pp.399–400",
+          "readScope": "实际核读定义、态和、局部关系及归一化段落",
+          "supports": "括号、圈因子、RI补偿和 Jones 代换"
+        },
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "locator": "Proposition2.9 pp.400–402；Theorem2.10 p.402；Dual State Lemma2.11及一般上界 p.403",
+          "readScope": "实际核读极端状态证明、欧拉计数和一般上界的条件",
+          "supports": "约化交替图等式与一般图上界，及其最小性交接"
+        }
+      ],
+      "retrievalReferences": [
+        "turn728852606view0"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "bracket.pdf",
+        "bytes": 809380,
+        "sha256": "dfbbafce008a5368967849b82609ccfa8eaa610db9b9ee3822dbb5da8e12aa77",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "alexander-briggs-knotted-curves-1927",
+      "newWorkInIteration10": true,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-moves-1927",
+        "history-complement-group-1927"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexbriggs.pdf",
+          "locator": "§2 p.563；§3 p.564；§4 pp.565–567 与 Fig.2",
+          "readScope": "实际核读空间三角形条件、一般位置投影及四类变化段落",
+          "supports": "空间嵌入条件和图式基本变形的连接"
+        },
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexbriggs.pdf",
+          "locator": "§1 pp.562–563；§10 pp.577–580",
+          "readScope": "实际核读引言及覆盖构造的指定段落",
+          "supports": "补空间群、覆盖同调与可计算不变量的历史联系"
+        }
+      ],
+      "retrievalReferences": [
+        "turn379210406view0",
+        "turn379210406view1"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "alexbriggs.pdf",
+        "bytes": 1882632,
+        "sha256": "3edcfed7d3482e2aebd7402d92fcf2d96b960bd5b7d577652b5d62253528493a",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "alexander-invariants-1928",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-alexander-1928"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+          "locator": "§3–4 pp.278–281，(3.3)、(3.4)、(4.1)–(4.7)",
+          "readScope": "实际逐页查看原作扫描，核对区域数、单位因子和三叶矩阵",
+          "supports": "区域构造、合法删列及三叶单位代表"
+        }
+      ],
+      "retrievalReferences": [
+        "turn728852606view1"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "alex.pdf",
+        "bytes": 2717942,
+        "sha256": "9eb93db052bc6d0e857f46de91186dd5d6579f8e338d7e700d3700360d8e562e",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "seifert-genus-1935",
+      "newWorkInIteration10": true,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-seifert-1935"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/seifert.pdf",
+          "locator": "pp.571–573，§1 的跨越曲面构造及 h=(d−f+1)/2",
+          "readScope": "实际查看原作三页扫描，保留原符号 d=交叉数、f=圆数",
+          "supports": "最小亏格定义、构造曲面及其欧拉计数"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/BF01448044",
+          "locator": "出版社书目信息：Received 27 June 1934；Issue December 1935",
+          "readScope": "实际核对官方元数据；此项只支持日期",
+          "supports": "区分收稿与正式卷期"
+        }
+      ],
+      "retrievalReferences": [
+        "turn598683277view1",
+        "turn306160443view1"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "seifert.pdf",
+        "bytes": 1524931,
+        "sha256": "a2c160d6a80021a1da93d81bb344c138a9a06a7693529f9576fdeba0c85ec2eb",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "collins-seifert-2007",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-seifert-1935"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+          "locator": "§2.1，Definition2.10及2.11，印刷p.5（2007稿，2013更正）",
+          "readScope": "实际补读作者论文的基环、法向正推离和矩阵定义；这是现代接口说明，不是1935原文同页内容",
+          "supports": "把构造曲面与真实Seifert配对数据区分"
+        }
+      ],
+      "retrievalReferences": [
+        "turn645208592view0"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": null,
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "fox-free-differential-calculus-ii-1954",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-fox-1954"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/fox2.pdf",
+          "locator": "§1 pp.196–198；§2 pp.198–201，Theorem (2.1) p.200",
+          "readScope": "实际核读 Tietze 操作、行列对应及定理的量词",
+          "supports": "关系字到 Jacobian 及呈示变化的有限代数接口"
+        }
+      ],
+      "retrievalReferences": [
+        "turn963271289view1"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "fox.pdf",
+        "bytes": 415489,
+        "sha256": "db9dc64a872fb13720768fd5fa62595dd8637ac173a6f47901086d76056cab0f",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "jones-original-1985",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-jones-1985"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+          "locator": "pp.103–105，Theorems1–3；p.103 收稿日期；pp.106–107 的性质与例子",
+          "readScope": "实际核读原作前五页，核对闭辫问题、迹构造及刊年",
+          "supports": "Jones 构造的问题、代数来源及日期"
+        }
+      ],
+      "retrievalReferences": [
+        "turn963271289view2"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "jones.pdf",
+        "bytes": 787363,
+        "sha256": "bcae6367fee9babd50989066ebe22af3ac776c26eba38061fdd5799390ff9408",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "kauffman-new-invariants-1988",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-kauffman-1988"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf",
+          "locator": "§V，pp.220–223，尤其 p.222 的四图/卷曲律与 p.223 的代换",
+          "readScope": "实际查看原作规则与代换页；与既有08核读记录互核",
+          "supports": "原始和式、归一化以及进入 Jones 的变量代换"
+        }
+      ],
+      "retrievalReferences": [
+        "turn728852606view3"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "newinv.pdf",
+        "bytes": 3268333,
+        "sha256": "011c0b86b2f6f28f371f15692c1a8c28269102ca9816625822eac47a6d75d5f2",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-kauffman-existence-1990"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://homepages.math.uic.edu/~kauffman/IRH.pdf",
+          "locator": "Definition2.2 / Theorem2.3 p.421；§VI pp.452–465，Definition6.4 pp.455–456、Lemmas6.6/6.9/6.10/6.11",
+          "readScope": "实际查看p421/p452扫描，并核读指定定义与引理段落；扫描公式与08核读记录互核",
+          "supports": "一般存在唯一性声明及承担选择独立和正则同痕不变性的证明结构"
+        }
+      ],
+      "retrievalReferences": [
+        "turn728852606view2"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "irh.pdf",
+        "bytes": 4084197,
+        "sha256": "010e66f628bf5c91ebca1b778bd3398983f4ae378ff0714d207d91c08e99ecbe",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    },
+    {
+      "sourceId": "eliahou-kauffman-thistlethwaite-2003",
+      "newWorkInIteration10": false,
+      "readStatus": "read",
+      "milestoneIds": [
+        "history-invariant-limits-2003"
+      ],
+      "readingScopes": [
+        {
+          "url": "https://homepages.math.uic.edu/~kauffman/ekt.pdf",
+          "locator": "pp.155–156；Theorem3.3 与 Corollary3.3.1 p.164；Theorem4.1及后续段落 p.165",
+          "readScope": "实际核读摘要、引言、定理量词与偶数参数的两种多项式结论",
+          "supports": "多分支相等值反例与其不可外推的单结边界"
+        }
+      ],
+      "retrievalReferences": [
+        "turn598683277view2"
+      ],
+      "fullTextRedistributed": false,
+      "downloadedReadingCopy": {
+        "filename": "ekt.pdf",
+        "bytes": 209207,
+        "sha256": "8540d8d9bc727f3d1b2f71663542f7c8a57c3d66cbe5b214dcc0ffefb9638778",
+        "includedInRelease": false
+      },
+      "readGranularity": "specified-pages-only"
+    }
+  ],
+  "datesReviewed": [
+    {
+      "milestoneId": "history-vortex-1867",
+      "events": [
+        "所读官方页面分类Proceedings1866–67",
+        "卷6标1869，pp.94–105",
+        "官方p.98脚注日期April25,1867",
+        "2014-09-15仅数字上线"
+      ]
+    },
+    {
+      "milestoneId": "history-tables-1877",
+      "events": [
+        "原刊28(1)1877,pp.145–190",
+        "实际扫描为1898Scientific Papers I再版，核读pp.273–275"
+      ]
+    },
+    {
+      "milestoneId": "history-moves-1927",
+      "events": [
+        "Annals28卷标1926–1927",
+        "原文注明ReceivedApril28,1927"
+      ]
+    },
+    {
+      "milestoneId": "history-seifert-1935",
+      "events": [
+        "Received27June1934",
+        "Springer IssueDecember1935"
+      ]
+    },
+    {
+      "milestoneId": "history-jones-1985",
+      "events": [
+        "ReceivedAugust15,1984",
+        "Bulletin12(1),January1985"
+      ]
+    },
+    {
+      "milestoneId": "history-invariant-limits-2003",
+      "events": [
+        "Received25May2001",
+        "Accepted15November2001",
+        "Topology42(2003),pp.155–169"
+      ]
+    }
+  ],
+  "limitations": [
+    "书目元数据可支持日期，不能支持未读证明。",
+    "Thomson确实读取官方开放原文摘录，但没有获得或阅读全文；未把仅metadata检索列为另一已读作品。",
+    "German Seifert pp.571–573与公式通过扫描目视；1990长文仅本次指定定义/引理加既有08核读记录，不声称新做完整独立证明审计。",
+    "EKT的2003当时未知陈述没有被复制成2026当前开放问题结论。",
+    "没有真人教师、学生或审稿参与；各项复核均是代理、程序或浏览器检查。"
+  ]
+}

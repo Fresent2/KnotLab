@@ -1,0 +1,263 @@
+{
+  "mode": "build",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+  "startedUtc": "2026-12-05T04:55:59.600302+00:00",
+  "commands": [
+    {
+      "label": "npm-version",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:56:14.732933+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/npm-version.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:56:19.111110+00:00",
+      "seconds": 4.378,
+      "exitCode": 0
+    },
+    {
+      "label": "npm-ci",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:56:19.112017+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/npm-ci.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:56:25.752405+00:00",
+      "seconds": 6.64,
+      "exitCode": 0
+    },
+    {
+      "label": "formal-prepare",
+      "argv": [
+        "npm",
+        "run",
+        "formal:prepare"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:56:25.752842+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/formal-prepare.log",
+      "environmentOverrides": {
+        "LEAN_NUM_THREADS": "2"
+      },
+      "endedUtc": "2026-12-05T04:56:31.964530+00:00",
+      "seconds": 6.21,
+      "exitCode": 0
+    },
+    {
+      "label": "formal-verify",
+      "argv": [
+        "npm",
+        "run",
+        "formal:verify"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:56:31.965611+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/formal-verify.log",
+      "environmentOverrides": {
+        "LEAN_NUM_THREADS": "2"
+      },
+      "endedUtc": "2026-12-05T04:58:54.162620+00:00",
+      "seconds": 142.196,
+      "exitCode": 0
+    },
+    {
+      "label": "data-export",
+      "argv": [
+        "npm",
+        "run",
+        "data:export"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:58:54.163776+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/data-export.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:58:54.948359+00:00",
+      "seconds": 0.784,
+      "exitCode": 0
+    },
+    {
+      "label": "spatial-export",
+      "argv": [
+        "npm",
+        "run",
+        "spatial:export"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:58:54.948848+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/spatial-export.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:58:58.622544+00:00",
+      "seconds": 3.673,
+      "exitCode": 0
+    },
+    {
+      "label": "figures-export",
+      "argv": [
+        "npm",
+        "run",
+        "figures:export"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:58:58.623369+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/figures-export.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:04.403781+00:00",
+      "seconds": 5.779,
+      "exitCode": 0
+    },
+    {
+      "label": "witness-export",
+      "argv": [
+        "node",
+        "scripts/export-spatial-witnesses.mjs"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:59:04.404462+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/witness-export.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:11.151071+00:00",
+      "seconds": 6.746,
+      "exitCode": 0
+    },
+    {
+      "label": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:59:11.154399+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/build.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:44.577504+00:00",
+      "seconds": 33.423,
+      "exitCode": 0
+    },
+    {
+      "label": "unit",
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:59:44.578220+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/unit.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:50.487363+00:00",
+      "seconds": 5.909,
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-rebuild",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:59:50.488368+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/freeze-rebuild.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:50.624034+00:00",
+      "seconds": 0.135,
+      "exitCode": 0
+    },
+    {
+      "label": "textbook-independent",
+      "argv": [
+        "python3",
+        "scripts/check-textbook-math-07.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:59:50.624722+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-02/textbook-independent.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T04:59:50.659617+00:00",
+      "seconds": 0.033,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "preflight": {
+    "nodeModulesAbsent": true,
+    "projectLakeBuildAbsent": true,
+    "packagesInitiallyAbsent": true,
+    "distPresentInArchive": true,
+    "npmCacheReuse": "Host npm download cache only; npm ci creates new project node_modules.",
+    "leanCacheReuse": "Only formalization/.lake/packages from the pinned dependency cache; no project .lake/build or knotcheck copied."
+  },
+  "dependencyCache": {
+    "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages",
+    "copySeconds": 15.132,
+    "verifiedPins": [
+      {
+        "name": "mathlib",
+        "actualCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+        "lockedCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+      },
+      {
+        "name": "plausible",
+        "actualCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+        "lockedCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805"
+      },
+      {
+        "name": "LeanSearchClient",
+        "actualCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+        "lockedCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98"
+      },
+      {
+        "name": "importGraph",
+        "actualCommit": "d768126816be17600904726ca7976b185786e6b9",
+        "lockedCommit": "d768126816be17600904726ca7976b185786e6b9"
+      },
+      {
+        "name": "proofwidgets",
+        "actualCommit": "556caed0eadb7901e068131d1be208dd907d07a2",
+        "lockedCommit": "556caed0eadb7901e068131d1be208dd907d07a2"
+      },
+      {
+        "name": "aesop",
+        "actualCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+        "lockedCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50"
+      },
+      {
+        "name": "Qq",
+        "actualCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+        "lockedCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c"
+      },
+      {
+        "name": "batteries",
+        "actualCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+        "lockedCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee"
+      },
+      {
+        "name": "Cli",
+        "actualCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+        "lockedCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+      }
+    ],
+    "projectBuildStillAbsent": true
+  },
+  "archivedDistRemovedBeforeBuild": true,
+  "rebuiltChecker": {
+    "bytes": 222123296,
+    "sha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f"
+  },
+  "endedUtc": "2026-12-05T04:59:50.903134+00:00"
+}

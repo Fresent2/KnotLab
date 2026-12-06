@@ -1,0 +1,50 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs && node scripts/validate-proof-traces.mjs --write && node scripts/export-invariant-reference.mjs && node scripts/export-invariant-figures.mjs && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs && node scripts/export-alexander-cofactor-cases.mjs
+
+Validated 85 knowledge nodes, 229 edges, 497 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 43 read works; 43 cited in lesson/entry text; 1 metadata-only.
+{
+  "summary": {
+    "registryRecords": 107,
+    "independentTeachingTheorems": 101,
+    "instanceRecords": 6,
+    "naturalComplete": 96,
+    "leanComplete": 49,
+    "dualComplete": 49,
+    "partialFormalization": 13,
+    "awaitingFormalization": 34,
+    "proofIncomplete": 5,
+    "byStatus": {
+      "A": 49,
+      "B": 13,
+      "C": 34,
+      "D": 5,
+      "E": 6
+    },
+    "dualCoveragePercent": 48.51,
+    "naturalProofsWithOpenDependencies": 3
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 1,
+    "newDualProofs": 0,
+    "naturalCompletionsWithExistingLean": [],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 18,
+    "newLeanTheorems": 6
+  },
+  "courseClaims": 143
+}
+Iteration09: 49/101 complete teaching Lean; 5 trace dossiers; 1 status changes.
+{"corePropositions":5,"contracts":13,"automaticDependencySource":"Lean type.getUsedConstants and value.getUsedConstants","sourceHash":"ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896"}
+{"mode":"export","destination":"evidence/iteration-09/invariant-reference.json","pointCount":12,"crossings":3,"states":8,"writhe":3,"sameDiagram":true,"bracket":[[-7,"1"],[-3,"-1"],[5,"-1"]],"jonesA":[[-16,"-1"],[-12,"1"],[-4,"1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]],"closureCounts":{"crossing":1,"zero":1,"infinity":2}}
+{"mode":"export","figures":6,"unoriented":4,"oriented":2,"catalog":"data/knowledge/iteration-08/figure-catalog.json","identicalOutsideWiring":true,"exactByteComparison":false}
+Invariant history schema, primary-source locators, retained IDs and audited declaration references passed.
+12:10:24 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+RIII fixtures: 13 accepted candidates, 12 deliberate rejections; maximum 6214 bytes.
+{"mode":"export","destination":"data/knowledge/iteration-09/cofactor-cases.json","sha256":"364b6a2040414882d8f136fea2df70a4c43b643ac97354bd6bd20a60586e1929","cases":[{"id":"trefoil","points":12,"crossings":3,"cofactorChoices":9,"normalized":"t^{-1}-1+t"},{"id":"figure-eight","points":384,"crossings":4,"cofactorChoices":16,"normalized":"-t^{-1}+3-t"},{"id":"cinquefoil","points":318,"crossings":5,"cofactorChoices":25,"normalized":"t^{-2}-t^{-1}+1-t+t^{2}"},{"id":"unknot","points":16,"crossings":0,"cofactorChoices":1,"normalized":"1"},{"id":"ri-unknot","points":70,"crossings":1,"cofactorChoices":1,"normalized":"1"}]}

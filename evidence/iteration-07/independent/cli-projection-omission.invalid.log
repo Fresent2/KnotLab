@@ -1,0 +1,13 @@
+{
+  "format": "knotlab-independent-evidence-recheck",
+  "version": 1,
+  "file": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/data/spatial/iteration-07/projection-omission.invalid.json",
+  "accepted": false,
+  "positive": false,
+  "status": "invalid",
+  "scope": "One recorded rational linear projection; every unordered edge pair is rescanned from xyz and basis; no all-angle neighbourhood claim and no Lean geometry certificate.",
+  "issues": [
+    "交叉枚举、参数、深度、端口或身份与独立完整重算不一致。"
+  ],
+  "humanParticipants": 0
+}

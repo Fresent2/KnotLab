@@ -1,0 +1,429 @@
+{
+  "collectedUtc": "2026-12-05T05:16:00.490730+00:00",
+  "sourceRoot": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07",
+  "browserStartedUtc": "2026-12-05T04:42:43.742906+00:00",
+  "browserPassed": false,
+  "artifacts": [
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/motion-intermediate-collision.png",
+      "kind": "browser-written project evidence",
+      "bytes": 385453,
+      "sha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+      "originalMtimeNs": 1796446183509865441
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-mobile-390.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/motion-mobile-390.png",
+      "kind": "browser-written project evidence",
+      "bytes": 200009,
+      "sha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+      "originalMtimeNs": 1796446195921728129
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-near-degenerate.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/motion-near-degenerate.png",
+      "kind": "browser-written project evidence",
+      "bytes": 266909,
+      "sha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+      "originalMtimeNs": 1796446189069803781
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/motion-safe-before-confirmation.png",
+      "kind": "browser-written project evidence",
+      "bytes": 372235,
+      "sha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+      "originalMtimeNs": 1796446177221935345
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/projection-complete-evidence.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/projection-complete-evidence.png",
+      "kind": "browser-written project evidence",
+      "bytes": 369483,
+      "sha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+      "originalMtimeNs": 1796446192805762464
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/projection-mobile-390.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/screenshots/projection-mobile-390.png",
+      "kind": "browser-written project evidence",
+      "bytes": 171712,
+      "sha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+      "originalMtimeNs": 1796446196557721062
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/.last-run.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/.last-run.json",
+      "kind": "browser output",
+      "bytes": 96,
+      "sha256": "9829216d8c2abeb8f06a871852eca62270f7b38ead199573bb350ad6ac2193fa",
+      "originalMtimeNs": 1796446340684133957
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/attachments/三叶结-ABA-的真实-Lean-单态回执-eb51e6bbd6fe8dd98f5e44168f02ecce47241423.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/attachments/三叶结-ABA-的真实-Lean-单态回执-eb51e6bbd6fe8dd98f5e44168f02ecce47241423.png",
+      "kind": "browser output",
+      "bytes": 148237,
+      "sha256": "122cf13fde718c8f31383369ef2d4ea659772712b908134c78bf716138968f08",
+      "originalMtimeNs": 1796445877811980036
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/smoothing-receipt.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/smoothing-receipt.png",
+      "kind": "browser output",
+      "bytes": 148237,
+      "sha256": "122cf13fde718c8f31383369ef2d4ea659772712b908134c78bf716138968f08",
+      "originalMtimeNs": 1796445877749275403
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/attachments/三叶结-C₂-的-B-平滑-b6967b4be921587193e19cb9d4e34abe00f3a50b.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/attachments/三叶结-C₂-的-B-平滑-b6967b4be921587193e19cb9d4e34abe00f3a50b.png",
+      "kind": "browser output",
+      "bytes": 144786,
+      "sha256": "08ea05d910b138ed88d7f88eedca5f70ddeca76c47f977793ac45aed4d81cf50",
+      "originalMtimeNs": 1796445849262808775
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/course-trefoil-c2.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/course-trefoil-c2.png",
+      "kind": "browser output",
+      "bytes": 144786,
+      "sha256": "08ea05d910b138ed88d7f88eedca5f70ddeca76c47f977793ac45aed4d81cf50",
+      "originalMtimeNs": 1796445849257593025
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/attachments/八字结原图与-Burau-乘加-3b1a880e4c8bc343cb69b9a01f874fd739ff2098.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/attachments/八字结原图与-Burau-乘加-3b1a880e4c8bc343cb69b9a01f874fd739ff2098.png",
+      "kind": "browser output",
+      "bytes": 149538,
+      "sha256": "a07f357e92f596a4684a191e43c171751e6d97a422fffb6ce9c770e506eb3a8e",
+      "originalMtimeNs": 1796445855940883997
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/course-figure-eight-cell.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/course-figure-eight-cell.png",
+      "kind": "browser output",
+      "bytes": 149538,
+      "sha256": "a07f357e92f596a4684a191e43c171751e6d97a422fffb6ce9c770e506eb3a8e",
+      "originalMtimeNs": 1796445855937518540
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/attachments/手机课程阅读-ca1eb4609eced0c3302b630ce960a003034b90e0.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/attachments/手机课程阅读-ca1eb4609eced0c3302b630ce960a003034b90e0.png",
+      "kind": "browser output",
+      "bytes": 74817,
+      "sha256": "3e3e6b3d7a144d2614b67bf8d6c1280539769bf18f8fafcbbebbb84133e363d3",
+      "originalMtimeNs": 1796445870818622483
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/course-mobile-reader.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/course-mobile-reader.png",
+      "kind": "browser output",
+      "bytes": 74817,
+      "sha256": "3e3e6b3d7a144d2614b67bf8d6c1280539769bf18f8fafcbbebbb84133e363d3",
+      "originalMtimeNs": 1796445870813352725
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-constructs-a-twelv-9c574-pects-Jones-and-Fox-ledgers/mouse-trefoil-fox.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-constructs-a-twelv-9c574-pects-Jones-and-Fox-ledgers/mouse-trefoil-fox.png",
+      "kind": "browser output",
+      "bytes": 163865,
+      "sha256": "fbeb3f4ae0cbc2add0ba5ae8ef4a6b8ea9664f3a73a62da2452401521881f6d8",
+      "originalMtimeNs": 1796445907392944926
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-draws-an-unknot-fr-d7463-nd-computes-both-invariants/mouse-unknot-alexander.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-draws-an-unknot-fr-d7463-nd-computes-both-invariants/mouse-unknot-alexander.png",
+      "kind": "browser output",
+      "bytes": 163005,
+      "sha256": "84b8cdbf2222ea5f93e0527d297dc5459307685d84e8c9c76558bec0e9952384",
+      "originalMtimeNs": 1796445904572976398
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-exports-and-reimpo-1bdae--than-trusting-saved-values/KnotLab-custom-knot.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-exports-and-reimpo-1bdae--than-trusting-saved-values/KnotLab-custom-knot.json",
+      "kind": "browser output",
+      "bytes": 2498,
+      "sha256": "3cca2833ad444f443642c31efa3519f392c1c688e8a364bad2d722321e31ce92",
+      "originalMtimeNs": 1796445909397614404
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-browser.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-browser.json",
+      "kind": "browser output",
+      "bytes": 930,
+      "sha256": "8139813ee8fb31f8aca99b8b13367583e4f6887fae3739f6a6e40bf6b3258f1f",
+      "originalMtimeNs": 1796445892637109509
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-fox-ledger.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-fox-ledger.png",
+      "kind": "browser output",
+      "bytes": 234303,
+      "sha256": "196127f0981d6031c82e249642fcdf3e663fafc991ace9cc32b3fa281de93cd7",
+      "originalMtimeNs": 1796445893301102105
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-reliability-keeps--6906b-he-display-resolution-limit/small-drawing-local-glyphs.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-reliability-keeps--6906b-he-display-resolution-limit/small-drawing-local-glyphs.png",
+      "kind": "browser output",
+      "bytes": 166351,
+      "sha256": "b2aa4a2dbb6a27cb00cd900c8dd9183474e58ee78fc301b820be8cea7ace10e6",
+      "originalMtimeNs": 1796445887237169656
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-ri-performs-a-real-968c9-ion-on-a-mouse-drawn-unknot/ri-unknot-positive.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-ri-performs-a-real-968c9-ion-on-a-mouse-drawn-unknot/ri-unknot-positive.png",
+      "kind": "browser output",
+      "bytes": 210327,
+      "sha256": "911ee7975a7b18399caca1c94e106dd34c4119e495baab62bc05f9b0b126c4fe",
+      "originalMtimeNs": 1796445895077082304
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/drawing-ri-rejects-an-occu-91b9b--actual-mouse-drawn-trefoil/ri-trefoil-negative.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/drawing-ri-rejects-an-occu-91b9b--actual-mouse-drawn-trefoil/ri-trefoil-negative.png",
+      "kind": "browser output",
+      "bytes": 213413,
+      "sha256": "7b925601b4e0c07caad039fc76919622d7fd8c423d8eea7d2d517421b6194a55",
+      "originalMtimeNs": 1796445897893050905
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/attachments/多项式页的原图与完整平滑图-c7fabaed1763a33e9045f2e46757fa8ae8f3499c.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/attachments/多项式页的原图与完整平滑图-c7fabaed1763a33e9045f2e46757fa8ae8f3499c.png",
+      "kind": "browser output",
+      "bytes": 147626,
+      "sha256": "2011a97b05212a50823329371b8ec201a5afea22c269c223046fd92ccd6b7cd6",
+      "originalMtimeNs": 1796445967154447840
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/polynomial-diagrams.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/polynomial-diagrams.png",
+      "kind": "browser output",
+      "bytes": 147626,
+      "sha256": "2011a97b05212a50823329371b8ec201a5afea22c269c223046fd92ccd6b7cd6",
+      "originalMtimeNs": 1796445967148277954
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/attachments/实际结图上的-RII-手柄-8b2b3724957c7c568a1370992a6d5bba9b440bde.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/attachments/实际结图上的-RII-手柄-8b2b3724957c7c568a1370992a6d5bba9b440bde.png",
+      "kind": "browser output",
+      "bytes": 237433,
+      "sha256": "4ed3e8c07a7c2c8352e31cbe848694a8c9bbf39495f9ef2b4569ad11f57554de",
+      "originalMtimeNs": 1796445988650792301
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/rii-drag-preview.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/rii-drag-preview.png",
+      "kind": "browser output",
+      "bytes": 237433,
+      "sha256": "4ed3e8c07a7c2c8352e31cbe848694a8c9bbf39495f9ef2b4569ad11f57554de",
+      "originalMtimeNs": 1796445988644037944
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/attachments/C₂-平滑与闭环-02598c61d69f78f4c74c81a8b49eb264d03b6aca.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/attachments/C₂-平滑与闭环-02598c61d69f78f4c74c81a8b49eb264d03b6aca.png",
+      "kind": "browser output",
+      "bytes": 203847,
+      "sha256": "09e207f4f1e9e854deaf61d31841b5fb3b1cf37a3456492d3921bd8e67de5df1",
+      "originalMtimeNs": 1796445973420555635
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/trefoil-classroom.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/trefoil-classroom.png",
+      "kind": "browser output",
+      "bytes": 203847,
+      "sha256": "09e207f4f1e9e854deaf61d31841b5fb3b1cf37a3456492d3921bd8e67de5df1",
+      "originalMtimeNs": 1796445973412208042
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/attachments/工作台-36f238f8b714ba350b85729c60bd22eb6943d411.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/attachments/工作台-36f238f8b714ba350b85729c60bd22eb6943d411.png",
+      "kind": "browser output",
+      "bytes": 234090,
+      "sha256": "635525f1205ec68530253839f1a7f3f1886ff34087789878244c1d1d2044ad85",
+      "originalMtimeNs": 1796445970785280677
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/workbench.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/workbench.png",
+      "kind": "browser output",
+      "bytes": 234090,
+      "sha256": "635525f1205ec68530253839f1a7f3f1886ff34087789878244c1d1d2044ad85",
+      "originalMtimeNs": 1796445970780237418
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/real-fox-actual-compiled-L-39782-ifies-the-empty-determinant/attachments/actual-mouse-unknot-acceptance-cfab0353b727c6234e4b3284746fcc5bec3e3e9b.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/real-fox-actual-compiled-L-39782-ifies-the-empty-determinant/attachments/actual-mouse-unknot-acceptance-cfab0353b727c6234e4b3284746fcc5bec3e3e9b.png",
+      "kind": "browser output",
+      "bytes": 20522,
+      "sha256": "ca39a6311ce384f1bfad618eb2f410065f1a651239f194b1f30f5e6851e952e2",
+      "originalMtimeNs": 1796446133831467203
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/real-fox-actual-compiled-L-d8cc7-er-a-crossing-edit-and-undo/attachments/actual-mouse-trefoil-acceptance-2fdae9c846eff3c3417d4c395c68f75fb6f03463.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/real-fox-actual-compiled-L-d8cc7-er-a-crossing-edit-and-undo/attachments/actual-mouse-trefoil-acceptance-2fdae9c846eff3c3417d4c395c68f75fb6f03463.png",
+      "kind": "browser output",
+      "bytes": 94086,
+      "sha256": "8e6396f6dd6911207416d04a398fa2c257308fdab5a94fca7e9f380daee9cd55",
+      "originalMtimeNs": 1796446136272181351
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/real-fox-actual-compiled-L-d8cc7-er-a-crossing-edit-and-undo/mouse-trefoil-fox-certificate.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/real-fox-actual-compiled-L-d8cc7-er-a-crossing-edit-and-undo/mouse-trefoil-fox-certificate.json",
+      "kind": "browser output",
+      "bytes": 12517,
+      "sha256": "612e21bebc8f841780bdce26aa3f2d2333634867cd70e784f4c1d50a7277f9ab",
+      "originalMtimeNs": 1796446136140991601
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/real-lean-actual-local-Lea-04d60-tion-on-a-tilted-projection/attachments/Actual-ABA-acceptance-39c37315337ec14e2a0c0d342f69bd377f7eb9a3.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/real-lean-actual-local-Lea-04d60-tion-on-a-tilted-projection/attachments/Actual-ABA-acceptance-39c37315337ec14e2a0c0d342f69bd377f7eb9a3.png",
+      "kind": "browser output",
+      "bytes": 48088,
+      "sha256": "a8e741b1442625cfef9d1d19341109bb38001d1f309d1b7482e0ced4975c7d94",
+      "originalMtimeNs": 1796446151980220127
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/real-lean-actual-local-Lea-3293a-cker-accepts-this-operation/attachments/Actual-RII-acceptance-53ac20dd7947e5781f5d80925b280ba615299de7.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/real-lean-actual-local-Lea-3293a-cker-accepts-this-operation/attachments/Actual-RII-acceptance-53ac20dd7947e5781f5d80925b280ba615299de7.png",
+      "kind": "browser output",
+      "bytes": 23368,
+      "sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7",
+      "originalMtimeNs": 1796446149336658901
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/seifert-keeps-the-current--9ec4b--at-390-pixels-in-dark-mode/seifert-390.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/seifert-keeps-the-current--9ec4b--at-390-pixels-in-dark-mode/seifert-390.png",
+      "kind": "browser output",
+      "bytes": 187389,
+      "sha256": "d43472c0927d03c4b7da1a751147f17b96d8d6ba67d6aa3794e83743ae705341",
+      "originalMtimeNs": 1796446158338144850
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-1440.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-1440.png",
+      "kind": "browser output",
+      "bytes": 154867,
+      "sha256": "f932c72376c1f2d3c3f36d79cfc540079dd7e779909fd8cdd0d931da0bc3f905",
+      "originalMtimeNs": 1796446160602119796
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-390.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-390.png",
+      "kind": "browser output",
+      "bytes": 142330,
+      "sha256": "512931907a35be0314c4bbe3781233a10bb1b8f0ab199125fd336f79c5a8ab15",
+      "originalMtimeNs": 1796446161134113914
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/seifert-traces-actual-orie-c5cbb-exposes-a-graph-cycle-basis/mouse-trefoil-seifert.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/seifert-traces-actual-orie-c5cbb-exposes-a-graph-cycle-basis/mouse-trefoil-seifert.png",
+      "kind": "browser output",
+      "bytes": 157724,
+      "sha256": "af48068944b5de778aafd3f034d088eaf5c48224a07e500d288b0fb44de25d72",
+      "originalMtimeNs": 1796446155078181204
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/spatial-a-collision-edit-i-c7654-preserves-the-spatial-model/error-context.md",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/spatial-a-collision-edit-i-c7654-preserves-the-spatial-model/error-context.md",
+      "kind": "browser output",
+      "bytes": 23772,
+      "sha256": "b790ab7db28211796f6e6eb87e852e38923e5f10442161bae31693c75189ed42",
+      "originalMtimeNs": 1796446217069493879
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e/spatial-a-collision-edit-i-c7654-preserves-the-spatial-model/test-failed-1.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/browser-artifacts/e2e/spatial-a-collision-edit-i-c7654-preserves-the-spatial-model/test-failed-1.png",
+      "kind": "browser output",
+      "bytes": 87999,
+      "sha256": "1485d3d691592a887aff36c36c6b3154b16dd23132de95de24cabe1123fc1959",
+      "originalMtimeNs": 1796446216961495077
+    }
+  ],
+  "historical": [
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/fox/cli-receipts.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/fox/cli-receipts.json",
+      "kind": "new test output in historical path",
+      "bytes": 87700,
+      "sha256": "b1e379b411c6f66d672dcab89d5fc8b8eca702c0708546f84983f6e72a86044c",
+      "originalMtimeNs": 1796445370814911184,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/course-dom-audit.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/course-dom-audit.json",
+      "kind": "new test output in historical path",
+      "bytes": 3749,
+      "sha256": "67ca432cbf5d77c7b1322157e76eaebad44bbc0412258955766cf437fae934a0",
+      "originalMtimeNs": 1796446078519034508,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/knowledge-dom-audit.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/knowledge-dom-audit.json",
+      "kind": "new test output in historical path",
+      "bytes": 8477,
+      "sha256": "386f3d4a3f599ae0cc670042f1d4668a8680a51a3469276baa34a9a71cbd437a",
+      "originalMtimeNs": 1796446057071273840,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/knowledge-fox-1440.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/knowledge-fox-1440.png",
+      "kind": "new test output in historical path",
+      "bytes": 148468,
+      "sha256": "5078b7c99071d9ef9910b67177e274dc57c5b27037ad4d90b71e4757e3ff73d6",
+      "originalMtimeNs": 1796446080367013886,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/knowledge-fox-390-dark.png",
+      "kind": "new test output in historical path",
+      "bytes": 64312,
+      "sha256": "bd51c1b54ef996875244b7c0a5c90b10ae3b3dd364730a809288eef1d974a6e2",
+      "originalMtimeNs": 1796446083042984024,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/seifert-reading-1440.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/seifert-reading-1440.png",
+      "kind": "new test output in historical path",
+      "bytes": 167141,
+      "sha256": "60e376ad09bb8b7a7bd22ae339b9cd3e3982aaf3b6fc738d4a1eda4daf80fcc1",
+      "originalMtimeNs": 1796446081227004289,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/seifert-reading-390-dark.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/seifert-reading-390-dark.png",
+      "kind": "new test output in historical path",
+      "bytes": 71821,
+      "sha256": "761fcb6552f010483c8509eb0398b9d796d8f5e6d6b16b62be1ffe397663812a",
+      "originalMtimeNs": 1796446083774975855,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-05/latex/theorem-dom-audit.json",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-05/latex/theorem-dom-audit.json",
+      "kind": "new test output in historical path",
+      "bytes": 13196,
+      "sha256": "5bcbbfe22f93955505cae571a5ac6da77d5c900c677101540a9b4450800462a9",
+      "originalMtimeNs": 1796446068123150510,
+      "baselineMemberPresent": true
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+      "saved": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/historical-test-outputs/iteration-06/curriculum/seifert-mobile-dark.png",
+      "kind": "new test output in historical path",
+      "bytes": 95505,
+      "sha256": "8fd04c2ef80fb96542e53913c9fd1c73e8fd6c4901f64507d9e24ebfbe818516",
+      "originalMtimeNs": 1796446333700211156,
+      "baselineMemberPresent": true
+    }
+  ],
+  "restoredHistorical": false,
+  "excluded": "Nested trace ZIPs and temporary directories are not delivered. PNG/JSON/Markdown and raw stdout/stderr remain."
+}

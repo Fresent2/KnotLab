@@ -1,0 +1,573 @@
+[
+  {
+    "id": "projection",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "pd",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": [
+      "读三叶结 C₂",
+      "三叶结 C₂ 的四格来自同一处交叉。按按钮沿逆时针顺序读取各端口所在弧的编号。"
+    ]
+  },
+  {
+    "id": "braid",
+    "mathFragments": 7,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smoothing",
+    "mathFragments": 9,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "bracket",
+    "mathFragments": 19,
+    "katexErrors": 0,
+    "raw": [
+      "三个 A 的权重为 A³，额外一个圈乘 δ。"
+    ]
+  },
+  {
+    "id": "writhe",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "jones",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": [
+      "w=3，校正因子为 −A⁻⁹。"
+    ]
+  },
+  {
+    "id": "mirror",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-step",
+    "mathFragments": 11,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "tl",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-algebra",
+    "mathFragments": 15,
+    "katexErrors": 0,
+    "raw": [
+      "分别贡献 a²E 和 b²E。"
+    ]
+  },
+  {
+    "id": "r2-bracket",
+    "mathFragments": 17,
+    "katexErrors": 0,
+    "raw": [
+      "上层 A 与下层 B 的权重相乘，A·A⁻¹=1。",
+      "回接项 A²E。",
+      "回接项 A⁻²E。"
+    ]
+  },
+  {
+    "id": "certificate",
+    "mathFragments": 7,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "certificate-splice",
+    "mathFragments": 8,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "certificate-sound",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand-bracket",
+    "mathFragments": 13,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand-jones",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-two-strand",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "boundary-matching",
+    "mathFragments": 4,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "matching-closure",
+    "mathFragments": 10,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-exterior-closure",
+    "mathFragments": 0,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-component-count",
+    "mathFragments": 4,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-boundary-partner",
+    "mathFragments": 10,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-planarity",
+    "mathFragments": 1,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-bracket-weight",
+    "mathFragments": 42,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "seam-associativity",
+    "mathFragments": 2,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-layer-loops",
+    "mathFragments": 11,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-turnback-square",
+    "mathFragments": 5,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "state-product-expansion",
+    "mathFragments": 10,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-universal-expansion",
+    "mathFragments": 9,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "matching-algebra",
+    "mathFragments": 41,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "annular-state-sum",
+    "mathFragments": 13,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-local-smoothing",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-circle-count",
+    "mathFragments": 0,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "port-annular-count",
+    "mathFragments": 0,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "smoothing-state-check",
+    "mathFragments": 6,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "r2-annular",
+    "mathFragments": 3,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander",
+    "mathFragments": 13,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "kauffman-two",
+    "mathFragments": 19,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-r3",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "knot-link-components",
+    "mathFragments": 5,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "braid-permutation-count",
+    "mathFragments": 18,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "pd-relabeling",
+    "mathFragments": 14,
+    "katexErrors": 0,
+    "raw": [
+      "原C₂"
+    ]
+  },
+  {
+    "id": "projection-degeneracy",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "state-expansion-order",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "extra-loop-normalization",
+    "mathFragments": 39,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "trefoil-eight-states",
+    "mathFragments": 39,
+    "katexErrors": 0,
+    "raw": [
+      "AAA：两圈，项为−A⁵−A。"
+    ]
+  },
+  {
+    "id": "smoothing-circle-change",
+    "mathFragments": 17,
+    "katexErrors": 0,
+    "raw": [
+      "选中C₂前，两条状态圈分别闭合。",
+      "改接C₂后，两圈接成一圈。",
+      "同一C₂的局部改接，盘外曲线全部保持。",
+      "算完三叶C₂例"
+    ]
+  },
+  {
+    "id": "crossing-sign-reversal",
+    "mathFragments": 13,
+    "katexErrors": 0,
+    "raw": [
+      "有序列(v_over,v_under)。"
+    ]
+  },
+  {
+    "id": "curl-normalization",
+    "mathFragments": 18,
+    "katexErrors": 0,
+    "raw": [
+      "一圈，权重A⁻¹。"
+    ]
+  },
+  {
+    "id": "jones-term-trace",
+    "mathFragments": 37,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "jones-chirality-test",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": [
+      "两个不变量相同都不足以推出对象等价；Jones 和 H₁ 各自只有已说明的区分能力。"
+    ]
+  },
+  {
+    "id": "burau-inverse-block",
+    "mathFragments": 20,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-fixed-vector",
+    "mathFragments": 22,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-unit-normalization",
+    "mathFragments": 34,
+    "katexErrors": 0,
+    "raw": [
+      "乘单位t⁻¹"
+    ]
+  },
+  {
+    "id": "seifert-matrix-check",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": [
+      "α₁跨带1/2，α₂跨带2/3；箭头n⁺是推离方向，αⱼ⁺是推离后得到的整条闭环。"
+    ]
+  },
+  {
+    "id": "based-loops",
+    "mathFragments": 12,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "van-kampen",
+    "mathFragments": 36,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "abelianization-h-one",
+    "mathFragments": 29,
+    "katexErrors": 0,
+    "raw": [
+      "第一维 Hurewicz 将几何 H₁ 问题转成已经明确的群表示交换化。"
+    ]
+  },
+  {
+    "id": "torus-boundary",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": [
+      "H₁(T²)=ℤ² 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。"
+    ]
+  },
+  {
+    "id": "knot-exterior",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "meridian-longitude",
+    "mathFragments": 56,
+    "katexErrors": 0,
+    "raw": [
+      "经线生成外部 H₁、首选纬线像为零，使填充关系简化成 p[μ]=0。"
+    ]
+  },
+  {
+    "id": "wirtinger-presentation",
+    "mathFragments": 27,
+    "katexErrors": 0,
+    "raw": [
+      "三叶结是 Wirtinger 表示的具体算例：固定 σ₁³ 三个交叉读出三元表示，再作可逆消元。"
+    ]
+  },
+  {
+    "id": "trefoil-group",
+    "mathFragments": 41,
+    "katexErrors": 0,
+    "raw": [
+      "代数等价、第三关系冗余及具体 S₃ 换位关系与不交换性有实际 Lean 声明；从图识别群以及呈示群到 S₃ 的满同态构造按正文和文献论证。",
+      "三叶结是 Wirtinger 表示的具体算例：固定 σ₁³ 三个交叉读出三元表示，再作可逆消元。"
+    ]
+  },
+  {
+    "id": "trefoil-abelianization",
+    "mathFragments": 26,
+    "katexErrors": 0,
+    "raw": [
+      "第一维 Hurewicz 将几何 H₁ 问题转成已经明确的群表示交换化。"
+    ]
+  },
+  {
+    "id": "primitive-slope",
+    "mathFragments": 56,
+    "katexErrors": 0,
+    "raw": [
+      "H₁(T²)=ℤ² 提供斜率的两个整数坐标；本原向量才代表单次简单闭曲线。"
+    ]
+  },
+  {
+    "id": "dehn-filling",
+    "mathFragments": 31,
+    "katexErrors": 0,
+    "raw": [
+      "无穷斜率：为什么会回到 S³"
+    ]
+  },
+  {
+    "id": "surgery-group",
+    "mathFragments": 41,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "surgery-homology",
+    "mathFragments": 64,
+    "katexErrors": 0,
+    "raw": [
+      "手术后的 H₁：零、无穷、透镜空间",
+      "经线生成外部 H₁、首选纬线像为零，使填充关系简化成 p[μ]=0。",
+      "两个不变量相同都不足以推出对象等价；Jones 和 H₁ 各自只有已说明的区分能力。"
+    ]
+  },
+  {
+    "id": "linking-matrix",
+    "mathFragments": 40,
+    "katexErrors": 0,
+    "raw": [
+      "从 B⁴ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。"
+    ]
+  },
+  {
+    "id": "smith-normal-form",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "hopf-surgery-homology",
+    "mathFragments": 34,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "singular-surgery-homology",
+    "mathFragments": 24,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "surgery-trace",
+    "mathFragments": 31,
+    "katexErrors": 0,
+    "raw": [
+      "交叉形式的几何证明为明确标注的证明思路，采用 Calegari Lemma1.5。只适用从 B⁴ 加二柄的情形；一般 Kirby 图与四维流形几何未自动构造。",
+      "从 B⁴ 加二柄时，同一矩阵是自然核心曲面基下的交叉形式。"
+    ]
+  },
+  {
+    "id": "handle-slide",
+    "mathFragments": 33,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "free-group",
+    "mathFragments": 40,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "group-presentation",
+    "mathFragments": 35,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "group-ring",
+    "mathFragments": 39,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-derivative",
+    "mathFragments": 52,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-product-rule",
+    "mathFragments": 33,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-fundamental-identity",
+    "mathFragments": 21,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "fox-wirtinger-row",
+    "mathFragments": 38,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-module",
+    "mathFragments": 64,
+    "katexErrors": 0,
+    "raw": [
+      "定义：把甲板作用保留在 H₁ 中",
+      "为何呈示复形足以计算这一个 H₁"
+    ]
+  },
+  {
+    "id": "alexander-matrix",
+    "mathFragments": 40,
+    "katexErrors": 0,
+    "raw": []
+  },
+  {
+    "id": "alexander-cofactor-theorem",
+    "mathFragments": 21,
+    "katexErrors": 0,
+    "raw": []
+  }
+]

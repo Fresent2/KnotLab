@@ -1,0 +1,42 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release/test-results/static
+
+[WebServer] (node:3465) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:3478) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 24 tests using 1 worker
+
+(node:3490) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [static-root] › tests/static/academy-proofs.spec.ts:4:1 › serves the seven-unit academy and audited proof module from an ordinary static subpath (2.7s)
+  ✓   2 [static-root] › tests/static/drawing.spec.ts:5:1 › refreshes the drawing deep link and computes real Fox/Jones with relative static Worker assets (2.3s)
+  ✓   3 [static-root] › tests/static/drawing.spec.ts:26:1 › keeps the mobile canvas and long Fox matrix inside the viewport with independent panel scrolling (1.5s)
+  ✓   4 [static-root] › tests/static/fox-certificate.spec.ts:4:1 › ordinary static deployment computes Fox but honestly reports that the local Lean checker is unavailable (1.3s)
+  ✓   5 [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (2.3s)
+  ✓   6 [static-root] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (4.0s)
+  ✓   7 [static-root] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (1.4s)
+  ✓   8 [static-root] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (702ms)
+  ✓   9 [static-root] › tests/static/spatial-evidence.spec.ts:3:1 › ordinary static root and subpath serve the exact motion/projection Workers without claiming Lean verification (2.0s)
+  ✓  10 [static-root] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (2.0s)
+  ✓  11 [static-root] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (1.3s)
+  ✓  12 [static-root] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (2.3s)
+(node:3791) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 [static-subpath] › tests/static/academy-proofs.spec.ts:4:1 › serves the seven-unit academy and audited proof module from an ordinary static subpath (2.6s)
+  ✓  14 [static-subpath] › tests/static/drawing.spec.ts:5:1 › refreshes the drawing deep link and computes real Fox/Jones with relative static Worker assets (2.2s)
+  ✓  15 [static-subpath] › tests/static/drawing.spec.ts:26:1 › keeps the mobile canvas and long Fox matrix inside the viewport with independent panel scrolling (1.5s)
+  ✓  16 [static-subpath] › tests/static/fox-certificate.spec.ts:4:1 › ordinary static deployment computes Fox but honestly reports that the local Lean checker is unavailable (1.2s)
+  ✓  17 [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (2.0s)
+  ✓  18 [static-subpath] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (3.8s)
+  ✓  19 [static-subpath] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (1.3s)
+  ✓  20 [static-subpath] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (704ms)
+  ✓  21 [static-subpath] › tests/static/spatial-evidence.spec.ts:3:1 › ordinary static root and subpath serve the exact motion/projection Workers without claiming Lean verification (1.9s)
+  ✓  22 [static-subpath] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (2.1s)
+  ✓  23 [static-subpath] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (1.2s)
+  ✓  24 [static-subpath] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (2.1s)
+
+  24 passed (48.5s)

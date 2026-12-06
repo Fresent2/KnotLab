@@ -1,0 +1,62 @@
+{
+  "freshProject": "<WORKSPACE>/verify-iteration-04/KnotLab-Iteration-04",
+  "externalCache": "<WORKSPACE>/verify-iteration-04/lean-dependency-cache",
+  "startedAtUnix": 1796387190.8407438,
+  "projectBuildAbsentBefore": true,
+  "scope": "External dependency cache reused; all extracted KnotLab modules and checker are rebuilt from source.",
+  "packedAuditSha256": "6a34399ea41ce93d492c76493c1ccf24f60f8feb7eb97a0214d7b34d14292ebe",
+  "dependencyCopyExitCode": 0,
+  "dependencyPins": [
+    {
+      "name": "mathlib",
+      "revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+    },
+    {
+      "name": "plausible",
+      "revision": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805"
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "99657ad92e23804e279f77ea6dbdeebaa1317b98"
+    },
+    {
+      "name": "importGraph",
+      "revision": "d768126816be17600904726ca7976b185786e6b9"
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "556caed0eadb7901e068131d1be208dd907d07a2"
+    },
+    {
+      "name": "aesop",
+      "revision": "725ac8cd67acd70a7beaf47c3725e23484c1ef50"
+    },
+    {
+      "name": "Qq",
+      "revision": "dea6a3361fa36d5a13f87333dc506ada582e025c"
+    },
+    {
+      "name": "batteries",
+      "revision": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee"
+    },
+    {
+      "name": "Cli",
+      "revision": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+    }
+  ],
+  "formalVerifyExitCode": 0,
+  "rebuiltAuditSha256": "6a34399ea41ce93d492c76493c1ccf24f60f8feb7eb97a0214d7b34d14292ebe",
+  "auditByteIdentical": true,
+  "changedAuditTopLevelFields": [],
+  "sourceHash": "f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975",
+  "declarations": 327,
+  "theorems": 211,
+  "axiomWhitelistPassed": true,
+  "checkerExists": true,
+  "checkerSha256": "9f323bc12373b02a29e0b5f02353a1c0a3fc86a2a24b1feed9ddcefd20903f53",
+  "releaseFreezeExitCode": 0,
+  "finishedAtUnix": 1796387361.56011,
+  "elapsedSeconds": 170.72,
+  "checkerByteComparisonExitCode": 0,
+  "checkerByteIdenticalWithOriginal": true
+}

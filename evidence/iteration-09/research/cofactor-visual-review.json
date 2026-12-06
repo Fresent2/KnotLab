@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "iteration": 9,
+  "method": "Project agent viewed two actual Chrome Headless Shell 159.0.8154.6 screenshots of the generated SVG bytes.",
+  "renderReport": "evidence/iteration-09/research/figure-review/render.json",
+  "observations": [
+    {
+      "figure": "alexander-underarc-cycle",
+      "result": "No clipped arrows or labels; directions C1 x2->x1, C2 x3->x2, C3 x1->x3 match the exact Diagram ledger. Right panel deletes C3, chooses x3, and shows the correct 2-by-2 determinant 1."
+    },
+    {
+      "figure": "fitting-generator-stabilization",
+      "result": "All displayed matrix entries, relation-column label, U and inverse are readable. The initial mapsto glyph rendered as a missing-character box; generator now uses the readable Chinese words 映到. Actual rerender reviewed and accepted."
+    }
+  ],
+  "failureAndRepair": "cofactor-figure-render-development-01-failed.log records an initial direct SVG screenshot timeout. HTML image embedding of the actual SVG bytes succeeded. Initial missing glyph was then repaired and rerendered in development-03.",
+  "limitation": "Direct figure preview is not final production browser acceptance. Course access, downloads, mobile layout and source links are exercised separately by the browser test.",
+  "humanParticipants": 0
+}

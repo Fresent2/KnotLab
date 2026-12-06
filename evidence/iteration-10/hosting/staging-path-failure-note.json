@@ -1,0 +1,10 @@
+{
+  "kind": "Staging comparison wrapper path error",
+  "firstToolExitCode": 1,
+  "firstToolError": "AssertionError at <stdin>, line 8",
+  "wrongPath": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/iteration10-site/dist",
+  "wrongPathExists": false,
+  "cause": "Path('.').parent remains relative current directory; it did not refer to the project parent.",
+  "repair": "Use Path.cwd() before taking .parent. No project or staged dist was changed.",
+  "correctedPath": "/workspace/scratch/5b2ca3ecb71a/iteration10-site/dist"
+}

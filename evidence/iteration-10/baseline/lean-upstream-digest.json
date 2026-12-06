@@ -1,0 +1,12 @@
+{
+  "recordedUtc": "2026-12-06T05:53:24.701521+00:00",
+  "source": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.24.0",
+  "tag": "v4.24.0",
+  "assetId": 303975747,
+  "name": "lean-4.24.0-linux.tar.zst",
+  "bytes": 459625674,
+  "upstreamDigest": "sha256:b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec",
+  "localSha256": "b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec",
+  "sizeMatches": true,
+  "digestMatches": true
+}

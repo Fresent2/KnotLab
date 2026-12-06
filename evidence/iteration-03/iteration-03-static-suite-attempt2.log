@@ -1,0 +1,117 @@
+{"iteration":"03","attempt":2,"phase":"production static root and subpath with surgery Worker","startedAt":"2026-12-04T06:00:30.732Z","node":"v24.22.3","npm":"11.13.0","chromium":"<BROWSER_EXECUTABLE>","command":"npm run test:static -- --reporter=line,json","distIndexSha256":"2bc116571dc71c0803f2d20d7f1331816cf94ae4b4fa4a1a48d032f1518f5aab"}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --reporter=line,json
+
+[WebServer] (node:55) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:68) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 10 tests using 1 worker
+
+(node:80) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/10] [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+  1) [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('jones-polynomial').locator('annotation')
+    Expected: "t+t^{3}-t^{4}"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('jones-polynomial').locator('annotation') with timeout 5000ms
+      - waiting for getByTestId('jones-polynomial').locator('annotation')
+
+
+      10 |   page.on('request', request => requests.push(request.url()));
+      11 |   await page.goto('./');
+    > 12 |   await expect(page.getByTestId('jones-polynomial').locator('annotation')).toHaveText('t+t^{3}-t^{4}');
+         |                                                                            ^
+      13 |   await page.getByRole('button', { name: '逐步推导', exact: true }).click();
+      14 |   const guide = page.getByRole('region', { name: '逐步推导', exact: true });
+      15 |   await expect(guide.getByTestId('smoothing-state')).toHaveText('AAA');
+        at <PROJECT_ROOT>/tests/static/site.spec.ts:12:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-root/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:167) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[2/10] [static-root] › tests/static/site.spec.ts:37:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[3/10] [static-root] › tests/static/site.spec.ts:72:1 › honestly reports offline Lean and preserves browser calculations
+[4/10] [static-root] › tests/static/site.spec.ts:86:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+[5/10] [static-root] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path
+(node:317) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[6/10] [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+  2) [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByTestId('jones-polynomial').locator('annotation')
+    Expected: "t+t^{3}-t^{4}"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveText" getByTestId('jones-polynomial').locator('annotation') with timeout 5000ms
+      - waiting for getByTestId('jones-polynomial').locator('annotation')
+
+
+      10 |   page.on('request', request => requests.push(request.url()));
+      11 |   await page.goto('./');
+    > 12 |   await expect(page.getByTestId('jones-polynomial').locator('annotation')).toHaveText('t+t^{3}-t^{4}');
+         |                                                                            ^
+      13 |   await page.getByRole('button', { name: '逐步推导', exact: true }).click();
+      14 |   const guide = page.getByRole('region', { name: '逐步推导', exact: true });
+      15 |   await expect(guide.getByTestId('smoothing-state')).toHaveText('AAA');
+        at <PROJECT_ROOT>/tests/static/site.spec.ts:12:76
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-subpath/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-subpath/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-subpath/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/static/site-loads-local-Worker-an-7bfa7-traces-the-final-Jones-term-static-subpath/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[7/10] [static-subpath] › tests/static/site.spec.ts:37:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[8/10] [static-subpath] › tests/static/site.spec.ts:72:1 › honestly reports offline Lean and preserves browser calculations
+[9/10] [static-subpath] › tests/static/site.spec.ts:86:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+[10/10] [static-subpath] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path
+  2 failed
+    [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+    [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term 
+  8 passed (43.5s)

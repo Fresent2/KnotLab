@@ -1,0 +1,14 @@
+{
+  "lean": "4.24.0",
+  "mathlib": "4.24.0",
+  "declarations": 327,
+  "theorems": 211,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "baselineBuild": "2943 jobs passed",
+  "baselineCli": "17/17 passed",
+  "newCatalogEntries": 45
+}

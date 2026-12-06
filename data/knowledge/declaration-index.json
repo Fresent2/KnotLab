@@ -1,0 +1,2487 @@
+{
+  "KnotLab.Braid.Diagram": {
+    "module": "KnotLab.Braid",
+    "line": 8,
+    "end": 11
+  },
+  "KnotLab.Braid.GeneratorValid": {
+    "module": "KnotLab.Braid",
+    "line": 14,
+    "end": 15
+  },
+  "KnotLab.Braid.Diagram.valid": {
+    "module": "KnotLab.Braid",
+    "line": 21,
+    "end": 23
+  },
+  "KnotLab.Braid.spliceInversePair": {
+    "module": "KnotLab.Braid",
+    "line": 26,
+    "end": 27
+  },
+  "KnotLab.Braid.ReidemeisterStep": {
+    "module": "KnotLab.Braid",
+    "line": 30,
+    "end": 34
+  },
+  "KnotLab.Braid.ReidemeisterStep.reverse": {
+    "module": "KnotLab.Braid",
+    "line": 37,
+    "end": 41
+  },
+  "KnotLab.Certificate.Certificate": {
+    "module": "KnotLab.Certificates",
+    "line": 25,
+    "end": 29
+  },
+  "KnotLab.Certificate.checkInsert": {
+    "module": "KnotLab.Certificates",
+    "line": 32,
+    "end": 34
+  },
+  "KnotLab.Certificate.checkInsert_sound": {
+    "module": "KnotLab.Certificates",
+    "line": 37,
+    "end": 50
+  },
+  "KnotLab.Certificate.check": {
+    "module": "KnotLab.Certificates",
+    "line": 53,
+    "end": 60
+  },
+  "KnotLab.Certificate.check_sound": {
+    "module": "KnotLab.Certificates",
+    "line": 63,
+    "end": 70
+  },
+  "KnotLab.TL.Pairing": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 11,
+    "end": 13
+  },
+  "KnotLab.TL.unit": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 16,
+    "end": 16
+  },
+  "KnotLab.TL.stack": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 19,
+    "end": 20
+  },
+  "KnotLab.TL.crossing": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 23,
+    "end": 23
+  },
+  "KnotLab.TL.loopValue": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 26,
+    "end": 26
+  },
+  "KnotLab.TL.weight": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 38,
+    "end": 38
+  },
+  "KnotLab.TL.weight_inverse": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 41,
+    "end": 43
+  },
+  "KnotLab.TL.inverse_crossings": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 29,
+    "end": 35
+  },
+  "KnotLab.TL.r2_laurent": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 46,
+    "end": 49
+  },
+  "KnotLab.TL.stack_assoc": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 52,
+    "end": 54
+  },
+  "KnotLab.TL.stack_unit": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 57,
+    "end": 59
+  },
+  "KnotLab.TL.inverse_crossings_context": {
+    "module": "KnotLab.TemperleyLieb",
+    "line": 62,
+    "end": 66
+  },
+  "KnotLab.TwoStrand.delta": {
+    "module": "KnotLab.TwoStrand",
+    "line": 15,
+    "end": 16
+  },
+  "KnotLab.TwoStrand.generator": {
+    "module": "KnotLab.TwoStrand",
+    "line": 20,
+    "end": 23
+  },
+  "KnotLab.TwoStrand.evaluate": {
+    "module": "KnotLab.TwoStrand",
+    "line": 26,
+    "end": 28
+  },
+  "KnotLab.TwoStrand.close": {
+    "module": "KnotLab.TwoStrand",
+    "line": 31,
+    "end": 32
+  },
+  "KnotLab.TwoStrand.bracket": {
+    "module": "KnotLab.TwoStrand",
+    "line": 35,
+    "end": 35
+  },
+  "KnotLab.TwoStrand.writhe": {
+    "module": "KnotLab.TwoStrand",
+    "line": 38,
+    "end": 38
+  },
+  "KnotLab.TwoStrand.normalization": {
+    "module": "KnotLab.TwoStrand",
+    "line": 41,
+    "end": 42
+  },
+  "KnotLab.TwoStrand.jones": {
+    "module": "KnotLab.TwoStrand",
+    "line": 45,
+    "end": 46
+  },
+  "KnotLab.TwoStrand.evaluate_append": {
+    "module": "KnotLab.TwoStrand",
+    "line": 53,
+    "end": 58
+  },
+  "KnotLab.TwoStrand.generator_inverse": {
+    "module": "KnotLab.TwoStrand",
+    "line": 67,
+    "end": 77
+  },
+  "KnotLab.TwoStrand.evaluate_insert": {
+    "module": "KnotLab.TwoStrand",
+    "line": 80,
+    "end": 84
+  },
+  "KnotLab.TwoStrand.writhe_append": {
+    "module": "KnotLab.TwoStrand",
+    "line": 87,
+    "end": 89
+  },
+  "KnotLab.TwoStrand.writhe_insert": {
+    "module": "KnotLab.TwoStrand",
+    "line": 92,
+    "end": 94
+  },
+  "KnotLab.TwoStrand.bracket_of_step": {
+    "module": "KnotLab.TwoStrand",
+    "line": 97,
+    "end": 108
+  },
+  "KnotLab.TwoStrand.writhe_of_step": {
+    "module": "KnotLab.TwoStrand",
+    "line": 111,
+    "end": 115
+  },
+  "KnotLab.TwoStrand.jones_of_step": {
+    "module": "KnotLab.TwoStrand",
+    "line": 118,
+    "end": 121
+  },
+  "KnotLab.TwoStrand.invariants_of_check": {
+    "module": "KnotLab.TwoStrand",
+    "line": 124,
+    "end": 128
+  },
+  "KnotLab.Tangle.BoundaryMatching": {
+    "module": "KnotLab.Tangle",
+    "line": 18,
+    "end": 22
+  },
+  "KnotLab.Tangle.Connected": {
+    "module": "KnotLab.Tangle",
+    "line": 25,
+    "end": 26
+  },
+  "KnotLab.Tangle.Components": {
+    "module": "KnotLab.Tangle",
+    "line": 34,
+    "end": 35
+  },
+  "KnotLab.Tangle.loopCount": {
+    "module": "KnotLab.Tangle",
+    "line": 45,
+    "end": 46
+  },
+  "KnotLab.Tangle.loopCount_pos": {
+    "module": "KnotLab.Tangle",
+    "line": 56,
+    "end": 60
+  },
+  "KnotLab.Tangle.loopCount_comm": {
+    "module": "KnotLab.Tangle",
+    "line": 71,
+    "end": 80
+  },
+  "KnotLab.Tangle.Expansion": {
+    "module": "KnotLab.Tangle",
+    "line": 116,
+    "end": 116
+  },
+  "KnotLab.Tangle.closeBasis": {
+    "module": "KnotLab.Tangle",
+    "line": 119,
+    "end": 121
+  },
+  "KnotLab.Tangle.closeBasis_extraLoops": {
+    "module": "KnotLab.Tangle",
+    "line": 124,
+    "end": 130
+  },
+  "KnotLab.Tangle.close": {
+    "module": "KnotLab.Tangle",
+    "line": 133,
+    "end": 135
+  },
+  "KnotLab.Tangle.close_single": {
+    "module": "KnotLab.Tangle",
+    "line": 138,
+    "end": 142
+  },
+  "KnotLab.Tangle.closeAgainst": {
+    "module": "KnotLab.Tangle",
+    "line": 145,
+    "end": 148
+  },
+  "KnotLab.Tangle.closeAgainst_congr": {
+    "module": "KnotLab.Tangle",
+    "line": 151,
+    "end": 155
+  },
+  "KnotLab.Tangle.through": {
+    "module": "KnotLab.Tangle",
+    "line": 158,
+    "end": 162
+  },
+  "KnotLab.Tangle.turn": {
+    "module": "KnotLab.Tangle",
+    "line": 165,
+    "end": 169
+  },
+  "KnotLab.Tangle.loopCount_through_through": {
+    "module": "KnotLab.Tangle",
+    "line": 216,
+    "end": 225
+  },
+  "KnotLab.Tangle.loopCount_turn_turn": {
+    "module": "KnotLab.Tangle",
+    "line": 228,
+    "end": 237
+  },
+  "KnotLab.Tangle.loopCount_through_turn": {
+    "module": "KnotLab.Tangle",
+    "line": 250,
+    "end": 259
+  },
+  "KnotLab.Tangle.fromPairing": {
+    "module": "KnotLab.Tangle",
+    "line": 262,
+    "end": 263
+  },
+  "KnotLab.Tangle.fromPairing_injective": {
+    "module": "KnotLab.Tangle",
+    "line": 266,
+    "end": 276
+  },
+  "KnotLab.Tangle.close_pairing_through": {
+    "module": "KnotLab.Tangle",
+    "line": 279,
+    "end": 283
+  },
+  "KnotLab.Tangle.close_pairing_turn": {
+    "module": "KnotLab.Tangle",
+    "line": 286,
+    "end": 290
+  },
+  "KnotLab.Tangle.closeAgainst_single": {
+    "module": "KnotLab.Tangle",
+    "line": 293,
+    "end": 297
+  },
+  "KnotLab.Tangle.closeAgainst_through_eq_twoStrand_close": {
+    "module": "KnotLab.Tangle",
+    "line": 300,
+    "end": 302
+  },
+  "KnotLab.Tangle.close_r2_laurent": {
+    "module": "KnotLab.Tangle",
+    "line": 305,
+    "end": 312
+  },
+  "KnotLab.Tangle.close_generator_inverse": {
+    "module": "KnotLab.Tangle",
+    "line": 315,
+    "end": 320
+  },
+  "KnotLab.Tangle.componentsEquivOfSetoid": {
+    "module": "KnotLab.Tangle",
+    "line": 49,
+    "end": 53
+  },
+  "KnotLab.Tangle.loopCount_of_colors": {
+    "module": "KnotLab.Tangle",
+    "line": 193,
+    "end": 209
+  },
+  "KnotLab.Gluing.closeSetoid": {
+    "module": "KnotLab.Gluing",
+    "line": 25,
+    "end": 27
+  },
+  "KnotLab.Gluing.closedBoundarySetoid": {
+    "module": "KnotLab.Gluing",
+    "line": 30,
+    "end": 32
+  },
+  "KnotLab.Gluing.InternalComponents": {
+    "module": "KnotLab.Gluing",
+    "line": 35,
+    "end": 36
+  },
+  "KnotLab.Gluing.closedComponents_equiv": {
+    "module": "KnotLab.Gluing",
+    "line": 196,
+    "end": 200
+  },
+  "KnotLab.Gluing.closedComponentCount_eq": {
+    "module": "KnotLab.Gluing",
+    "line": 203,
+    "end": 210
+  },
+  "KnotLab.Gluing.normalizedClosureWeight_eq": {
+    "module": "KnotLab.Gluing",
+    "line": 214,
+    "end": 224
+  },
+  "KnotLab.Gluing.outer_injective": {
+    "module": "KnotLab.Gluing",
+    "line": 240,
+    "end": 254
+  },
+  "KnotLab.Gluing.stackSetoid": {
+    "module": "KnotLab.Gluing",
+    "line": 308,
+    "end": 310
+  },
+  "KnotLab.Gluing.stackDegree_eq": {
+    "module": "KnotLab.Gluing",
+    "line": 319,
+    "end": 340
+  },
+  "KnotLab.Gluing.boundarySetoid": {
+    "module": "KnotLab.Gluing",
+    "line": 343,
+    "end": 345
+  },
+  "KnotLab.Gluing.stackGraph_reachable_iff": {
+    "module": "KnotLab.GluingPaths",
+    "line": 69,
+    "end": 84
+  },
+  "KnotLab.Gluing.connected_exposed_count": {
+    "module": "KnotLab.GluingPaths",
+    "line": 98,
+    "end": 131
+  },
+  "KnotLab.Gluing.boundaryClass_card_eq_two": {
+    "module": "KnotLab.GluingPaths",
+    "line": 144,
+    "end": 177
+  },
+  "KnotLab.Gluing.exteriorPartner": {
+    "module": "KnotLab.GluingPaths",
+    "line": 193,
+    "end": 195
+  },
+  "KnotLab.Gluing.boundarySetoid_iff_exteriorPartner": {
+    "module": "KnotLab.GluingPaths",
+    "line": 198,
+    "end": 211
+  },
+  "KnotLab.Gluing.exteriorPartner_ne": {
+    "module": "KnotLab.GluingPaths",
+    "line": 214,
+    "end": 216
+  },
+  "KnotLab.Gluing.exteriorPartner_involutive": {
+    "module": "KnotLab.GluingPaths",
+    "line": 219,
+    "end": 226
+  },
+  "KnotLab.Gluing.stackClosedComponentCount_eq": {
+    "module": "KnotLab.Gluing",
+    "line": 348,
+    "end": 354
+  },
+  "KnotLab.Gluing.RepresentsBoundary": {
+    "module": "KnotLab.GluingClosure",
+    "line": 14,
+    "end": 15
+  },
+  "KnotLab.Gluing.compressedConnected_iff": {
+    "module": "KnotLab.GluingClosure",
+    "line": 23,
+    "end": 46
+  },
+  "KnotLab.Gluing.closedCount_eq_matching": {
+    "module": "KnotLab.GluingClosure",
+    "line": 49,
+    "end": 54
+  },
+  "KnotLab.Gluing.closedWeight_eq_matching": {
+    "module": "KnotLab.GluingClosure",
+    "line": 57,
+    "end": 64
+  },
+  "KnotLab.Gluing.stackClosedWeight_eq": {
+    "module": "KnotLab.GluingClosure",
+    "line": 67,
+    "end": 74
+  },
+  "KnotLab.Gluing.ExteriorNoncrossing": {
+    "module": "KnotLab.GluingClosure",
+    "line": 77,
+    "end": 79
+  },
+  "KnotLab.Gluing.exteriorMatching": {
+    "module": "KnotLab.GluingClosure",
+    "line": 82,
+    "end": 87
+  },
+  "KnotLab.Gluing.exteriorMatching_represents": {
+    "module": "KnotLab.GluingClosure",
+    "line": 90,
+    "end": 93
+  },
+  "KnotLab.Gluing.stackExteriorClosedWeight_eq": {
+    "module": "KnotLab.GluingClosure",
+    "line": 96,
+    "end": 104
+  },
+  "KnotLab.Gluing.identityAbove_represents": {
+    "module": "KnotLab.GluingIdentity",
+    "line": 112,
+    "end": 117
+  },
+  "KnotLab.Gluing.identityAbove_noInternal": {
+    "module": "KnotLab.GluingIdentity",
+    "line": 120,
+    "end": 127
+  },
+  "KnotLab.Gluing.identityAbove_closedWeight": {
+    "module": "KnotLab.GluingIdentity",
+    "line": 130,
+    "end": 137
+  },
+  "KnotLab.Gluing.closeSetoid_boundary_iff": {
+    "module": "KnotLab.Gluing",
+    "line": 111,
+    "end": 144
+  },
+  "KnotLab.Gluing.matchingSetoid": {
+    "module": "KnotLab.MatchingConnectivity",
+    "line": 43,
+    "end": 54
+  },
+  "KnotLab.Gluing.addPair_matching_iff": {
+    "module": "KnotLab.MatchingConnectivity",
+    "line": 57,
+    "end": 75
+  },
+  "KnotLab.MatchingSurgery.splice": {
+    "module": "KnotLab.MatchingSurgery",
+    "line": 17,
+    "end": 31
+  },
+  "KnotLab.MatchingSurgery.splice_noncrossing": {
+    "module": "KnotLab.MatchingSurgery",
+    "line": 150,
+    "end": 168
+  },
+  "KnotLab.MatchingSurgery.spliceMatching": {
+    "module": "KnotLab.MatchingSurgery",
+    "line": 171,
+    "end": 185
+  },
+  "KnotLab.MatchingSurgery.disjoint": {
+    "module": "KnotLab.MatchingSurgery",
+    "line": 262,
+    "end": 300
+  },
+  "KnotLab.Gluing.verticalMatching": {
+    "module": "KnotLab.GluingPlanarity",
+    "line": 319,
+    "end": 321
+  },
+  "KnotLab.Gluing.verticalMatching_represents": {
+    "module": "KnotLab.GluingPlanarity",
+    "line": 324,
+    "end": 329
+  },
+  "KnotLab.Gluing.verticalMatching_partner": {
+    "module": "KnotLab.GluingPlanarity",
+    "line": 332,
+    "end": 337
+  },
+  "KnotLab.Gluing.exteriorNoncrossing": {
+    "module": "KnotLab.GluingPlanarity",
+    "line": 340,
+    "end": 345
+  },
+  "KnotLab.Gluing.verticalClosedWeight_eq": {
+    "module": "KnotLab.GluingPlanarity",
+    "line": 349,
+    "end": 363
+  },
+  "KnotLab.Gluing.internalComponentCount_compress": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 42,
+    "end": 55
+  },
+  "KnotLab.Gluing.internalComponentCount_attachment_order": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 117,
+    "end": 128
+  },
+  "KnotLab.Gluing.tripleSetoid_assoc": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 520,
+    "end": 537
+  },
+  "KnotLab.Gluing.stack_boundary_assoc": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 554,
+    "end": 563
+  },
+  "KnotLab.Gluing.stack_internalCount_assoc": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 567,
+    "end": 578
+  },
+  "KnotLab.Gluing.verticalMatching_assoc": {
+    "module": "KnotLab.VerticalStack",
+    "line": 24,
+    "end": 32
+  },
+  "KnotLab.Gluing.verticalCircles": {
+    "module": "KnotLab.VerticalStack",
+    "line": 35,
+    "end": 37
+  },
+  "KnotLab.Gluing.verticalCircles_assoc": {
+    "module": "KnotLab.VerticalStack",
+    "line": 40,
+    "end": 45
+  },
+  "KnotLab.Gluing.LoopMatching": {
+    "module": "KnotLab.VerticalStack",
+    "line": 48,
+    "end": 50
+  },
+  "KnotLab.Gluing.LoopMatching.stack": {
+    "module": "KnotLab.VerticalStack",
+    "line": 53,
+    "end": 56
+  },
+  "KnotLab.Gluing.LoopMatching.stack_assoc": {
+    "module": "KnotLab.VerticalStack",
+    "line": 59,
+    "end": 66
+  },
+  "KnotLab.Gluing.LoopMatching.stack_turnback": {
+    "module": "KnotLab.VerticalStack",
+    "line": 69,
+    "end": 77
+  },
+  "KnotLab.BraidGluing.turnbackLayer": {
+    "module": "KnotLab.BraidGluing",
+    "line": 19,
+    "end": 33
+  },
+  "KnotLab.BraidGluing.turnbackStack_represents": {
+    "module": "KnotLab.BraidGluing",
+    "line": 395,
+    "end": 406
+  },
+  "KnotLab.BraidGluing.turnbackStack_internalCount": {
+    "module": "KnotLab.BraidGluing",
+    "line": 416,
+    "end": 436
+  },
+  "KnotLab.BraidGluing.turnbackStack_closedWeight": {
+    "module": "KnotLab.BraidGluing",
+    "line": 439,
+    "end": 446
+  },
+  "KnotLab.Certificate.check_diagrams_valid": {
+    "module": "KnotLab.Certificates",
+    "line": 73,
+    "end": 76
+  },
+  "KnotLab.Tangle.loopCount_of_equiv": {
+    "module": "KnotLab.Tangle",
+    "line": 83,
+    "end": 113
+  },
+  "KnotLab.BraidGluing.turnbackLayer_loopCount": {
+    "module": "KnotLab.BraidGluing",
+    "line": 36,
+    "end": 47
+  },
+  "KnotLab.Gluing.identityMatching": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 16,
+    "end": 17
+  },
+  "KnotLab.Gluing.identityMatching_loopCount": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 35,
+    "end": 37
+  },
+  "KnotLab.Gluing.verticalMatching_identity_left": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 171,
+    "end": 174
+  },
+  "KnotLab.Gluing.verticalMatching_identity_right": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 193,
+    "end": 195
+  },
+  "KnotLab.Gluing.verticalCircles_identity_left": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 177,
+    "end": 180
+  },
+  "KnotLab.Gluing.verticalCircles_identity_right": {
+    "module": "KnotLab.VerticalUnit",
+    "line": 198,
+    "end": 219
+  },
+  "KnotLab.MatchingAlgebra": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 82,
+    "end": 83
+  },
+  "KnotLab.MatchingAlgebra.compose": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 17,
+    "end": 21
+  },
+  "KnotLab.MatchingAlgebra.compose_single": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 24,
+    "end": 29
+  },
+  "KnotLab.MatchingAlgebra.compose_assoc": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 47,
+    "end": 61
+  },
+  "KnotLab.MatchingAlgebra.compose_unit_left": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 64,
+    "end": 69
+  },
+  "KnotLab.MatchingAlgebra.compose_unit_right": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 72,
+    "end": 77
+  },
+  "KnotLab.MatchingAlgebra.coefficients_mul": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 134,
+    "end": 135
+  },
+  "KnotLab.MatchingAlgebra.basis_mul_basis": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 144,
+    "end": 148
+  },
+  "KnotLab.MatchingAlgebra.basis_turnback_square": {
+    "module": "KnotLab.MatchingAlgebra",
+    "line": 151,
+    "end": 160
+  },
+  "KnotLab.MatchingStates.State": {
+    "module": "KnotLab.MatchingStates",
+    "line": 51,
+    "end": 53
+  },
+  "KnotLab.MatchingStates.smoothings": {
+    "module": "KnotLab.MatchingStates",
+    "line": 78,
+    "end": 82
+  },
+  "KnotLab.MatchingStates.closeState": {
+    "module": "KnotLab.MatchingStates",
+    "line": 122,
+    "end": 123
+  },
+  "KnotLab.MatchingStates.map_smoothings": {
+    "module": "KnotLab.MatchingStates",
+    "line": 93,
+    "end": 102
+  },
+  "KnotLab.MatchingStates.closedBracket": {
+    "module": "KnotLab.MatchingStates",
+    "line": 136,
+    "end": 138
+  },
+  "KnotLab.Gluing.rawStack_boundary_eq": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 273,
+    "end": 283
+  },
+  "KnotLab.Gluing.rawStack_internal_eq": {
+    "module": "KnotLab.GluingAssociativity",
+    "line": 286,
+    "end": 294
+  },
+  "KnotLab.StateWiring.wiring": {
+    "module": "KnotLab.StateWiring",
+    "line": 32,
+    "end": 34
+  },
+  "KnotLab.StateWiring.annularCircles_eq": {
+    "module": "KnotLab.StateWiring",
+    "line": 76,
+    "end": 80
+  },
+  "KnotLab.StateWiring.wiredBracket": {
+    "module": "KnotLab.StateWiring",
+    "line": 101,
+    "end": 103
+  },
+  "KnotLab.StateWiring.wiredBracket_eq": {
+    "module": "KnotLab.StateWiring",
+    "line": 106,
+    "end": 113
+  },
+  "KnotLab.PortDiagram.layerPort_injective": {
+    "module": "KnotLab.PortDiagram",
+    "line": 61,
+    "end": 69
+  },
+  "KnotLab.PortDiagram.localSmoothing_partner": {
+    "module": "KnotLab.PortDiagram",
+    "line": 116,
+    "end": 123
+  },
+  "KnotLab.PortDiagram.localSmoothing_exponent": {
+    "module": "KnotLab.PortDiagram",
+    "line": 126,
+    "end": 129
+  },
+  "KnotLab.PortDiagram.smoothedCircleCount_eq": {
+    "module": "KnotLab.PortDiagram",
+    "line": 505,
+    "end": 518
+  },
+  "KnotLab.PortDiagram.globalPort": {
+    "module": "KnotLab.PortDiagram",
+    "line": 164,
+    "end": 166
+  },
+  "KnotLab.PortDiagram.globalPort_injective": {
+    "module": "KnotLab.PortDiagram",
+    "line": 170,
+    "end": 178
+  },
+  "KnotLab.PortDiagram.spectatorLayer_close_eq": {
+    "module": "KnotLab.PortDiagram",
+    "line": 223,
+    "end": 277
+  },
+  "KnotLab.PortDiagram.openSkeleton_restore": {
+    "module": "KnotLab.PortDiagram",
+    "line": 347,
+    "end": 418
+  },
+  "KnotLab.PortDiagram.globalPartner": {
+    "module": "KnotLab.PortDiagram",
+    "line": 334,
+    "end": 336
+  },
+  "KnotLab.PortDiagram.annularSkeleton": {
+    "module": "KnotLab.PortDiagram",
+    "line": 422,
+    "end": 424
+  },
+  "KnotLab.PortDiagram.annularSkeleton_restore": {
+    "module": "KnotLab.PortDiagram",
+    "line": 428,
+    "end": 434
+  },
+  "KnotLab.PortDiagram.selectedLayers": {
+    "module": "KnotLab.PortDiagram",
+    "line": 437,
+    "end": 442
+  },
+  "KnotLab.PortDiagram.openSmoothing_eq_wiring": {
+    "module": "KnotLab.PortDiagram",
+    "line": 461,
+    "end": 476
+  },
+  "KnotLab.PortDiagram.smoothedCircleCount_eq_annular": {
+    "module": "KnotLab.PortDiagram",
+    "line": 524,
+    "end": 543
+  },
+  "KnotLab.PortDiagram.annularSkeletonEdges": {
+    "module": "KnotLab.PortDiagram",
+    "line": 680,
+    "end": 682
+  },
+  "KnotLab.PortDiagram.annularSkeletonEdges_eq": {
+    "module": "KnotLab.PortDiagram",
+    "line": 685,
+    "end": 705
+  },
+  "KnotLab.FiniteConnectivity.partition": {
+    "module": "KnotLab.FiniteConnectivity",
+    "line": 100,
+    "end": 103
+  },
+  "KnotLab.FiniteConnectivity.partition_iff": {
+    "module": "KnotLab.FiniteConnectivity",
+    "line": 106,
+    "end": 127
+  },
+  "KnotLab.FiniteConnectivity.countOutside_eq": {
+    "module": "KnotLab.FiniteConnectivity",
+    "line": 136,
+    "end": 173
+  },
+  "KnotLab.FiniteConnectivity.countAll_eq": {
+    "module": "KnotLab.FiniteConnectivity",
+    "line": 196,
+    "end": 203
+  },
+  "KnotLab.SmoothingWeight.coefficients": {
+    "module": "KnotLab.SmoothingWeight",
+    "line": 25,
+    "end": 29
+  },
+  "KnotLab.SmoothingWeight.coefficients_value": {
+    "module": "KnotLab.SmoothingWeight",
+    "line": 79,
+    "end": 85
+  },
+  "KnotLab.SmoothingCheck.decodeArcs": {
+    "module": "KnotLab.SmoothingCheck",
+    "line": 94,
+    "end": 104
+  },
+  "KnotLab.SmoothingCheck.portFit_sound": {
+    "module": "KnotLab.SmoothingCheck",
+    "line": 122,
+    "end": 140
+  },
+  "KnotLab.SmoothingCheck.chosenState_mem": {
+    "module": "KnotLab.SmoothingCheck",
+    "line": 179,
+    "end": 195
+  },
+  "KnotLab.SmoothingCheck.check": {
+    "module": "KnotLab.SmoothingCheck",
+    "line": 207,
+    "end": 215
+  },
+  "KnotLab.SmoothingCheck.check_sound": {
+    "module": "KnotLab.SmoothingCheck",
+    "line": 220,
+    "end": 253
+  },
+  "KnotLab.AnnularBraid.operators": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 24,
+    "end": 28
+  },
+  "KnotLab.AnnularBraid.realize": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 32,
+    "end": 33
+  },
+  "KnotLab.AnnularBraid.realize_expansion": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 45,
+    "end": 57
+  },
+  "KnotLab.AnnularBraid.closure": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 60,
+    "end": 63
+  },
+  "KnotLab.AnnularBraid.bracket": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 76,
+    "end": 77
+  },
+  "KnotLab.AnnularBraid.jones": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 103,
+    "end": 104
+  },
+  "KnotLab.AnnularBraid.bracket_empty": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 80,
+    "end": 83
+  },
+  "KnotLab.AnnularBraid.bracket_single_positive": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 87,
+    "end": 100
+  },
+  "KnotLab.AnnularBraid.invariants_of_check": {
+    "module": "KnotLab.AnnularBraid",
+    "line": 122,
+    "end": 130
+  },
+  "KnotLab.AnnularBraid.stateTerm_stack": {
+    "module": "KnotLab.AnnularStateSum",
+    "line": 25,
+    "end": 30
+  },
+  "KnotLab.AnnularBraid.bracket_eq_stateSum": {
+    "module": "KnotLab.AnnularStateSum",
+    "line": 53,
+    "end": 68
+  },
+  "KnotLab.AnnularBraid.bracket_eq_wiredBracket": {
+    "module": "KnotLab.AnnularStateSum",
+    "line": 72,
+    "end": 75
+  },
+  "KnotLab.AnnularBraid.stateSum_of_check": {
+    "module": "KnotLab.AnnularStateSum",
+    "line": 78,
+    "end": 92
+  },
+  "KnotLab.AnnularBraid.wiredBracket_of_check": {
+    "module": "KnotLab.AnnularStateSum",
+    "line": 96,
+    "end": 104
+  },
+  "KnotLab.BraidMatching.identity": {
+    "module": "KnotLab.BraidMatching",
+    "line": 22,
+    "end": 30
+  },
+  "KnotLab.BraidMatching.turnback": {
+    "module": "KnotLab.BraidMatching",
+    "line": 121,
+    "end": 137
+  },
+  "KnotLab.BraidMatching.loopCount_identity": {
+    "module": "KnotLab.BraidMatching",
+    "line": 195,
+    "end": 205
+  },
+  "KnotLab.BraidMatching.loopCount_turnback": {
+    "module": "KnotLab.BraidMatching",
+    "line": 269,
+    "end": 284
+  },
+  "KnotLab.BraidMatching.closeBasis_identity": {
+    "module": "KnotLab.BraidMatching",
+    "line": 287,
+    "end": 289
+  },
+  "KnotLab.BraidMatching.closeBasis_turnback": {
+    "module": "KnotLab.BraidMatching",
+    "line": 292,
+    "end": 304
+  },
+  "KnotLab.BraidState.stateProducts": {
+    "module": "KnotLab.BraidState",
+    "line": 18,
+    "end": 21
+  },
+  "KnotLab.BraidState.length_stateProducts": {
+    "module": "KnotLab.BraidState",
+    "line": 34,
+    "end": 40
+  },
+  "KnotLab.BraidState.sum_stateProducts": {
+    "module": "KnotLab.BraidState",
+    "line": 24,
+    "end": 31
+  },
+  "KnotLab.BraidState.LocalOperators": {
+    "module": "KnotLab.BraidState",
+    "line": 43,
+    "end": 46
+  },
+  "KnotLab.BraidState.expand": {
+    "module": "KnotLab.BraidState",
+    "line": 59,
+    "end": 60
+  },
+  "KnotLab.BraidState.expand_append": {
+    "module": "KnotLab.BraidState",
+    "line": 70,
+    "end": 72
+  },
+  "KnotLab.BraidState.expand_of_step": {
+    "module": "KnotLab.BraidState",
+    "line": 119,
+    "end": 125
+  },
+  "KnotLab.BraidState.closedBracket_eq_stateSum": {
+    "module": "KnotLab.BraidState",
+    "line": 139,
+    "end": 143
+  },
+  "KnotLab.BraidState.TurnbackAlgebra": {
+    "module": "KnotLab.BraidState",
+    "line": 189,
+    "end": 189
+  },
+  "KnotLab.BraidState.universalOperators": {
+    "module": "KnotLab.BraidState",
+    "line": 192,
+    "end": 206
+  },
+  "KnotLab.BraidState.realize_turnback": {
+    "module": "KnotLab.BraidState",
+    "line": 220,
+    "end": 224
+  },
+  "KnotLab.BraidState.augmentation_algebraMap": {
+    "module": "KnotLab.BraidState",
+    "line": 231,
+    "end": 233
+  },
+  "KnotLab.BraidState.universal_expansion_of_check": {
+    "module": "KnotLab.BraidState",
+    "line": 236,
+    "end": 239
+  },
+  "KnotLab.BraidState.universal_invariants_of_check": {
+    "module": "KnotLab.BraidState",
+    "line": 242,
+    "end": 249
+  },
+  "KnotLab.LessonExamples.oppositePort": {
+    "module": "KnotLab.LessonExamples",
+    "line": 12,
+    "end": 12
+  },
+  "KnotLab.LessonExamples.negativeRow": {
+    "module": "KnotLab.LessonExamples",
+    "line": 64,
+    "end": 65
+  },
+  "KnotLab.LessonExamples.generatorRows_cancel": {
+    "module": "KnotLab.LessonExamples",
+    "line": 68,
+    "end": 75
+  },
+  "KnotLab.LessonExamples.differentValuesExclude": {
+    "module": "KnotLab.LessonExamples",
+    "line": 15,
+    "end": 18
+  },
+  "KnotLab.LessonExamples.differentBracketsExcludeRII": {
+    "module": "KnotLab.LessonExamples",
+    "line": 21,
+    "end": 25
+  },
+  "KnotLab.LessonExamples.groupedBracket": {
+    "module": "KnotLab.LessonExamples",
+    "line": 31,
+    "end": 38
+  },
+  "KnotLab.LessonExamples.trefoilNormalization": {
+    "module": "KnotLab.LessonExamples",
+    "line": 41,
+    "end": 48
+  },
+  "KnotLab.LessonExamples.differentJonesCoefficients": {
+    "module": "KnotLab.LessonExamples",
+    "line": 51,
+    "end": 57
+  },
+  "KnotLab.LessonExamples.positiveRow": {
+    "module": "KnotLab.LessonExamples",
+    "line": 60,
+    "end": 61
+  },
+  "KnotLab.LessonExamples.trefoilCofactor": {
+    "module": "KnotLab.LessonExamples",
+    "line": 78,
+    "end": 82
+  },
+  "KnotLab.LessonExamples.differentAlexanderEvaluations": {
+    "module": "KnotLab.LessonExamples",
+    "line": 85,
+    "end": 86
+  },
+  "KnotLab.Surgery.conjugation_abelianizes": {
+    "module": "KnotLab.Surgery",
+    "line": 25,
+    "end": 27
+  },
+  "KnotLab.Surgery.wirtinger_abelianizes": {
+    "module": "KnotLab.Surgery",
+    "line": 30,
+    "end": 32
+  },
+  "KnotLab.Surgery.trefoil_wirtinger_iff": {
+    "module": "KnotLab.Surgery",
+    "line": 35,
+    "end": 44
+  },
+  "KnotLab.Surgery.trefoil_third_relation": {
+    "module": "KnotLab.Surgery",
+    "line": 47,
+    "end": 54
+  },
+  "KnotLab.Surgery.trefoil_noncommuting_permutations": {
+    "module": "KnotLab.Surgery",
+    "line": 60,
+    "end": 64
+  },
+  "KnotLab.Surgery.trefoil_abelian_relation": {
+    "module": "KnotLab.Surgery",
+    "line": 68,
+    "end": 75
+  },
+  "KnotLab.Surgery.slope_neg_relation": {
+    "module": "KnotLab.Surgery",
+    "line": 78,
+    "end": 80
+  },
+  "KnotLab.Surgery.peripheral_slope_inverse": {
+    "module": "KnotLab.Surgery",
+    "line": 84,
+    "end": 89
+  },
+  "KnotLab.Surgery.Primitive": {
+    "module": "KnotLab.Surgery",
+    "line": 96,
+    "end": 96
+  },
+  "KnotLab.Surgery.primitive_neg_iff": {
+    "module": "KnotLab.Surgery",
+    "line": 99,
+    "end": 100
+  },
+  "KnotLab.Surgery.bezout_completion": {
+    "module": "KnotLab.Surgery",
+    "line": 105,
+    "end": 110
+  },
+  "KnotLab.Surgery.nonprimitive_two_four": {
+    "module": "KnotLab.Surgery",
+    "line": 113,
+    "end": 115
+  },
+  "KnotLab.Surgery.primitive_five_two": {
+    "module": "KnotLab.Surgery",
+    "line": 118,
+    "end": 120
+  },
+  "KnotLab.Surgery.filling_relation": {
+    "module": "KnotLab.Surgery",
+    "line": 129,
+    "end": 130
+  },
+  "KnotLab.Surgery.filling_kills_iff": {
+    "module": "KnotLab.Surgery",
+    "line": 133,
+    "end": 134
+  },
+  "KnotLab.Surgery.FillingQuotient": {
+    "module": "KnotLab.Surgery",
+    "line": 137,
+    "end": 137
+  },
+  "KnotLab.Surgery.fillingQuotientEquiv": {
+    "module": "KnotLab.Surgery",
+    "line": 140,
+    "end": 141
+  },
+  "KnotLab.Surgery.zeroFillingEquiv": {
+    "module": "KnotLab.Surgery",
+    "line": 144,
+    "end": 144
+  },
+  "KnotLab.Surgery.unit_filling_trivial": {
+    "module": "KnotLab.Surgery",
+    "line": 148,
+    "end": 150
+  },
+  "KnotLab.Surgery.filling_class_zero_iff": {
+    "module": "KnotLab.Surgery",
+    "line": 153,
+    "end": 156
+  },
+  "KnotLab.Surgery.filling_relations_neg": {
+    "module": "KnotLab.Surgery",
+    "line": 159,
+    "end": 161
+  },
+  "KnotLab.Surgery.trefoil_additive_relation": {
+    "module": "KnotLab.Surgery",
+    "line": 164,
+    "end": 171
+  },
+  "KnotLab.Surgery.exponentSum": {
+    "module": "KnotLab.Surgery",
+    "line": 178,
+    "end": 184
+  },
+  "KnotLab.Surgery.trefoil_relation_kernel": {
+    "module": "KnotLab.Surgery",
+    "line": 187,
+    "end": 202
+  },
+  "KnotLab.Surgery.trefoilAbelianEquiv": {
+    "module": "KnotLab.Surgery",
+    "line": 207,
+    "end": 211
+  },
+  "KnotLab.Surgery.linkingMatrix": {
+    "module": "KnotLab.Surgery",
+    "line": 218,
+    "end": 218
+  },
+  "KnotLab.Surgery.slideMatrix": {
+    "module": "KnotLab.Surgery",
+    "line": 221,
+    "end": 221
+  },
+  "KnotLab.Surgery.slide_congruence": {
+    "module": "KnotLab.Surgery",
+    "line": 224,
+    "end": 229
+  },
+  "KnotLab.Surgery.slide_inverse": {
+    "module": "KnotLab.Surgery",
+    "line": 232,
+    "end": 235
+  },
+  "KnotLab.Surgery.hopfLeft": {
+    "module": "KnotLab.Surgery",
+    "line": 238,
+    "end": 238
+  },
+  "KnotLab.Surgery.hopfRight": {
+    "module": "KnotLab.Surgery",
+    "line": 241,
+    "end": 241
+  },
+  "KnotLab.Surgery.hopf_smith_factorization": {
+    "module": "KnotLab.Surgery",
+    "line": 244,
+    "end": 248
+  },
+  "KnotLab.Surgery.hopf_unimodular": {
+    "module": "KnotLab.Surgery",
+    "line": 251,
+    "end": 252
+  },
+  "KnotLab.Surgery.singular_hopf_factorization": {
+    "module": "KnotLab.Surgery",
+    "line": 255,
+    "end": 260
+  },
+  "KnotLab.Surgery.hopfRelations": {
+    "module": "KnotLab.Surgery",
+    "line": 267,
+    "end": 272
+  },
+  "KnotLab.Surgery.hopfResidue": {
+    "module": "KnotLab.Surgery",
+    "line": 275,
+    "end": 275
+  },
+  "KnotLab.Surgery.hopf_kernel": {
+    "module": "KnotLab.Surgery",
+    "line": 279,
+    "end": 294
+  },
+  "KnotLab.Surgery.hopfCokernelEquiv": {
+    "module": "KnotLab.Surgery",
+    "line": 298,
+    "end": 302
+  },
+  "KnotLab.Surgery.singularHopfRelations": {
+    "module": "KnotLab.Surgery",
+    "line": 305,
+    "end": 310
+  },
+  "KnotLab.Surgery.differenceCoordinate": {
+    "module": "KnotLab.Surgery",
+    "line": 313,
+    "end": 319
+  },
+  "KnotLab.Surgery.singular_hopf_kernel": {
+    "module": "KnotLab.Surgery",
+    "line": 322,
+    "end": 335
+  },
+  "KnotLab.Surgery.singularHopfCokernelEquiv": {
+    "module": "KnotLab.Surgery",
+    "line": 338,
+    "end": 341
+  },
+  "KnotLab.ClassicalCourse.crossingDet": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 9,
+    "end": 9
+  },
+  "KnotLab.ClassicalCourse.crossing_swap": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 11,
+    "end": 14
+  },
+  "KnotLab.ClassicalCourse.crossing_reverse_one": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 16,
+    "end": 19
+  },
+  "KnotLab.ClassicalCourse.crossing_reverse_both": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 21,
+    "end": 24
+  },
+  "KnotLab.ClassicalCourse.positive_curl_factor": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 33,
+    "end": 36
+  },
+  "KnotLab.ClassicalCourse.negative_curl_factor": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 38,
+    "end": 42
+  },
+  "KnotLab.ClassicalCourse.normalization_successor": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 44,
+    "end": 55
+  },
+  "KnotLab.ClassicalCourse.positive_curl_normalization": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 58,
+    "end": 65
+  },
+  "KnotLab.ClassicalCourse.negative_curl_normalization": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 67,
+    "end": 75
+  },
+  "KnotLab.ClassicalCourse.burauFirst": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 81,
+    "end": 81
+  },
+  "KnotLab.ClassicalCourse.burauSecond": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 83,
+    "end": 83
+  },
+  "KnotLab.ClassicalCourse.burau_braid_relation": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 85,
+    "end": 89
+  },
+  "KnotLab.ClassicalCourse.seifert_reciprocity": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 92,
+    "end": 99
+  },
+  "KnotLab.ClassicalCourse.trefoil_seifert_polynomial": {
+    "module": "KnotLab.ClassicalCourse",
+    "line": 101,
+    "end": 107
+  },
+  "KnotLab.Surgery.torus_commutator_iff": {
+    "module": "KnotLab.PeripheralAlgebra",
+    "line": 6,
+    "end": 9
+  },
+  "KnotLab.Surgery.peripheralHom": {
+    "module": "KnotLab.PeripheralAlgebra",
+    "line": 12,
+    "end": 18
+  },
+  "KnotLab.Surgery.peripheral_kernel": {
+    "module": "KnotLab.PeripheralAlgebra",
+    "line": 21,
+    "end": 38
+  },
+  "KnotLab.Surgery.peripheralQuotientEquiv": {
+    "module": "KnotLab.PeripheralAlgebra",
+    "line": 42,
+    "end": 46
+  },
+  "KnotLab.Surgery.preferred_longitude_unique": {
+    "module": "KnotLab.PeripheralAlgebra",
+    "line": 50,
+    "end": 52
+  },
+  "KnotLab.FoxDerivative.Letter": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 20,
+    "end": 20
+  },
+  "KnotLab.FoxDerivative.inverseLetter": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 23,
+    "end": 23
+  },
+  "KnotLab.FoxDerivative.letterValue": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 26,
+    "end": 26
+  },
+  "KnotLab.FoxDerivative.letterDerivative": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 29,
+    "end": 30
+  },
+  "KnotLab.FoxDerivative.value": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 33,
+    "end": 35
+  },
+  "KnotLab.FoxDerivative.derivative": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 38,
+    "end": 40
+  },
+  "KnotLab.FoxDerivative.derivative_nil": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 43,
+    "end": 43
+  },
+  "KnotLab.FoxDerivative.derivative_positive": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 46,
+    "end": 48
+  },
+  "KnotLab.FoxDerivative.derivative_negative": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 51,
+    "end": 55
+  },
+  "KnotLab.FoxDerivative.value_append": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 57,
+    "end": 61
+  },
+  "KnotLab.FoxDerivative.derivative_append": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 64,
+    "end": 72
+  },
+  "KnotLab.FoxDerivative.inverse_letter_value": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 74,
+    "end": 79
+  },
+  "KnotLab.FoxDerivative.value_cancel": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 81,
+    "end": 83
+  },
+  "KnotLab.FoxDerivative.derivative_cancel": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 86,
+    "end": 93
+  },
+  "KnotLab.FoxDerivative.derivative_cancel_context": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 96,
+    "end": 102
+  },
+  "KnotLab.FoxDerivative.value_cancel_context": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 104,
+    "end": 107
+  },
+  "KnotLab.FoxDerivative.evaluation": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 110,
+    "end": 118
+  },
+  "KnotLab.FoxDerivative.groupDerivative": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 121,
+    "end": 125
+  },
+  "KnotLab.FoxDerivative.groupDerivative_mk": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 128,
+    "end": 129
+  },
+  "KnotLab.FoxDerivative.groupDerivative_one": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 132,
+    "end": 133
+  },
+  "KnotLab.FoxDerivative.groupDerivative_mul": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 136,
+    "end": 141
+  },
+  "KnotLab.FoxDerivative.groupDerivative_inv": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 144,
+    "end": 149
+  },
+  "KnotLab.FoxDerivative.wirtinger_positive": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 152,
+    "end": 160
+  },
+  "KnotLab.FoxDerivative.wirtinger_negative": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 163,
+    "end": 171
+  },
+  "KnotLab.FoxDerivative.letter_fundamental": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 175,
+    "end": 186
+  },
+  "KnotLab.FoxDerivative.fundamental_identity": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 189,
+    "end": 203
+  },
+  "KnotLab.FoxDerivative.group_fundamental_identity": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 206,
+    "end": 210
+  },
+  "KnotLab.FoxDerivative.wirtinger_row_sum": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 213,
+    "end": 216
+  },
+  "KnotLab.FoxDerivative.smoothing_state_count": {
+    "module": "KnotLab.FoxDerivative",
+    "line": 219,
+    "end": 220
+  },
+  "KnotLab.GroupCourse.freeGroup_universal": {
+    "module": "KnotLab.GroupCourse",
+    "line": 12,
+    "end": 20
+  },
+  "KnotLab.GroupCourse.presentedGroup_universal": {
+    "module": "KnotLab.GroupCourse",
+    "line": 23,
+    "end": 42
+  },
+  "KnotLab.GroupCourse.reduced_representative_unique": {
+    "module": "KnotLab.GroupCourse",
+    "line": 45,
+    "end": 51
+  },
+  "KnotLab.GroupCourse.free_reduction_terminates": {
+    "module": "KnotLab.GroupCourse",
+    "line": 54,
+    "end": 61
+  },
+  "KnotLab.FoxAlexanderExamples.trefoilMinor": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 13,
+    "end": 13
+  },
+  "KnotLab.FoxAlexanderExamples.trefoil_minor": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 16,
+    "end": 20
+  },
+  "KnotLab.FoxAlexanderExamples.figureEightMinor": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 23,
+    "end": 24
+  },
+  "KnotLab.FoxAlexanderExamples.figure_eight_minor": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 27,
+    "end": 32
+  },
+  "KnotLab.FoxAlexanderExamples.trefoil_normalized": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 35,
+    "end": 37
+  },
+  "KnotLab.FoxAlexanderExamples.figure_eight_normalized": {
+    "module": "KnotLab.FoxAlexanderExamples",
+    "line": 40,
+    "end": 42
+  },
+  "KnotLab.FoxAlgebra.Term": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 13,
+    "end": 13
+  },
+  "KnotLab.FoxAlgebra.Poly": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 14,
+    "end": 14
+  },
+  "KnotLab.FoxAlgebra.value": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 17,
+    "end": 19
+  },
+  "KnotLab.FoxAlgebra.insert": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 22,
+    "end": 29
+  },
+  "KnotLab.FoxAlgebra.add": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 32,
+    "end": 32
+  },
+  "KnotLab.FoxAlgebra.mono": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 35,
+    "end": 35
+  },
+  "KnotLab.FoxAlgebra.termMul": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 38,
+    "end": 40
+  },
+  "KnotLab.FoxAlgebra.mul": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 43,
+    "end": 45
+  },
+  "KnotLab.FoxAlgebra.sum": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 48,
+    "end": 50
+  },
+  "KnotLab.FoxAlgebra.value_insert": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 52,
+    "end": 74
+  },
+  "KnotLab.FoxAlgebra.value_add": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 76,
+    "end": 82
+  },
+  "KnotLab.FoxAlgebra.value_mono": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 84,
+    "end": 86
+  },
+  "KnotLab.FoxAlgebra.value_termMul": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 88,
+    "end": 94
+  },
+  "KnotLab.FoxAlgebra.value_mul": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 96,
+    "end": 99
+  },
+  "KnotLab.FoxAlgebra.value_sum": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 101,
+    "end": 104
+  },
+  "KnotLab.FoxAlgebra.derivative": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 107,
+    "end": 111
+  },
+  "KnotLab.FoxAlgebra.derivative_value": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 113,
+    "end": 122
+  },
+  "KnotLab.FoxAlgebra.variable_inverse": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 125,
+    "end": 128
+  },
+  "KnotLab.FoxAlgebra.signed_monomial_isUnit": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 131,
+    "end": 135
+  },
+  "KnotLab.FoxAlgebra.derivative_freeGroup": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 137,
+    "end": 140
+  },
+  "KnotLab.FoxAlgebra.determinant": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 144,
+    "end": 148
+  },
+  "KnotLab.FoxAlgebra.determinant_value": {
+    "module": "KnotLab.FoxAlgebra",
+    "line": 152,
+    "end": 165
+  },
+  "KnotLab.FoxDiagram.Crossing": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 12,
+    "end": 15
+  },
+  "KnotLab.FoxDiagram.Diagram": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 17,
+    "end": 21
+  },
+  "KnotLab.FoxDiagram.Generator": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 23,
+    "end": 30
+  },
+  "KnotLab.FoxDiagram.Relation": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 32,
+    "end": 39
+  },
+  "KnotLab.FoxDiagram.Presentation": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 41,
+    "end": 46
+  },
+  "KnotLab.FoxDiagram.opposite": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 52,
+    "end": 52
+  },
+  "KnotLab.FoxDiagram.valid": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 55,
+    "end": 63
+  },
+  "KnotLab.FoxDiagram.presentation?": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 134,
+    "end": 137
+  },
+  "KnotLab.FoxCheck.Step": {
+    "module": "KnotLab.FoxCheck",
+    "line": 16,
+    "end": 23
+  },
+  "KnotLab.FoxCheck.RowTrace": {
+    "module": "KnotLab.FoxCheck",
+    "line": 25,
+    "end": 29
+  },
+  "KnotLab.FoxCheck.Claim": {
+    "module": "KnotLab.FoxCheck",
+    "line": 31,
+    "end": 45
+  },
+  "KnotLab.FoxCheck.dimension": {
+    "module": "KnotLab.FoxCheck",
+    "line": 48,
+    "end": 48
+  },
+  "KnotLab.FoxCheck.wordAt": {
+    "module": "KnotLab.FoxCheck",
+    "line": 50,
+    "end": 51
+  },
+  "KnotLab.FoxCheck.computedMatrix": {
+    "module": "KnotLab.FoxCheck",
+    "line": 53,
+    "end": 55
+  },
+  "KnotLab.FoxCheck.minorMatrix": {
+    "module": "KnotLab.FoxCheck",
+    "line": 58,
+    "end": 59
+  },
+  "KnotLab.FoxCheck.computedMinor": {
+    "module": "KnotLab.FoxCheck",
+    "line": 61,
+    "end": 62
+  },
+  "KnotLab.FoxCheck.algebraCheck": {
+    "module": "KnotLab.FoxCheck",
+    "line": 92,
+    "end": 96
+  },
+  "KnotLab.FoxCheck.check": {
+    "module": "KnotLab.FoxCheck",
+    "line": 99,
+    "end": 104
+  },
+  "KnotLab.FoxCheck.semanticMinor": {
+    "module": "KnotLab.FoxCheck",
+    "line": 107,
+    "end": 111
+  },
+  "KnotLab.FoxCheck.algebraCheck_sound": {
+    "module": "KnotLab.FoxCheck",
+    "line": 117,
+    "end": 138
+  },
+  "KnotLab.FoxCheck.check_sound": {
+    "module": "KnotLab.FoxCheck",
+    "line": 144,
+    "end": 152
+  },
+  "KnotLab.FoxCheck.check_unit": {
+    "module": "KnotLab.FoxCheck",
+    "line": 156,
+    "end": 162
+  },
+  "KnotLab.FoxJson.verify": {
+    "module": "KnotLab.FoxJson",
+    "line": 170,
+    "end": 175
+  },
+  "KnotLab.FoxDiagram.arcAssignments": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 120,
+    "end": 121
+  },
+  "KnotLab.FoxDiagram.portAssignments": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 124,
+    "end": 125
+  },
+  "KnotLab.FoxDiagram.coverageCheck": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 128,
+    "end": 130
+  },
+  "KnotLab.FoxDiagram.presentation_coverage": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 140,
+    "end": 149
+  },
+  "KnotLab.FoxDiagram.presentation_arc_owner": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 153,
+    "end": 156
+  },
+  "KnotLab.FoxDiagram.presentation_port_owner": {
+    "module": "KnotLab.FoxDiagram",
+    "line": 159,
+    "end": 162
+  },
+  "KnotLab.FoxCheck.check_presentation": {
+    "module": "KnotLab.FoxCheck",
+    "line": 165,
+    "end": 168
+  },
+  "KnotLab.FoxCheck.check_arc_owner": {
+    "module": "KnotLab.FoxCheck",
+    "line": 171,
+    "end": 174
+  },
+  "KnotLab.FoxCheck.check_port_owner": {
+    "module": "KnotLab.FoxCheck",
+    "line": 177,
+    "end": 180
+  },
+  "KnotLab.FoxCoverage.check": {
+    "module": "KnotLab.FoxCoverage",
+    "line": 12,
+    "end": 14
+  },
+  "KnotLab.FoxCoverage.check_sound": {
+    "module": "KnotLab.FoxCoverage",
+    "line": 17,
+    "end": 29
+  },
+  "KnotLab.FoxCoverage.unique_owner": {
+    "module": "KnotLab.FoxCoverage",
+    "line": 32,
+    "end": 45
+  },
+  "KnotLab.FoxCoverage.owner_in_range": {
+    "module": "KnotLab.FoxCoverage",
+    "line": 48,
+    "end": 52
+  },
+  "KnotLab.TrefoilPresentation.threeRelator": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 15,
+    "end": 18
+  },
+  "KnotLab.TrefoilPresentation.threeRelations": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 20,
+    "end": 20
+  },
+  "KnotLab.TrefoilPresentation.twoRelator": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 23,
+    "end": 23
+  },
+  "KnotLab.TrefoilPresentation.twoRelations": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 25,
+    "end": 25
+  },
+  "KnotLab.TrefoilPresentation.Three": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 27,
+    "end": 27
+  },
+  "KnotLab.TrefoilPresentation.Two": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 28,
+    "end": 28
+  },
+  "KnotLab.TrefoilPresentation.meridian3": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 31,
+    "end": 31
+  },
+  "KnotLab.TrefoilPresentation.meridian2": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 34,
+    "end": 34
+  },
+  "KnotLab.TrefoilPresentation.relation_x": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 37,
+    "end": 40
+  },
+  "KnotLab.TrefoilPresentation.relation_z": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 43,
+    "end": 46
+  },
+  "KnotLab.TrefoilPresentation.relation_two": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 49,
+    "end": 53
+  },
+  "KnotLab.TrefoilPresentation.relation_three": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 56,
+    "end": 59
+  },
+  "KnotLab.TrefoilPresentation.toTwoGenerators": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 62,
+    "end": 63
+  },
+  "KnotLab.TrefoilPresentation.toTwo_relations": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 66,
+    "end": 79
+  },
+  "KnotLab.TrefoilPresentation.toTwo": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 82,
+    "end": 82
+  },
+  "KnotLab.TrefoilPresentation.toThreeGenerators": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 85,
+    "end": 85
+  },
+  "KnotLab.TrefoilPresentation.toThree_relations": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 88,
+    "end": 95
+  },
+  "KnotLab.TrefoilPresentation.toThree": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 98,
+    "end": 98
+  },
+  "KnotLab.TrefoilPresentation.toTwo_meridian": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 100,
+    "end": 101
+  },
+  "KnotLab.TrefoilPresentation.toThree_meridian": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 103,
+    "end": 104
+  },
+  "KnotLab.TrefoilPresentation.toThree_toTwo": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 107,
+    "end": 112
+  },
+  "KnotLab.TrefoilPresentation.toTwo_toThree": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 115,
+    "end": 120
+  },
+  "KnotLab.TrefoilPresentation.equivalence": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 123,
+    "end": 128
+  },
+  "KnotLab.TrefoilPresentation.equivalence_z": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 131,
+    "end": 132
+  },
+  "KnotLab.TrefoilPresentation.exists_equivalence": {
+    "module": "KnotLab.TrefoilPresentation",
+    "line": 135,
+    "end": 140
+  },
+  "KnotLab.LocalSkein.crossing": {
+    "module": "KnotLab.LocalSkein",
+    "line": 18,
+    "end": 18
+  },
+  "KnotLab.LocalSkein.inverse_crossing": {
+    "module": "KnotLab.LocalSkein",
+    "line": 21,
+    "end": 24
+  },
+  "KnotLab.LocalSkein.triple_expansion": {
+    "module": "KnotLab.LocalSkein",
+    "line": 27,
+    "end": 35
+  },
+  "KnotLab.LocalSkein.braid_relation": {
+    "module": "KnotLab.LocalSkein",
+    "line": 38,
+    "end": 50
+  },
+  "KnotLab.LocalSkein.mirror_braid_relation": {
+    "module": "KnotLab.LocalSkein",
+    "line": 53,
+    "end": 65
+  },
+  "KnotLab.LocalSkein.closure_braid_relation": {
+    "module": "KnotLab.LocalSkein",
+    "line": 70,
+    "end": 77
+  },
+  "KnotLab.SixPort.leftTurnback": {
+    "module": "KnotLab.SixPort",
+    "line": 24,
+    "end": 24
+  },
+  "KnotLab.SixPort.rightTurnback": {
+    "module": "KnotLab.SixPort",
+    "line": 27,
+    "end": 27
+  },
+  "KnotLab.SixPort.leftTurnback_partner": {
+    "module": "KnotLab.SixPort",
+    "line": 30,
+    "end": 32
+  },
+  "KnotLab.SixPort.rightTurnback_partner": {
+    "module": "KnotLab.SixPort",
+    "line": 35,
+    "end": 37
+  },
+  "KnotLab.SixPort.leftRight": {
+    "module": "KnotLab.SixPort",
+    "line": 40,
+    "end": 44
+  },
+  "KnotLab.SixPort.rightLeft": {
+    "module": "KnotLab.SixPort",
+    "line": 47,
+    "end": 51
+  },
+  "KnotLab.SixPort.stackEdges": {
+    "module": "KnotLab.SixPort",
+    "line": 64,
+    "end": 67
+  },
+  "KnotLab.SixPort.stackEdges_setoid": {
+    "module": "KnotLab.SixPort",
+    "line": 78,
+    "end": 84
+  },
+  "KnotLab.SixPort.internalCircleCount": {
+    "module": "KnotLab.SixPort",
+    "line": 87,
+    "end": 90
+  },
+  "KnotLab.SixPort.internalCircleCount_eq": {
+    "module": "KnotLab.SixPort",
+    "line": 93,
+    "end": 96
+  },
+  "KnotLab.SixPort.glue_left_right": {
+    "module": "KnotLab.SixPort",
+    "line": 99,
+    "end": 102
+  },
+  "KnotLab.SixPort.glue_right_left": {
+    "module": "KnotLab.SixPort",
+    "line": 105,
+    "end": 108
+  },
+  "KnotLab.SixPort.glue_left_right_left": {
+    "module": "KnotLab.SixPort",
+    "line": 111,
+    "end": 114
+  },
+  "KnotLab.SixPort.glue_right_left_right": {
+    "module": "KnotLab.SixPort",
+    "line": 117,
+    "end": 120
+  },
+  "KnotLab.SixPort.circles_left_right": {
+    "module": "KnotLab.SixPort",
+    "line": 124,
+    "end": 126
+  },
+  "KnotLab.SixPort.circles_right_left": {
+    "module": "KnotLab.SixPort",
+    "line": 130,
+    "end": 132
+  },
+  "KnotLab.SixPort.circles_left_right_left": {
+    "module": "KnotLab.SixPort",
+    "line": 136,
+    "end": 138
+  },
+  "KnotLab.SixPort.circles_right_left_right": {
+    "module": "KnotLab.SixPort",
+    "line": 142,
+    "end": 146
+  },
+  "KnotLab.SixPort.leftElement": {
+    "module": "KnotLab.SixPort",
+    "line": 149,
+    "end": 149
+  },
+  "KnotLab.SixPort.rightElement": {
+    "module": "KnotLab.SixPort",
+    "line": 152,
+    "end": 152
+  },
+  "KnotLab.SixPort.left_square": {
+    "module": "KnotLab.SixPort",
+    "line": 155,
+    "end": 156
+  },
+  "KnotLab.SixPort.right_square": {
+    "module": "KnotLab.SixPort",
+    "line": 159,
+    "end": 160
+  },
+  "KnotLab.SixPort.left_sandwich": {
+    "module": "KnotLab.SixPort",
+    "line": 163,
+    "end": 166
+  },
+  "KnotLab.SixPort.right_sandwich": {
+    "module": "KnotLab.SixPort",
+    "line": 169,
+    "end": 172
+  },
+  "KnotLab.SixPort.positive_braid": {
+    "module": "KnotLab.SixPort",
+    "line": 175,
+    "end": 181
+  },
+  "KnotLab.SixPort.mirror_braid": {
+    "module": "KnotLab.SixPort",
+    "line": 184,
+    "end": 190
+  },
+  "KnotLab.SixPort.close_positive": {
+    "module": "KnotLab.SixPort",
+    "line": 193,
+    "end": 203
+  },
+  "KnotLab.SixPort.close_mirror": {
+    "module": "KnotLab.SixPort",
+    "line": 206,
+    "end": 216
+  },
+  "KnotLab.SixPortLayers.leftPositive": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 23,
+    "end": 23
+  },
+  "KnotLab.SixPortLayers.leftNegative": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 24,
+    "end": 24
+  },
+  "KnotLab.SixPortLayers.rightPositive": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 25,
+    "end": 25
+  },
+  "KnotLab.SixPortLayers.rightNegative": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 26,
+    "end": 28
+  },
+  "KnotLab.SixPortLayers.portLayer": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 31,
+    "end": 34
+  },
+  "KnotLab.SixPortLayers.portLayer_left_positive": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 42,
+    "end": 43
+  },
+  "KnotLab.SixPortLayers.portLayer_left_negative": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 46,
+    "end": 50
+  },
+  "KnotLab.SixPortLayers.portLayer_right_positive": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 53,
+    "end": 54
+  },
+  "KnotLab.SixPortLayers.portLayer_right_negative": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 57,
+    "end": 61
+  },
+  "KnotLab.SixPortLayers.portLayer_eq_stateTerms": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 64,
+    "end": 69
+  },
+  "KnotLab.SixPortLayers.MoveKind": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 93,
+    "end": 95
+  },
+  "KnotLab.SixPortLayers.heightRank": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 98,
+    "end": 104
+  },
+  "KnotLab.SixPortLayers.heightRank_injective": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 107,
+    "end": 109
+  },
+  "KnotLab.SixPortLayers.heightRank_complete": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 112,
+    "end": 114
+  },
+  "KnotLab.SixPortLayers.leftWord": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 117,
+    "end": 123
+  },
+  "KnotLab.SixPortLayers.rightWord": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 126,
+    "end": 132
+  },
+  "KnotLab.SixPortLayers.leftWord_height_signs": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 137,
+    "end": 142
+  },
+  "KnotLab.SixPortLayers.rightWord_height_signs": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 145,
+    "end": 150
+  },
+  "KnotLab.SixPortLayers.portExpansion": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 153,
+    "end": 154
+  },
+  "KnotLab.SixPortLayers.portExpansion_append": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 157,
+    "end": 159
+  },
+  "KnotLab.SixPortLayers.portExpansion_eq_stateSum": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 162,
+    "end": 183
+  },
+  "KnotLab.SixPortLayers.portExpansion_r3": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 212,
+    "end": 227
+  },
+  "KnotLab.SixPortLayers.portExpansion_context_r3": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 230,
+    "end": 234
+  },
+  "KnotLab.SixPortLayers.stateSum_context_r3": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 237,
+    "end": 243
+  },
+  "KnotLab.SixPortLayers.wiredBracket_context_r3": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 246,
+    "end": 249
+  },
+  "KnotLab.SixPortLayers.close_portExpansion_r3": {
+    "module": "KnotLab.SixPortLayers",
+    "line": 252,
+    "end": 259
+  },
+  "KnotLab.Kauffman.SumSkein": {
+    "module": "KnotLab.Kauffman",
+    "line": 31,
+    "end": 32
+  },
+  "KnotLab.Kauffman.normalize": {
+    "module": "KnotLab.Kauffman",
+    "line": 36,
+    "end": 37
+  },
+  "KnotLab.Kauffman.positive_curl_normalization": {
+    "module": "KnotLab.Kauffman",
+    "line": 41,
+    "end": 48
+  },
+  "KnotLab.Kauffman.negative_curl_normalization": {
+    "module": "KnotLab.Kauffman",
+    "line": 52,
+    "end": 59
+  },
+  "KnotLab.Kauffman.circle_normalization": {
+    "module": "KnotLab.Kauffman",
+    "line": 62,
+    "end": 63
+  },
+  "KnotLab.Kauffman.positive_curled_circle": {
+    "module": "KnotLab.Kauffman",
+    "line": 67,
+    "end": 69
+  },
+  "KnotLab.Kauffman.negative_curled_circle": {
+    "module": "KnotLab.Kauffman",
+    "line": 72,
+    "end": 74
+  },
+  "KnotLab.Kauffman.loopFactor": {
+    "module": "KnotLab.Kauffman",
+    "line": 79,
+    "end": 80
+  },
+  "KnotLab.Kauffman.circle_sum_skein": {
+    "module": "KnotLab.Kauffman",
+    "line": 84,
+    "end": 91
+  },
+  "KnotLab.R3Check.Move": {
+    "module": "KnotLab.R3Check",
+    "line": 18,
+    "end": 24
+  },
+  "KnotLab.R3Check.Claim": {
+    "module": "KnotLab.R3Check",
+    "line": 27,
+    "end": 33
+  },
+  "KnotLab.R3Check.decodeWord": {
+    "module": "KnotLab.R3Check",
+    "line": 36,
+    "end": 41
+  },
+  "KnotLab.R3Check.decodeKind": {
+    "module": "KnotLab.R3Check",
+    "line": 44,
+    "end": 51
+  },
+  "KnotLab.R3Check.heightList": {
+    "module": "KnotLab.R3Check",
+    "line": 54,
+    "end": 55
+  },
+  "KnotLab.R3Check.strandIds": {
+    "module": "KnotLab.R3Check",
+    "line": 58,
+    "end": 62
+  },
+  "KnotLab.R3Check.sourceWord": {
+    "module": "KnotLab.R3Check",
+    "line": 65,
+    "end": 66
+  },
+  "KnotLab.R3Check.targetWord": {
+    "module": "KnotLab.R3Check",
+    "line": 69,
+    "end": 70
+  },
+  "KnotLab.R3Check.CoreFacts": {
+    "module": "KnotLab.R3Check",
+    "line": 73,
+    "end": 80
+  },
+  "KnotLab.R3Check.Header": {
+    "module": "KnotLab.R3Check",
+    "line": 88,
+    "end": 90
+  },
+  "KnotLab.R3Check.checkCore": {
+    "module": "KnotLab.R3Check",
+    "line": 97,
+    "end": 101
+  },
+  "KnotLab.R3Check.check": {
+    "module": "KnotLab.R3Check",
+    "line": 104,
+    "end": 106
+  },
+  "KnotLab.R3Check.context_invariance": {
+    "module": "KnotLab.R3Check",
+    "line": 109,
+    "end": 117
+  },
+  "KnotLab.R3Check.checkCore_sound": {
+    "module": "KnotLab.R3Check",
+    "line": 120,
+    "end": 130
+  },
+  "KnotLab.R3Check.check_sound": {
+    "module": "KnotLab.R3Check",
+    "line": 135,
+    "end": 147
+  },
+  "KnotLab.R3Check.accepted_heights": {
+    "module": "KnotLab.R3Check",
+    "line": 150,
+    "end": 153
+  },
+  "KnotLab.R3Check.bracket_of_values": {
+    "module": "KnotLab.R3Check",
+    "line": 156,
+    "end": 168
+  },
+  "KnotLab.R3Check.bracket_of_check": {
+    "module": "KnotLab.R3Check",
+    "line": 181,
+    "end": 190
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/smoothing-state/v1",
+  "title": "KnotLab single bracket smoothing state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind", "version", "braid", "diagram", "choices", "circles", "contribution"],
+  "properties": {
+    "kind": { "const": "bracket.state" },
+    "version": { "const": 1 },
+    "braid": { "$ref": "https://knotlab.local/schema/braid/v1" },
+    "diagram": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["crossings", "arcs", "isolatedCircles"],
+      "properties": {
+        "isolatedCircles": { "type": "integer", "minimum": 0 },
+        "crossings": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["over", "incoming"],
+            "properties": {
+              "over": { "enum": [0, 1] },
+              "incoming": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "boolean" } }
+            }
+          }
+        },
+        "arcs": {
+          "type": "array",
+          "maxItems": 24,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["from", "to"],
+            "properties": {
+              "from": { "$ref": "#/definitions/port" },
+              "to": { "$ref": "#/definitions/port" }
+            }
+          }
+        }
+      }
+    },
+    "choices": { "type": "array", "maxItems": 12, "items": { "enum": ["A", "B"] } },
+    "circles": { "type": "integer", "minimum": 1 },
+    "contribution": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": [{ "type": "integer" }, { "type": "string", "pattern": "^-?[1-9][0-9]*$" }],
+        "additionalItems": false
+      }
+    }
+  },
+  "definitions": {
+    "port": { "type": "integer", "minimum": 0, "maximum": 47 }
+  }
+}

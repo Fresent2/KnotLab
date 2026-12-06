@@ -1,0 +1,12 @@
+{
+  "command": "KNOTLAB_E2E_PREVIEW=1 npm run test:e2e",
+  "mode": "final production preview and actual local Lean bridge",
+  "startedAt": "2026-12-03T16:32:31.991609+00:00",
+  "finishedAt": "2026-12-03T16:34:47.586935+00:00",
+  "elapsedSeconds": 135.595,
+  "exitCode": 0,
+  "summary": [
+    "38 passed (2.2m)"
+  ],
+  "log": "production-e2e.log"
+}

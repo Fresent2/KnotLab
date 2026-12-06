@@ -1,0 +1,50 @@
+{
+  "startedAt": "2026-12-03T16:31:49.055180+00:00",
+  "node": "v24.22.3",
+  "npm": "11.13.0",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "steps": [
+    {
+      "command": "npm ci",
+      "startedAt": "2026-12-03T16:31:49.218952+00:00",
+      "finishedAt": "2026-12-03T16:31:52.967814+00:00",
+      "elapsedSeconds": 3.749,
+      "exitCode": 0,
+      "log": "npm-ci.log"
+    },
+    {
+      "command": "npm test",
+      "startedAt": "2026-12-03T16:31:52.968241+00:00",
+      "finishedAt": "2026-12-03T16:31:55.245201+00:00",
+      "elapsedSeconds": 2.277,
+      "exitCode": 0,
+      "log": "unit.log"
+    },
+    {
+      "command": "npm run data:export",
+      "startedAt": "2026-12-03T16:31:55.245701+00:00",
+      "finishedAt": "2026-12-03T16:31:55.781512+00:00",
+      "elapsedSeconds": 0.536,
+      "exitCode": 0,
+      "log": "data-export.log"
+    },
+    {
+      "command": "npm run data:validate",
+      "startedAt": "2026-12-03T16:31:55.782626+00:00",
+      "finishedAt": "2026-12-03T16:31:56.127940+00:00",
+      "elapsedSeconds": 0.345,
+      "exitCode": 0,
+      "log": "data-validate.log"
+    },
+    {
+      "command": "npm run build",
+      "startedAt": "2026-12-03T16:31:56.128275+00:00",
+      "finishedAt": "2026-12-03T16:32:02.540031+00:00",
+      "elapsedSeconds": 6.412,
+      "exitCode": 0,
+      "log": "build.log"
+    }
+  ],
+  "finishedAt": "2026-12-03T16:32:02.540456+00:00",
+  "status": "passed"
+}

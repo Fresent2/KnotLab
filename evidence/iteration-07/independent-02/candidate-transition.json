@@ -1,0 +1,31 @@
+{
+  "scope": "Read-only comparison of the two archived freeze manifests, not reuse of candidate-01 build results.",
+  "fromFreezeUtc": "2026-12-05T04:31:29+00:00",
+  "toFreezeUtc": "2026-12-05T04:55:15.027679+00:00",
+  "groups": {
+    "runtime": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "path": "tests/e2e/spatial.spec.ts",
+          "before": {
+            "path": "tests/e2e/spatial.spec.ts",
+            "bytes": 27314,
+            "sha256": "cee0b898ebd9140f4205b14c10b31bc5957d49e982452485b34dcd2b1aee9c62"
+          },
+          "after": {
+            "path": "tests/e2e/spatial.spec.ts",
+            "bytes": 27491,
+            "sha256": "d6feb6dfa89e6af7a952b2ce39c141aaf98620bbb8462324836302af40a70848"
+          }
+        }
+      ]
+    },
+    "dist": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    }
+  }
+}

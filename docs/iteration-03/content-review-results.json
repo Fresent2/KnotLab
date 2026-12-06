@@ -1,0 +1,32 @@
+{
+  "reviewDate": "2026-12-03",
+  "scope": "Iteration03 authored fragments and exact citation/code references; not a human teaching trial",
+  "newChapters": 4,
+  "newLessons": 8,
+  "newSections": 51,
+  "newExercises": 25,
+  "newNodes": 19,
+  "newTypedRelations": 23,
+  "sourceMapRows": 29,
+  "deepenedPreservedLessons": 4,
+  "deepeningSections": 21,
+  "lessonsWithScopedLean": 8,
+  "renderedFormulaOccurrences": 201,
+  "sourceReferenceOccurrences": 223,
+  "leanPointerOccurrences": 123,
+  "distinctReferencedLeanNames": 66,
+  "errors": [],
+  "mathFigurePanels": 38,
+  "newProofSections": 20,
+  "newProofSectionsWithLean": 8,
+  "inlineFormulaOccurrences": 33,
+  "totalMathRenderChecks": 234,
+  "proseReadabilityReview": {
+    "authorLiteralsRepaired": 15,
+    "rawLatexOutsideMathRemaining": 0,
+    "formulaAndLeanFieldsUnchanged": true
+  },
+  "formalAuditDeclarations": 288,
+  "formalAuditTheorems": 182,
+  "formalAuditSourceHash": "4b1288d42c0b833c4d4387a7bf117beabf3e9acf6a15a6c51ca4c8c1630590b1"
+}

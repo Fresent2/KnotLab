@@ -1,0 +1,30 @@
+{
+  "scope": "Explicit mathematical fragments in five authored textbook markdown documents; does not certify theorem completeness",
+  "rows": [
+    {
+      "document": "CURRICULUM-ROADMAP",
+      "fragments": 1,
+      "errors": []
+    },
+    {
+      "document": "TEXTBOOK-STYLE-GUIDE",
+      "fragments": 5,
+      "errors": []
+    },
+    {
+      "document": "FIGURE-CATALOG",
+      "fragments": 0,
+      "errors": []
+    },
+    {
+      "document": "LATEX-REVIEW",
+      "fragments": 14,
+      "errors": []
+    },
+    {
+      "document": "CASEBOOK",
+      "fragments": 83,
+      "errors": []
+    }
+  ]
+}

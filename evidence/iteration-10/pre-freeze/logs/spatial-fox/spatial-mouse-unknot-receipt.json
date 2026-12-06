@@ -1,0 +1,149 @@
+{
+  "mocked": false,
+  "inputMethod": "real mouse clicks from blank on XY and XZ work planes",
+  "spatialModel": {
+    "format": "knotlab-spatial",
+    "version": 1,
+    "name": "我的空间纽结",
+    "components": [
+      {
+        "id": "c0",
+        "closed": true,
+        "orientation": 1,
+        "color": "#2563eb",
+        "visible": true,
+        "points": [
+          {
+            "id": "pmxbgv1oq_1",
+            "x": -1.5,
+            "y": -1,
+            "z": 0
+          },
+          {
+            "id": "pmxbgv1rc_2",
+            "x": 1.5,
+            "y": -1,
+            "z": 0
+          },
+          {
+            "id": "pmxbgv1wi_3",
+            "x": 1.5,
+            "y": 1,
+            "z": 0.8
+          },
+          {
+            "id": "pmxbgv262_4",
+            "x": -1.5,
+            "y": 1,
+            "z": 0.8
+          }
+        ]
+      }
+    ],
+    "projection": {
+      "azimuth": 0,
+      "elevation": 90,
+      "locked": true
+    },
+    "view": {
+      "azimuth": 0,
+      "elevation": 0,
+      "zoom": 1,
+      "target": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "spatialInputKey": "[1,[[\"c0\",true,1,[[\"pmxbgv1oq_1\",-1.5,-1,0],[\"pmxbgv1rc_2\",1.5,-1,0],[\"pmxbgv1wi_3\",1.5,1,0.8],[\"pmxbgv262_4\",-1.5,1,0.8]]]],[0,90]]",
+  "submitted": {
+    "kind": "fox.alexander",
+    "version": 1,
+    "inputKey": "[[[\"c0\",true,[[\"pmxbgv1oq_1\",-1.5,-1],[\"pmxbgv1rc_2\",1.5,-1],[\"pmxbgv1wi_3\",1.5,1],[\"pmxbgv262_4\",-1.5,1]]]],[],[],[],1]",
+    "drawing": {
+      "format": "knotlab-drawing",
+      "version": 1,
+      "name": "我的空间纽结 · 空间投影",
+      "components": [
+        {
+          "id": "c0",
+          "closed": true,
+          "points": [
+            {
+              "id": "pmxbgv1oq_1",
+              "x": -1.5,
+              "y": -1
+            },
+            {
+              "id": "pmxbgv1rc_2",
+              "x": 1.5,
+              "y": -1
+            },
+            {
+              "id": "pmxbgv1wi_3",
+              "x": 1.5,
+              "y": 1
+            },
+            {
+              "id": "pmxbgv262_4",
+              "x": -1.5,
+              "y": 1
+            }
+          ]
+        }
+      ],
+      "choices": {}
+    },
+    "diagram": {
+      "crossings": [],
+      "arcs": [],
+      "isolatedCircles": 1
+    },
+    "presentation": {
+      "generators": [
+        {
+          "index": 0,
+          "id": "x_{1}",
+          "arcIndices": [],
+          "ports": [],
+          "startCrossing": null,
+          "endCrossing": null
+        }
+      ],
+      "relations": [],
+      "generatorOfArc": [],
+      "generatorOfPort": []
+    },
+    "fox": {
+      "derivatives": [],
+      "rowSums": []
+    },
+    "matrix": [],
+    "deletedRow": null,
+    "deletedColumn": 0,
+    "minor": [],
+    "raw": [
+      [
+        0,
+        "1"
+      ]
+    ],
+    "unit": {
+      "shift": 0,
+      "sign": 1
+    },
+    "normalized": [
+      [
+        0,
+        "1"
+      ]
+    ]
+  },
+  "reply": {
+    "status": "accepted",
+    "theorem": "KnotLab.FoxCheck.check_sound",
+    "inputKey": "[[[\"c0\",true,[[\"pmxbgv1oq_1\",-1.5,-1],[\"pmxbgv1rc_2\",1.5,-1],[\"pmxbgv1wi_3\",1.5,1],[\"pmxbgv262_4\",-1.5,1]]]],[],[],[],1]"
+  },
+  "scope": "Lean checks extracted Fox algebra; the xyz embedding and projection are numerically checked, not formally proved."
+}

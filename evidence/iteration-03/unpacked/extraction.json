@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "candidateArchive": "<WORKSPACE>/output/KnotLab-Iteration-03-candidate.zip",
+  "candidateSha256": "28e17bbf23eb9413aa13313a6584ca467dcf4192b71ef24cc6ee34d1c252959e",
+  "candidateBytes": 49274634,
+  "archiveRoot": "KnotLab-Iteration-03",
+  "extractedRoot": "<WORKSPACE>/verification/KnotLab-Iteration-03",
+  "destinationWasAbsent": true,
+  "safePaths": true,
+  "symlinks": 0,
+  "excludedCacheDirectoriesFound": 0,
+  "zipCrcCheck": "passed",
+  "extractedFiles": 980,
+  "payloadManifestFiles": 979,
+  "expectedDistIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033",
+  "actualDistIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033"
+}

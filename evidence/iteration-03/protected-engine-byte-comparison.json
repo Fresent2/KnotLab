@@ -1,0 +1,104 @@
+{
+  "baselineCommit": "43c2e01",
+  "method": "byte comparison and independent SHA-256 of git baseline versus working files",
+  "filesChecked": 16,
+  "changed": [],
+  "records": [
+    {
+      "path": "apps/web/src/math.worker.ts",
+      "identical": true,
+      "baselineSha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f",
+      "currentSha256": "dd68b6a9fa5ebe37ffdb30e363c27b0e7c9f1049face54663db8d151cf028d2f"
+    },
+    {
+      "path": "packages/certificate-engine/r2.ts",
+      "identical": true,
+      "baselineSha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909",
+      "currentSha256": "6e151d4eab3d9b6a820a392943027db8346e453b4f54c8298d332fd8ad787909"
+    },
+    {
+      "path": "packages/certificate-engine/smoothing.ts",
+      "identical": true,
+      "baselineSha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066",
+      "currentSha256": "527125ba9980a33dfe018983456a8d5ee1de6267c14a5861167b64d437b43066"
+    },
+    {
+      "path": "packages/diagram-engine/diagram.ts",
+      "identical": true,
+      "baselineSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213",
+      "currentSha256": "370987962c6a110b207a8bb890bd7e4b2cdc89384d48b68ed482e0214c8a1213"
+    },
+    {
+      "path": "packages/diagram-engine/tangle.ts",
+      "identical": true,
+      "baselineSha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f",
+      "currentSha256": "99748d1738c964046be7adf386ca291b89f7dc8f4390f1110e4c14788c8fcf7f"
+    },
+    {
+      "path": "packages/geometry-engine/embedding.ts",
+      "identical": true,
+      "baselineSha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a",
+      "currentSha256": "ec61b0b4d218010821eff8d3da5bffd93496919e79cac0eb887e8fa2a722300a"
+    },
+    {
+      "path": "packages/geometry-engine/projection.ts",
+      "identical": true,
+      "baselineSha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1",
+      "currentSha256": "bb128bd5aa389fc7abd2dd89b54376ca0e5bbe577bbd7ba2f7f889eadb4820e1"
+    },
+    {
+      "path": "packages/geometry-engine/rii.ts",
+      "identical": true,
+      "baselineSha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0",
+      "currentSha256": "ca41bd14ed78dd7c29357c30971a8da0ff1042255a726fb8279b64017f9338d0"
+    },
+    {
+      "path": "packages/knot-model/braid.ts",
+      "identical": true,
+      "baselineSha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e",
+      "currentSha256": "92c47651e4cc5411a60562b88a3ceba0d5aa98e930ec65d5817c1cd9e35df94e"
+    },
+    {
+      "path": "packages/knot-model/diagram.ts",
+      "identical": true,
+      "baselineSha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa",
+      "currentSha256": "f623b097de05851837498d71210b18998c972081c1ff39e3a6077c5742a390aa"
+    },
+    {
+      "path": "packages/math-core/disjoint-set.ts",
+      "identical": true,
+      "baselineSha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95",
+      "currentSha256": "5c3df02036004f1c29f887ea065ec2805040b2631b3abdbbcf3a733b1757da95"
+    },
+    {
+      "path": "packages/math-core/laurent.ts",
+      "identical": true,
+      "baselineSha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b",
+      "currentSha256": "0ef2e22a282d3edb8a19cf6db27574ebe3dc18e1fc87a099c7458d4b008a247b"
+    },
+    {
+      "path": "packages/polynomial-engine/alexander.ts",
+      "identical": true,
+      "baselineSha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d",
+      "currentSha256": "f4061120ad90ea2bb6136f8bfc8f02b10eb8076e9f3d3d73e4a1fdcc6665e02d"
+    },
+    {
+      "path": "packages/polynomial-engine/bracket.ts",
+      "identical": true,
+      "baselineSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+      "currentSha256": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d"
+    },
+    {
+      "path": "packages/polynomial-engine/calculation.ts",
+      "identical": true,
+      "baselineSha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8",
+      "currentSha256": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8"
+    },
+    {
+      "path": "packages/polynomial-engine/tangle-bracket.ts",
+      "identical": true,
+      "baselineSha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c",
+      "currentSha256": "4091fa3c59e59e3480fd3f0f1c033741d6367bc307e17fca4743aefa045dea4c"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+ENVIRONMENT-ONLY ATTEMPT: preview and Playwright were launched in separate tool process contexts, so localhost was inaccessible. All failures occurred at page.goto with ERR_CONNECTION_REFUSED, before application interaction. Superseded by same-process server orchestration in course-reading-development-followup.log.
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 11 tests using 1 worker
+
+(node:30) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/11] tests/e2e/course.spec.ts:45:114 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources
+  1) tests/e2e/course.spec.ts:45:114 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      46 |   const errors: string[] = [];
+      47 |   page.on('pageerror', error => errors.push(error.message));
+    > 48 |   await page.goto('/');
+         |              ^
+      49 |   await loadPreset(page, '载入镜像三叶结');
+      50 |   await page.getByRole('button', { name: '交叉点 C3，负交叉' }).press('Enter');
+      51 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:48:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-纽结基础--9f21a-es-their-exact-Lean-sources/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-opens-all-six-纽结基础--9f21a-es-their-exact-Lean-sources/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-纽结基础--9f21a-es-their-exact-Lean-sources/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-opens-all-six-纽结基础--9f21a-es-their-exact-Lean-sources/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:119) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[2/11] tests/e2e/course.spec.ts:45:114 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources
+  2) tests/e2e/course.spec.ts:45:114 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      46 |   const errors: string[] = [];
+      47 |   page.on('pageerror', error => errors.push(error.message));
+    > 48 |   await page.goto('/');
+         |              ^
+      49 |   await loadPreset(page, '载入镜像三叶结');
+      50 |   await page.getByRole('button', { name: '交叉点 C3，负交叉' }).press('Enter');
+      51 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:48:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Kauff-dedc3-es-their-exact-Lean-sources/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-opens-all-six-Kauff-dedc3-es-their-exact-Lean-sources/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Kauff-dedc3-es-their-exact-Lean-sources/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-opens-all-six-Kauff-dedc3-es-their-exact-Lean-sources/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:209) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[3/11] tests/e2e/course.spec.ts:45:114 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+  3) tests/e2e/course.spec.ts:45:114 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      46 |   const errors: string[] = [];
+      47 |   page.on('pageerror', error => errors.push(error.message));
+    > 48 |   await page.goto('/');
+         |              ^
+      49 |   await loadPreset(page, '载入镜像三叶结');
+      50 |   await page.getByRole('button', { name: '交叉点 C3，负交叉' }).press('Enter');
+      51 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:48:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Jones-2da98-es-their-exact-Lean-sources/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-opens-all-six-Jones-2da98-es-their-exact-Lean-sources/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Jones-2da98-es-their-exact-Lean-sources/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-opens-all-six-Jones-2da98-es-their-exact-Lean-sources/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:302) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[4/11] tests/e2e/course.spec.ts:45:114 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+  4) tests/e2e/course.spec.ts:45:114 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      46 |   const errors: string[] = [];
+      47 |   page.on('pageerror', error => errors.push(error.message));
+    > 48 |   await page.goto('/');
+         |              ^
+      49 |   await loadPreset(page, '载入镜像三叶结');
+      50 |   await page.getByRole('button', { name: '交叉点 C3，负交叉' }).press('Enter');
+      51 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:48:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Alexa-5997b-es-their-exact-Lean-sources/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-opens-all-six-Alexa-5997b-es-their-exact-Lean-sources/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-opens-all-six-Alexa-5997b-es-their-exact-Lean-sources/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-opens-all-six-Alexa-5997b-es-their-exact-Lean-sources/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:393) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/11] tests/e2e/course.spec.ts:90:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces
+  5) tests/e2e/course.spec.ts:90:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      89 |
+      90 | test('keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces', async ({ page }, info) => {
+    > 91 |   await page.goto('/');
+         |              ^
+      92 |   await openCourse(page);
+      93 |   await choose(page, 'ab-smoothing');
+      94 |   await button(page, '查看解答').click();
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:91:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:481) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[6/11] tests/e2e/course.spec.ts:135:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return
+  6) tests/e2e/course.spec.ts:135:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      134 |
+      135 | test('links figure-eight crossings and Burau layers in XY and restores the selected cell on return', async ({ page }, info) => {
+    > 136 |   await page.goto('/');
+          |              ^
+      137 |   await loadPreset(page, '载入八字结');
+      138 |   await page.getByRole('button', { name: /^交叉点 C2，/ }).press('Enter');
+      139 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:136:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-links-figure-eight--26284-the-selected-cell-on-return/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-links-figure-eight--26284-the-selected-cell-on-return/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-links-figure-eight--26284-the-selected-cell-on-return/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-links-figure-eight--26284-the-selected-cell-on-return/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:571) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[7/11] tests/e2e/course.spec.ts:167:1 › follows a research node back to its course and opens the selected RII window on the same knot
+  7) tests/e2e/course.spec.ts:167:1 › follows a research node back to its course and opens the selected RII window on the same knot 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      166 |
+      167 | test('follows a research node back to its course and opens the selected RII window on the same knot', async ({ page }) => {
+    > 168 |   await page.goto('/');
+          |              ^
+      169 |   await loadPreset(page, '载入八字结');
+      170 |   await page.getByRole('button', { name: /^交叉点 C3，/ }).press('Enter');
+      171 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:168:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-follows-a-research--d6e93-RII-window-on-the-same-knot/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-follows-a-research--d6e93-RII-window-on-the-same-knot/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-follows-a-research--d6e93-RII-window-on-the-same-knot/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-follows-a-research--d6e93-RII-window-on-the-same-knot/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:662) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[8/11] tests/e2e/course.spec.ts:186:1 › returns to the exact external Jones step and Burau cell that opened a lesson
+  8) tests/e2e/course.spec.ts:186:1 › returns to the exact external Jones step and Burau cell that opened a lesson 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      185 |
+      186 | test('returns to the exact external Jones step and Burau cell that opened a lesson', async ({ page }) => {
+    > 187 |   await page.goto('/');
+          |              ^
+      188 |   await button(page, '逐步推导').click();
+      189 |   const guide = page.getByLabel('逐步推导', { exact: true });
+      190 |   await guide.getByRole('button', { name: '下一步' }).click();
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:187:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-returns-to-the-exac-a5d05-u-cell-that-opened-a-lesson/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-returns-to-the-exac-a5d05-u-cell-that-opened-a-lesson/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-returns-to-the-exac-a5d05-u-cell-that-opened-a-lesson/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-returns-to-the-exac-a5d05-u-cell-that-opened-a-lesson/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:751) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[9/11] tests/e2e/course.spec.ts:212:1 › uses the current projection and distinguishes independent links and the empty braid on mobile
+  9) tests/e2e/course.spec.ts:212:1 › uses the current projection and distinguishes independent links and the empty braid on mobile 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      212 | test('uses the current projection and distinguishes independent links and the empty braid on mobile', async ({ page }, info) => {
+      213 |   await page.setViewportSize({ width: 390, height: 844 });
+    > 214 |   await page.goto('/');
+          |              ^
+      215 |   await loadPreset(page, '载入Hopf 链环');
+      216 |   await openCourse(page);
+      217 |   await choose(page, 'follow-components');
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:214:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[10/11] tests/e2e/course.spec.ts:245:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt
+  10) tests/e2e/course.spec.ts:245:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      244 |
+      245 | test('continues from the braid after a degenerate projection and has no fabricated layer link on a tilt', async ({ page }) => {
+    > 246 |   await page.goto('/');
+          |              ^
+      247 |   await page.getByLabel('数学投影').selectOption('tilt');
+      248 |   await page.getByRole('button', { name: /^交叉点 C2，/ }).press('Enter');
+      249 |   await openCourse(page);
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:246:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-continues-from-the--b72b0-icated-layer-link-on-a-tilt/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-continues-from-the--b72b0-icated-layer-link-on-a-tilt/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-continues-from-the--b72b0-icated-layer-link-on-a-tilt/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-continues-from-the--b72b0-icated-layer-link-on-a-tilt/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:931) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[11/11] tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state
+  11) tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:4186/
+    Call log:
+      - navigating to "http://127.0.0.1:4186/", waiting until "load"
+
+
+      266 |
+      267 | test('highlights a real loop and binds the Lean receipt to one exact bracket state', async ({ page }, info) => {
+    > 268 |   await page.goto('/');
+          |              ^
+      269 |   await openCourse(page);
+      270 |   await choose(page, 'ab-smoothing');
+      271 |   await enter(page, 'ab-smoothing');
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:268:14
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  11 failed
+    tests/e2e/course.spec.ts:45:114 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+    tests/e2e/course.spec.ts:45:114 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources 
+    tests/e2e/course.spec.ts:45:114 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+    tests/e2e/course.spec.ts:45:114 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources 
+    tests/e2e/course.spec.ts:90:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces 
+    tests/e2e/course.spec.ts:135:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return 
+    tests/e2e/course.spec.ts:167:1 › follows a research node back to its course and opens the selected RII window on the same knot 
+    tests/e2e/course.spec.ts:186:1 › returns to the exact external Jones step and Burau cell that opened a lesson 
+    tests/e2e/course.spec.ts:212:1 › uses the current projection and distinguishes independent links and the empty braid on mobile 
+    tests/e2e/course.spec.ts:245:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt 
+    tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state 

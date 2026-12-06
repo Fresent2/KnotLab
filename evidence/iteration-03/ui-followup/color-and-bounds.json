@@ -1,0 +1,169 @@
+{
+  "iteration": "03",
+  "scope": "Wirtinger color selection and mobile geometry crossing bounds",
+  "capturedAt": "2026-12-04T06:05:18.408Z",
+  "distIndexShaBefore": "2bc116571dc71c0803f2d20d7f1331816cf94ae4b4fa4a1a48d032f1518f5aab",
+  "errors": [],
+  "initialColors": [
+    {
+      "label": "纽结弧 x，对应经线生成元 x",
+      "selected": "true",
+      "stroke": "#087e8b",
+      "computedStroke": "rgb(8, 126, 139)",
+      "opacity": "1",
+      "strokeWidth": "0.125px"
+    },
+    {
+      "label": "纽结弧 y，对应经线生成元 y",
+      "selected": "false",
+      "stroke": "#b26323",
+      "computedStroke": "rgb(178, 99, 35)",
+      "opacity": "0.48",
+      "strokeWidth": "0.095px"
+    },
+    {
+      "label": "纽结弧 z，对应经线生成元 z",
+      "selected": "false",
+      "stroke": "#7854aa",
+      "computedStroke": "rgb(120, 84, 170)",
+      "opacity": "0.48",
+      "strokeWidth": "0.095px"
+    }
+  ],
+  "legendColors": [
+    {
+      "label": "● 生成元 x",
+      "color": "rgb(8, 126, 139)"
+    },
+    {
+      "label": "● 生成元 y",
+      "color": "rgb(178, 99, 35)"
+    },
+    {
+      "label": "● 生成元 z",
+      "color": "rgb(120, 84, 170)"
+    }
+  ],
+  "ySelectedColors": [
+    {
+      "label": "纽结弧 x，对应经线生成元 x",
+      "selected": "false",
+      "stroke": "#087e8b",
+      "computedStroke": "rgb(8, 126, 139)",
+      "opacity": "0.48",
+      "strokeWidth": "0.095px"
+    },
+    {
+      "label": "纽结弧 y，对应经线生成元 y",
+      "selected": "true",
+      "stroke": "#b26323",
+      "computedStroke": "rgb(178, 99, 35)",
+      "opacity": "1",
+      "strokeWidth": "0.125px"
+    },
+    {
+      "label": "纽结弧 z，对应经线生成元 z",
+      "selected": "false",
+      "stroke": "#7854aa",
+      "computedStroke": "rgb(120, 84, 170)",
+      "opacity": "0.48",
+      "strokeWidth": "0.095px"
+    }
+  ],
+  "mobileCrossings": [
+    {
+      "label": "C1",
+      "plot": {
+        "left": 24.390625,
+        "right": 365.609375,
+        "top": 504.0625,
+        "bottom": 783.0625,
+        "width": 341.21875,
+        "height": 279
+      },
+      "chip": {
+        "left": 183.77999877929688,
+        "right": 206.22000122070312,
+        "top": 534.5540771484375,
+        "bottom": 550.5040893554688,
+        "width": 22.44000244140625,
+        "height": 15.95001220703125
+      },
+      "text": {
+        "left": 188.3828125,
+        "right": 201.9959716796875,
+        "top": 536.029052734375,
+        "bottom": 549.029052734375,
+        "width": 13.6131591796875,
+        "height": 13
+      },
+      "chipWithinPlot": true,
+      "textWithinChip": true,
+      "effectiveFontPixels": 11.00001344832386
+    },
+    {
+      "label": "C2",
+      "plot": {
+        "left": 24.390625,
+        "right": 365.609375,
+        "top": 504.0625,
+        "bottom": 783.0625,
+        "width": 341.21875,
+        "height": 279
+      },
+      "chip": {
+        "left": 96.28248596191406,
+        "right": 118.72248077392578,
+        "top": 686.104248046875,
+        "bottom": 702.05419921875,
+        "width": 22.43999481201172,
+        "height": 15.949951171875
+      },
+      "text": {
+        "left": 100.88529205322266,
+        "right": 114.11966705322266,
+        "top": 687.5792236328125,
+        "bottom": 700.5792236328125,
+        "width": 13.234375,
+        "height": 13
+      },
+      "chipWithinPlot": true,
+      "textWithinChip": true,
+      "effectiveFontPixels": 11.00001344832386
+    },
+    {
+      "label": "C3",
+      "plot": {
+        "left": 24.390625,
+        "right": 365.609375,
+        "top": 504.0625,
+        "bottom": 783.0625,
+        "width": 341.21875,
+        "height": 279
+      },
+      "chip": {
+        "left": 271.27752685546875,
+        "right": 293.7174987792969,
+        "top": 686.104248046875,
+        "bottom": 702.05419921875,
+        "width": 22.439971923828125,
+        "height": 15.949951171875
+      },
+      "text": {
+        "left": 275.88031005859375,
+        "right": 289.11468505859375,
+        "top": 687.5792236328125,
+        "bottom": 700.5792236328125,
+        "width": 13.234375,
+        "height": 13
+      },
+      "chipWithinPlot": true,
+      "textWithinChip": true,
+      "effectiveFontPixels": 11.00001344832386
+    }
+  ],
+  "mobilePageWidth": 390,
+  "distIndexShaAfter": "2bc116571dc71c0803f2d20d7f1331816cf94ae4b4fa4a1a48d032f1518f5aab",
+  "browserVersion": "158.0.8127.0",
+  "passed": true
+}

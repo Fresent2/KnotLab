@@ -1,0 +1,91 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:189) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+[WebServer]   - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+[WebServer]   - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+[WebServer]   - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+[WebServer]   - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+[WebServer]   - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+[WebServer]   - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+[WebServer] Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+Running 3 tests using 1 worker
+
+(node:229) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/textbook-iteration07.spec.ts:5:1 › eight deepened lectures expose every new section and four distinct answered activities (20.0s)
+  ✘  2 tests/e2e/textbook-iteration07.spec.ts:26:1 › all ten original figures load in real lessons and support local enlargement at 390px in dark mode (45.1s)
+(node:338) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  3 tests/e2e/textbook-iteration07.spec.ts:50:1 › the inverse-meridian dictionary and exact experiment navigation remain explicit in rendered reading (3.9s)
+
+
+  1) tests/e2e/textbook-iteration07.spec.ts:26:1 › all ten original figures load in real lessons and support local enlargement at 390px in dark mode 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: apiRequestContext._wrapApiCall: ENOENT: no such file or directory, copyfile '/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/test-results/e2e/.playwright-artifacts-0/traces/45ad3a8e25874cbd2555-0a4a22c2d05ba7c8d18e-recording3.network' -> '/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/test-results/e2e/.playwright-artifacts-0/traces/45ad3a8e25874cbd2555-0a4a22c2d05ba7c8d18e-recording3-pwnetcopy-1.network'
+
+    Error: locator.scrollIntoViewIfNeeded: Test ended.
+    Call log:
+      - waiting for locator('[data-figure-id="motion-swept-safe"]').first()
+
+
+      31 |     await page.goto('/#course/' + item.lessonIds[0]);
+      32 |     const figure = page.locator('[data-figure-id="' + item.id + '"]').first();
+    > 33 |     await figure.scrollIntoViewIfNeeded();
+         |                  ^
+      34 |     await expect(figure.locator('img')).toBeVisible();
+      35 |     await expect.poll(() => figure.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBe(900);
+      36 |     await figure.getByRole('button', { name: '放大图形', exact: true }).click();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/tests/e2e/textbook-iteration07.spec.ts:33:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e/textbook-iteration07-all-t-efa99-ement-at-390px-in-dark-mode/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e/textbook-iteration07-all-t-efa99-ement-at-390px-in-dark-mode/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/e2e/textbook-iteration07-all-t-efa99-ement-at-390px-in-dark-mode/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/e2e/textbook-iteration07-all-t-efa99-ement-at-390px-in-dark-mode/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/textbook-iteration07.spec.ts:50:1 › the inverse-meridian dictionary and exact experiment navigation remain explicit in rendered reading 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open '/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/test-results/e2e/.playwright-artifacts-1/traces/45ad3a8e25874cbd2555-eba2bf560ffb3a271b48.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e/textbook-iteration07-the-i-dbcc2-xplicit-in-rendered-reading/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e/textbook-iteration07-the-i-dbcc2-xplicit-in-rendered-reading/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/e2e/textbook-iteration07-the-i-dbcc2-xplicit-in-rendered-reading/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/e2e/textbook-iteration07-the-i-dbcc2-xplicit-in-rendered-reading/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/textbook-iteration07.spec.ts:26:1 › all ten original figures load in real lessons and support local enlargement at 390px in dark mode 
+    tests/e2e/textbook-iteration07.spec.ts:50:1 › the inverse-meridian dictionary and exact experiment navigation remain explicit in rendered reading 
+  1 passed (1.2m)

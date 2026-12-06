@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "iteration": 7,
+  "figures": [
+    {
+      "id": "motion-swept-safe",
+      "number": 36,
+      "title": "安全单点直线运动的两片扫掠三角形",
+      "caption": "真实安全案例只把$V_0=(0,2,0)$抬到$V_1=(0,2,1)$。两片三角形由同一完整五边形与实际请求生成，状态由整个路径的有理谓词重算；图中斜视不参与判定。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-swept-safe.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 425,
+      "sha256": "7cd6721ebfcd9ca95cb59c43d0879bfeee0a037c9897225aa2d4ef6da2ab3166"
+    },
+    {
+      "id": "motion-intermediate-collision",
+      "number": 37,
+      "title": "两个合法端点之间的精确碰撞见证",
+      "caption": "两个闭分支的实际运动夹具在起点和终点均为嵌入，但检查器给出$\tau=1/2$、碰撞点$(0,0,0)$与真实阻挡边。三幅图是同一运动的线框斜视，线框遮挡不作为结图数据；结论来自完整扫掠核验，不来自三次采样。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-intermediate-collision.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 425,
+      "sha256": "a730974ed8c1c3ec1744e56faa7afe1bb3a1292d018e1a88f7c4ae1cb56a6d70"
+    },
+    {
+      "id": "motion-boundary-uncertain",
+      "number": 38,
+      "title": "近退化扫掠与保守不确定状态",
+      "caption": "同一真实临界夹具的左扫掠三角在数学上非常薄，保存的输入数按精确有理数解释。左图显示$xy$投影，右图明确把$z$方向放大$10^{12}$倍；实际结果是不确定，没有伪造碰撞见证。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-boundary-uncertain.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "右图仅为标明倍率的形状说明；阈值判定使用原坐标，不使用放大后的几何。精确算术与保守支持范围是两件事。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 465,
+      "sha256": "b9c0e9f4c43d72c1c26ebd64aee02f47d02a62b3f7edda7f7a05de22ce93a7f0"
+    },
+    {
+      "id": "projection-evidence-ports",
+      "number": 39,
+      "title": "投影证据中的参数、深度与有向端口",
+      "caption": "独立的两条局部有理线段给出$s=r=1/2$、深度差2与正号。这里选东端口为0；真实核验器可能选择另一个循环起点，比较时须同时运输入出、上穿和配对。该局部构造不是整条三叶模型。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/projection-evidence-ports.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学y轴向上；端口逆时针排列。输入、参数、方向和局部PD读取顺序保存在夹具中，未把开放线段冒称闭结Diagram。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 410,
+      "sha256": "6130bcfe7ddbd2785f6320a865b576fe2f42b46beda9801c1f8eacbdb80817f1"
+    },
+    {
+      "id": "projection-pair-completeness",
+      "number": 40,
+      "title": "局部记录正确仍不足以证明交叉清单完整",
+      "caption": "三条明确的局部线段产生两个交叉和一对平行不交。删除右侧交叉不会损坏左记录的参数，却破坏清单完整性；独立核验必须重扫每个必要边对。这是局部枚举教材例，不冒充一个闭合结。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/projection-pair-completeness.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 420,
+      "sha256": "e572675a310dd03da0386baae3c66be5e678df7f4a4c502d6540fa1153bf9607"
+    },
+    {
+      "id": "meridian-handle-change",
+      "number": 41,
+      "title": "改变基点接柄会产生共轭",
+      "caption": "示意图固定共同基点与接柄$a$，几何经线给出$g=a\\mu a^{-1}$；先走基点闭路$h$再到经线得到$hgh^{-1}$。图中另画反向程序生成元$x=g^{-1}$，并规定$x\\mapsto t$、$g\\mapsto t^{-1}$；这不是完整外部的胞腔分解。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation"
+      ],
+      "path": "figures/iteration-07/meridian-handle-change.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "路径按从左到右连接；目标弧正向穿出图面，几何正经线逆时针，程序生成元反向。图上方基点、当前交叉符号下的完整局部关系另见正文。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015",
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "原创数学构造示意；不是一般输入的数值计算结果，也不提供未构造的全局空间对象或配对值。"
+      },
+      "width": 900,
+      "height": 410,
+      "sha256": "d30f699c74b48df7f3b48c2eb5f634815cee6ef565339d7633affdf94acbde55"
+    },
+    {
+      "id": "lifted-cell-boundary",
+      "number": 42,
+      "title": "提升关系胞腔与左 Laurent 模作用",
+      "caption": "从真实空间三叶第一关系展开附着路径，再将整份提升向前平移一层。重复出现的同层顶点须识别，图没有画出新的不同顶点。以左模和列向量记链，关系为行的表$J$对应边界$\\partial_2=J^{\\mathsf T}$。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-07/lifted-cell-boundary.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "沿路径从左向右读字；正字母提高一层，负字母降低一层。平移作用对全部提升胞腔一致，不是只改一项系数。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book",
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 450,
+      "sha256": "60052350c36514bfbf92c26d5b83070ae0d081c2b4c5ee7ca17a1d2b19956e42"
+    },
+    {
+      "id": "fox-prefix-lift",
+      "number": 43,
+      "title": "负交叉的 Fox 前缀如何进入负层",
+      "caption": "真实镜像三叶的关系$x_3^{-1}x_2x_3x_1^{-1}$逐字给出高度$0,-1,0,1,0$及行$(-1,t^{-1},1-t^{-1})$。每个负项先退层，所有贡献由同一关系字重算。",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "theoremIds": [
+        "fox-fundamental-identity"
+      ],
+      "path": "figures/iteration-07/fox-prefix-lift.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "列顺序固定为$x_1,x_2,x_3$；颜色只区别正负字母。与正三叶比较时不暗换弧标签。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 445,
+      "sha256": "09d41646fe35c519e8cb1e65e5529f73d0876b5a3bebae8880e8e3acc28a1a7b"
+    },
+    {
+      "id": "alexander-kernel-basis",
+      "number": 44,
+      "title": "删列是边界核的显式坐标同构",
+      "caption": "同一真实三叶第一行$(-1,t,1-t)$在核基$b_1=e_1-e_3,b_2=e_2-e_3$中恰为$-b_1+tb_2$。删列保留两个坐标并能恢复末项；它本身没有证明任意一条关系行都可删除。",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-07/alexander-kernel-basis.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "关系作为行、链坐标作为列。差基的最后分量是负的坐标和，不通过把$t$代为1来求核。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 405,
+      "sha256": "42cd8a69d0836bce7b341af17f00d4dccb5eaaa94f52f97345ebb58b1bdde917"
+    },
+    {
+      "id": "seifert-normal-push-off",
+      "number": 45,
+      "title": "正法向、局部推离与仍需构造的全局配对",
+      "caption": "局部曲面片只解释沿正法向推离第一条曲线的含义，$S_{ij}=\\operatorname{lk}(\\alpha_i^+,\\alpha_j)$仍需要真正的全局有向闭环和完整链接数账本。这里不提供配对数；Collins的第二指标推离约定与本项目互为转置。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-alexander-formula"
+      ],
+      "path": "figures/iteration-07/seifert-normal-push-off.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "正法向由曲面及环境定向决定，与观察相机无关。局部开弧不用于计算链接数；图形的斜视没有补造未给出的闭环。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "原创数学构造示意；不是一般输入的数值计算结果，也不提供未构造的全局空间对象或配对值。"
+      },
+      "width": 900,
+      "height": 435,
+      "sha256": "7976010057d38560a3fb9fef6dd20468747c4a0df7ed8d0006b53ed66d7fd3e0"
+    }
+  ]
+}

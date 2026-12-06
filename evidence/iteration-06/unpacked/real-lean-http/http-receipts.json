@@ -1,0 +1,231 @@
+{
+  "verifiedAt": "2026-12-04T17:36:47.540Z",
+  "backend": "actual Vite Lean bridge → compiled knotcheck",
+  "mocked": false,
+  "productionPreview": true,
+  "executableSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+  "accepted": 11,
+  "rejected": 9,
+  "receipts": [
+    {
+      "name": "正向插入",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.Certificate.check_sound",
+        "strands": 2
+      }
+    },
+    {
+      "name": "反号消去",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.Certificate.check_sound",
+        "strands": 3
+      }
+    },
+    {
+      "name": "不同交叉符号",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the braid rewrite"
+      }
+    },
+    {
+      "name": "篡改窗口外的弧连接",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the braid rewrite"
+      }
+    },
+    {
+      "name": "不相邻的局部窗口",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the braid rewrite"
+      }
+    },
+    {
+      "name": "错误的边界股",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the braid rewrite"
+      }
+    },
+    {
+      "name": "越界的窗口位置",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the braid rewrite"
+      }
+    },
+    {
+      "name": "伪造验证状态字段",
+      "endpoint": "/api/verify-certificate",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "unexpected object fields"
+      }
+    },
+    {
+      "name": "positive trefoil AAA with rotated projected ports",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 2
+      }
+    },
+    {
+      "name": "positive trefoil ABA",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 1
+      }
+    },
+    {
+      "name": "mirror trefoil BBB",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 2
+      }
+    },
+    {
+      "name": "Hopf BB",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 2
+      }
+    },
+    {
+      "name": "one circle with no ports",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 1
+      }
+    },
+    {
+      "name": "three circles with no ports",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 3
+      }
+    },
+    {
+      "name": "mixed signs with two isolated spectator strands",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 4
+      }
+    },
+    {
+      "name": "three-strand figure-eight with skipped layers and closure",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 3
+      }
+    },
+    {
+      "name": "six strands and twelve crossings at the input limit",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": true,
+      "response": {
+        "status": "accepted",
+        "theorem": "KnotLab.SmoothingCheck.check_sound",
+        "circles": 6
+      }
+    },
+    {
+      "name": "tampered circle count",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the diagram or smoothing state"
+      }
+    },
+    {
+      "name": "tampered Laurent coefficient",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the diagram or smoothing state"
+      }
+    },
+    {
+      "name": "tampered complete arc wiring",
+      "endpoint": "/api/verify-smoothing",
+      "httpStatus": 200,
+      "acceptedExpected": false,
+      "response": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the diagram or smoothing state"
+      }
+    }
+  ]
+}

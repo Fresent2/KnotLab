@@ -1,0 +1,2916 @@
+{
+  "config": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "<PROJECT_ROOT>/node_modules/.bin/playwright",
+      "test",
+      "--reporter=list,json"
+    ],
+    "configFile": "<PROJECT_ROOT>/playwright.config.ts",
+    "rootDir": "<PROJECT_ROOT>/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<PROJECT_ROOT>/test-results/e2e",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "<PROJECT_ROOT>/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "<PROJECT_ROOT>/test-results/e2e",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "<PROJECT_ROOT>/tests/e2e",
+        "snapshotDir": "<PROJECT_ROOT>/tests/e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4173",
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "<BROWSER_EXECUTABLE>",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview -- --port 4173 --strictPort",
+      "url": "http://127.0.0.1:4173",
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "academy.spec.ts",
+      "file": "academy.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "reads the complete new lesson loops-and-gluing, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2630,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:08:52.269Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-9c32bd07666b04fa9f61",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson abelianization-homology, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2623,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:08:55.115Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-2e37a764808ef9061041",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson exterior-peripheral, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1916,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:08:57.755Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-d5df511ca00d87f4451f",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson wirtinger-trefoil, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2670,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:08:59.687Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-b6365f10bec86ea83307",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson primitive-slopes, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2541,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:02.373Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-d3c0f6ab4d9561da5c19",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson dehn-filling-group, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2250,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:04.932Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-a29fe35e5990fd6e16c3",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson dehn-homology-examples, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2514,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:07.200Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-cd2c4f717b186196249c",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "reads the complete new lesson framed-link-homology, its exercises, original visual and exact Lean excerpts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2898,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:09.729Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-83f88599c3bf580a0d2b",
+          "file": "academy.spec.ts",
+          "line": 9,
+          "column": 33
+        },
+        {
+          "title": "persists explicit reading marks and bookmarks, then resumes the last opened lesson",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2737,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:12.642Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-ac6ee620d6fb87d10777",
+          "file": "academy.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "downloads the complete compilable Lean module and returns from an exact declaration to the course position",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1577,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:15.396Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-f18e7443a2921d7a562a",
+          "file": "academy.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "shows typed local proof dependencies with source attribution and a keyboard-operable graph",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1876,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:16.986Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cf18ea9dd1be77d180b-610af5066807b9e21e76",
+          "file": "academy.spec.ts",
+          "line": 92,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "course.spec.ts",
+      "file": "course.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:18.894Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-2d2a6bb88cd1ba2cae5d",
+          "file": "course.spec.ts",
+          "line": 43,
+          "column": 114
+        },
+        {
+          "title": "opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6553,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:25.268Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-82097741d751795181b6",
+          "file": "course.spec.ts",
+          "line": 43,
+          "column": 114
+        },
+        {
+          "title": "opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6484,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:31.836Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-466631d57facb91629a8",
+          "file": "course.spec.ts",
+          "line": 43,
+          "column": 114
+        },
+        {
+          "title": "opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6739,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:38.335Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-720e7aef2f17341216f5",
+          "file": "course.spec.ts",
+          "line": 43,
+          "column": 114
+        },
+        {
+          "title": "keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5224,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:45.088Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "三叶结 C₂ 的 B 平滑",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/attachments/三叶结-C₂-的-B-平滑-cb0ac050dc8f41ba8c6623be56a0c79b816af647.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-827cfa49bd7891294480",
+          "file": "course.spec.ts",
+          "line": 84,
+          "column": 1
+        },
+        {
+          "title": "links figure-eight crossings and Burau layers in XY and restores the selected cell on return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2829,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:50.332Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "八字结原图与 Burau 乘加",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/attachments/八字结原图与-Burau-乘加-a1a87f19745ce2e365e29f3cd3a532b77050a71e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-d80de9ce1ceee9ba29a2",
+          "file": "course.spec.ts",
+          "line": 129,
+          "column": 1
+        },
+        {
+          "title": "follows a research node back to its course and opens the selected RII window on the same knot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3666,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:53.174Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-1936e814ce047b30b238",
+          "file": "course.spec.ts",
+          "line": 161,
+          "column": 1
+        },
+        {
+          "title": "returns to the exact external Jones step and Burau cell that opened a lesson",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3286,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:09:56.853Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-5799e1b549edbdda97c1",
+          "file": "course.spec.ts",
+          "line": 180,
+          "column": 1
+        },
+        {
+          "title": "uses the current projection and distinguishes independent links and the empty braid on mobile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4149,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:00.152Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "手机课程阅读",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/attachments/手机课程阅读-28387103863c9942af748671a45b710fceb39afb.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-58cd4485464b5bb7d643",
+          "file": "course.spec.ts",
+          "line": 206,
+          "column": 1
+        },
+        {
+          "title": "continues from the braid after a degenerate projection and has no fabricated layer link on a tilt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2676,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:04.319Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-b8ab2558a03d73e03edb",
+          "file": "course.spec.ts",
+          "line": 239,
+          "column": 1
+        },
+        {
+          "title": "highlights a real loop and binds the Lean receipt to one exact bracket state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5211,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:07.007Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "三叶结 ABA 的真实 Lean 单态回执",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/attachments/三叶结-ABA-的真实-Lean-单态回执-676c268659b514e3c81a172c8a6af627f4fd7a0b.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "05abb6b8cf5ad10e7f56-ab3cdf33b47948f7dd9a",
+          "file": "course.spec.ts",
+          "line": 261,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "kernel.spec.ts",
+      "file": "kernel.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "reuses an idle math worker across projections and recalculates the current diagram",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3065,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:12.243Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5cb8f3558c41f69ba6e4-4bc1775255cfd2b770f3",
+          "file": "kernel.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "ignores a queued old worker message after cancellation and then resumes on the current input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10117,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:15.319Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5cb8f3558c41f69ba6e4-8a249d2c4a03907bd22d",
+          "file": "kernel.spec.ts",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "aborts an obsolete RII verification request and never restores its old receipt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [
+                {
+                  "type": "scope",
+                  "description": "Mocked HTTP latency and response; this is receipt invalidation evidence, not a real Lean acceptance test."
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4042,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:25.446Z",
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Mocked HTTP latency and response; this is receipt invalidation evidence, not a real Lean acceptance test."
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5cb8f3558c41f69ba6e4-a180bc966a88f71dd985",
+          "file": "kernel.spec.ts",
+          "line": 92,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "knowledge-workbench.spec.ts",
+      "file": "knowledge-workbench.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "searches the local knot library by name, notation, family and mirror mark without loading on input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3763,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:29.531Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50ebbfb2c9fb57cb60b4-f85a8c91ca3896a220b1",
+          "file": "knowledge-workbench.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5903,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:33.307Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50ebbfb2c9fb57cb60b4-311df1ec3e3a8e9affb5",
+          "file": "knowledge-workbench.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "gives every published knowledge node a figure, reasoning and application",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17477,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:39.224Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50ebbfb2c9fb57cb60b4-e8e9a33f85eb35675ac4",
+          "file": "knowledge-workbench.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "traces the current knot through a state-row selection, Jones terms and a checked Burau layer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4132,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:10:56.715Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "多项式页的原图与完整平滑图",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/attachments/多项式页的原图与完整平滑图-cc843a07322313eda26058cb83884fbedc27f601.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "50ebbfb2c9fb57cb60b4-c0a015c386ece9a26b6c",
+          "file": "knowledge-workbench.spec.ts",
+          "line": 101,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab.spec.ts",
+      "file": "lab.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "rotates actual Three.js geometry, selects a numerical crossing and inspects state contributions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3040,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:00.873Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "工作台",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/attachments/工作台-4d20760e18ca8936e04e4912c695d3b40fa1950e.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-12bfe315275a4e4cb835",
+          "file": "lab.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "follows C2 smoothing through all eight bracket sums and computes Jones beside the original diagram",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4912,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:03.925Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "C₂ 平滑与闭环",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/attachments/C₂-平滑与闭环-fdc5d0f8cae4b2cdbdfa6d0717229d9939dcae1f.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-565ea6ae68f4c2f3c38f",
+          "file": "lab.spec.ts",
+          "line": 48,
+          "column": 1
+        },
+        {
+          "title": "keeps the original diagram and smoothing controls in view on a narrow screen",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1512,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:08.847Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-9d64ef0d2e79b9e45442",
+          "file": "lab.spec.ts",
+          "line": 160,
+          "column": 1
+        },
+        {
+          "title": "keeps every trefoil curve and crossing label inside its plot through all five lessons",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3444,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:10.372Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-d0759ae83a27e86403f7",
+          "file": "lab.spec.ts",
+          "line": 185,
+          "column": 1
+        },
+        {
+          "title": "drags the actual RII window, verifies its certificate in place and replays the move",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11991,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:13.830Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "实际结图上的 RII 手柄",
+                      "contentType": "image/png",
+                      "path": "<PROJECT_ROOT>/test-results/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/attachments/实际结图上的-RII-手柄-2ae70241ac4d50807f9520fdab33e3d944a63d82.png"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-c2e6b8d833397108db85",
+          "file": "lab.spec.ts",
+          "line": 248,
+          "column": 1
+        },
+        {
+          "title": "shows each Burau layer and distinguishes knot normalization from the Hopf unit class",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2008,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:25.835Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-1271fc5102a9ca8e81e8",
+          "file": "lab.spec.ts",
+          "line": 321,
+          "column": 1
+        },
+        {
+          "title": "applies, undoes and redoes RII, exports the certificate and navigates to audited math",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8555,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:27.855Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-0f688868d695a2cba0b0",
+          "file": "lab.spec.ts",
+          "line": 359,
+          "column": 1
+        },
+        {
+          "title": "handles valid and invalid import, a corrupted certificate and a degenerate projection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5899,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:36.424Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-788ae8e5ae334919a88e",
+          "file": "lab.spec.ts",
+          "line": 417,
+          "column": 1
+        },
+        {
+          "title": "fits a narrow viewport and preserves independent view and theme controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1383,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:42.337Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d60a0d352cedb73bd581-e24e9cd7610afe86b532",
+          "file": "lab.spec.ts",
+          "line": 474,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "reader-scroll.spec.ts",
+      "file": "reader-scroll.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "scrolls the knowledge entry with a real wheel while the application header stays visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1312,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:43.747Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-5bb59288cc1d3466499b",
+          "file": "reader-scroll.spec.ts",
+          "line": 88,
+          "column": 35
+        },
+        {
+          "title": "scrolls the course lesson with a real wheel while the application header stays visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1281,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:45.071Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-b3d97df104c44d784ef0",
+          "file": "reader-scroll.spec.ts",
+          "line": 88,
+          "column": 35
+        },
+        {
+          "title": "scrolls the source catalog with a real wheel while the application header stays visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1059,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:46.366Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-62f10a0c852ae9f00c58",
+          "file": "reader-scroll.spec.ts",
+          "line": 88,
+          "column": 35
+        },
+        {
+          "title": "lets vertical wheel input over long Lean source continue through the main reader",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1205,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:47.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-1844b83f65cf6920f0f5",
+          "file": "reader-scroll.spec.ts",
+          "line": 106,
+          "column": 1
+        },
+        {
+          "title": "jumps to the same proof again after the reader has scrolled back to its paragraph links",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1572,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:48.650Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-bebce14c2efa3a69c1d8",
+          "file": "reader-scroll.spec.ts",
+          "line": 122,
+          "column": 1
+        },
+        {
+          "title": "restores the source filters and the actual reading position after a course visit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2020,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "History focus: source-back {\"tag\":\"DIV\",\"role\":\"region\",\"label\":\"知识正文\",\"className\":\"reader-scroll\",\"inReader\":true}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:50.232Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "history-focus-source-back",
+                      "contentType": "application/json",
+                      "body": "ewogICJ0YWciOiAiRElWIiwKICAicm9sZSI6ICJyZWdpb24iLAogICJsYWJlbCI6ICLnn6Xor4bmraPmlociLAogICJjbGFzc05hbWUiOiAicmVhZGVyLXNjcm9sbCIsCiAgImluUmVhZGVyIjogdHJ1ZQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-f799de8ac602ccc27a82",
+          "file": "reader-scroll.spec.ts",
+          "line": 142,
+          "column": 1
+        },
+        {
+          "title": "keeps independent article and course reading positions through back and forward navigation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2202,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "History focus: knowledge-back {\"tag\":\"DIV\",\"role\":\"region\",\"label\":\"知识正文\",\"className\":\"reader-scroll\",\"inReader\":true}\n"
+                    },
+                    {
+                      "text": "History focus: course-forward {\"tag\":\"DIV\",\"role\":\"region\",\"label\":\"知识正文\",\"className\":\"reader-scroll\",\"inReader\":true}\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:52.262Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "history-focus-knowledge-back",
+                      "contentType": "application/json",
+                      "body": "ewogICJ0YWciOiAiRElWIiwKICAicm9sZSI6ICJyZWdpb24iLAogICJsYWJlbCI6ICLnn6Xor4bmraPmlociLAogICJjbGFzc05hbWUiOiAicmVhZGVyLXNjcm9sbCIsCiAgImluUmVhZGVyIjogdHJ1ZQp9"
+                    },
+                    {
+                      "name": "history-focus-course-forward",
+                      "contentType": "application/json",
+                      "body": "ewogICJ0YWciOiAiRElWIiwKICAicm9sZSI6ICJyZWdpb24iLAogICJsYWJlbCI6ICLnn6Xor4bmraPmlociLAogICJjbGFzc05hbWUiOiAicmVhZGVyLXNjcm9sbCIsCiAgImluUmVhZGVyIjogdHJ1ZQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-52f32c7d82bb146d020b",
+          "file": "reader-scroll.spec.ts",
+          "line": 171,
+          "column": 1
+        },
+        {
+          "title": "supports native PageDown when the main reading area has keyboard focus",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1214,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:54.476Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-ace34834e420612c7fb9",
+          "file": "reader-scroll.spec.ts",
+          "line": 202,
+          "column": 1
+        },
+        {
+          "title": "returns focus when the 390px directory closes and keeps wide formulas inside the reader",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2020,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:55.704Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-05b94bbb9889f806e388",
+          "file": "reader-scroll.spec.ts",
+          "line": 216,
+          "column": 1
+        },
+        {
+          "title": "keeps the 390px directory open while typing a theorem search and closes it after Enter selects the result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3054,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:11:57.735Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-832cb136b6d73baac0e7",
+          "file": "reader-scroll.spec.ts",
+          "line": 252,
+          "column": 1
+        },
+        {
+          "title": "returns to the latest workbench and its actual scroll position after reading a proof or lesson",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3804,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:00.798Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c9968d512f8261fe5bd3-3b8032498af2373ae500",
+          "file": "reader-scroll.spec.ts",
+          "line": 282,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "reading-release.spec.ts",
+      "file": "reading-release.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "reads the complete read-diagram example, checks an exercise, loads its input and returns from practice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2017,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:04.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-aaa1be4fb99d99e6acbc",
+          "file": "reading-release.spec.ts",
+          "line": 10,
+          "column": 25
+        },
+        {
+          "title": "reads the complete state-sum example, checks an exercise, loads its input and returns from practice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2644,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:06.655Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-f087c98ee94d503672de",
+          "file": "reading-release.spec.ts",
+          "line": 10,
+          "column": 25
+        },
+        {
+          "title": "reads the complete jones-normalize example, checks an exercise, loads its input and returns from practice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2825,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:09.314Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-94b66e6fa4d4e969a616",
+          "file": "reading-release.spec.ts",
+          "line": 10,
+          "column": 25
+        },
+        {
+          "title": "reads the complete alex-minor example, checks an exercise, loads its input and returns from practice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2271,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:12.159Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-489494edf1e537c2d9b4",
+          "file": "reading-release.spec.ts",
+          "line": 10,
+          "column": 25
+        },
+        {
+          "title": "preserves source filters through page history and returns to the real geometry home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2624,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:14.443Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-7ad6fc5cf8578e042985",
+          "file": "reading-release.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "resets another lesson’s exercise disclosures and scrolls its title into view",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1083,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:17.078Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-32b3f1bc254f5663b606",
+          "file": "reading-release.spec.ts",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "moves keyboard focus with the mobile library and inspector instead of losing it to the page body",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1150,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:18.175Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b26f88439a444989fd3f-0adfcbd58a3286cf19b1",
+          "file": "reading-release.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "touch input at 390 CSS pixels",
+          "file": "reading-release.spec.ts",
+          "line": 96,
+          "column": 6,
+          "specs": [
+            {
+              "title": "selects C2, changes its smoothing and loads another knot using touch events",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1316,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T06:12:19.336Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b26f88439a444989fd3f-c50563d46af3a1439a59",
+              "file": "reading-release.spec.ts",
+              "line": 98,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "real-lean.spec.ts",
+      "file": "real-lean.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "actual local Lean bridge",
+          "file": "real-lean.spec.ts",
+          "line": 17,
+          "column": 6,
+          "specs": [
+            {
+              "title": "accepts and rejects actual RII and smoothing claims over HTTP",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6123,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Actual Lean HTTP: 11 accepted, 9 rejected; production preview: true; no mocks.\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T06:12:20.669Z",
+                      "annotations": [
+                        {
+                          "type": "scope",
+                          "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "actual Lean HTTP receipts",
+                          "contentType": "application/json",
+                          "body": "ewogICJ2ZXJpZmllZEF0IjogIjIwMjYtMTItMDRUMDY6MTI6MjYuMDQ5WiIsCiAgImJhY2tlbmQiOiAiYWN0dWFsIFZpdGUgTGVhbiBicmlkZ2Ug4oaSIGNvbXBpbGVkIGtub3RjaGVjayIsCiAgIm1vY2tlZCI6IGZhbHNlLAogICJwcm9kdWN0aW9uUHJldmlldyI6IHRydWUsCiAgImV4ZWN1dGFibGVTaGEyNTYiOiAiOWYzMjNiYzEyMzczYjAyYTI5ZTBiNWYwMjM1M2ExYzBhM2ZjODZhMmEyNGIxZmVlZDlkZGNlZmQyMDkwM2Y1MyIsCiAgImFjY2VwdGVkIjogMTEsCiAgInJlamVjdGVkIjogOSwKICAicmVjZWlwdHMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogIuato+WQkeaPkuWFpSIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1jZXJ0aWZpY2F0ZSIsCiAgICAgICJodHRwU3RhdHVzIjogMjAwLAogICAgICAiYWNjZXB0ZWRFeHBlY3RlZCI6IHRydWUsCiAgICAgICJyZXNwb25zZSI6IHsKICAgICAgICAic3RhdHVzIjogImFjY2VwdGVkIiwKICAgICAgICAidGhlb3JlbSI6ICJLbm90TGFiLkNlcnRpZmljYXRlLmNoZWNrX3NvdW5kIiwKICAgICAgICAic3RyYW5kcyI6IDIKICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAi5Y+N5Y+35raI5Y67IiwKICAgICAgImVuZHBvaW50IjogIi9hcGkvdmVyaWZ5LWNlcnRpZmljYXRlIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogdHJ1ZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuQ2VydGlmaWNhdGUuY2hlY2tfc291bmQiLAogICAgICAgICJzdHJhbmRzIjogMwogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICLkuI3lkIzkuqTlj4nnrKblj7ciLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktY2VydGlmaWNhdGUiLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiBmYWxzZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAicmVqZWN0ZWQiLAogICAgICAgICJyZWFzb24iOiAidGhlIExlYW4gY2hlY2tlciByZWplY3RlZCB0aGUgYnJhaWQgcmV3cml0ZSIKICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAi56+h5pS556qX5Y+j5aSW55qE5byn6L+e5o6lIiwKICAgICAgImVuZHBvaW50IjogIi9hcGkvdmVyaWZ5LWNlcnRpZmljYXRlIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogZmFsc2UsCiAgICAgICJyZXNwb25zZSI6IHsKICAgICAgICAic3RhdHVzIjogInJlamVjdGVkIiwKICAgICAgICAicmVhc29uIjogInRoZSBMZWFuIGNoZWNrZXIgcmVqZWN0ZWQgdGhlIGJyYWlkIHJld3JpdGUiCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIuS4jeebuOmCu+eahOWxgOmDqOeql+WPoyIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1jZXJ0aWZpY2F0ZSIsCiAgICAgICJodHRwU3RhdHVzIjogMjAwLAogICAgICAiYWNjZXB0ZWRFeHBlY3RlZCI6IGZhbHNlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJyZWplY3RlZCIsCiAgICAgICAgInJlYXNvbiI6ICJ0aGUgTGVhbiBjaGVja2VyIHJlamVjdGVkIHRoZSBicmFpZCByZXdyaXRlIgogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICLplJnor6/nmoTovrnnlYzogqEiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktY2VydGlmaWNhdGUiLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiBmYWxzZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAicmVqZWN0ZWQiLAogICAgICAgICJyZWFzb24iOiAidGhlIExlYW4gY2hlY2tlciByZWplY3RlZCB0aGUgYnJhaWQgcmV3cml0ZSIKICAgICAgfQogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAi6LaK55WM55qE56qX5Y+j5L2N572uIiwKICAgICAgImVuZHBvaW50IjogIi9hcGkvdmVyaWZ5LWNlcnRpZmljYXRlIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogZmFsc2UsCiAgICAgICJyZXNwb25zZSI6IHsKICAgICAgICAic3RhdHVzIjogInJlamVjdGVkIiwKICAgICAgICAicmVhc29uIjogInRoZSBMZWFuIGNoZWNrZXIgcmVqZWN0ZWQgdGhlIGJyYWlkIHJld3JpdGUiCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIuS8qumAoOmqjOivgeeKtuaAgeWtl+autSIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1jZXJ0aWZpY2F0ZSIsCiAgICAgICJodHRwU3RhdHVzIjogMjAwLAogICAgICAiYWNjZXB0ZWRFeHBlY3RlZCI6IGZhbHNlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJyZWplY3RlZCIsCiAgICAgICAgInJlYXNvbiI6ICJ1bmV4cGVjdGVkIG9iamVjdCBmaWVsZHMiCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInBvc2l0aXZlIHRyZWZvaWwgQUFBIHdpdGggcm90YXRlZCBwcm9qZWN0ZWQgcG9ydHMiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktc21vb3RoaW5nIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogdHJ1ZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuU21vb3RoaW5nQ2hlY2suY2hlY2tfc291bmQiLAogICAgICAgICJjaXJjbGVzIjogMgogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJwb3NpdGl2ZSB0cmVmb2lsIEFCQSIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiB0cnVlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJhY2NlcHRlZCIsCiAgICAgICAgInRoZW9yZW0iOiAiS25vdExhYi5TbW9vdGhpbmdDaGVjay5jaGVja19zb3VuZCIsCiAgICAgICAgImNpcmNsZXMiOiAxCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIm1pcnJvciB0cmVmb2lsIEJCQiIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiB0cnVlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJhY2NlcHRlZCIsCiAgICAgICAgInRoZW9yZW0iOiAiS25vdExhYi5TbW9vdGhpbmdDaGVjay5jaGVja19zb3VuZCIsCiAgICAgICAgImNpcmNsZXMiOiAyCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIkhvcGYgQkIiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktc21vb3RoaW5nIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogdHJ1ZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuU21vb3RoaW5nQ2hlY2suY2hlY2tfc291bmQiLAogICAgICAgICJjaXJjbGVzIjogMgogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJvbmUgY2lyY2xlIHdpdGggbm8gcG9ydHMiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktc21vb3RoaW5nIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogdHJ1ZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuU21vb3RoaW5nQ2hlY2suY2hlY2tfc291bmQiLAogICAgICAgICJjaXJjbGVzIjogMQogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJ0aHJlZSBjaXJjbGVzIHdpdGggbm8gcG9ydHMiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktc21vb3RoaW5nIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogdHJ1ZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuU21vb3RoaW5nQ2hlY2suY2hlY2tfc291bmQiLAogICAgICAgICJjaXJjbGVzIjogMwogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJtaXhlZCBzaWducyB3aXRoIHR3byBpc29sYXRlZCBzcGVjdGF0b3Igc3RyYW5kcyIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiB0cnVlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJhY2NlcHRlZCIsCiAgICAgICAgInRoZW9yZW0iOiAiS25vdExhYi5TbW9vdGhpbmdDaGVjay5jaGVja19zb3VuZCIsCiAgICAgICAgImNpcmNsZXMiOiA0CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInRocmVlLXN0cmFuZCBmaWd1cmUtZWlnaHQgd2l0aCBza2lwcGVkIGxheWVycyBhbmQgY2xvc3VyZSIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiB0cnVlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJhY2NlcHRlZCIsCiAgICAgICAgInRoZW9yZW0iOiAiS25vdExhYi5TbW9vdGhpbmdDaGVjay5jaGVja19zb3VuZCIsCiAgICAgICAgImNpcmNsZXMiOiAzCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInNpeCBzdHJhbmRzIGFuZCB0d2VsdmUgY3Jvc3NpbmdzIGF0IHRoZSBpbnB1dCBsaW1pdCIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiB0cnVlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJhY2NlcHRlZCIsCiAgICAgICAgInRoZW9yZW0iOiAiS25vdExhYi5TbW9vdGhpbmdDaGVjay5jaGVja19zb3VuZCIsCiAgICAgICAgImNpcmNsZXMiOiA2CiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInRhbXBlcmVkIGNpcmNsZSBjb3VudCIsCiAgICAgICJlbmRwb2ludCI6ICIvYXBpL3ZlcmlmeS1zbW9vdGhpbmciLAogICAgICAiaHR0cFN0YXR1cyI6IDIwMCwKICAgICAgImFjY2VwdGVkRXhwZWN0ZWQiOiBmYWxzZSwKICAgICAgInJlc3BvbnNlIjogewogICAgICAgICJzdGF0dXMiOiAicmVqZWN0ZWQiLAogICAgICAgICJyZWFzb24iOiAidGhlIExlYW4gY2hlY2tlciByZWplY3RlZCB0aGUgZGlhZ3JhbSBvciBzbW9vdGhpbmcgc3RhdGUiCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogInRhbXBlcmVkIExhdXJlbnQgY29lZmZpY2llbnQiLAogICAgICAiZW5kcG9pbnQiOiAiL2FwaS92ZXJpZnktc21vb3RoaW5nIiwKICAgICAgImh0dHBTdGF0dXMiOiAyMDAsCiAgICAgICJhY2NlcHRlZEV4cGVjdGVkIjogZmFsc2UsCiAgICAgICJyZXNwb25zZSI6IHsKICAgICAgICAic3RhdHVzIjogInJlamVjdGVkIiwKICAgICAgICAicmVhc29uIjogInRoZSBMZWFuIGNoZWNrZXIgcmVqZWN0ZWQgdGhlIGRpYWdyYW0gb3Igc21vb3RoaW5nIHN0YXRlIgogICAgICB9CiAgICB9LAogICAgewogICAgICAibmFtZSI6ICJ0YW1wZXJlZCBjb21wbGV0ZSBhcmMgd2lyaW5nIiwKICAgICAgImVuZHBvaW50IjogIi9hcGkvdmVyaWZ5LXNtb290aGluZyIsCiAgICAgICJodHRwU3RhdHVzIjogMjAwLAogICAgICAiYWNjZXB0ZWRFeHBlY3RlZCI6IGZhbHNlLAogICAgICAicmVzcG9uc2UiOiB7CiAgICAgICAgInN0YXR1cyI6ICJyZWplY3RlZCIsCiAgICAgICAgInJlYXNvbiI6ICJ0aGUgTGVhbiBjaGVja2VyIHJlamVjdGVkIHRoZSBkaWFncmFtIG9yIHNtb290aGluZyBzdGF0ZSIKICAgICAgfQogICAgfQogIF0KfQo="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "58385bcd454a0ced3c9b-31bcf8a3a8a1e583d284",
+              "file": "real-lean.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "shows an RII receipt only after the real local checker accepts this operation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4671,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T06:12:26.807Z",
+                      "annotations": [
+                        {
+                          "type": "scope",
+                          "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "Actual RII acceptance",
+                          "contentType": "image/png",
+                          "path": "<PROJECT_ROOT>/test-results/e2e/real-lean-actual-local-Lea-3293a-cker-accepts-this-operation/attachments/Actual-RII-acceptance-5594081b1d416799bdcda28ed4053a6d2cb27c15.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "58385bcd454a0ced3c9b-6776a1a051458cdf4839",
+              "file": "real-lean.spec.ts",
+              "line": 72,
+              "column": 3
+            },
+            {
+              "title": "binds real AAA and ABA receipts to the selected state and withdraws the option on a tilted projection",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [
+                    {
+                      "type": "scope",
+                      "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2891,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T06:12:31.494Z",
+                      "annotations": [
+                        {
+                          "type": "scope",
+                          "description": "Actual HTTP service and compiled knotcheck; no route or response mocks."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "Actual ABA acceptance",
+                          "contentType": "image/png",
+                          "path": "<PROJECT_ROOT>/test-results/e2e/real-lean-actual-local-Lea-04d60-tion-on-a-tilted-projection/attachments/Actual-ABA-acceptance-fc329d9b41ea4beb340d1bcb0fe91f3d6a3a1377.png"
+                        },
+                        {
+                          "name": "Actual submitted states and receipts",
+                          "contentType": "application/json",
+                          "body": "ewogICJtb2NrZWQiOiBmYWxzZSwKICAicHJvZHVjdGlvblByZXZpZXciOiB0cnVlLAogICJvYnNlcnZlZCI6IFsKICAgIHsKICAgICAgInN0YXRlIjogIkFBQSIsCiAgICAgICJzdWJtaXR0ZWQiOiB7CiAgICAgICAgImtpbmQiOiAiYnJhY2tldC5zdGF0ZSIsCiAgICAgICAgInZlcnNpb24iOiAxLAogICAgICAgICJicmFpZCI6IHsKICAgICAgICAgICJzdHJhbmRzIjogMiwKICAgICAgICAgICJ3b3JkIjogWwogICAgICAgICAgICAxLAogICAgICAgICAgICAxLAogICAgICAgICAgICAxCiAgICAgICAgICBdCiAgICAgICAgfSwKICAgICAgICAiZGlhZ3JhbSI6IHsKICAgICAgICAgICJjcm9zc2luZ3MiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAib3ZlciI6IDEsCiAgICAgICAgICAgICAgImluY29taW5nIjogWwogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlCiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgIm92ZXIiOiAwLAogICAgICAgICAgICAgICJpbmNvbWluZyI6IFsKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJvdmVyIjogMCwKICAgICAgICAgICAgICAiaW5jb21pbmciOiBbCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAiYXJjcyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmcm9tIjogMywKICAgICAgICAgICAgICAidG8iOiA3CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiZnJvbSI6IDUsCiAgICAgICAgICAgICAgInRvIjogOAogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImZyb20iOiAxMCwKICAgICAgICAgICAgICAidG8iOiAyCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiZnJvbSI6IDAsCiAgICAgICAgICAgICAgInRvIjogNgogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImZyb20iOiA0LAogICAgICAgICAgICAgICJ0byI6IDkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmcm9tIjogMTEsCiAgICAgICAgICAgICAgInRvIjogMQogICAgICAgICAgICB9CiAgICAgICAgICBdLAogICAgICAgICAgImlzb2xhdGVkQ2lyY2xlcyI6IDAKICAgICAgICB9LAogICAgICAgICJjaG9pY2VzIjogWwogICAgICAgICAgIkEiLAogICAgICAgICAgIkEiLAogICAgICAgICAgIkEiCiAgICAgICAgXSwKICAgICAgICAiY2lyY2xlcyI6IDIsCiAgICAgICAgImNvbnRyaWJ1dGlvbiI6IFsKICAgICAgICAgIFsKICAgICAgICAgICAgMSwKICAgICAgICAgICAgIi0xIgogICAgICAgICAgXSwKICAgICAgICAgIFsKICAgICAgICAgICAgNSwKICAgICAgICAgICAgIi0xIgogICAgICAgICAgXQogICAgICAgIF0KICAgICAgfSwKICAgICAgInJlcGx5IjogewogICAgICAgICJzdGF0dXMiOiAiYWNjZXB0ZWQiLAogICAgICAgICJ0aGVvcmVtIjogIktub3RMYWIuU21vb3RoaW5nQ2hlY2suY2hlY2tfc291bmQiLAogICAgICAgICJjaXJjbGVzIjogMgogICAgICB9CiAgICB9LAogICAgewogICAgICAic3RhdGUiOiAiQUJBIiwKICAgICAgInN1Ym1pdHRlZCI6IHsKICAgICAgICAia2luZCI6ICJicmFja2V0LnN0YXRlIiwKICAgICAgICAidmVyc2lvbiI6IDEsCiAgICAgICAgImJyYWlkIjogewogICAgICAgICAgInN0cmFuZHMiOiAyLAogICAgICAgICAgIndvcmQiOiBbCiAgICAgICAgICAgIDEsCiAgICAgICAgICAgIDEsCiAgICAgICAgICAgIDEKICAgICAgICAgIF0KICAgICAgICB9LAogICAgICAgICJkaWFncmFtIjogewogICAgICAgICAgImNyb3NzaW5ncyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJvdmVyIjogMSwKICAgICAgICAgICAgICAiaW5jb21pbmciOiBbCiAgICAgICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgICBdCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAib3ZlciI6IDAsCiAgICAgICAgICAgICAgImluY29taW5nIjogWwogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICBmYWxzZSwKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgIm92ZXIiOiAwLAogICAgICAgICAgICAgICJpbmNvbWluZyI6IFsKICAgICAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICAgICB0cnVlLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICAgIF0KICAgICAgICAgICAgfQogICAgICAgICAgXSwKICAgICAgICAgICJhcmNzIjogWwogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImZyb20iOiAzLAogICAgICAgICAgICAgICJ0byI6IDcKICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmcm9tIjogNSwKICAgICAgICAgICAgICAidG8iOiA4CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiZnJvbSI6IDEwLAogICAgICAgICAgICAgICJ0byI6IDIKICAgICAgICAgICAgfSwKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmcm9tIjogMCwKICAgICAgICAgICAgICAidG8iOiA2CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiZnJvbSI6IDQsCiAgICAgICAgICAgICAgInRvIjogOQogICAgICAgICAgICB9LAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgImZyb20iOiAxMSwKICAgICAgICAgICAgICAidG8iOiAxCiAgICAgICAgICAgIH0KICAgICAgICAgIF0sCiAgICAgICAgICAiaXNvbGF0ZWRDaXJjbGVzIjogMAogICAgICAgIH0sCiAgICAgICAgImNob2ljZXMiOiBbCiAgICAgICAgICAiQSIsCiAgICAgICAgICAiQiIsCiAgICAgICAgICAiQSIKICAgICAgICBdLAogICAgICAgICJjaXJjbGVzIjogMSwKICAgICAgICAiY29udHJpYnV0aW9uIjogWwogICAgICAgICAgWwogICAgICAgICAgICAxLAogICAgICAgICAgICAiMSIKICAgICAgICAgIF0KICAgICAgICBdCiAgICAgIH0sCiAgICAgICJyZXBseSI6IHsKICAgICAgICAic3RhdHVzIjogImFjY2VwdGVkIiwKICAgICAgICAidGhlb3JlbSI6ICJLbm90TGFiLlNtb290aGluZ0NoZWNrLmNoZWNrX3NvdW5kIiwKICAgICAgICAiY2lyY2xlcyI6IDEKICAgICAgfQogICAgfQogIF0KfQo="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "58385bcd454a0ced3c9b-92492bb597c48fb3d772",
+              "file": "real-lean.spec.ts",
+              "line": 93,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "surgery-worker.spec.ts",
+      "file": "surgery-worker.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "slope Worker replies remain exact, cancel obsolete work and cannot restore a stale result after an input change",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:34.404Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "accc7f864cd2cbb6f471-331aedcc2d178440d9a6",
+          "file": "surgery-worker.spec.ts",
+          "line": 56,
+          "column": 1
+        },
+        {
+          "title": "Smith Worker transports BigInt matrices and a late Hopf reply cannot replace a newer singular computation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1031,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:35.979Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "accc7f864cd2cbb6f471-f5d9f8eee19f744b03de",
+          "file": "surgery-worker.spec.ts",
+          "line": 93,
+          "column": 1
+        },
+        {
+          "title": "a surgery Worker startup failure is reported without retaining a mathematical result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 698,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:37.025Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "accc7f864cd2cbb6f471-c125d2badd27eb29ee2a",
+          "file": "surgery-worker.spec.ts",
+          "line": 113,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "surgery.spec.ts",
+      "file": "surgery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Dehn presets preserve their exact coefficients, reject nonprimitive slopes and identify simultaneous reversal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2639,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:37.746Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-4da47c13e5548ffb3534",
+          "file": "surgery.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "Dehn invalid drafts clear prior results, while drawing limits preserve valid exact algebra",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1412,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:40.400Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-6c2b2cc8575274bd2827",
+          "file": "surgery.spec.ts",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "Dehn drawing progress changes the lifted curve without changing H1 and exposes compiled proofs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:41.825Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-e8589998bfdf6ab7ae22",
+          "file": "surgery.spec.ts",
+          "line": 88,
+          "column": 1
+        },
+        {
+          "title": "framed-link presets distinguish torsion structure and free rank, and reject inexact drafts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2110,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:43.009Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-5b9322711168217cddcb",
+          "file": "surgery.spec.ts",
+          "line": 112,
+          "column": 1
+        },
+        {
+          "title": "a one-component framing link supplies and persists the second framing, with exact numeric boundaries and invalid figure labels",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2223,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:45.131Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-e3be52ec54fcd6bf3fe8",
+          "file": "surgery.spec.ts",
+          "line": 134,
+          "column": 1
+        },
+        {
+          "title": "Hopf Smith trace displays actual integer operations and source-backed Lean quotient proofs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1466,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:47.366Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-8a1da1c122f526857bae",
+          "file": "surgery.spec.ts",
+          "line": 167,
+          "column": 1
+        },
+        {
+          "title": "a Dehn course transfers edited parameters to the laboratory and restores its reading position",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1772,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:48.844Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-41e48fc38af77f637571",
+          "file": "surgery.spec.ts",
+          "line": 193,
+          "column": 1
+        },
+        {
+          "title": "a framed-link course carries the actual framing and returns to its saved document",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2070,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:50.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-5a859ea251d1b0bf09e9",
+          "file": "surgery.spec.ts",
+          "line": 218,
+          "column": 1
+        },
+        {
+          "title": "Dehn and framed-link proof panels remain readable without page overflow on mobile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1030,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:52.712Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-10cab6b27744fea99f90",
+          "file": "surgery.spec.ts",
+          "line": 240,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "wirtinger.spec.ts",
+      "file": "wirtinger.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Wirtinger colors actual arcs and links arc/crossing choices to group relations",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1450,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:53.763Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dc8669b71a6a6e409a4b-d7cf6964edec77f714ff",
+          "file": "wirtinger.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "Wirtinger supports keyboard arc navigation and the crossing-free unknot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1372,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:55.223Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dc8669b71a6a6e409a4b-6be5a5a8f70e3dd10dd5",
+          "file": "wirtinger.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "Wirtinger formulas and controls remain usable at a 390px viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 904,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T06:12:56.612Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dc8669b71a6a6e409a4b-94568285b90899aec8d6",
+          "file": "wirtinger.spec.ts",
+          "line": 63,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T06:08:49.773Z",
+    "duration": 247982.806,
+    "expected": 75,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

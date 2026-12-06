@@ -1,0 +1,7 @@
+{
+  "tag": "DIV",
+  "role": "region",
+  "label": "知识正文",
+  "className": "reader-scroll",
+  "inReader": true
+}

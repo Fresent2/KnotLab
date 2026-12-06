@@ -1,0 +1,89 @@
+{
+  "startedAt": "2026-12-03T16:41:04.720740+00:00",
+  "candidateArchive": "KnotLab-Iteration-01-candidate.zip",
+  "candidateBytes": 30920968,
+  "candidateSha256": "f94645b11e264c560f8329dcf0892e560ba8e5eafcabef43cabfc3b714f8cc26",
+  "environment": "Fresh directory, independent npm ci; no copied node_modules, .lake or authoring dist rebuild cache",
+  "steps": [
+    {
+      "command": "python scripts/check-package.py",
+      "startedAt": "2026-12-03T16:41:05.512662+00:00",
+      "finishedAt": "2026-12-03T16:41:05.614540+00:00",
+      "elapsedSeconds": 0.102,
+      "exitCode": 0,
+      "summary": [],
+      "log": "package-integrity.log"
+    },
+    {
+      "command": "npm ci",
+      "startedAt": "2026-12-03T16:41:05.615009+00:00",
+      "finishedAt": "2026-12-03T16:41:09.601083+00:00",
+      "elapsedSeconds": 3.986,
+      "exitCode": 0,
+      "summary": [],
+      "log": "npm-ci.log"
+    },
+    {
+      "command": "npm test",
+      "startedAt": "2026-12-03T16:41:09.601724+00:00",
+      "finishedAt": "2026-12-03T16:41:11.897600+00:00",
+      "elapsedSeconds": 2.296,
+      "exitCode": 0,
+      "summary": [
+        "7 passed (7)",
+        "77 passed (77)"
+      ],
+      "log": "unit.log"
+    },
+    {
+      "command": "npm run data:export",
+      "startedAt": "2026-12-03T16:41:11.898217+00:00",
+      "finishedAt": "2026-12-03T16:41:12.266395+00:00",
+      "elapsedSeconds": 0.368,
+      "exitCode": 0,
+      "summary": [],
+      "log": "data-export.log"
+    },
+    {
+      "command": "npm run data:validate",
+      "startedAt": "2026-12-03T16:41:12.266896+00:00",
+      "finishedAt": "2026-12-03T16:41:12.596354+00:00",
+      "elapsedSeconds": 0.329,
+      "exitCode": 0,
+      "summary": [],
+      "log": "data-validate.log"
+    },
+    {
+      "command": "npm run build",
+      "startedAt": "2026-12-03T16:41:12.596608+00:00",
+      "finishedAt": "2026-12-03T16:41:19.017240+00:00",
+      "elapsedSeconds": 6.421,
+      "exitCode": 0,
+      "summary": [],
+      "log": "build.log"
+    },
+    {
+      "command": "npm run test:static",
+      "startedAt": "2026-12-03T16:41:19.017807+00:00",
+      "finishedAt": "2026-12-03T16:41:36.209143+00:00",
+      "elapsedSeconds": 17.191,
+      "exitCode": 0,
+      "summary": [
+        "8 passed (16.3s)"
+      ],
+      "log": "static-e2e.log"
+    }
+  ],
+  "archiveEntries": 579,
+  "forbiddenEntries": [],
+  "node": "v24.22.3",
+  "npm": "11.13.0",
+  "bundledDistFiles": 95,
+  "rebuiltDistFiles": 95,
+  "rebuiltDistByteIdenticalToBundled": true,
+  "runtimeFilesChangedAfterRebuild": [],
+  "realLeanRebuiltInExtractedDirectory": false,
+  "realLeanScope": "No .lake or platform binary distributed. Actual formal and HTTP verification is recorded in the authoring environment; fresh static extraction correctly reports unavailable.",
+  "status": "passed",
+  "finishedAt": "2026-12-03T16:41:36.230085+00:00"
+}

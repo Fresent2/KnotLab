@@ -1,0 +1,36 @@
+{
+  "kind": "Historical Fox label notation erratum",
+  "scope": "Only natural proof text and a reading note; original statements and hypotheses are unchanged. No Lean source/type or status change.",
+  "authorization": "Parent release review authorized the two proof corrections and beta=b clarification; teaching.json is handled separately by the textbook agent.",
+  "changes": [
+    {
+      "path": "reviews.fox-wirtinger-row.proofSteps.fox-wirtinger-positive-proof.text",
+      "before": "将 $r_{+}=o a o^{-1} b^{-1}$ 展为四个字母。四个字母之前的经线指数为0、1、2、1，因此贡献依次为 $e_{o}$、$t e_{a}$、$-t e_{o}$、$-e_{\\beta }$，合并为$(1-t)e_{o}+t e_{a}-e_{\\beta }$。",
+      "after": "将 $r_{+}=o a o^{-1} b^{-1}$ 展为四个字母。四个字母之前的经线指数为0、1、2、1，因此贡献依次为 $e_{o}$、$t e_{a}$、$-t e_{o}$、$-e_b$，合并为$(1-t)e_{o}+t e_{a}-e_b$。"
+    },
+    {
+      "path": "reviews.fox-wirtinger-row.proofSteps.fox-wirtinger-negative-proof.text",
+      "before": "将 $r_{-}=o^{-1} a o b^{-1}$ 展开；四个前缀值为1、$t^{-1}$、1、$t$。对应贡献为$-t^{-1}e_{o}$、$t^{-1}e_{a}$、$e_{o}$、$-e_{\\beta }$，所以得到$(1-t^{-1})e_{o}+t^{-1}e_{a}-e_{\\beta }$。",
+      "after": "将 $r_{-}=o^{-1} a o b^{-1}$ 展开；四个前缀值为1、$t^{-1}$、1、$t$。对应贡献为$-t^{-1}e_{o}$、$t^{-1}e_{a}$、$e_{o}$、$-e_b$，所以得到$(1-t^{-1})e_{o}+t^{-1}e_{a}-e_b$。"
+    },
+    {
+      "path": "reviews.fox-row-sum-zero.pitfalls",
+      "before": [],
+      "after": [
+        "旧陈述中的 $\\beta$ 是第三个生成元标签 $b$ 的排版写法，本文明确取 $\\beta=b$；因此该项为 $-e_b$，与公式及Lean实际类型一致。这是符号澄清，没有增加独立标签或改变原命题。"
+      ]
+    },
+    {
+      "path": "supplemental.fox-row-sum-zero.pitfalls",
+      "before": [],
+      "after": [
+        "旧陈述中的 $\\beta$ 是第三个生成元标签 $b$ 的排版写法，本文明确取 $\\beta=b$；因此该项为 $-e_b$，与公式及Lean实际类型一致。这是符号澄清，没有增加独立标签或改变原命题。"
+      ]
+    }
+  ],
+  "authorSource": "data/knowledge/iteration-08/author-proof-traces.py",
+  "authorMethod": "The dedicated idempotent function was evaluated in isolation. The full author generator was not replayed.",
+  "originalStatementsHypothesesPreserved": true,
+  "idempotent": true,
+  "humanReviewers": 0
+}

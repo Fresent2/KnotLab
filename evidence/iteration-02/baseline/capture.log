@@ -1,0 +1,6 @@
+desktop-knowledge: initial window y=0; wheel y=950; bottom=true; nested=1
+desktop-course: initial window y=0; wheel y=950; bottom=true; nested=0
+desktop-sources: initial window y=0; wheel y=950; bottom=true; nested=0
+mobile-knowledge: initial window y=0; wheel y=950; bottom=true; nested=1
+mobile-course: initial window y=0; wheel y=950; bottom=true; nested=0
+mobile-sources: initial window y=0; wheel y=950; bottom=true; nested=0

@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "data:export"
+    ],
+    "exitCode": 0,
+    "seconds": 16.647,
+    "endedUtc": "2026-12-05T15:21:07.182310+00:00"
+  },
+  {
+    "command": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "figures:export"
+    ],
+    "exitCode": 0,
+    "seconds": 15.128,
+    "endedUtc": "2026-12-05T15:21:22.312867+00:00"
+  }
+]

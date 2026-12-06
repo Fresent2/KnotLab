@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "reviewedAtUtc": "2026-12-05T15:08:01.417729+00:00",
+  "reviewer": "root project agent, independent of author agent /root/alexander",
+  "humanReviewers": 0,
+  "inputArchiveSha256": "455a7c5fb8ea1f9b1f5509e9a2c9baedd255121607819afd44de0f164d801c83",
+  "reviewedDocument": "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+  "reviewedDocumentSha256": "cbb08bfc020c712760e822b58c570cae4c5de8200d0cbba3dd5d4d1950ce561c",
+  "theoremId": "alexander-cofactor-theorem",
+  "decision": "Natural proof complete: D to C; no complete Lean match",
+  "independentChecks": [
+    "The two covering H1 modules are identified through the kernel of the same integer character, including the deck action.",
+    "The full Fox cokernel is relative and splits as absolute H1 plus one free Laurent module.",
+    "Any chosen row is redundant by a real normal-consequence identity, and its abelianized Fox row is in the remaining span.",
+    "Deleting a column is an explicit invertible coordinate map on the boundary kernel, so every legal minor transpose presents the same absolute module.",
+    "For a fixed generator surjection, two relation sets span the same kernel: determinant multilinearity yields both ideal containments.",
+    "Adding a generator-definition pair gives a concrete block matrix; the new columns generate the entire enlarged kernel.",
+    "Two arbitrary finite presentations compare through a common generator surjection; no PID or unjustified same-size equivalence is assumed.",
+    "The actual group generator operation transports its integer character and introduces a contractible unit block in the cover chain.",
+    "At t=1 the single oriented component is a cyclic incidence graph; every reduced tree determinant is plus or minus one, with n=1 treated explicitly.",
+    "A square presentation gives principal nonzero Fitt0; the adjugate proves torsion; equal nonzero principal ideals in a domain imply associate generators.",
+    "The Laurent unit proof and absolute Fitt0 versus relative Fitt1 convention match the actual row/column conventions.",
+    "The crossing-free unknot is handled independently as a one-generator no-relation presentation, with absolute module zero and determinant-one convention.",
+    "Ambient isotopy preserves the character and covering module; no unfinished Reidemeister completeness, Seifert formula, Burau closure, or reciprocity is invoked."
+  ],
+  "primarySourcesOpenedByReviewer": [
+    {
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/fox2.pdf",
+      "locators": [
+        "p.198 (1.1)",
+        "pp.199–200 (2.1)",
+        "pp.204–205 (4.1) and elementary-ideal indexing"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/07Z8",
+      "locator": "Lemma15.8.2, full official proof"
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/07Z6",
+      "locator": "Definition15.8.3 and minor conventions"
+    }
+  ],
+  "remainingFormalObligations": [
+    "Formal geometric extraction of the program Diagram into a Wirtinger presentation of the actual knot exterior.",
+    "Formal infinite cyclic covers, equivariant H1 identification and Fox boundary chain.",
+    "Formal finite-module Fitting invariance, nonzero knot minor and unit-class identification on the same objects."
+  ],
+  "notUpgraded": [
+    "alexander-knot-symmetry",
+    "seifert-alexander-formula",
+    "burau-alexander-closure",
+    "reidemeister-theorem"
+  ],
+  "subsequentReview": {
+    "reviewedAtUtc": "2026-12-05T15:25:43.276054+00:00",
+    "reviewedDocumentSha256": "8e2eb4a196c3d51406767ec7010e13feb3361fb9ee5d9405ac82e13297050330",
+    "change": "Section5 explicitly transports all existing generator weights m_j under repeated Tietze operations; verified ∂1(e_j)=t^m_j−1 and the same Fox fundamental identity. The full proof was reread after this clarification.",
+    "decisionUnchanged": true
+  }
+}

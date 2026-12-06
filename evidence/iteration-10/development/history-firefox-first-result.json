@@ -1,0 +1,18 @@
+{
+  "command": [
+    "npm",
+    "exec",
+    "--yes",
+    "--package=npm@11.13.0",
+    "--",
+    "npm",
+    "run",
+    "test:firefox",
+    "--",
+    "tests/firefox/knot-history-iteration10.spec.ts",
+    "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/development/history-firefox-first",
+    "--reporter=line"
+  ],
+  "exitCode": 0,
+  "seconds": 14.574862003326416
+}

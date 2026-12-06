@@ -1,0 +1,2339 @@
+{
+  "motion-swept-safe": {
+    "input": {
+      "id": "safe",
+      "name": "完整扫掠安全",
+      "description": "顶点沿 z 轴抬高；完整扫掠只与允许的邻接固定端点相接。",
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "安全单顶点运动",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 2,
+                "z": 0
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -2,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -2,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          2,
+          1
+        ]
+      },
+      "expectedStatus": "certified"
+    },
+    "result": {
+      "format": "knotlab-vertex-motion-witness",
+      "version": 1,
+      "arithmetic": "exact-binary64-rational-v1",
+      "status": "certified",
+      "reasons": [
+        "完整初始边对、两片完整扫掠三角与全部固定边、同时间运动边均通过精确有理检查。"
+      ],
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "安全单顶点运动",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 2,
+                "z": 0
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -2,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -2,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          2,
+          1
+        ]
+      },
+      "beforeGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,0],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "afterGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,1],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "edges": [
+        {
+          "index": 0,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 0,
+          "from": "p0_0",
+          "to": "p0_1",
+          "a": [
+            -2,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 1,
+          "from": "p0_1",
+          "to": "p0_2",
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 2,
+          "from": "p0_2",
+          "to": "p0_3",
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            -2,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 3,
+          "from": "p0_3",
+          "to": "p0_4",
+          "a": [
+            2,
+            -2,
+            0
+          ],
+          "b": [
+            -2,
+            -2,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 4,
+          "from": "p0_4",
+          "to": "p0_0",
+          "a": [
+            -2,
+            -2,
+            0
+          ],
+          "b": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "triangles": [
+        {
+          "edge": 0,
+          "anchor": [
+            -2,
+            0,
+            0
+          ],
+          "from": [
+            0,
+            2,
+            0
+          ],
+          "to": [
+            0,
+            2,
+            1
+          ],
+          "normalExact": [
+            "2",
+            "-2",
+            "0"
+          ],
+          "areaSquaredExact": "8",
+          "scaleSquaredExact": "8",
+          "sineSquaredExact": "1",
+          "minimumSineSquaredExact": "1/100000000000000000000",
+          "guard": "passed"
+        },
+        {
+          "edge": 1,
+          "anchor": [
+            2,
+            0,
+            0
+          ],
+          "from": [
+            0,
+            2,
+            0
+          ],
+          "to": [
+            0,
+            2,
+            1
+          ],
+          "normalExact": [
+            "2",
+            "2",
+            "0"
+          ],
+          "areaSquaredExact": "8",
+          "scaleSquaredExact": "8",
+          "sineSquaredExact": "1",
+          "minimumSineSquaredExact": "1/100000000000000000000",
+          "guard": "passed"
+        }
+      ],
+      "pairChecks": [
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 1,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 2,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 3,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "segment-triangle-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 2,
+          "result": "shared-endpoint",
+          "method": "segment-triangle-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "moving-pair",
+          "first": 0,
+          "second": 1,
+          "result": "nonoverlap",
+          "method": "same-time-affine-collinearity-predicate"
+        }
+      ],
+      "summary": {
+        "points": 5,
+        "fixedPairs": 10,
+        "sweepPairs": 6,
+        "movingPairs": 1,
+        "identityMotion": false
+      }
+    },
+    "after": {
+      "format": "knotlab-spatial",
+      "version": 1,
+      "name": "安全单顶点运动",
+      "components": [
+        {
+          "id": "c0",
+          "closed": true,
+          "orientation": 1,
+          "color": "#2563eb",
+          "visible": true,
+          "points": [
+            {
+              "id": "p0_0",
+              "x": -2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_1",
+              "x": 0,
+              "y": 2,
+              "z": 1
+            },
+            {
+              "id": "p0_2",
+              "x": 2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_3",
+              "x": 2,
+              "y": -2,
+              "z": 0
+            },
+            {
+              "id": "p0_4",
+              "x": -2,
+              "y": -2,
+              "z": 0
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "azimuth": 25,
+        "elevation": 68,
+        "locked": true
+      },
+      "view": {
+        "azimuth": 25,
+        "elevation": 38,
+        "zoom": 1,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "motion-intermediate-collision": {
+    "input": {
+      "id": "blocked",
+      "name": "端点合法，中途穿越",
+      "description": "V 从 z=-1 到 z=1；t=1/2 在原点撞上第二分支的第一条边。",
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "中途穿越反例",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 0,
+                "z": -1
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -3,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -3,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "id": "c1",
+            "closed": true,
+            "orientation": 1,
+            "color": "#e36639",
+            "visible": true,
+            "points": [
+              {
+                "id": "p1_0",
+                "x": 0,
+                "y": -1,
+                "z": 0
+              },
+              {
+                "id": "p1_1",
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              {
+                "id": "p1_2",
+                "x": 0,
+                "y": 1,
+                "z": 2
+              },
+              {
+                "id": "p1_3",
+                "x": 0,
+                "y": -1,
+                "z": 2
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          0,
+          1
+        ]
+      },
+      "expectedStatus": "blocked"
+    },
+    "result": {
+      "format": "knotlab-vertex-motion-witness",
+      "version": 1,
+      "arithmetic": "exact-binary64-rational-v1",
+      "status": "blocked",
+      "reasons": [
+        "整个直线运动中确有运动边接触固定边；起终点检查不足以排除此事件。"
+      ],
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "中途穿越反例",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 0,
+                "z": -1
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -3,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -3,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "id": "c1",
+            "closed": true,
+            "orientation": 1,
+            "color": "#e36639",
+            "visible": true,
+            "points": [
+              {
+                "id": "p1_0",
+                "x": 0,
+                "y": -1,
+                "z": 0
+              },
+              {
+                "id": "p1_1",
+                "x": 0,
+                "y": 1,
+                "z": 0
+              },
+              {
+                "id": "p1_2",
+                "x": 0,
+                "y": 1,
+                "z": 2
+              },
+              {
+                "id": "p1_3",
+                "x": 0,
+                "y": -1,
+                "z": 2
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          0,
+          1
+        ]
+      },
+      "beforeGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,0,-1],[\"p0_2\",2,0,0],[\"p0_3\",2,-3,0],[\"p0_4\",-2,-3,0]]],[\"c1\",true,1,[[\"p1_0\",0,-1,0],[\"p1_1\",0,1,0],[\"p1_2\",0,1,2],[\"p1_3\",0,-1,2]]]]]",
+      "afterGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,0,1],[\"p0_2\",2,0,0],[\"p0_3\",2,-3,0],[\"p0_4\",-2,-3,0]]],[\"c1\",true,1,[[\"p1_0\",0,-1,0],[\"p1_1\",0,1,0],[\"p1_2\",0,1,2],[\"p1_3\",0,-1,2]]]]]",
+      "edges": [
+        {
+          "index": 0,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 0,
+          "from": "p0_0",
+          "to": "p0_1",
+          "a": [
+            -2,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "index": 1,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 1,
+          "from": "p0_1",
+          "to": "p0_2",
+          "a": [
+            0,
+            0,
+            -1
+          ],
+          "b": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 2,
+          "from": "p0_2",
+          "to": "p0_3",
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            -3,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 3,
+          "from": "p0_3",
+          "to": "p0_4",
+          "a": [
+            2,
+            -3,
+            0
+          ],
+          "b": [
+            -2,
+            -3,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 4,
+          "from": "p0_4",
+          "to": "p0_0",
+          "a": [
+            -2,
+            -3,
+            0
+          ],
+          "b": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "index": 5,
+          "component": 1,
+          "componentId": "c1",
+          "edge": 0,
+          "from": "p1_0",
+          "to": "p1_1",
+          "a": [
+            0,
+            -1,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "index": 6,
+          "component": 1,
+          "componentId": "c1",
+          "edge": 1,
+          "from": "p1_1",
+          "to": "p1_2",
+          "a": [
+            0,
+            1,
+            0
+          ],
+          "b": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "index": 7,
+          "component": 1,
+          "componentId": "c1",
+          "edge": 2,
+          "from": "p1_2",
+          "to": "p1_3",
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            -1,
+            2
+          ]
+        },
+        {
+          "index": 8,
+          "component": 1,
+          "componentId": "c1",
+          "edge": 3,
+          "from": "p1_3",
+          "to": "p1_0",
+          "a": [
+            0,
+            -1,
+            2
+          ],
+          "b": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "triangles": [
+        {
+          "edge": 0,
+          "anchor": [
+            -2,
+            0,
+            0
+          ],
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "normalExact": [
+            "0",
+            "-4",
+            "0"
+          ],
+          "areaSquaredExact": "16",
+          "scaleSquaredExact": "20",
+          "sineSquaredExact": "4/5",
+          "minimumSineSquaredExact": "1/100000000000000000000",
+          "guard": "passed"
+        }
+      ],
+      "pairChecks": [
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 1,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 5,
+          "result": "disjoint",
+          "method": "noncoplanar-lines"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 6,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 2,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 5,
+          "result": "disjoint",
+          "method": "noncoplanar-lines"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 6,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 3,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 5,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 6,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 5,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 6,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 4,
+          "second": 5,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 4,
+          "second": 6,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 4,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 4,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 5,
+          "second": 6,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 5,
+          "second": 7,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 5,
+          "second": 8,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 6,
+          "second": 7,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 6,
+          "second": 8,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 7,
+          "second": 8,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "plane-contact-outside-triangle"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "segment-triangle-contact"
+        }
+      ],
+      "summary": {
+        "points": 9,
+        "fixedPairs": 36,
+        "sweepPairs": 4,
+        "movingPairs": 0,
+        "identityMotion": false
+      },
+      "collision": {
+        "kind": "swept-edge-contact",
+        "firstEdge": 0,
+        "secondEdge": 5,
+        "time": 0.5,
+        "timeExact": "1/2",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "pointExact": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "after": {
+      "format": "knotlab-spatial",
+      "version": 1,
+      "name": "中途穿越反例",
+      "components": [
+        {
+          "id": "c0",
+          "closed": true,
+          "orientation": 1,
+          "color": "#2563eb",
+          "visible": true,
+          "points": [
+            {
+              "id": "p0_0",
+              "x": -2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_1",
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            {
+              "id": "p0_2",
+              "x": 2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_3",
+              "x": 2,
+              "y": -3,
+              "z": 0
+            },
+            {
+              "id": "p0_4",
+              "x": -2,
+              "y": -3,
+              "z": 0
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "closed": true,
+          "orientation": 1,
+          "color": "#e36639",
+          "visible": true,
+          "points": [
+            {
+              "id": "p1_0",
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            {
+              "id": "p1_1",
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            {
+              "id": "p1_2",
+              "x": 0,
+              "y": 1,
+              "z": 2
+            },
+            {
+              "id": "p1_3",
+              "x": 0,
+              "y": -1,
+              "z": 2
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "azimuth": 25,
+        "elevation": 68,
+        "locked": true
+      },
+      "view": {
+        "azimuth": 25,
+        "elevation": 38,
+        "zoom": 1,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "motion-boundary-uncertain": {
+    "input": {
+      "id": "uncertain",
+      "name": "边界保守不确定",
+      "description": "左扫掠三角几乎共线；严格有理角度阈值未通过，并非发现碰撞。",
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "接近退化的运动",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 2,
+                "z": 0
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -2,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -2,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0.5,
+          2.5,
+          1e-12
+        ]
+      },
+      "expectedStatus": "uncertain"
+    },
+    "result": {
+      "format": "knotlab-vertex-motion-witness",
+      "version": 1,
+      "arithmetic": "exact-binary64-rational-v1",
+      "status": "uncertain",
+      "reasons": [
+        "边 0 的扫掠三角接近退化，未通过严格有理角度安全阈值。"
+      ],
+      "before": {
+        "format": "knotlab-spatial",
+        "version": 1,
+        "name": "接近退化的运动",
+        "components": [
+          {
+            "id": "c0",
+            "closed": true,
+            "orientation": 1,
+            "color": "#2563eb",
+            "visible": true,
+            "points": [
+              {
+                "id": "p0_0",
+                "x": -2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_1",
+                "x": 0,
+                "y": 2,
+                "z": 0
+              },
+              {
+                "id": "p0_2",
+                "x": 2,
+                "y": 0,
+                "z": 0
+              },
+              {
+                "id": "p0_3",
+                "x": 2,
+                "y": -2,
+                "z": 0
+              },
+              {
+                "id": "p0_4",
+                "x": -2,
+                "y": -2,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "projection": {
+          "azimuth": 25,
+          "elevation": 68,
+          "locked": true
+        },
+        "view": {
+          "azimuth": 25,
+          "elevation": 38,
+          "zoom": 1,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0.5,
+          2.5,
+          1e-12
+        ]
+      },
+      "beforeGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,0],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "afterGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0.5,2.5,1e-12],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "edges": [
+        {
+          "index": 0,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 0,
+          "from": "p0_0",
+          "to": "p0_1",
+          "a": [
+            -2,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 1,
+          "from": "p0_1",
+          "to": "p0_2",
+          "a": [
+            0,
+            2,
+            0
+          ],
+          "b": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 2,
+          "from": "p0_2",
+          "to": "p0_3",
+          "a": [
+            2,
+            0,
+            0
+          ],
+          "b": [
+            2,
+            -2,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 3,
+          "from": "p0_3",
+          "to": "p0_4",
+          "a": [
+            2,
+            -2,
+            0
+          ],
+          "b": [
+            -2,
+            -2,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "component": 0,
+          "componentId": "c0",
+          "edge": 4,
+          "from": "p0_4",
+          "to": "p0_0",
+          "a": [
+            -2,
+            -2,
+            0
+          ],
+          "b": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "triangles": [
+        {
+          "edge": 0,
+          "anchor": [
+            -2,
+            0,
+            0
+          ],
+          "from": [
+            0,
+            2,
+            0
+          ],
+          "to": [
+            0.5,
+            2.5,
+            1e-12
+          ],
+          "normalExact": [
+            "4951760157141521/2475880078570760549798248448",
+            "-4951760157141521/2475880078570760549798248448",
+            "0"
+          ],
+          "areaSquaredExact": "24519928653854220747377622193441/3064991081731777716716694054300618367237478244367204352",
+          "scaleSquaredExact": "12259964326927110866866800737131127323170660355091010849/3064991081731777716716694054300618367237478244367204352",
+          "sineSquaredExact": "24519928653854220747377622193441/12259964326927110866866800737131127323170660355091010849",
+          "minimumSineSquaredExact": "1/100000000000000000000",
+          "guard": "near-degenerate"
+        },
+        {
+          "edge": 1,
+          "anchor": [
+            2,
+            0,
+            0
+          ],
+          "from": [
+            0,
+            2,
+            0
+          ],
+          "to": [
+            0.5,
+            2.5,
+            1e-12
+          ],
+          "normalExact": [
+            "4951760157141521/2475880078570760549798248448",
+            "4951760157141521/2475880078570760549798248448",
+            "-2"
+          ],
+          "areaSquaredExact": "12259964326927110866866800737131127323170660355091010849/3064991081731777716716694054300618367237478244367204352",
+          "scaleSquaredExact": "12259964326927110866866800737131127323170660355091010849/3064991081731777716716694054300618367237478244367204352",
+          "sineSquaredExact": "1",
+          "minimumSineSquaredExact": "1/100000000000000000000",
+          "guard": "passed"
+        }
+      ],
+      "pairChecks": [
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 1,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 2,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 1,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 3,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "initial",
+          "first": 2,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-aabb-separation"
+        },
+        {
+          "phase": "initial",
+          "first": 3,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "transverse-segment-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 2,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 0,
+          "second": 4,
+          "result": "shared-endpoint",
+          "method": "segment-triangle-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 2,
+          "result": "shared-endpoint",
+          "method": "segment-triangle-contact"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 3,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "sweep",
+          "first": 1,
+          "second": 4,
+          "result": "disjoint",
+          "method": "strict-triangle-plane-separation"
+        },
+        {
+          "phase": "moving-pair",
+          "first": 0,
+          "second": 1,
+          "result": "nonoverlap",
+          "method": "same-time-affine-collinearity-predicate"
+        }
+      ],
+      "summary": {
+        "points": 5,
+        "fixedPairs": 10,
+        "sweepPairs": 6,
+        "movingPairs": 1,
+        "identityMotion": false
+      }
+    },
+    "after": {
+      "format": "knotlab-spatial",
+      "version": 1,
+      "name": "接近退化的运动",
+      "components": [
+        {
+          "id": "c0",
+          "closed": true,
+          "orientation": 1,
+          "color": "#2563eb",
+          "visible": true,
+          "points": [
+            {
+              "id": "p0_0",
+              "x": -2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_1",
+              "x": 0.5,
+              "y": 2.5,
+              "z": 1e-12
+            },
+            {
+              "id": "p0_2",
+              "x": 2,
+              "y": 0,
+              "z": 0
+            },
+            {
+              "id": "p0_3",
+              "x": 2,
+              "y": -2,
+              "z": 0
+            },
+            {
+              "id": "p0_4",
+              "x": -2,
+              "y": -2,
+              "z": 0
+            }
+          ]
+        }
+      ],
+      "projection": {
+        "azimuth": 25,
+        "elevation": 68,
+        "locked": true
+      },
+      "view": {
+        "azimuth": 25,
+        "elevation": 38,
+        "zoom": 1,
+        "target": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "display": {
+      "epsilon": 1e-12,
+      "zMagnification": 1000000000000
+    },
+    "ratioFormula": "2*epsilon^2/(1+2*epsilon^2)",
+    "thresholdExact": "1/100000000000000000000"
+  },
+  "projection-evidence-ports": {
+    "inputKind": "local-two-segments-not-a-closed-knot",
+    "basis": {
+      "u": [
+        1,
+        0,
+        0
+      ],
+      "v": [
+        0,
+        1,
+        0
+      ],
+      "n": [
+        0,
+        0,
+        1
+      ]
+    },
+    "edges": [
+      {
+        "id": "over",
+        "from": [
+          -2,
+          0,
+          1
+        ],
+        "to": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "under",
+        "from": [
+          0,
+          -2,
+          -1
+        ],
+        "to": [
+          0,
+          2,
+          -1
+        ]
+      }
+    ],
+    "parameters": [
+      "1/2",
+      "1/2"
+    ],
+    "point": [
+      0,
+      0
+    ],
+    "depths": [
+      1,
+      -1
+    ],
+    "depthDifference": 2,
+    "determinant": 16,
+    "ports": [
+      {
+        "port": 0,
+        "direction": [
+          1,
+          0
+        ],
+        "incoming": false,
+        "over": true
+      },
+      {
+        "port": 1,
+        "direction": [
+          0,
+          1
+        ],
+        "incoming": false,
+        "over": false
+      },
+      {
+        "port": 2,
+        "direction": [
+          -1,
+          0
+        ],
+        "incoming": true,
+        "over": true
+      },
+      {
+        "port": 3,
+        "direction": [
+          0,
+          -1
+        ],
+        "incoming": true,
+        "over": false
+      }
+    ],
+    "pdPortOrder": [
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  "projection-pair-completeness": {
+    "inputKind": "local-three-segments-not-a-closed-knot",
+    "edges": [
+      {
+        "id": "a",
+        "from": [
+          -2,
+          0,
+          2
+        ],
+        "to": [
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "id": "b",
+        "from": [
+          -1,
+          -1,
+          0
+        ],
+        "to": [
+          -1,
+          1,
+          0
+        ]
+      },
+      {
+        "id": "c",
+        "from": [
+          1,
+          -1,
+          0
+        ],
+        "to": [
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "pairEnumeration": [
+      {
+        "pair": [
+          "a",
+          "b"
+        ],
+        "kind": "crossing",
+        "parameters": [
+          "1/4",
+          "1/2"
+        ],
+        "xy": [
+          -1,
+          0
+        ],
+        "depthDifference": 2
+      },
+      {
+        "pair": [
+          "a",
+          "c"
+        ],
+        "kind": "crossing",
+        "parameters": [
+          "3/4",
+          "1/2"
+        ],
+        "xy": [
+          1,
+          0
+        ],
+        "depthDifference": 2
+      },
+      {
+        "pair": [
+          "b",
+          "c"
+        ],
+        "kind": "parallel-disjoint"
+      }
+    ]
+  },
+  "lifted-cell-boundary": {
+    "inputKind": "actual-spatial-trefoil-relation",
+    "sourceCase": "trefoil",
+    "sourceGeometrySha256": "e0c9c120e0d900ab593e9219bcd76e1edec78e1c0560161c2515f558073e4c74",
+    "relation": {
+      "crossing": 0,
+      "over": 2,
+      "underIn": 1,
+      "underOut": 0,
+      "exponent": 1,
+      "word": [
+        {
+          "generator": 2,
+          "exponent": 1
+        },
+        {
+          "generator": 1,
+          "exponent": 1
+        },
+        {
+          "generator": 2,
+          "exponent": -1
+        },
+        {
+          "generator": 0,
+          "exponent": -1
+        }
+      ],
+      "wordLatex": "x_{3}x_{2}x_{3}^{-1}x_{1}^{-1}",
+      "latex": "x_{1}=x_{3}x_{2}x_{3}^{-1}",
+      "abelianizedLatex": "[x_{1}]=[x_{2}]",
+      "abelianizedExponent": 0
+    },
+    "steps": [
+      {
+        "index": 0,
+        "generator": 2,
+        "exponent": 1,
+        "before": 0,
+        "after": 1,
+        "power": 0,
+        "coefficient": 1
+      },
+      {
+        "index": 1,
+        "generator": 1,
+        "exponent": 1,
+        "before": 1,
+        "after": 2,
+        "power": 1,
+        "coefficient": 1
+      },
+      {
+        "index": 2,
+        "generator": 2,
+        "exponent": -1,
+        "before": 2,
+        "after": 1,
+        "power": 1,
+        "coefficient": -1
+      },
+      {
+        "index": 3,
+        "generator": 0,
+        "exponent": -1,
+        "before": 1,
+        "after": 0,
+        "power": 0,
+        "coefficient": -1
+      }
+    ],
+    "row": [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ],
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ]
+    ],
+    "translatedSteps": [
+      {
+        "index": 0,
+        "generator": 2,
+        "exponent": 1,
+        "before": 1,
+        "after": 2,
+        "power": 1,
+        "coefficient": 1
+      },
+      {
+        "index": 1,
+        "generator": 1,
+        "exponent": 1,
+        "before": 2,
+        "after": 3,
+        "power": 2,
+        "coefficient": 1
+      },
+      {
+        "index": 2,
+        "generator": 2,
+        "exponent": -1,
+        "before": 3,
+        "after": 2,
+        "power": 2,
+        "coefficient": -1
+      },
+      {
+        "index": 3,
+        "generator": 0,
+        "exponent": -1,
+        "before": 2,
+        "after": 1,
+        "power": 1,
+        "coefficient": -1
+      }
+    ]
+  },
+  "fox-prefix-lift": {
+    "inputKind": "actual-spatial-mirror-trefoil-relation",
+    "sourceCase": "mirror-trefoil",
+    "sourceGeometrySha256": "a7c217b2b69f92de338b9c635272d15ad050f3f11b3c06bc6a8af697c5b0868a",
+    "relation": {
+      "crossing": 0,
+      "over": 2,
+      "underIn": 1,
+      "underOut": 0,
+      "exponent": -1,
+      "word": [
+        {
+          "generator": 2,
+          "exponent": -1
+        },
+        {
+          "generator": 1,
+          "exponent": 1
+        },
+        {
+          "generator": 2,
+          "exponent": 1
+        },
+        {
+          "generator": 0,
+          "exponent": -1
+        }
+      ],
+      "wordLatex": "x_{3}^{-1}x_{2}x_{3}x_{1}^{-1}",
+      "latex": "x_{1}=x_{3}^{-1}x_{2}x_{3}",
+      "abelianizedLatex": "[x_{1}]=[x_{2}]",
+      "abelianizedExponent": 0
+    },
+    "steps": [
+      {
+        "index": 0,
+        "generator": 2,
+        "exponent": -1,
+        "before": 0,
+        "after": -1,
+        "power": -1,
+        "coefficient": -1
+      },
+      {
+        "index": 1,
+        "generator": 1,
+        "exponent": 1,
+        "before": -1,
+        "after": 0,
+        "power": -1,
+        "coefficient": 1
+      },
+      {
+        "index": 2,
+        "generator": 2,
+        "exponent": 1,
+        "before": 0,
+        "after": 1,
+        "power": 0,
+        "coefficient": 1
+      },
+      {
+        "index": 3,
+        "generator": 0,
+        "exponent": -1,
+        "before": 1,
+        "after": 0,
+        "power": 0,
+        "coefficient": -1
+      }
+    ],
+    "row": [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          -1,
+          "1"
+        ]
+      ],
+      [
+        [
+          -1,
+          "-1"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ]
+    ]
+  },
+  "alexander-kernel-basis": {
+    "inputKind": "actual-spatial-trefoil-chain-row",
+    "row": [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ],
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ]
+    ],
+    "basis": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "coordinates": [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ]
+    ],
+    "deletedColumn": 2,
+    "minor": [
+      [
+        [
+          [
+            0,
+            "-1"
+          ]
+        ],
+        [
+          [
+            1,
+            "1"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        [
+          [
+            0,
+            "-1"
+          ]
+        ]
+      ]
+    ],
+    "raw": [
+      [
+        0,
+        "1"
+      ],
+      [
+        1,
+        "-1"
+      ],
+      [
+        2,
+        "1"
+      ]
+    ]
+  }
+}

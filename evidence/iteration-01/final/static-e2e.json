@@ -1,0 +1,12 @@
+{
+  "command": "npm run test:static",
+  "mode": "ordinary HTTP root and /knotlab/; no Vite or Lean bridge",
+  "startedAt": "2026-12-03T16:32:32.014203+00:00",
+  "finishedAt": "2026-12-03T16:32:54.566100+00:00",
+  "elapsedSeconds": 22.552,
+  "exitCode": 0,
+  "summary": [
+    "8 passed (21.5s)"
+  ],
+  "log": "static-e2e.log"
+}

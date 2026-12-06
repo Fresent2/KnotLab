@@ -1,0 +1,27 @@
+{
+  "chapters": 8,
+  "lessons": 38,
+  "lectureSections": 289,
+  "lectureBodyCharactersIncludingLatexMarkup": 66011,
+  "workedExamples": 38,
+  "structuredExercises": 94,
+  "knowledgeNodes": 85,
+  "knowledgeRelations": 229,
+  "sources": 41,
+  "sourceMappings": 137,
+  "preservedNodeIds": true,
+  "preservedLessonIds": true,
+  "preservedTheoremIds": true,
+  "substantiallyDeepenedLessonIds": [
+    "group-presentations",
+    "local-moves",
+    "curl-correction",
+    "fox-calculus",
+    "fox-alexander-matrix",
+    "alex-unit",
+    "wirtinger-trefoil"
+  ],
+  "humanParticipants": 0,
+  "authoredRelationRecords": 44,
+  "relationCountScope": "knowledgeRelations is the complete exported graph edge count; authoredRelationRecords counts only the supplementary authored relation records."
+}

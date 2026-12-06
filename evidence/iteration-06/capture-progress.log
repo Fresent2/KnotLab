@@ -1,0 +1,181 @@
+Captured desktop-spatial-blank
+Captured desktop-real-mouse-trefoil
+Captured desktop-depth-crossing-highlight
+Captured desktop-selected-xyz-gizmo
+Captured desktop-jones-eight-states
+Captured desktop-fox-alexander-ledger
+Captured desktop-actual-lean-spatial-receipt
+Captured desktop-spatial-seifert
+Captured desktop-same-xyz-different-projections
+Captured desktop-hopf-two-components
+Captured desktop-spatial-dark
+Captured desktop-seven-unit-academy
+Captured desktop-question-prerequisite-route
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+ExpectError: expect(locator).toBeVisible() failed
+
+Locator: locator('.course-heading h2')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" locator('.course-heading h2') with timeout 5000ms
+  - waiting for locator('.course-heading h2')
+
+    at captureRawStack (<PROJECT_ROOT>/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (<PROJECT_ROOT>/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toBeVisible (<PROJECT_ROOT>/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at <PROJECT_ROOT>/scripts/capture-iteration06.mjs:127:57 {
+  matcherResult: {
+    message: 'expect(locator).toBeVisible() failed\n' +
+      '\n' +
+      "Locator: locator('.course-heading h2')\n" +
+      'Expected: visible\n' +
+      'Timeout: 5000ms\n' +
+      'Error: element(s) not found\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toBeVisible" locator('.course-heading h2') with timeout 5000ms\n` +
+      "  - waiting for locator('.course-heading h2')\n",
+    pass: false,
+    actual: undefined,
+    name: 'toBeVisible',
+    expected: 'visible',
+    log: [
+      `  - Expect "toBeVisible" locator('.course-heading h2') with timeout 5000ms`,
+      "  - waiting for locator('.course-heading h2')"
+    ],
+    timeout: 5000,
+    ariaSnapshot: '- banner:\n' +
+      '  - strong: KnotLab\n' +
+      '  - text: 纽结理论实验室\n' +
+      '  - navigation "工作区":\n' +
+      '    - button "课程学院"\n' +
+      '    - button "图与几何"\n' +
+      '    - button "知识图谱"\n' +
+      '    - button "文献图书馆"\n' +
+      '  - button "导入工作文件": 导入\n' +
+      '  - button "导出当前闭辫": 导出\n' +
+      '  - button "显示设置"\n' +
+      '  - button "切换深色主题"\n' +
+      '- main:\n' +
+      '  - navigation "学院阅读入口":\n' +
+      '    - button "继续上次课程"\n' +
+      '    - button "按八章目录阅读"\n' +
+      '    - button "按知识依赖阅读"\n' +
+      '  - region "七单元学习路线":\n' +
+      '    - paragraph: KNOTLAB ACADEMY · 学习路线\n' +
+      '    - heading "从一条曲线，走进低维拓扑" [level=2]\n' +
+      '    - paragraph: 从亲手画出的空间曲线开始，学会把几何写成组合数据，再理解多项式、基本群、覆盖空间和手术。七个学习单元串起 38 节连续讲义，每一步都说明为什么学、怎样验证，以及下一步会解决什么问题。\n' +
+      '    - button "从第一课开始"\n' +
+      '    - link "从空白空间画一个结":\n' +
+      '      - /url: "#spatial"\n' +
+      '    - link "全库证明完成情况":\n' +
+      '      - /url: "#proofs"\n' +
+      '    - paragraph:\n' +
+      '      - strong: 同一主题的三种阅读深度\n' +
+      '      - text: 几何直觉帮助提出问题；定义与证明解释为何成立；计算与深入把例题、可修改实验和 Lean 连起来。经典大定理的证明提纲会明确标记。\n' +
+      '    - group "选择学习路线":\n' +
+      '      - button "路线 A · 系统学习 按七个单元，从几何走到低维流形":\n' +
+      '        - strong: 路线 A · 系统学习\n' +
+      '        - text: 按七个单元，从几何走到低维流形\n' +
+      '      - button "路线 B · 从问题出发 选择目标，只展开有依据的先修路径" [pressed]:\n' +
+      '        - strong: 路线 B · 从问题出发\n' +
+      '        - text: 选择目标，只展开有依据的先修路径\n' +
+      '    - region "按数学问题学习":\n' +
+      '      - text: 我现在想解决的问题\n' +
+      '      - combobox "选择数学学习目标":\n' +
+      '        - option "我想自己绘制三维纽结"\n' +
+      '        - option "我想手算 Jones 多项式" [selected]\n' +
+      '        - option "我想理解纽结基本群"\n' +
+      '        - option "我想计算 Alexander 多项式"\n' +
+      '        - option "我想理解 Seifert 曲面"\n' +
+      '        - option "我想学习 Dehn 手术"\n' +
+      '        - option "我想阅读完整数学证明"\n' +
+      '      - paragraph: 先掌握四端口和平滑圈，再读态和与writhe校正。\n' +
+      '      - paragraph: 以下 16 课由课程先修关系逐层展开；如果已掌握某项，可直接进入后面的课程。\n' +
+      '      - list:\n' +
+      '        - listitem:\n' +
+      '          - button "怎样读一张结图"\n' +
+      '        - listitem:\n' +
+      '          - button "沿绳子数分支"\n' +
+      '        - listitem:\n' +
+      '          - button "上穿、下穿与方向"\n' +
+      '        - listitem:\n' +
+      '          - button "怎样判断一个交叉的符号"\n' +
+      '        - listitem:\n' +
+      '          - button "把符号加成 writhe"\n' +
+      '        - listitem:\n' +
+      '          - button "闭辫、端口与弧"\n' +
+      '        - listitem:\n' +
+      '          - button "从交叉到四个端口"\n' +
+      '        - listitem:\n' +
+      '          - button "同痕与三种局部变换"\n' +
+      '        - listitem:\n' +
+      '          - button "A/B 平滑怎样选"\n' +
+      '        - listitem:\n' +
+      '          - button "从选择走成一圈"\n' +
+      '        - listitem:\n' +
+      '          - button "为什么只有额外的圈乘 δ"\n' +
+      '        - listitem:\n' +
+      '          - button "逐态相加与系数抵消"\n' +
+      '        - listitem:\n' +
+      '          - button "正则同痕与卷曲因子"\n' +
+      '        - listitem:\n' +
+      '          - button "一个卷曲怎样抵消"\n' +
+      '        - listitem:\n' +
+      '          - button "把 bracket 乘上归一化因子"\n' +
+      '        - listitem:\n' +
+      '          - button "从 A 换到 Jones 的 t"\n' +
+      '          - text: 目标课程\n' +
+      '      - link "直接打开相应数学实验 →":\n' +
+      '        - /url: "#draw?example=trefoil"\n' +
+      '      - paragraph: 这是人工策划的学习先修关系。数学证明依赖及 Lean 实际依赖在定理页另行列出。\n' +
+      '    - region "六个空间数学研究案例":\n' +
+      '      - heading "从空间对象开始的六个研究案例" [level=3]\n' +
+      '      - paragraph: 先预测，再改变真实输入，最后沿着几何、组合、代数和证明的顺序解释结果。这里的数值由保存的三维控制点重新投影计算；完整计算账本可以展开阅读。你也可以从空白空间开始，独立画出自己的曲线。\n' +
+      '      - group: 01 · 空间单圆：最简单的对象也要把概念分清\n' +
+      '      - group: 02 · 三叶结：从真实坐标走完一条数学推导\n' +
+      '      - group: 03 · 同一条三叶结，十个观察方向\n' +
+      '      - group: 04 · 八字结：用不同算法核对同一个结\n' +
+      '      - group: 05 · Hopf 与双环：空间套接、方向与适用范围\n' +
+      '      - group: 06 · 从结到流形：先说清边界上粘了什么\n' +
+      '    - region "跨模块完整计算案例":\n' +
+      '      - heading "闭辫案例的逐格计算账本" [level=3]\n' +
+      '      - paragraph: 每个固定案例保存实际图、全部状态、关系字、Fox 矩阵和余子式。展开账本先手算，再进入可修改的工作台；固定案例数据与当前手绘输入分别标记。\n' +
+      '      - group: 平凡结：从空白到第一个完整计算 1 个完整平滑态\n' +
+      '      - group: 正三叶结：八态与三条经线关系 8 个完整平滑态\n' +
+      '      - group: 镜像三叶结：一个能分辨、一个不能 8 个完整平滑态\n' +
+      '      - group: 八字结：十六态与三条计算路线 16 个完整平滑态\n' +
+      '      - group: T(2,5)：把方法带到五个交叉 32 个完整平滑态\n' +
+      '    - heading "下一站：从结的外部构造流形" [level=3]\n' +
+      '    - paragraph:\n' +
+      '      - text: 平凡结的零填充给出第一同调\n' +
+      '      - math: Z\n' +
+      '      - text: ，无穷斜率经线填充给出零群；Hopf 整数标架\n' +
+      '      - math: ( 2 , 2 )\n' +
+      '      - text: 的链接矩阵有 Smith 因子\n' +
+      '      - math: ( 1 , 3 )\n' +
+      '      - text: ，余核为\n' +
+      '      - math: Z / 3 Z\n' +
+      '      - text: 。这些群不负责分类所有三维流形。\n' +
+      '    - navigation:\n' +
+      '      - link "纽结外部与经纬线":\n' +
+      '        - /url: "#course/exterior-peripheral"\n' +
+      '      - link "Dehn 填充的群关系":\n' +
+      '        - /url: "#course/dehn-filling-group"\n' +
+      '      - link "带标架链环与 Kirby 入门":\n' +
+      '        - /url: "#course/framed-link-homology"\n' +
+      '- contentinfo:\n' +
+      '  - text: 浏览器内精确计算\n' +
+      '  - link "第三方许可":\n' +
+      '    - /url: ./THIRD_PARTY_NOTICES.md\n' +
+      '  - text: Lean 4.24 · 静态声明审计已保存 · 实时核验需本机服务'
+  }
+}
+
+Node.js v24.22.3

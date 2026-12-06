@@ -1,0 +1,17 @@
+[WebServer] (node:18) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:43) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [static-root] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (3.4s)
+  ✓  2 [static-root] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (1.2s)
+(node:150) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  3 [static-subpath] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (3.0s)
+  ✓  4 [static-subpath] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (1.2s)
+
+  4 passed (10.7s)

@@ -1,0 +1,137 @@
+{
+  "checkedAt": "2026-12-03T16:23:38.810Z",
+  "mutatedInMemoryOnly": true,
+  "sharedPanelSchema": "https://knotlab.local/schema/figure-panel/v1",
+  "supportedArtTypes": 41,
+  "cleanCourse": {
+    "accepted": true,
+    "errors": null
+  },
+  "cleanGraph": {
+    "accepted": true,
+    "errors": null
+  },
+  "rejectedCourse": {
+    "accepted": false,
+    "errors": [
+      {
+        "instancePath": "/0/lessons/0/workedExample/figure/panels/0/1",
+        "schemaPath": "https://knotlab.local/schema/figure-panel/v1/items/1/enum",
+        "keyword": "enum",
+        "params": {
+          "allowedValues": [
+            "math",
+            "depth",
+            "degenerate",
+            "pd",
+            "cross-positive",
+            "cross-negative",
+            "through",
+            "turn",
+            "loop",
+            "two-loops",
+            "braid",
+            "swap",
+            "trefoil-signs",
+            "trefoil-aaa",
+            "trefoil-aba",
+            "inverse-braid",
+            "word-cut",
+            "r3-left",
+            "r3-meet",
+            "r3-right",
+            "planar",
+            "alternating",
+            "stack-ii",
+            "stack-ie",
+            "stack-ei",
+            "stack-loop",
+            "seam-path",
+            "compressed",
+            "closed-through",
+            "closed-turn",
+            "three-stack",
+            "three-stack-alt",
+            "three-turn",
+            "closed-three-turn",
+            "state-tree",
+            "state-tree-three",
+            "wiring",
+            "minor",
+            "minor-three",
+            "seifert-bands",
+            "curl-positive"
+          ]
+        },
+        "message": "must be equal to one of the allowed values"
+      }
+    ]
+  },
+  "rejectedGraph": {
+    "accepted": false,
+    "errors": [
+      {
+        "instancePath": "/nodes/0/teaching/figure/panels/0/1",
+        "schemaPath": "#/definitions/panel/items/1/enum",
+        "keyword": "enum",
+        "params": {
+          "allowedValues": [
+            "math",
+            "depth",
+            "degenerate",
+            "pd",
+            "cross-positive",
+            "cross-negative",
+            "through",
+            "turn",
+            "loop",
+            "two-loops",
+            "braid",
+            "swap",
+            "trefoil-signs",
+            "trefoil-aaa",
+            "trefoil-aba",
+            "inverse-braid",
+            "word-cut",
+            "r3-left",
+            "r3-meet",
+            "r3-right",
+            "planar",
+            "alternating",
+            "stack-ii",
+            "stack-ie",
+            "stack-ei",
+            "stack-loop",
+            "seam-path",
+            "compressed",
+            "closed-through",
+            "closed-turn",
+            "three-stack",
+            "three-stack-alt",
+            "three-turn",
+            "closed-three-turn",
+            "state-tree",
+            "state-tree-three",
+            "wiring",
+            "minor",
+            "minor-three",
+            "seifert-bands",
+            "curl-positive"
+          ]
+        },
+        "message": "must be equal to one of the allowed values"
+      }
+    ]
+  },
+  "productionDataValidator": {
+    "command": "node scripts/validate-data.mjs",
+    "exitCode": 0,
+    "stdout": "Validated 56 knowledge nodes, 145 edges, 227 Lean declarations, 5 experiments and 7 braid presets.\nValidated 4 course chapters and 24 lessons with computation targets and explicit evidence scopes.\nSources: 32 read works; 32 cited in lesson/entry text; 0 metadata-only.\n"
+  },
+  "schemaSha256": {
+    "figure-panel": "255ef46cc07dde69b8054bd0714a271b89a66986c0f0961434dcee344920c8f7",
+    "sources": "6aeacbdf286e66da2674a04fe4f066e12436c41ec7ca0f43c65f1e2095ac07d8",
+    "curriculum": "996473952c6e688aca1de45d0ce59568a02dece3084259506e652c3e7b634e55",
+    "knowledge-graph": "cb711cd7801dc9796f0dd347d921389b343fc20458affe71c2154e34185ef9c8"
+  }
+}

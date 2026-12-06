@@ -1,0 +1,52 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ✓ tests/unit/spatial.test.ts > versioned spatial model and camera conventions > keeps all three coordinates and rejects untrusted IDs, colors, versions, infinities and budgets 6ms
+ ✓ tests/unit/spatial.test.ts > versioned spatial model and camera conventions > uses an orthonormal right-handed projection frame with n = u cross v 1ms
+ ✓ tests/unit/spatial.test.ts > versioned spatial model and camera conventions > binds xyz, orientation and projection, while camera position and visibility remain display-only 1ms
+ ✓ tests/unit/spatial.test.ts > versioned spatial model and camera conventions > normalizes a stale unlocked projection to the validated camera without moving xyz or accepting cached evidence 21ms
+ ✓ tests/unit/spatial.test.ts > versioned spatial model and camera conventions > round-trips a saved knot but re-evaluates geometry and projection instead of trusting history 19ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > distinguishes an empty canvas, an open draft and a closed embedded polygon 3ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > rejects zero length, repeated nonadjacent vertices, and backtracking adjacent edges 1ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > rejects a real self-intersection but accepts the same projected crossing at separate depths 3ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > rejects collisions between branches even if one branch is hidden 3ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > computes the closest points of skew, parallel, disjoint and degenerate finite segments 1ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > agrees with a separate endpoint-plus-interior minimization oracle for 256 segment pairs 11ms
+ ✓ tests/unit/spatial.test.ts > finite spatial embedding validity > reports nonadjacent clearance and treats near intersections conservatively 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 平凡纽结 preset and obtains an oriented planar Diagram 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 正三叶结 preset and obtains an oriented planar Diagram 3ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 镜像三叶结 preset and obtains an oriented planar Diagram 4ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 八字结 preset and obtains an oriented planar Diagram 54ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable T(2,5) preset and obtains an oriented planar Diagram 24ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable Hopf 链环 preset and obtains an oriented planar Diagram 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 无链接双环 preset and obtains an oriented planar Diagram 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > validates the editable 三叶结与分离圆环 preset and obtains an oriented planar Diagram 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for unknot 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for trefoil 10ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for mirror-trefoil 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for figure-eight 33ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for cinquefoil 45ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > matches independently recorded invariant values for hopf 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > derives upper strands and crossing signs from actual depth and tangent determinants 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > uses reflection, not a camera orbit, to change trefoil chirality 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > retains Jones and Alexander under translation and positive uniform scaling 2ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > retains knot invariants after a proper spatial rotation with a fixed projection 1ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > reverses orientation without moving geometry and computes signed linking numbers 4ms
+ ✓ tests/unit/spatial.test.ts > space to the existing Diagram and exact kernels > keeps more than twelve crossings viewable and exportable without raising the exact calculation limit 2ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > rejects edge-on projections and proposes an explicit nearby valid angle without changing xyz 1ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > rejects projected vertex intersections while leaving a valid spatial embedding intact 0ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > rejects triple crossings and overlap in a projection of mutually disjoint spatial components 1ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > rejects ambiguous depth even when the embedding passes its smaller spatial clearance threshold 0ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > preserves the reference invariants in more regular views of unknot 1ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > preserves the reference invariants in more regular views of mirror-trefoil 3ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > preserves the reference invariants in more regular views of figure-eight 56ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > preserves the reference invariants in more regular views of cinquefoil 49ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > preserves the reference invariants in more regular views of hopf 8ms
+ ✓ tests/unit/spatial.test.ts > nonregular projections and multiple views of a fixed knot > compares distinct regular projections of the same trefoil against reference invariants 15ms
+
+ Test Files  1 passed (1)
+      Tests  42 passed (42)
+   Start at  00:34:25
+   Duration  755ms (tests 72%, transform 20%, import 6%, worker 1%)
+

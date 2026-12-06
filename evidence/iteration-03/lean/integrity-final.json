@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "sourceHash": "4b1288d42c0b833c4d4387a7bf117beabf3e9acf6a15a6c51ca4c8c1630590b1",
+  "formalFileCount": 37,
+  "originalProtectedFilesUnchanged": 32,
+  "originalProofModulesModified": 0,
+  "originalCheckerModified": false,
+  "lockedManifestModified": false,
+  "intentionalChanges": [
+    "formalization/Audit.lean",
+    "formalization/KnotLab.lean"
+  ],
+  "newModules": [
+    "formalization/KnotLab/ClassicalCourse.lean",
+    "formalization/KnotLab/PeripheralAlgebra.lean",
+    "formalization/KnotLab/Surgery.lean"
+  ],
+  "auditDeclarations": 288,
+  "auditTheorems": 182
+}

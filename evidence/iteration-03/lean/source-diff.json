@@ -1,0 +1,46 @@
+{
+  "unchanged": [
+    "formalization/KnotLab/AnnularBraid.lean",
+    "formalization/KnotLab/AnnularStateSum.lean",
+    "formalization/KnotLab/Braid.lean",
+    "formalization/KnotLab/BraidGluing.lean",
+    "formalization/KnotLab/BraidMatching.lean",
+    "formalization/KnotLab/BraidState.lean",
+    "formalization/KnotLab/Certificates.lean",
+    "formalization/KnotLab/FiniteConnectivity.lean",
+    "formalization/KnotLab/Gluing.lean",
+    "formalization/KnotLab/GluingAssociativity.lean",
+    "formalization/KnotLab/GluingClosure.lean",
+    "formalization/KnotLab/GluingIdentity.lean",
+    "formalization/KnotLab/GluingPaths.lean",
+    "formalization/KnotLab/GluingPlanarity.lean",
+    "formalization/KnotLab/LessonExamples.lean",
+    "formalization/KnotLab/MatchingAlgebra.lean",
+    "formalization/KnotLab/MatchingConnectivity.lean",
+    "formalization/KnotLab/MatchingStates.lean",
+    "formalization/KnotLab/MatchingSurgery.lean",
+    "formalization/KnotLab/PortDiagram.lean",
+    "formalization/KnotLab/SmoothingCheck.lean",
+    "formalization/KnotLab/SmoothingWeight.lean",
+    "formalization/KnotLab/StateWiring.lean",
+    "formalization/KnotLab/Tangle.lean",
+    "formalization/KnotLab/TemperleyLieb.lean",
+    "formalization/KnotLab/TwoStrand.lean",
+    "formalization/KnotLab/VerticalStack.lean",
+    "formalization/KnotLab/VerticalUnit.lean",
+    "formalization/Main.lean",
+    "formalization/lake-manifest.json",
+    "formalization/lakefile.toml",
+    "formalization/lean-toolchain"
+  ],
+  "changed": [
+    "formalization/Audit.lean",
+    "formalization/KnotLab.lean"
+  ],
+  "removed": [],
+  "added": [
+    "formalization/KnotLab/ClassicalCourse.lean",
+    "formalization/KnotLab/PeripheralAlgebra.lean",
+    "formalization/KnotLab/Surgery.lean"
+  ]
+}

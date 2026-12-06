@@ -1,0 +1,164 @@
+{
+  "completedAtUtc": "2026-12-04T17:26:28.456328+00:00",
+  "copyCommand": [
+    "cp",
+    "-a",
+    "--reflink=auto",
+    "<PROJECT_ROOT>/formalization/.lake/packages",
+    "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages"
+  ],
+  "copyExitCode": 0,
+  "copyOutput": "",
+  "projectBuildDirectoryExistsAfterDependencyCopy": false,
+  "toolchain": "leanprover/lean4:v4.24.0",
+  "mathlibToolchain": "leanprover/lean4:v4.24.0",
+  "versions": {
+    "lean": {
+      "command": [
+        "<USER_HOME>/.elan/bin/lean",
+        "--version"
+      ],
+      "exitCode": 0,
+      "output": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+      "stderr": ""
+    },
+    "lake": {
+      "command": [
+        "<USER_HOME>/.elan/bin/lake",
+        "--version"
+      ],
+      "exitCode": 0,
+      "output": "Lake version 5.0.0-src+797c613 (Lean version 4.24.0)",
+      "stderr": ""
+    }
+  },
+  "controlFiles": [
+    {
+      "path": "lean-toolchain",
+      "sha256": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+      "sameAsMain": true
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+      "sameAsMain": true
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+      "sameAsMain": true
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "lockedRevision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "inputRevision": "v4.24.0",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/mathlib",
+      "head": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "plausible",
+      "lockedRevision": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "inputRevision": "main",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/plausible",
+      "head": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "LeanSearchClient",
+      "lockedRevision": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "inputRevision": "main",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/LeanSearchClient",
+      "head": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "importGraph",
+      "lockedRevision": "d768126816be17600904726ca7976b185786e6b9",
+      "inputRevision": "main",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/importGraph",
+      "head": "d768126816be17600904726ca7976b185786e6b9",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "proofwidgets",
+      "lockedRevision": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "inputRevision": "v0.0.74",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/proofwidgets",
+      "head": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "aesop",
+      "lockedRevision": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "inputRevision": "master",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/aesop",
+      "head": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "Qq",
+      "lockedRevision": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "inputRevision": "master",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/Qq",
+      "head": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "batteries",
+      "lockedRevision": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "inputRevision": "main",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/batteries",
+      "head": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    },
+    {
+      "name": "Cli",
+      "lockedRevision": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "inputRevision": "main",
+      "checkoutPath": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages/Cli",
+      "head": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "headQueryExitCode": 0,
+      "headQueryError": "",
+      "headMatchesManifest": true,
+      "trackedChanges": [],
+      "statusQueryExitCode": 0
+    }
+  ],
+  "allAvailableHeadsMatchManifest": true,
+  "allTrackedDependencySourcesClean": true
+}

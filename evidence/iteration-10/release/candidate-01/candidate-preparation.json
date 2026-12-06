@@ -1,0 +1,59 @@
+{
+  "phase": "Runtime freeze and candidate01 creation",
+  "startedUtc": "2026-12-06T06:41:54.968643+00:00",
+  "commands": [
+    {
+      "label": "freeze",
+      "argv": [
+        "python3",
+        "scripts/freeze-release.py",
+        "--recorded-utc",
+        "2026-12-06T06:41:31+00:00"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:41:54.968663+00:00",
+      "endedUtc": "2026-12-06T06:41:55.139086+00:00",
+      "seconds": 0.17,
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-check",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:41:55.139231+00:00",
+      "endedUtc": "2026-12-06T06:41:55.356011+00:00",
+      "seconds": 0.217,
+      "exitCode": 0
+    },
+    {
+      "label": "package-candidate",
+      "argv": [
+        "python3",
+        "scripts/package-release.py",
+        "--output",
+        "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-candidate-01.zip",
+        "--created-utc",
+        "2026-12-06T06:41:55.357254+00:00"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:41:55.357260+00:00",
+      "endedUtc": "2026-12-06T06:42:13.432355+00:00",
+      "seconds": 18.075,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "candidate": {
+    "archive": "KnotLab-Iteration-10-candidate-01.zip",
+    "bytes": 345694592,
+    "sha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+    "payloadFiles": 6311,
+    "normalizedTextFiles": [],
+    "absolutePath": "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-candidate-01.zip"
+  },
+  "endedUtc": "2026-12-06T06:42:13.432681+00:00"
+}

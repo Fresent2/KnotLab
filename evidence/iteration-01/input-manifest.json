@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-03T15:28:16.919819+00:00",
+  "inputs": [
+    {
+      "name": "KnotLab-WebPro-三小时优化提示词.txt",
+      "bytes": 15011,
+      "sha256": "ba50f93bb506e295012665abe2dd575d719c3b0568ed4bf649ab8d6a60220635"
+    },
+    {
+      "name": "KnotLab-项目架构与界面-2026-12-03.zip",
+      "bytes": 14416642,
+      "sha256": "762de19e88c19ee6bc5c9b7d940215de742a135e60d92b77d4c85d7091c334b7"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08
+
+
+ Test Files  29 passed (29)
+      Tests  384 passed (384)
+   Start at  15:47:09
+   Duration  4.34s (tests 45%, transform 41%, import 13%, worker 1%)
+
+    Isolate  29 workers spawned · ~181ms startup each (spawn + environment, per file)
+             at least ~474ms faster with isolate: false — reuses workers across files instead of one per file
+

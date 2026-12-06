@@ -1,0 +1,523 @@
+{
+  "errors": [
+    {
+      "file": "teaching.json",
+      "path": [
+        "free-group",
+        "steps",
+        3,
+        "text"
+      ],
+      "tex": "x_{1}^{\\varepsilon}_{1}\\cdots x_{m}^{\\varepsilon}_{m}",
+      "error": "KaTeX parse error: Double subscript at position 20: …}^{\\varepsilon}_̲{1}\\cdots x_{m}…"
+    },
+    {
+      "file": "teaching.json",
+      "path": [
+        "group-presentation",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "w_{1}r_{1}^{\\varepsilon}_{1}w_{1}^{-1}\\cdots w_{k}r_{k}^{\\varepsilon}_{k}w_{k}^{-1}",
+      "error": "KaTeX parse error: Double subscript at position 25: …}^{\\varepsilon}_̲{1}w_{1}^{-1}\\c…"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        0,
+        "lessons",
+        0,
+        "sections",
+        6,
+        "body"
+      ],
+      "tex": "x_{1}^{\\varepsilon}_{1}\\cdots x_{m}^{\\varepsilon}_{m}",
+      "error": "KaTeX parse error: Double subscript at position 20: …}^{\\varepsilon}_̲{1}\\cdots x_{m}…"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        0,
+        "lessons",
+        1,
+        "sections",
+        1,
+        "body"
+      ],
+      "tex": "w_{1}r_{1}^{\\varepsilon}_{1}w_{1}^{-1}\\cdots w_{k}r_{k}^{\\varepsilon}_{k}w_{k}^{-1}",
+      "error": "KaTeX parse error: Double subscript at position 25: …}^{\\varepsilon}_̲{1}w_{1}^{-1}\\c…"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        3,
+        "lessons",
+        2,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "f_D_{+}=(-A^{3})^{-w-1}(-A^{3})\\langle D\\rangle =(-A^{3})^{-w}\\langle D\\rangle",
+      "error": "KaTeX parse error: Double subscript at position 4: f_D_̲{+}=(-A^{3})^{-…"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        3,
+        "lessons",
+        2,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "f_D_{-}=(-A^{3})^{-w+1}(-A^{-3})\\langle D\\rangle",
+      "error": "KaTeX parse error: Double subscript at position 4: f_D_̲{-}=(-A^{3})^{-…"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        3,
+        "lessons",
+        3,
+        "workedExample",
+        "input"
+      ],
+      "tex": "{",
+      "error": "KaTeX parse error: Expected '}', got 'EOF' at end of input: {"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        3,
+        "lessons",
+        3,
+        "workedExample",
+        "input"
+      ],
+      "tex": "[1,1,1]}",
+      "error": "KaTeX parse error: Expected 'EOF', got '}' at position 8: [1,1,1]}̲"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        3,
+        "workedExample",
+        "input"
+      ],
+      "tex": "{",
+      "error": "KaTeX parse error: Expected '}', got 'EOF' at end of input: {"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        3,
+        "workedExample",
+        "input"
+      ],
+      "tex": "[1,-2,1,-2]}",
+      "error": "KaTeX parse error: Expected 'EOF', got '}' at position 12: [1,-2,1,-2]}̲"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        6,
+        "workedExample",
+        "input"
+      ],
+      "tex": "{",
+      "error": "KaTeX parse error: Expected '}', got 'EOF' at end of input: {"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        6,
+        "workedExample",
+        "input"
+      ],
+      "tex": "[1,1,1]}",
+      "error": "KaTeX parse error: Expected 'EOF', got '}' at position 8: [1,1,1]}̲"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        7,
+        "workedExample",
+        "input"
+      ],
+      "tex": "{",
+      "error": "KaTeX parse error: Expected '}', got 'EOF' at end of input: {"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        7,
+        "workedExample",
+        "input"
+      ],
+      "tex": "[1,-2,1,-2]}",
+      "error": "KaTeX parse error: Expected 'EOF', got '}' at position 12: [1,-2,1,-2]}̲"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "supplemental",
+        24,
+        "hypotheses",
+        0
+      ],
+      "tex": "\\partial D^{2}\\times {",
+      "error": "KaTeX parse error: Expected '}', got 'EOF' at end of input: …l D^{2}\\times {"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "supplemental",
+        24,
+        "hypotheses",
+        0
+      ],
+      "tex": "}",
+      "error": "KaTeX parse error: Expected 'EOF', got '}' at position 1: }̲"
+    }
+  ],
+  "suspects": [
+    {
+      "file": "nodes.json",
+      "path": [
+        66,
+        "statement"
+      ],
+      "tex": "p/q Dehn"
+    },
+    {
+      "file": "nodes.json",
+      "path": [
+        68,
+        "statement"
+      ],
+      "tex": "ZMod |p|"
+    },
+    {
+      "file": "teaching.json",
+      "path": [
+        "trefoil-group",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "x=yxyx^{-1}y^{-1}"
+    },
+    {
+      "file": "teaching.json",
+      "path": [
+        "trefoil-group",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "zxz^{-1}=xyxy^{-1}x^{-1}=(yxy)y^{-1}x^{-1}=y"
+    },
+    {
+      "file": "teaching.json",
+      "path": [
+        "dehn-filling",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "p/q Dehn"
+    },
+    {
+      "file": "teaching.json",
+      "path": [
+        "surgery-homology",
+        "steps",
+        4,
+        "text"
+      ],
+      "tex": "ZMod |p|"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        0,
+        "lessons",
+        1,
+        "sections",
+        5,
+        "body"
+      ],
+      "tex": "x=yxyx^{-1}y^{-1}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        0,
+        "lessons",
+        3,
+        "workedExample",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "xyxy^{-1}x^{-1}y^{-1}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "sections",
+        0,
+        "body"
+      ],
+      "tex": "over=0"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "sections",
+        0,
+        "body"
+      ],
+      "tex": "over=1"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "turn={(0,1),(2,3)}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "over=0"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "over=1"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "workedExample",
+        "input"
+      ],
+      "tex": "over=0"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "workedExample",
+        "steps",
+        0,
+        "text"
+      ],
+      "tex": "over=0"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        2,
+        "lessons",
+        0,
+        "workedExample",
+        "steps",
+        2,
+        "text"
+      ],
+      "tex": "over=0"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        3,
+        "pitfall"
+      ],
+      "tex": "Link("
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        4,
+        "sections",
+        4,
+        "body"
+      ],
+      "tex": "detG_{+}=(1-t)\\cdot 0-t\\cdot 1=-t"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        4,
+        "sections",
+        4,
+        "body"
+      ],
+      "tex": "detG_{-}=0\\cdot (1-t^{-1})-1\\cdot t^{-1}=-t^{-1}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        4,
+        "lessons",
+        8,
+        "sections",
+        10,
+        "body"
+      ],
+      "tex": "dehn-"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        5,
+        "lessons",
+        2,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "x=yxyx^{-1}y^{-1}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        5,
+        "lessons",
+        2,
+        "sections",
+        3,
+        "body"
+      ],
+      "tex": "zxz^{-1}=xyxy^{-1}x^{-1}=(yxy)y^{-1}x^{-1}=y"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        5,
+        "lessons",
+        2,
+        "exercises",
+        2,
+        "answer"
+      ],
+      "tex": "zxz^{-1}=xyx^{-1}xxy^{-1}x^{-1}=xyxy^{-1}x^{-1}"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        5,
+        "lessons",
+        2,
+        "exercises",
+        2,
+        "answer"
+      ],
+      "tex": "yxyy^{-1}x^{-1}=y"
+    },
+    {
+      "file": "curriculum.json",
+      "path": [
+        6,
+        "lessons",
+        1,
+        "sections",
+        0,
+        "body"
+      ],
+      "tex": "p/q Dehn"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "reviews",
+        "free-word-normal-form",
+        "hypotheses",
+        0
+      ],
+      "tex": "List(\\alpha \\times"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "supplemental",
+        10,
+        "hypotheses",
+        1
+      ],
+      "tex": "curl-"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "supplemental",
+        27,
+        "hypotheses",
+        0
+      ],
+      "tex": "rel:D\\to D\\to Prop"
+    },
+    {
+      "file": "iteration-05/theorem-review.json",
+      "path": [
+        "supplemental",
+        28,
+        "proofSteps",
+        2,
+        "text"
+      ],
+      "tex": "ZMod |p|"
+    }
+  ]
+}

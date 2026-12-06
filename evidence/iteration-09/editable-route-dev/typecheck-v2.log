@@ -1,0 +1,9 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+tests/unit/textbook-iteration08.test.ts(28,30): error TS2352: Conversion of type '{ "free-geometric": null; "free-word-definition": null; "free-normal-form": string; "free-normal-form-proof": string; "free-group-operation": null; "free-universal-property": string; "free-universal-proof": string; ... 374 more ...; "kirby-perspective"?: undefined; } | ... 36 more ... | { ...; }' to type 'Record<string, string | null>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ "framing-definition": null; "linking-matrix-theorem": string; "cokernel-proof": string; "smith-theorem": string; "hopf-proof": string; "trace-intersection": string; "intersection-proof": string; "handle-slide": null; ... 373 more ...; "same-homology"?: undefined; }' is not comparable to type 'Record<string, string | null>'.
+    Property '"free-geometric"' is incompatible with index signature.
+      Type 'undefined' is not comparable to type 'string | null'.

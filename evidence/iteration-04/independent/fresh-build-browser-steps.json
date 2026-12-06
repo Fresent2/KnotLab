@@ -1,0 +1,61 @@
+[
+  {
+    "name": "fresh-final-build",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedAt": "2026-12-04T12:29:51.178353+00:00",
+    "seconds": 22.9115469999997,
+    "exitCode": 0
+  },
+  {
+    "name": "fresh-final-freeze",
+    "command": [
+      "python",
+      "scripts/check-release-freeze.py"
+    ],
+    "startedAt": "2026-12-04T12:30:14.090552+00:00",
+    "seconds": 0.11296205699909478,
+    "exitCode": 0
+  },
+  {
+    "name": "fresh-static",
+    "command": [
+      "npm",
+      "run",
+      "test:static",
+      "--",
+      "--reporter=line,json",
+      "--output=<WORKSPACE>/verify-iteration-04/evidence/static-artifacts"
+    ],
+    "startedAt": "2026-12-04T12:30:14.204297+00:00",
+    "seconds": 60.699774875,
+    "exitCode": 0
+  },
+  {
+    "name": "fresh-production",
+    "command": [
+      "npm",
+      "run",
+      "test:e2e",
+      "--",
+      "--reporter=line,json",
+      "--output=<WORKSPACE>/verify-iteration-04/evidence/production-artifacts"
+    ],
+    "startedAt": "2026-12-04T12:31:14.905027+00:00",
+    "seconds": 380.84499225700165,
+    "exitCode": 0
+  },
+  {
+    "name": "fresh-post-browser-freeze",
+    "command": [
+      "python",
+      "scripts/check-release-freeze.py"
+    ],
+    "startedAt": "2026-12-04T12:37:35.754053+00:00",
+    "seconds": 0.4155280529994343,
+    "exitCode": 0
+  }
+]

@@ -1,0 +1,103 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08
+
+ ❯ tests/unit/knowledge.test.ts (6 tests | 1 failed) 604ms
+   ❯ published course and evidence contracts (6)
+     × every cited work is actually read and catalog page links match rendered citations 108ms
+ ❯ tests/unit/textbook-iteration07.test.ts (8 tests | 1 failed) 43ms
+   ❯ Iteration07 continuous-motion and covering-chain textbook (8)
+     × retains every historical course, section and exercise question, with eight substantive four-kind additions 21ms
+ ❯ tests/unit/textbook.test.ts (9 tests | 1 failed) 63ms
+   ❯ textbook content, exact figures and navigable mathematical goals (9)
+     × retains the 38 lesson IDs and gives every deepened core a continuous chapter and four detailed exercise kinds 12ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every cited work is actually read and catalog page links match rendered citations
+AssertionError: kauffman-state-models-1987: expected [ 'ab-smoothing', …(9) ] to deeply equal [ 'ab-smoothing', …(10) ]
+
+- Expected
++ Received
+
+@@ -1,10 +1,9 @@
+  [
+    "ab-smoothing",
+    "curl-correction",
+    "four-ports",
+-   "fox-alexander-matrix",
+    "invariant-test",
+    "jones-normalize",
+    "jones-variable",
+    "loop-weight",
+    "read-diagram",
+
+ ❯ tests/unit/knowledge.test.ts:73:71
+     71|     }
+     72|     for (const source of sources) {
+     73|       expect([...expected.get(source.id)!.lessons].sort(), source.id).…
+       |                                                                       ^
+     74|       expect([...expected.get(source.id)!.nodes].sort(), source.id).to…
+     75|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/unit/textbook-iteration07.test.ts > Iteration07 continuous-motion and covering-chain textbook > retains every historical course, section and exercise question, with eight substantive four-kind additions
+AssertionError: expected [ …(8) ] to deeply equal [ …(5) ]
+
+- Expected
++ Received
+
+@@ -2,6 +2,9 @@
+    "iteration04-invariant-definition",
+    "iteration04-invariant-separation",
+    "iteration04-invariant-counterexample",
+    "iteration04-invariant-certificates",
+    "iteration04-invariant-worked",
++   "iteration08-invariant-history",
++   "iteration08-invariant-same-diagram",
++   "iteration08-invariant-relation-types",
+  ]
+
+ ❯ tests/unit/textbook-iteration07.test.ts:32:105
+     30|     for (const prior of baseline.lessons) {
+     31|       const lesson = byId.get(prior.id)!;
+     32|       expect(lesson.sections!.filter(item => !item.id.startsWith('iter…
+       |                                                                                                         ^
+     33|       expect(lesson.exercises!.filter(item => !item.question.includes(…
+     34|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/unit/textbook.test.ts > textbook content, exact figures and navigable mathematical goals > retains the 38 lesson IDs and gives every deepened core a continuous chapter and four detailed exercise kinds
+AssertionError: expected 386 to be 398 // Object.is equality
+
+- Expected
++ Received
+
+- 398
++ 386
+
+ ❯ tests/unit/textbook.test.ts:38:63
+     36|     expect(audit.coreLessons).toHaveLength(12);
+     37|     expect(audit.sectionCount).toBe(currentAudit.baselineSectionCount);
+     38|     expect(audit.sectionCount + currentAudit.newSectionCount).toBe(les…
+       |                                                               ^
+     39|     expect(audit.exercises).toBe(currentAudit.baselineExercises);
+     40|     expect(audit.exercises + currentAudit.newExercises).toBe(lessons.r…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  3 failed | 25 passed (28)
+      Tests  3 failed | 377 passed (380)
+   Start at  15:09:16
+   Duration  4.53s (tests 72%, import 16%, transform 11%, worker 1%)
+
+    Isolate  28 workers spawned · ~209ms startup each (spawn + environment, per file)
+             at least ~521ms faster with isolate: false — reuses workers across files instead of one per file
+

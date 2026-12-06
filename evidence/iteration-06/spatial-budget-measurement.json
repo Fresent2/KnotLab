@@ -1,0 +1,344 @@
+{
+  "format": "knotlab-spatial-budget-measurement",
+  "version": 1,
+  "date": "2026-12-04",
+  "humanParticipants": 0,
+  "environment": {
+    "runtime": "v24.22.3",
+    "v8": "13.6.233.17-node.63",
+    "platform": "linux",
+    "kernel": "6.18.64",
+    "architecture": "x64",
+    "cpuModel": "AMD EPYC 9V74 80-Core Processor",
+    "reportedLogicalCpus": 9,
+    "availableParallelism": 9,
+    "reportedMemoryBytes": 10451402752,
+    "loader": "Vite SSR module loader, native Node execution; timed region excludes module setup"
+  },
+  "methodology": {
+    "runsPerCase": 3,
+    "summary": "median; all individual samples retained",
+    "clock": "node:perf_hooks performance.now",
+    "import": "JSON.parse(serialized) followed by parseSpatialKnot",
+    "analysis": "analyzeSpatialKnot(imported): revalidation, all nonadjacent 3D edge comparisons, orthogonal projection, Diagram and pairwise linking checks; exact state sums are not requested",
+    "warmup": "one separate 16-point circle before the measurements; no large-model timing discarded",
+    "concurrency": "single JavaScript thread; the shared host may have unrelated concurrent work",
+    "fixtureConstruction": {
+      "componentIndices": "c = 0 ... componentCount-1",
+      "pointIndices": "i = 0 ... pointsEach-1",
+      "angle": "t = 2π(i+0.137)/pointsEach",
+      "xyz": "(4c+cos(t), sin(t), c/10)",
+      "closed": true,
+      "orientation": 1,
+      "projection": {
+        "azimuth": 0,
+        "elevation": 90,
+        "locked": true
+      },
+      "geometry": "unit-radius planar circles separated by 4 world units; straight chords between samples"
+    },
+    "limitations": "CPU-only measurements for these fixed well-separated, crossing-free models in this environment. They do not measure browser rendering, pointer responsiveness, low-end-device frame rate, or a worst-case 256-crossing projection."
+  },
+  "limits": {
+    "points": 1200,
+    "components": 8,
+    "crossings": 256,
+    "coordinate": 500,
+    "fileBytes": 2000000,
+    "relativeTolerance": 1e-8,
+    "minimumTolerance": 1e-9,
+    "minSine": 0.000001
+  },
+  "validBoundaryCases": [
+    {
+      "id": "single-circle-1200",
+      "components": 1,
+      "pointsEach": 1200,
+      "totalPoints": 1200,
+      "fixtureSha256": "96a524c59f923bc1c8233751db68bad3eb5f8bdab776b67488d0f84b5d32e9dd",
+      "jsonBytes": 83518,
+      "samples": [
+        {
+          "trial": 1,
+          "importMilliseconds": 1.013,
+          "analysisMilliseconds": 142.866,
+          "totalMilliseconds": 143.879
+        },
+        {
+          "trial": 2,
+          "importMilliseconds": 1.112,
+          "analysisMilliseconds": 117.202,
+          "totalMilliseconds": 118.314
+        },
+        {
+          "trial": 3,
+          "importMilliseconds": 1.542,
+          "analysisMilliseconds": 118.257,
+          "totalMilliseconds": 119.799
+        }
+      ],
+      "medianMilliseconds": {
+        "import": 1.112,
+        "analysis": 118.257,
+        "total": 119.799
+      },
+      "result": {
+        "geometryStatus": "valid",
+        "edgeCount": 1200,
+        "tolerance": 2.828426397044543e-8,
+        "crossings": 0,
+        "diagramIsolatedCircles": 1,
+        "minimumDistance": 0.005235981774835553,
+        "componentPairDistances": [],
+        "exactDrawingAdapterAvailable": false,
+        "calculationIssues": [
+          "当前空间模型有 1200 点；现有精确计算接口支持 640 点。"
+        ]
+      }
+    },
+    {
+      "id": "eight-circles-150-each",
+      "components": 8,
+      "pointsEach": 150,
+      "totalPoints": 1200,
+      "fixtureSha256": "277e288232bfb277f53ebbe8d6fb5edfc4e67708ea986c73ce13c1097e36f9a0",
+      "jsonBytes": 84081,
+      "samples": [
+        {
+          "trial": 1,
+          "importMilliseconds": 1.476,
+          "analysisMilliseconds": 132.773,
+          "totalMilliseconds": 134.249
+        },
+        {
+          "trial": 2,
+          "importMilliseconds": 1.019,
+          "analysisMilliseconds": 165.681,
+          "totalMilliseconds": 166.7
+        },
+        {
+          "trial": 3,
+          "importMilliseconds": 0.936,
+          "analysisMilliseconds": 150.863,
+          "totalMilliseconds": 151.799
+        }
+      ],
+      "medianMilliseconds": {
+        "import": 1.019,
+        "analysis": 150.863,
+        "total": 151.799
+      },
+      "result": {
+        "geometryStatus": "valid",
+        "edgeCount": 1200,
+        "tolerance": 3.0074692007584014e-7,
+        "crossings": 0,
+        "diagramIsolatedCircles": 8,
+        "minimumDistance": 0.04188483976671147,
+        "componentPairDistances": [
+          {
+            "first": 0,
+            "second": 1,
+            "distance": 2.0025642200504654
+          },
+          {
+            "first": 0,
+            "second": 2,
+            "distance": 6.003376292625065
+          },
+          {
+            "first": 0,
+            "second": 3,
+            "distance": 10.004538488420094
+          },
+          {
+            "first": 0,
+            "second": 4,
+            "distance": 14.005750741095794
+          },
+          {
+            "first": 0,
+            "second": 5,
+            "distance": 18.006979682254645
+          },
+          {
+            "first": 0,
+            "second": 6,
+            "distance": 22.008216209692183
+          },
+          {
+            "first": 0,
+            "second": 7,
+            "distance": 26.00945682224033
+          },
+          {
+            "first": 1,
+            "second": 2,
+            "distance": 2.002564220050466
+          },
+          {
+            "first": 1,
+            "second": 3,
+            "distance": 6.003376292625065
+          },
+          {
+            "first": 1,
+            "second": 4,
+            "distance": 10.004538488420094
+          },
+          {
+            "first": 1,
+            "second": 5,
+            "distance": 14.005750741095792
+          },
+          {
+            "first": 1,
+            "second": 6,
+            "distance": 18.006979682254645
+          },
+          {
+            "first": 1,
+            "second": 7,
+            "distance": 22.008216209692183
+          },
+          {
+            "first": 2,
+            "second": 3,
+            "distance": 2.002564220050466
+          },
+          {
+            "first": 2,
+            "second": 4,
+            "distance": 6.003376292625065
+          },
+          {
+            "first": 2,
+            "second": 5,
+            "distance": 10.004538488420092
+          },
+          {
+            "first": 2,
+            "second": 6,
+            "distance": 14.005750741095792
+          },
+          {
+            "first": 2,
+            "second": 7,
+            "distance": 18.006979682254645
+          },
+          {
+            "first": 3,
+            "second": 4,
+            "distance": 2.0025642200504663
+          },
+          {
+            "first": 3,
+            "second": 5,
+            "distance": 6.003376292625063
+          },
+          {
+            "first": 3,
+            "second": 6,
+            "distance": 10.004538488420092
+          },
+          {
+            "first": 3,
+            "second": 7,
+            "distance": 14.005750741095792
+          },
+          {
+            "first": 4,
+            "second": 5,
+            "distance": 2.0025642200504628
+          },
+          {
+            "first": 4,
+            "second": 6,
+            "distance": 6.003376292625061
+          },
+          {
+            "first": 4,
+            "second": 7,
+            "distance": 10.00453848842009
+          },
+          {
+            "first": 5,
+            "second": 6,
+            "distance": 2.0025642200504628
+          },
+          {
+            "first": 5,
+            "second": 7,
+            "distance": 6.003376292625061
+          },
+          {
+            "first": 6,
+            "second": 7,
+            "distance": 2.0025642200504628
+          }
+        ],
+        "exactDrawingAdapterAvailable": false,
+        "calculationIssues": [
+          "当前空间模型有 1200 点；现有精确计算接口支持 640 点。",
+          "当前有 8 分支；现有精确计算接口支持 4 分支。"
+        ]
+      }
+    }
+  ],
+  "rejectedBoundaryCases": [
+    {
+      "id": "single-circle-1210",
+      "components": 1,
+      "pointsEach": 1210,
+      "totalPoints": 1210,
+      "fixtureSha256": "3400f82278c7a355cdedcb88f2f7c6f51cd4a202699d46325a3c3063e25ea1dd",
+      "jsonBytes": 84229,
+      "samples": [
+        {
+          "trial": 1,
+          "rejectionMilliseconds": 0.405,
+          "message": "空间模型最多 1200 个控制点。"
+        },
+        {
+          "trial": 2,
+          "rejectionMilliseconds": 0.318,
+          "message": "空间模型最多 1200 个控制点。"
+        },
+        {
+          "trial": 3,
+          "rejectionMilliseconds": 0.313,
+          "message": "空间模型最多 1200 个控制点。"
+        }
+      ],
+      "medianRejectionMilliseconds": 0.318,
+      "rejectedBeforeGeometry": true
+    },
+    {
+      "id": "nine-circles-16-each",
+      "components": 9,
+      "pointsEach": 16,
+      "totalPoints": 144,
+      "fixtureSha256": "12abc9d4dea16850c99f29fa14d372c3235f1983304a49d34884bb3ee148f94b",
+      "jsonBytes": 10825,
+      "samples": [
+        {
+          "trial": 1,
+          "rejectionMilliseconds": 0.065,
+          "message": "空间模型最多 8 个分支。"
+        },
+        {
+          "trial": 2,
+          "rejectionMilliseconds": 0.051,
+          "message": "空间模型最多 8 个分支。"
+        },
+        {
+          "trial": 3,
+          "rejectionMilliseconds": 0.047,
+          "message": "空间模型最多 8 个分支。"
+        }
+      ],
+      "medianRejectionMilliseconds": 0.051,
+      "rejectedBeforeGeometry": true
+    }
+  ]
+}

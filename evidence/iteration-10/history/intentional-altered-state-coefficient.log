@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/history10-independent-negative-gp4xevcw/scripts/check-knot-history-figures.py", line 189, in <module>
+    assert states == b['states'] and partial == b['partialSums'] and total == decode(b['bracket'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

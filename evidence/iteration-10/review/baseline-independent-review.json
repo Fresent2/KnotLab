@@ -1,0 +1,82 @@
+{
+  "recordedUtc": "2026-12-06T06:07:34.792166+00:00",
+  "reviewer": "Independent project agent /root/baseline10",
+  "reviewKind": "Independent mathematical and pedagogical semantic reading; not automated equivalence, not a human trial, not a new formal theorem.",
+  "humanParticipants": 0,
+  "inputs": [
+    {
+      "path": "data/knowledge/iteration-10/course-enrichment.json",
+      "sha256": "23ffd56628d0a32581c5016fbdea5bd16acd6b4492692028f3cda5eb7e049fb8"
+    },
+    {
+      "path": "data/knowledge/iteration-10/knot-history.json",
+      "sha256": "a0b78ed6391d837ceb891aa474183127ffb537cbd8d93a3d39f9171ba217a7ef"
+    },
+    {
+      "path": "data/knowledge/iteration-10/course-experiments.json",
+      "sha256": "81e64ddcafa37cf427578fcb19645387bb9e37a6a5bfdcf95ffc227b407bc85a"
+    },
+    {
+      "path": "formalization/KnotLab/Kauffman.lean",
+      "sha256": "107f463ab05897afd840bd1f8fb373997ba14277b8ec011b0b1d2c1b2a7a75ee"
+    }
+  ],
+  "scope": {
+    "enrichedLessons": 8,
+    "newSectionsRead": 24,
+    "newExercisesRead": 16,
+    "historyMilestonesRead": 13,
+    "historyRelationsRead": 14,
+    "leanSourceRead": "KnotLab.Kauffman; unchanged compiled module and explicit coefficient-law premises"
+  },
+  "findings": [
+    {
+      "topic": "Question order",
+      "result": "The eight lessons motivate objects through current-diagram identity, allowed moves, incomplete invariant information, noncommutative group quotients, cyclic covering homology, minors, complete states, and normalization. Historical discovery order is explicitly separated from teaching order."
+    },
+    {
+      "topic": "Exact algebra",
+      "result": "Checked S3 right-first multiplication and noncommutativity; Fox negative-prefix heights for xyx^-1y^-1; lift basis transformation D1^-1 J^T D2 with simultaneous boundary change; 2 versus 1 minor counterexample; Jones evaluations at 1,-1,2; conditional positive/negative curl exponents and nonunit argument by Laurent width."
+    },
+    {
+      "topic": "Software and theorem scope",
+      "result": "Fixed twelve-point reference remains distinct from edited input and 36-point spatial reference. Fox acceptance is conditional on current checker acceptance; general Alexander natural proof C and incomplete full Lean bridge are separated. RIII strict-height refusal does not declare the braid word invalid. General bivariate F evaluator is not claimed."
+    },
+    {
+      "topic": "Single-knot crossing minimality",
+      "result": "Suggested that the history span argument explicitly restrict its comparison to a single knot K, whose every diagram is connected. Author accepted and changed the paragraph; disconnected multi-component diagrams are explicitly left separate.",
+      "status": "resolved"
+    },
+    {
+      "topic": "No false historical specialization",
+      "result": "Historical motivation, presentation, computation, normalization, theorem application and limitations are distinctly labeled. No general F-to-Alexander arrow is introduced. Kauffman-to-Jones substitution names a localization before inverting A+A^-1."
+    }
+  ],
+  "independentlyOpenedPrimarySources": [
+    {
+      "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+      "pages": "103–105",
+      "checked": "The opening braid/Markov/trace motivation; received August 15, 1984; January 1985 volume; mirror statement and oriented-link scope.",
+      "method": "Opened original PDF via web source reader."
+    },
+    {
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "pages": "396–403",
+      "checked": "State-sum normalization and Theorem2.8 variable; Proposition2.9 connected/reduced/alternating hypotheses; Theorem2.10 span argument and Dual State Lemma2.11 connected-diagram upper bound.",
+      "method": "Opened original PDF; targeted text lookup and screenshot request for p403."
+    },
+    {
+      "url": "https://homepages.math.uic.edu/~kauffman/ekt.pdf",
+      "pages": "155–156, 164–165",
+      "checked": "Corollary3.3.1 applies k>=2; even n in LL2(n) has unlink Jones and zero Alexander; no claim about present-day single-knot Jones detection.",
+      "method": "Opened original PDF; targeted text lookup and screenshot requests for pp164–165."
+    }
+  ],
+  "limits": [
+    "This review does not reread every cited historical work; the source-author reading ledger identifies its separate source audit.",
+    "Reading does not validate browser buttons, source hyperlinks or visual arrows; actual browser and SVG independent gates remain necessary.",
+    "General topology gaps are retained in the original registry; no teaching theorem or Lean declaration count is increased by this review."
+  ],
+  "blockingIssues": [],
+  "conclusion": "No blocking mathematical issue identified in the reviewed additions after the connected-diagram clarification."
+}

@@ -1,0 +1,148 @@
+formalization/.lake/packages/mathlib/Mathlib/Topology/Sheaves/MayerVietoris.lean:12:# Mayer-Vietoris squares
+formalization/.lake/packages/mathlib/Mathlib/Topology/Sheaves/MayerVietoris.lean:15:we construct the associated Mayer-Vietoris square:
+formalization/.lake/packages/mathlib/Mathlib/Topology/Sheaves/MayerVietoris.lean:36:a Mayer-Vietoris square. -/
+formalization/.lake/packages/mathlib/Mathlib/Topology/Sheaves/MayerVietoris.lean:56:/-- The Mayer-Vietoris square attached to two open subsets
+formalization/.lake/packages/mathlib/Mathlib/Topology/Homotopy/Lifting.lean:275:  In other words, a covering map is a Hurewicz fibration. -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:18:# Mayer-Vietoris squares
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:21:Mayer-Vietoris sequences in sheaf cohomology. If `X₄` is an open subset
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:31:exact Mayer-Vietoris sequences in sheaf cohomology (TODO).
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:45:Given a Mayer-Vietoris square `S` and a presheaf `P` on `C`,
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:83:/-- A Mayer-Vietoris square in a category `C` equipped with a Grothendieck
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:102:/-- Constructor for Mayer-Vietoris squares taking as an input
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:115:/-- Constructor for Mayer-Vietoris squares taking as an input
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:157:/-- The condition that a Mayer-Vietoris square becomes a pullback square
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:166:/-- Given a Mayer-Vietoris square `S` and a presheaf of types, this is the
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Sites/MayerVietorisSquare.lean:195:/-- If `S` is a Mayer-Vietoris square, and `P` is a presheaf
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:15:# Universal colimits and van Kampen colimits
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:20:- `CategoryTheory.IsVanKampenColimit`: A (colimit) cocone over a diagram `F : J ⥤ C` is van
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:25:- https://ncatlab.org/nlab/show/van+Kampen+colimit
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:90:/-- A (colimit) cocone over a diagram `F : J ⥤ C` is van Kampen if for every cocone `c'` over the
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:96:def IsVanKampenColimit {F : J ⥤ C} (c : Cocone F) : Prop :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:101:theorem IsVanKampenColimit.isUniversal {F : J ⥤ C} {c : Cocone F} (H : IsVanKampenColimit c) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:113:/-- A van Kampen colimit is a colimit. -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:114:noncomputable def IsVanKampenColimit.isColimit {F : J ⥤ C} {c : Cocone F}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:115:    (h : IsVanKampenColimit c) : IsColimit c :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:118:theorem IsInitial.isVanKampenColimit [HasStrictInitialObjects C] {X : C} (h : IsInitial X) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:119:    IsVanKampenColimit (asEmptyCocone X) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:140:theorem IsVanKampenColimit.of_iso {F : J ⥤ C} {c c' : Cocone F} (H : IsVanKampenColimit c)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:141:    (e : c ≅ c') : IsVanKampenColimit c' := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:153:theorem IsVanKampenColimit.precompose_isIso {F G : J ⥤ C} (α : F ⟶ G) [IsIso α]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:154:    {c : Cocone G} (hc : IsVanKampenColimit c) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:155:    IsVanKampenColimit ((Cocones.precompose α).obj c) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:179:theorem IsVanKampenColimit.precompose_isIso_iff {F G : J ⥤ C} (α : F ⟶ G) [IsIso α]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:180:    {c : Cocone G} : IsVanKampenColimit ((Cocones.precompose α).obj c) ↔ IsVanKampenColimit c :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:181:  ⟨fun hc ↦ IsVanKampenColimit.of_iso (IsVanKampenColimit.precompose_isIso (inv α) hc)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:183:    IsVanKampenColimit.precompose_isIso α⟩
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:193:theorem IsVanKampenColimit.of_mapCocone (G : C ⥤ D) {F : J ⥤ C} {c : Cocone F}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:199:    (H : IsVanKampenColimit (G.mapCocone c)) : IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:207:theorem IsVanKampenColimit.mapCocone_iff (G : C ⥤ D) {F : J ⥤ C} {c : Cocone F}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:208:    [G.IsEquivalence] : IsVanKampenColimit (G.mapCocone c) ↔ IsVanKampenColimit c :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:209:  ⟨IsVanKampenColimit.of_mapCocone G, fun hc ↦ by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:211:    apply IsVanKampenColimit.of_mapCocone G.inv
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:212:    apply (IsVanKampenColimit.precompose_isIso_iff e.inv).mp
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:236:theorem IsVanKampenColimit.whiskerEquivalence {K : Type*} [Category K] (e : J ≌ K)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:237:    {F : K ⥤ C} {c : Cocone F} (hc : IsVanKampenColimit c) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:238:    IsVanKampenColimit (c.whisker e.functor) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:261:theorem IsVanKampenColimit.whiskerEquivalence_iff {K : Type*} [Category K] (e : J ≌ K)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:263:    IsVanKampenColimit (c.whisker e.functor) ↔ IsVanKampenColimit c :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:265:      (Cocones.ext (Iso.refl _) (by simp)), IsVanKampenColimit.whiskerEquivalence e⟩
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:267:theorem isVanKampenColimit_of_evaluation [HasPullbacks D] [HasColimitsOfShape J D] (F : J ⥤ C ⥤ D)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:268:    (c : Cocone F) (hc : ∀ x : C, IsVanKampenColimit (((evaluation C D).obj x).mapCocone c)) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:269:    IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:390:theorem IsVanKampenColimit.map_reflective [HasColimitsOfShape J C]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:392:    {F : J ⥤ D} {c : Cocone (F ⋙ Gr)} (H : IsVanKampenColimit c)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:396:    IsVanKampenColimit (Gl.mapCocone c) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:464:theorem isVanKampenColimit_of_isEmpty [HasStrictInitialObjects C] [IsEmpty J] {F : J ⥤ C}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:465:    (c : Cocone F) (hc : IsColimit c) : IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:470:  replace this := IsInitial.isVanKampenColimit this
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:471:  apply (IsVanKampenColimit.whiskerEquivalence_iff
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:483:theorem BinaryCofan.isVanKampen_iff (c : BinaryCofan X Y) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:484:    IsVanKampenColimit c ↔
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:514:theorem BinaryCofan.isVanKampen_mk {X Y : C} (c : BinaryCofan X Y)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:523:    IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:524:  rw [BinaryCofan.isVanKampen_iff]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:553:theorem BinaryCofan.mono_inr_of_isVanKampen [HasInitial C] {X Y : C} {c : BinaryCofan X Y}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:554:    (h : IsVanKampenColimit c) : Mono c.inr := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:563:theorem BinaryCofan.isPullback_initial_to_of_isVanKampen [HasInitial C] {c : BinaryCofan X Y}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:564:    (h : IsVanKampenColimit c) : IsPullback (initial.to _) (initial.to _) c.inl c.inr := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:635:theorem isVanKampenColimit_extendCofan {n : ℕ} (f : Fin (n + 1) → C)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:637:    (t₁ : IsVanKampenColimit c₁) (t₂ : IsVanKampenColimit c₂)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:640:    IsVanKampenColimit (extendCofan c₁ c₂) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:705:theorem isPullback_of_cofan_isVanKampen [HasInitial C] {ι : Type*} {X : ι → C}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:706:    {c : Cofan X} (hc : IsVanKampenColimit c) (i j : ι) [DecidableEq ι] :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:733:theorem isPullback_initial_to_of_cofan_isVanKampen [HasInitial C] {ι : Type*} {F : Discrete ι ⥤ C}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:734:    {c : Cocone F} (hc : IsVanKampenColimit c) (i j : Discrete ι) (hi : i ≠ j) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:743:  convert isPullback_of_cofan_isVanKampen hc i.as j.as
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:746:theorem mono_of_cofan_isVanKampen [HasInitial C] {ι : Type*} {F : Discrete ι ⥤ C}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:747:    {c : Cocone F} (hc : IsVanKampenColimit c) (i : Discrete ι) : Mono (c.ι.app i) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/VanKampen.lean:756:  convert IsPullback.paste_vert _ (isPullback_of_cofan_isVanKampen hc i.as i.as)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:12:import Mathlib.CategoryTheory.Limits.VanKampen
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:20:  coproducts, and binary coproducts are van Kampen.
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:27:- `CategoryTheory.BinaryCofan.isPullback_initial_to_of_isVanKampen`: In extensive categories,
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:34:- `CategoryTheory.FinitaryExtensive.isVanKampen_finiteCoproducts`: Finite coproducts in a
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:35:  finitary extensive category are van Kampen.
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:81:  /-- In a finitary extensive category, all coproducts are van Kampen -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:88:and binary coproducts are van Kampen. -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:92:  /-- In a finitary extensive category, all coproducts are van Kampen -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:93:  van_kampen' : ∀ {X Y : C} (c : BinaryCofan X Y), IsColimit c → IsVanKampenColimit c
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:99:    (c : Cocone F) (hc : IsColimit c) : IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:170:  BinaryCofan.mono_inr_of_isVanKampen (FinitaryExtensive.vanKampen c hc)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:185:  BinaryCofan.isPullback_initial_to_of_isVanKampen (FinitaryExtensive.vanKampen c hc)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:197:    FinitaryExtensive C ↔ IsVanKampenColimit c₀ := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:200:  simp_rw [BinaryCofan.isVanKampen_iff] at H ⊢
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:213:  apply BinaryCofan.isVanKampen_mk _ _ (fun X Y => Types.binaryCoproductColimit X Y) _
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:305:  apply BinaryCofan.isVanKampen_mk _ _ (fun X Y => TopCat.binaryCofanIsColimit X Y) _
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:362:  apply (IsVanKampenColimit.precompose_isIso_iff
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:380:  ⟨fun c hc => isVanKampenColimit_of_evaluation _ c fun _ =>
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:401:  refine IsVanKampenColimit.of_iso ?_ (hc.uniqueUpToIso (coprodIsCoprod X Y)).symm
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:429:  | zero => exact (isVanKampenColimit_of_isEmpty _ hc).isUniversal
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:444:theorem FinitaryExtensive.isVanKampen_finiteCoproducts_Fin [FinitaryExtensive C] {n : ℕ}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:445:    {F : Discrete (Fin n) ⥤ C} {c : Cocone F} (hc : IsColimit c) : IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:452:  | zero => exact isVanKampenColimit_of_isEmpty _ hc
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:454:    apply IsVanKampenColimit.of_iso _
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:456:    apply @isVanKampenColimit_extendCofan _ _ _ _ _ _ _ _ ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:464:theorem FinitaryExtensive.isVanKampen_finiteCoproducts [FinitaryExtensive C] {ι : Type*}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:465:    [Finite ι] {F : Discrete ι ⥤ C} {c : Cocone F} (hc : IsColimit c) : IsVanKampenColimit c := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:467:  apply (IsVanKampenColimit.whiskerEquivalence_iff (Discrete.equivalence e).symm).mp
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:468:  apply FinitaryExtensive.isVanKampen_finiteCoproducts_Fin
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:508:  mono_of_cofan_isVanKampen (isVanKampen_finiteCoproducts hc) _
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Extensive.lean:518:  isPullback_initial_to_of_cofan_isVanKampen (isVanKampen_finiteCoproducts hc) i j e
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:15:- `CategoryTheory.IsPushout.IsVanKampen`: A convenience formulation for a pushout being
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:16:  a van Kampen colimit.
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:18:  monomorphisms, and such pushouts are van Kampen.
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:48:/-- A convenience formulation for a pushout being a van Kampen colimit.
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:49:See `IsPushout.isVanKampen_iff` below. -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:51:def IsPushout.IsVanKampen (_ : IsPushout f g h i) : Prop :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:57:theorem IsPushout.IsVanKampen.flip {H : IsPushout f g h i} (H' : H.IsVanKampen) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:58:    H.flip.IsVanKampen := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:63:theorem IsPushout.isVanKampen_iff (H : IsPushout f g h i) :
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:64:    H.IsVanKampen ↔ IsVanKampenColimit (PushoutCocone.mk h i H.w) := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:150:theorem IsPushout.isVanKampen_inl {W E X Z : C} (c : BinaryCofan W E) [FinitaryExtensive C]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:152:    (H : IsPushout f c.inl h i) : H.IsVanKampen := by
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:155:  obtain ⟨hc₂⟩ := ((BinaryCofan.isVanKampen_iff _).mp (FinitaryExtensive.vanKampen c hc)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:159:  refine ((BinaryCofan.isVanKampen_iff _).mp (FinitaryExtensive.vanKampen _ hc₁)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:172:    obtain ⟨hc₄⟩ := ((BinaryCofan.isVanKampen_iff _).mp (FinitaryExtensive.vanKampen c hc)
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:190:theorem IsPushout.IsVanKampen.isPullback_of_mono_left [Mono f] {H : IsPushout f g h i}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:191:    (H' : H.IsVanKampen) : IsPullback f g h i :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:196:theorem IsPushout.IsVanKampen.isPullback_of_mono_right [Mono g] {H : IsPushout f g h i}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:197:    (H' : H.IsVanKampen) : IsPullback f g h i :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:202:theorem IsPushout.IsVanKampen.mono_of_mono_left [Mono f] {H : IsPushout f g h i}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:203:    (H' : H.IsVanKampen) : Mono i :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:209:theorem IsPushout.IsVanKampen.mono_of_mono_right [Mono g] {H : IsPushout f g h i}
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:210:    (H' : H.IsVanKampen) : Mono h :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:217:and such pushouts are van Kampen. -/
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:222:    (H : IsPushout f g h i), H.IsVanKampen
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:226:theorem Adhesive.van_kampen' [Adhesive C] [Mono g] (H : IsPushout f g h i) : H.IsVanKampen :=
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:247:    (IsPushout.isVanKampen_inl _ (Types.isCoprodOfMono f) _ _ _ H.flip).flip⟩
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:273:  rw [IsPushout.isVanKampen_iff]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:274:  apply isVanKampenColimit_of_evaluation
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:276:  refine (IsVanKampenColimit.precompose_isIso_iff (diagramIsoSpan _).inv).mp ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:277:  refine IsVanKampenColimit.of_iso ?_ (PushoutCocone.isoMk _).symm
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:278:  refine (IsPushout.isVanKampen_iff (H.map ((evaluation _ _).obj x))).mp ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:291:  rw [IsPushout.isVanKampen_iff]
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:292:  refine IsVanKampenColimit.of_mapCocone F ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:293:  refine (IsVanKampenColimit.precompose_isIso_iff (diagramIsoSpan _).inv).mp ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:294:  refine IsVanKampenColimit.of_iso ?_ (PushoutCocone.isoMk _).symm
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:295:  refine (IsPushout.isVanKampen_iff (H.map F)).mp ?_
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:320:  rw [IsPushout.isVanKampen_iff] at this ⊢
+formalization/.lake/packages/mathlib/Mathlib/CategoryTheory/Adhesive.lean:321:  refine (IsVanKampenColimit.precompose_isIso_iff

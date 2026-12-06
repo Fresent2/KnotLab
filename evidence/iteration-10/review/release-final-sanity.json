@@ -1,0 +1,164 @@
+{
+  "startedUtc": "2026-12-06T07:00:45.799205+00:00",
+  "endedUtc": "2026-12-06T07:00:49.911985+00:00",
+  "reviewer": "Independent agent /root/baseline10",
+  "scope": "Read-only sanity of working10 and immutable09 before the final ZIP. The independent browser tree was not inspected. Only this receipt is written.",
+  "commands": [
+    {
+      "argv": [
+        "python",
+        "scripts/check-release-freeze.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "exitCode": 0,
+      "stdout": {
+        "checkedAt": "2026-12-06T06:59:44.344030+00:00",
+        "groups": {
+          "runtime": {
+            "checkedFiles": 614
+          },
+          "dist": {
+            "checkedFiles": 194
+          }
+        },
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "argv": [
+        "sed",
+        "-n",
+        "1,205p",
+        "scripts/package-release.py"
+      ],
+      "exitCode": 0,
+      "purpose": "Read packaging selection and external hash behavior"
+    },
+    {
+      "argv": [
+        "sed",
+        "-n",
+        "1,275p",
+        "scripts/verify-archive.py"
+      ],
+      "exitCode": 0,
+      "purpose": "Read ZIP and untouched-directory verifier constraints"
+    },
+    {
+      "argv": [
+        "python",
+        "-"
+      ],
+      "description": "Read immutable09 embedded manifest; stream SHA-256 over every original payload and every inherited working10 docs/evidence file; independently compare kernels, Lean modules and locks.",
+      "exitCode": 0
+    }
+  ],
+  "baselineIdentity": {
+    "archive": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09.zip",
+    "bytes": 321076679,
+    "sha256": "6a9f5af7c24582493a12a2d01aed029a445a190fa52ff3a88ec85b8a5b1f8b27",
+    "payloadFiles": 5979
+  },
+  "immutable09": {
+    "payloadFilesChecked": 5979,
+    "manifestComparedSeparately": true,
+    "extraFiles": [],
+    "missingFiles": [],
+    "changedPayload": [],
+    "passed": true
+  },
+  "working10HistoricalFiles": {
+    "inheritedFiles": 5085,
+    "protectedIterations": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "changedOrMissing": [],
+    "unexpectedFilesInInheritedTrees": [],
+    "passed": true
+  },
+  "verifiedKernels": {
+    "files": 42,
+    "changes": []
+  },
+  "mathematicalLean": {
+    "files": 45,
+    "changes": []
+  },
+  "dependencyPins": {
+    "files": 3,
+    "changes": []
+  },
+  "working10Freeze": {
+    "sha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+    "runtimeFiles": 614,
+    "distFiles": 194,
+    "distBytes": 7978023,
+    "actualVerifierResult": {
+      "checkedAt": "2026-12-06T06:59:44.344030+00:00",
+      "groups": {
+        "runtime": {
+          "checkedFiles": 614
+        },
+        "dist": {
+          "checkedFiles": 194
+        }
+      },
+      "failures": [],
+      "passed": true
+    }
+  },
+  "packagingReview": {
+    "packageScriptSha256": "bdd4967837fb0cd29ee0eac0a12ecfafd92686640b1510fcf80539e29380acea",
+    "verifierScriptSha256": "4b9540a989de485c570db8d473e3b14f1fea35a98d1e6537c15efca11f3a83b1",
+    "defaultArchiveRoot": "KnotLab-Iteration-10",
+    "existingOutputRefused": true,
+    "payloadBytesPreservedWithoutTextNormalization": true,
+    "cacheDirectoriesExcluded": [
+      "node_modules",
+      ".lake",
+      ".git",
+      "test-results",
+      "playwright-report",
+      "__pycache__"
+    ],
+    "fileAndDirectorySymlinksRefused": true,
+    "retainedNestedArchives": "Only trace.zip under evidence/iteration-09 or evidence/iteration-10; release/dependency ZIPs excluded.",
+    "inheritedTraceFiles": 25,
+    "current10TraceFilesAtReview": 1,
+    "newTracePaths": [
+      "evidence/iteration-10/pre-freeze/logs/browser-artifacts/e2e/cofactor-proof-iteration09-c5021-er-lemma-with-a-return-path/trace.zip"
+    ],
+    "manifestSelfReferenceExcluded": true,
+    "externalZipHashWrittenToStdoutOnly": true,
+    "verifierConstraints": [
+      "one safe root",
+      "no absolute, traversal, C0 control-character or platform-reserved paths",
+      "no duplicate or case-fold-colliding paths",
+      "no symlink or special file",
+      "no encrypted members",
+      "manifest is bounded to 32 MiB",
+      "no missing or extra payload",
+      "every payload byte count and SHA-256 checked",
+      "separately supplied expected ZIP SHA-256 is compared"
+    ],
+    "finalVerificationOrder": [
+      "Measure final ZIP and run python3 scripts/verify-archive.py FINAL.zip --expected-sha256 EXTERNAL_SHA",
+      "Only after successful ZIP verification extract to a new absent parent directory",
+      "Run python3 scripts/verify-archive.py --root FRESH_ROOT before any build or project-helper imports can create extra files",
+      "Compare fresh runtime/dist against the already tested release-freeze manifest"
+    ],
+    "pending": "Final ZIP path and separately measured external SHA are not yet supplied; no final ZIP claim is made."
+  },
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{"iteration":"03","phase":"frozen final release after scoped Wirtinger caption fix; production static root and subpath","startedAt":"2026-12-04T06:30:31.431Z","node":"v24.22.3","npm":"11.13.0","chromium":"<BROWSER_EXECUTABLE>","command":"npm run test:static -- --reporter=line,json","distIndexSha256":"a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033","ports":[4187,4188]}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --reporter=line,json
+
+[WebServer] (node:55) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:68) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 10 tests using 1 worker
+
+(node:80) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/10] [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+[2/10] [static-root] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[3/10] [static-root] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations
+[4/10] [static-root] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+[5/10] [static-root] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path
+(node:245) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[6/10] [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+[7/10] [static-subpath] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[8/10] [static-subpath] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations
+[9/10] [static-subpath] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+[10/10] [static-subpath] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path
+  10 passed (38.5s)

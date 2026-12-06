@@ -1,0 +1,110 @@
+{
+  "recordedAt": "2026-12-05T15:24:12.081432+00:00",
+  "stage": "development only; final frozen production/static/independent-unpack gates are owned by root",
+  "browserExecutable": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+  "browserPort": 4194,
+  "runs": [
+    {
+      "id": "cold-build-first",
+      "command": "LEAN_NUM_THREADS=2 lake build",
+      "exitCode": 1,
+      "log": "lean/r3-build-first.log",
+      "reason": "New module used reserved Lean keyword prefix as a binder, two concrete width decide goals needed explicit reduction, and false=true branches needed full simplification."
+    },
+    {
+      "id": "build-second",
+      "command": "LEAN_NUM_THREADS=2 lake build",
+      "exitCode": 1,
+      "log": "lean/r3-build-second.log",
+      "reason": "The preceding edit script used a root-relative path while cwd was formalization; no edit was applied and the same source failed again."
+    },
+    {
+      "id": "build-third",
+      "command": "LEAN_NUM_THREADS=2 lake build",
+      "exitCode": 1,
+      "log": "lean/r3-build-third.log",
+      "reason": "Reserved binder and width goals were fixed; two impossible decode branches still contained false=true."
+    },
+    {
+      "id": "build-fourth",
+      "command": "LEAN_NUM_THREADS=2 lake build",
+      "exitCode": 0,
+      "log": "lean/r3-build-fourth.log",
+      "reason": "All new proofs and actual Main executable compiled."
+    },
+    {
+      "id": "formal-development",
+      "command": "KNOTLAB_FOX_EVIDENCE_DIR=evidence/iteration-09/lean/fox KNOTLAB_R3_EVIDENCE_DIR=evidence/iteration-09/lean/r3 npm run formal:verify",
+      "exitCode": 0,
+      "log": "lean/r3-formal-verify-development.log",
+      "reason": "Full 497-declaration/299-theorem audit, whitelist, old RII/state/Fox and new actual RIII CLI passed."
+    },
+    {
+      "id": "unit-first",
+      "command": "npx vitest run tests/unit/r3-certificate.test.ts",
+      "exitCode": 1,
+      "log": "lean/r3-unit-first.log",
+      "reason": "AJV strictTypes required explicit numeric/string types in additional narrowing constraints."
+    },
+    {
+      "id": "unit-fixed",
+      "command": "npx vitest run tests/unit/r3-certificate.test.ts",
+      "exitCode": 0,
+      "log": "lean/r3-unit-fixed.log",
+      "reason": "Six focused tests passed; no mathematical shape restrictions were weakened."
+    },
+    {
+      "id": "typecheck-during-course-edits",
+      "command": "npm run typecheck",
+      "exitCode": 2,
+      "log": "lean/r3-typecheck.log",
+      "reason": "Only the old textbook-iteration08 union-to-record cast failed after new curriculum data; reported to root, which owns the fix and final rerun."
+    },
+    {
+      "id": "http-development",
+      "command": "npx playwright test --config playwright.r3.config.ts --grep 'HTTP checks'",
+      "exitCode": 0,
+      "log": "lean/r3-http-development.log"
+    },
+    {
+      "id": "stale-initial-development",
+      "command": "npx playwright test --config playwright.r3.config.ts --grep 'cancel and'",
+      "exitCode": 0,
+      "log": "lean/r3-stale-development.log"
+    },
+    {
+      "id": "browser-first",
+      "command": "npx playwright test --config playwright.r3.config.ts",
+      "exitCode": 1,
+      "log": "lean/r3-browser-development.log",
+      "reason": "Initial no-window render allowed undefined===undefined and accessed edit.changed; fixed with explicit edit guard. Failure trace preserved."
+    },
+    {
+      "id": "mouse-fixed",
+      "command": "npx playwright test --config playwright.r3.config.ts --grep 'mouse path'",
+      "exitCode": 0,
+      "log": "lean/r3-mouse-fixed-development.log"
+    },
+    {
+      "id": "browser-expanded",
+      "command": "npx playwright test --config playwright.r3.config.ts",
+      "exitCode": 1,
+      "log": "lean/r3-browser-fixed-development.log",
+      "reason": "HTTP and mouse/module-byte checks passed. Extended history test locator matched both the load button and its historical action; scoped to the workbench region. Failure trace preserved."
+    },
+    {
+      "id": "stale-three-intents",
+      "command": "npx playwright test --config playwright.r3.config.ts --grep 'cancel, new intent'",
+      "exitCode": 0,
+      "log": "lean/r3-stale-three-intents-development.log",
+      "reason": "Real native accepted replies were delayed; cancellation, new intent without cancelling, and same-geometry new history each suppressed old receipts."
+    },
+    {
+      "id": "idle-development-server-stop",
+      "command": "Ctrl-C to the separately running development server on port 4194",
+      "exitCode": 130,
+      "log": "lean/r3-dev-server.log",
+      "reason": "Intentional shutdown after testing; no live server remains from this agent."
+    }
+  ]
+}

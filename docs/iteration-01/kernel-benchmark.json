@@ -1,0 +1,95 @@
+{
+  "measuredAt": "2026-12-03T15:34:15.603Z",
+  "node": "v24.22.3",
+  "platform": "linux",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "braid": {
+    "strands": 6,
+    "word": [
+      1,
+      -2,
+      3,
+      -4,
+      5,
+      -1,
+      2,
+      -3,
+      4,
+      -5,
+      3,
+      -2
+    ]
+  },
+  "stateCount": 4096,
+  "warmupRounds": 5,
+  "measuredRounds": 21,
+  "method": "Alternating execution order; one full state sum per timing; exact output equality checked. Wall times include GC and are not release thresholds.",
+  "legacyStateSum": {
+    "medianMs": 31.524,
+    "minMs": 27.095,
+    "maxMs": 49.235,
+    "samples": [
+      30.396,
+      38.975,
+      39.841,
+      49.235,
+      36.979,
+      33.262,
+      29.168,
+      37.792,
+      28.001,
+      33.179,
+      27.095,
+      29.836,
+      31.524,
+      32.178,
+      29.701,
+      37.931,
+      28.834,
+      28.945,
+      28.487,
+      30.899,
+      31.893
+    ]
+  },
+  "currentStateSum": {
+    "medianMs": 18.175,
+    "minMs": 13.684,
+    "maxMs": 43.382,
+    "samples": [
+      17.725,
+      18.779,
+      24.04,
+      19.879,
+      24.088,
+      16.967,
+      26.927,
+      13.684,
+      19.116,
+      15.793,
+      17.212,
+      13.843,
+      17.525,
+      14.885,
+      43.382,
+      38.141,
+      18.583,
+      13.979,
+      19.448,
+      14.62,
+      18.175
+    ]
+  },
+  "fixedArcUnionCallsPerStateSum": {
+    "legacy": 98304,
+    "current": 0
+  },
+  "repeatedSameBraidRequests": {
+    "requests": 5,
+    "legacyAlexanderComputations": 5,
+    "alexanderComputations": 1,
+    "alexanderCacheHits": 4,
+    "bracketComputations": 5,
+    "matchingComputations": 0
+  }
+}

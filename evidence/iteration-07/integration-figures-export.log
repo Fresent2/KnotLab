@@ -1,0 +1,9 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 figures:export
+> node scripts/export-textbook-figures.mjs && node scripts/export-textbook-figures-07.mjs
+
+12:13:57 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+12:13:59 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","newFigures":10,"computed":8,"schematic":2,"totalFigures":45,"ids":["motion-swept-safe","motion-intermediate-collision","motion-boundary-uncertain","projection-evidence-ports","projection-pair-completeness","meridian-handle-change","lifted-cell-boundary","fox-prefix-lift","alexander-kernel-basis","seifert-normal-push-off"]}

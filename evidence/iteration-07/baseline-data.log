@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check
+
+Validated 85 knowledge nodes, 229 edges, 416 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 40 read works; 40 cited in lesson/entry text; 1 metadata-only.
+Validated theorem registry: 100 teaching theorems, 48 complete dual proofs, 6 separately counted instances.
+Validated 8 geometric drawing files, schema, full round trips and exact casebook ledgers.
+{"mode":"checked","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+11:32:43 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+{"mode":"check","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"4d73e70499fc617c049b3d405a024f4a050e3af511ad22a76ad2daa64c4b7b81"}

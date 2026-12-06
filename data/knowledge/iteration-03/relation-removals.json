@@ -1,0 +1,42 @@
+[
+  {
+    "from": "knot-exterior",
+    "type": "definition-of",
+    "to": "meridian-longitude"
+  },
+  {
+    "from": "wirtinger-presentation",
+    "type": "example-of",
+    "to": "trefoil-group"
+  },
+  {
+    "from": "trefoil-group",
+    "type": "computed-by",
+    "to": "trefoil-abelianization"
+  },
+  {
+    "from": "surgery-group",
+    "type": "computed-by",
+    "to": "surgery-homology"
+  },
+  {
+    "from": "surgery-homology",
+    "type": "generalizes",
+    "to": "linking-matrix"
+  },
+  {
+    "from": "smith-normal-form",
+    "type": "example-of",
+    "to": "hopf-surgery-homology"
+  },
+  {
+    "from": "smith-normal-form",
+    "type": "example-of",
+    "to": "singular-surgery-homology"
+  },
+  {
+    "from": "handle-slide",
+    "type": "example-of",
+    "to": "hopf-surgery-homology"
+  }
+]

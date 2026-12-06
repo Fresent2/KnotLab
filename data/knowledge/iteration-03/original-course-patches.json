@@ -1,0 +1,360 @@
+{
+  "lessons": {
+    "local-moves": {
+      "objectives": [
+        "把合法局部窗口与单纯交叉数变化区分开",
+        "解释受限 RII 证书如何提供关系的见证",
+        "正确使用不变量的反证逻辑，并连接补空间基本群"
+      ],
+      "sections": [
+        {
+          "id": "iteration03-move-hypotheses",
+          "title": "先有合法的几何变换，才谈保持不变量",
+          "kind": "definition",
+          "body": "一个 Reidemeister 变换须发生在不含其他隐藏弧的局部盘内，盘外图固定，局部端点的连接和方向相容。两幅图恰有相差两个交叉，不能单凭数量认作 RII。项目更进一步限定为闭辫词中不跨首尾接缝的相邻逆生成元窗口 P·g·g⁻¹·Q；这是可执行证书真正表达的关系，不是全部平面图或空间同痕的通用模型。",
+          "formula": "P\\,g\\,g^{-1}\\,Q\\longleftrightarrow P\\,Q",
+          "lean": [
+            "KnotLab.Braid.ReidemeisterStep"
+          ],
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§2.3，pp.18–21",
+              "supports": "Reidemeister 变换的局部几何要求"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-sign-algebra",
+          "title": "方向与符号：一个可核验的二维行列式",
+          "kind": "proof",
+          "body": "在项目固定的有向投影平面内，取上穿、下穿切向量 u、v，交叉符号来自 det(u,v)=uₓvᵧ−uᵧvₓ 的正负。交换上下穿向量或只反转一条弧会把行列式取负；同时反转两条则保持。分别展开两项即可证明这些恒等式。Lean 验证任意交换环中的代数恒等式；在实际平面上读符号还需实数、非退化交叉及与图一致的方向，浮点投影并没有因此成为形式化几何。",
+          "formula": "\\det(-u,v)=-\\det(u,v),\\qquad\\det(-u,-v)=\\det(u,v)",
+          "lean": [
+            "KnotLab.ClassicalCourse.crossingDet",
+            "KnotLab.ClassicalCourse.crossing_swap",
+            "KnotLab.ClassicalCourse.crossing_reverse_one",
+            "KnotLab.ClassicalCourse.crossing_reverse_both"
+          ]
+        },
+        {
+          "id": "iteration03-certificate-proof",
+          "title": "证书可靠性证明：从布尔接受回到构造关系",
+          "kind": "proof",
+          "body": "检查器首先验证完整输入、股数、窗口位置及边界方向，再独立从短词的前缀 P、后缀 Q 重建长词。若插入检查为 true，布尔相等给出长词恰为 P·g·(−g)·Q，因此可直接应用形式关系的 insert 构造子。若请求消去，则交换长短侧使用同一论证，再使用关系的反向构造。这样，接受意味着存在一个受支持的 RII 关系见证；它不依赖先计算两个多项式是否恰巧相等。",
+          "formula": "\\operatorname{check}(c)=\\mathrm{true}\\Longrightarrow\\operatorname{ReidemeisterStep}(c.\\mathrm{before},c.\\mathrm{after})",
+          "lean": [
+            "KnotLab.Certificate.checkInsert_sound",
+            "KnotLab.Certificate.check_sound"
+          ]
+        },
+        {
+          "id": "iteration03-invariant-logic",
+          "title": "完整逻辑证明：不同值能排除，值相同不能确认",
+          "kind": "proof",
+          "body": "设关系 R 保持某个值 I，即 R(x,y)⇒I(x)=I(y)。若已算得 I(x)≠I(y)，假设 R(x,y) 就立刻矛盾，故 ¬R(x,y)。反向命题没有逻辑依据：一个常值函数永远“相同”，却不可能证明所有对象等价。Lean 中的一般反证定理把保持性作为显式前提；受限 bracket 版本只排除已经形式化的 RII 关系，不能把这一局部结论扩大成完整空间纽结分类。",
+          "formula": "\\big(R(x,y)\\Rightarrow I(x)=I(y)\\big),\\ I(x)\\ne I(y)\\Rightarrow\\neg R(x,y)",
+          "lean": [
+            "KnotLab.LessonExamples.differentValuesExclude",
+            "KnotLab.LessonExamples.differentBracketsExcludeRII"
+          ]
+        },
+        {
+          "id": "iteration03-group-bridge",
+          "title": "继续学习：为什么补空间的群也能成为不变量",
+          "kind": "explanation",
+          "body": "环境同痕的每个时刻都是环境同胚，因此把原结外部映到新结外部，并诱导基本群同构。后面 Wirtinger 课将用图计算这个群。这里的方向仍是“合法几何等价推出代数相同”；两个抽象群同构是否足以判断结，还涉及外围结构及更深定理，本项目不据此提供一般判定器。",
+          "references": [
+            {
+              "sourceId": "roberts-knotes-2015",
+              "locator": "§8.4“ The knot group ”开头，p.125",
+              "supports": "纽结群的定义与不变量意义"
+            }
+          ]
+        }
+      ]
+    },
+    "state-sum": {
+      "objectives": [
+        "用完整状态集合解释展开次序为何不影响总和",
+        "分清圈数的组合证明与 Laurent 等式的代数证明",
+        "从 RII 四项展开理解 regular isotopy 的局部机制"
+      ],
+      "sections": [
+        {
+          "id": "iteration03-state-set",
+          "title": "定义：一个状态是所有交叉的同时选择",
+          "kind": "definition",
+          "body": "对 c 个编号交叉，一个状态是函数 s:{1,…,c}→{A,B}。它选完所有交叉后给出平面圈族；记 a(s)、b(s) 为两类选择数，k(s) 为闭圈数。单圆取值1，因此额外 k−1 个圈各贡献 δ。先要求输入为非空链环，才能使用 k≥1 的这一归一化。",
+          "formula": "\\langle D\\rangle=\\sum_{s\\in\\{A,B\\}^c}A^{a(s)-b(s)}\\delta^{k(s)-1},\\qquad\\delta=-A^2-A^{-2}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition2.2，p.397",
+              "supports": "完整状态集合和单圆归一化"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-order-proof",
+          "title": "完整论证：改变展开顺序只是重排同一集合",
+          "kind": "proof",
+          "body": "任选交叉展开顺序，每到一个交叉都有 A、B 两个分支，因此每条叶路径记录了且只记录了一个完整函数 s。反过来，给定 s 沿每个被选交叉走指定分支，得到唯一叶子。于是两种顺序的叶子集合由“保留同一函数 s”构成双射。固定 s 的所有局部接线相同，圈数不变；Laurent 系数环可交换，所以局部权重乘积也不变。最后有限求和允许重排，得到同一态和。本段给出任意展开次序的原创组合证明。下方 Lean 声明的精确结论是：给定环带闭辫的代数 bracket 求值等于其接线态和；它验证这两个定义的接口，并未直接形式化本段任意展开顺序的叶子双射。浏览器的执行步骤仍需单独建立正确性。",
+          "lean": [
+            "KnotLab.AnnularBraid.bracket_eq_wiredBracket"
+          ],
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition2.2，p.397",
+              "supports": "态和定义；本段提供原创展开顺序论证"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-r2-proof",
+          "title": "RII 的四项消去是怎样发生的",
+          "kind": "proof",
+          "body": "令 I 为贯通配对，E 为回接配对。实际粘合给 I²=I、IE=EI=E、E²=δE；最后一式的 δ 来自接缝处新形成的一个圆。正负交叉分别为 AI+A⁻¹E 与 A⁻¹I+AE。相乘得到 I+(A²+A⁻²+δ)E，选择 δ=−A²−A⁻² 便只剩 I。因此互逆交叉在保持外部接线的条件下消去。若没有先验证局部窗口合法，这个代数恒等式本身不能替任何两条复杂曲线提供空间同痕。",
+          "formula": "(AI+A^{-1}E)(A^{-1}I+AE)=I+(A^2+A^{-2}+\\delta)E=I",
+          "lean": [
+            "KnotLab.TL.r2_laurent"
+          ],
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Lemma2.3、Lemma2.4后参数特化段，p.398",
+              "supports": "RII 局部展开与 regular isotopy 的参数"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-curl-factor",
+          "title": "卷曲因子：一圈从哪里进入公式",
+          "kind": "proof",
+          "body": "在当前 A/B 约定的正卷曲中，一种平滑多出一圈，另一种保留直弧，所以局部因子是 Aδ+A⁻¹。代入 δ=−A²−A⁻²，得到 −A³。负卷曲同理为 A⁻¹δ+A=−A⁻³。这两个 Laurent 等式可以完整机检；把某个空间操作识别为这幅正负卷曲局部图仍是几何前提。下一章将用 writhe 校正恰好抵消它们。",
+          "formula": "A\\delta+A^{-1}=-A^3,\\qquad A^{-1}\\delta+A=-A^{-3}",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition2.5，p.398",
+              "supports": "正负卷曲的局部因子"
+            }
+          ],
+          "lean": [
+            "KnotLab.ClassicalCourse.positive_curl_factor",
+            "KnotLab.ClassicalCourse.negative_curl_factor"
+          ]
+        },
+        {
+          "id": "iteration03-trefoil-proof",
+          "title": "三叶算例：几何圈数与代数合并各负其责",
+          "kind": "proof",
+          "body": "固定正三叶的八个状态，按 B 选择个数分成1、3、3、1项；对应圈数分别为2、1、2、3。由图上实际追踪得到这些数之后，四组贡献为 A³δ、3A、3A⁻¹δ、A⁻³δ²。展开 δ 并合并同次幂，得 −A⁵−A⁻³+A⁻⁷。Lean 的 groupedBracket 正好证明这条给定圈数后的 Laurent 恒等式；它没有把圈数读取作为隐藏假设自动证明掉。",
+          "formula": "A^3\\delta+3A+3A^{-1}\\delta+A^{-3}\\delta^2=-A^5-A^{-3}+A^{-7}",
+          "lean": [
+            "KnotLab.LessonExamples.groupedBracket"
+          ]
+        }
+      ]
+    },
+    "jones-normalize": {
+      "objectives": [
+        "解释 bracket 对 RI 的变化为何恰由 writhe 抵消",
+        "完整追踪三叶归一化中每一项的符号和指数",
+        "区分经典不变性、局部 Lean 定理与当前输入回执"
+      ],
+      "sections": [
+        {
+          "id": "iteration03-jones-definition",
+          "title": "定义：writhe 校正依赖同一幅有向图",
+          "kind": "definition",
+          "body": "对定向图 D，w(D) 是所有交叉符号之和；内部 A 变量的归一化取 $f_D(A)=(-A^3)^{-w(D)}\\langle D\\rangle$，再令 A=t⁻¹⁄⁴ 得 Jones 多项式。writhe 与 bracket 必须来自同一幅图及同一符号约定。镜像反转上下穿，不能一边使用镜像 bracket、一边沿用原图 writhe。",
+          "formula": "f_D(A)=(-A^3)^{-w(D)}\\langle D\\rangle,\\qquad V_D(t)=f_D(t^{-1/4})",
+          "lean": [
+            "KnotLab.AnnularBraid.jones"
+          ],
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Theorem2.6，p.399；Theorem2.8，p.400",
+              "supports": "writhe 归一化与 Jones 换元"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-ri-proof",
+          "title": "条件性完整证明：正负 RI 因子怎样抵消",
+          "kind": "proof",
+          "body": "在项目约定下，一个正卷曲使 bracket 乘 −A³，writhe 加1。新归一化因子为 (−A³)⁻⁽ʷ⁺¹⁾，与新增 −A³ 相乘恰为旧因子 (−A³)⁻ʷ。负卷曲同理使用 −A⁻³ 与 writhe 减1。RII 与 RIII 保持 bracket 和 writhe，因此经典定理推出 f 对三类 Reidemeister 变换保持不变。下方 Lean 已对任意整数 w 和 Laurent 多项式验证上述正负 RI 的条件性等式；其前提是给定了相应卷曲因子。把几何卷曲识别为这一因子，以及一般 RIII 与完整空间同痕的不变性，仍由所引经典文献支持，并非这些代数声明的结论。当前实时证书另外只覆盖受支持 RII 与单态。",
+          "formula": "(-A^3)^{-(w+1)}(-A^3)\\langle D\\rangle=(-A^3)^{-w}\\langle D\\rangle",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition2.5与Theorem2.6，pp.398–399",
+              "supports": "卷曲因子和归一化的经典证明"
+            }
+          ],
+          "lean": [
+            "KnotLab.ClassicalCourse.normalization_successor",
+            "KnotLab.ClassicalCourse.positive_curl_normalization",
+            "KnotLab.ClassicalCourse.negative_curl_normalization"
+          ]
+        },
+        {
+          "id": "iteration03-trefoil-normalize",
+          "title": "完整算例：负号也必须逐项进入",
+          "kind": "proof",
+          "body": "正三叶的 w=3，故校正因子为 −A⁻⁹。它分别乘上 −A⁵、−A⁻³、+A⁻⁷，得到 +A⁻⁴、+A⁻¹²、−A⁻¹⁶。再用 A=t⁻¹⁄⁴，指数乘 −1/4，得到 t+t³−t⁴。下方 Lean 代码验证恰好这个固定三叶输入的 Laurent 等式；一般图的 Jones 不变性不是该算例定理的结论。",
+          "formula": "(-A^{-9})(-A^5-A^{-3}+A^{-7})=A^{-4}+A^{-12}-A^{-16}",
+          "lean": [
+            "KnotLab.LessonExamples.trefoilNormalization"
+          ]
+        },
+        {
+          "id": "iteration03-mirror-proof",
+          "title": "镜像的变量反演与手性检验",
+          "kind": "proof",
+          "body": "镜像交换每处平滑的 A、A⁻¹ 权重，又把 writhe 取负，故归一化结果按 A↦A⁻¹ 变化。三叶原式 A⁻⁴+A⁻¹²−A⁻¹⁶ 的 A⁻⁴ 系数为1，而镜像式 A⁴+A¹²−A¹⁶ 的该系数为0，所以两多项式不同。Lean 可以核验这两个明确表达式不等；再结合经典不变性可排除这对镜像的同痕。若某个 Jones 恰对反演对称，则这一方法没有区分它，不等于已经证明无手性。",
+          "formula": "V_{\\overline K}(t)=V_K(t^{-1})",
+          "lean": [
+            "KnotLab.LessonExamples.differentJonesCoefficients"
+          ],
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "Proposition2.7，p.399",
+              "supports": "镜像变量反演"
+            }
+          ]
+        }
+      ]
+    },
+    "alex-unit": {
+      "objectives": [
+        "用明确假设证明对称且 Δ(1)=1 的代表唯一",
+        "独立算出一个三叶 Seifert 矩阵的行列式",
+        "分清一般 Alexander 理论与当前 Burau 实现"
+      ],
+      "sections": [
+        {
+          "id": "iteration03-unit-definition",
+          "title": "先说明单位等价，再谈标准代表",
+          "kind": "definition",
+          "body": "整数 Laurent 多项式环的单位为 ±tᵏ。Alexander 多项式从表示矩阵、基选择和删行列等构造得到时，通常只确定到这样的单位。项目实时路径用未约化 Burau 的第一主余子式；经典结理论保证适当代表有对称性，并可取 Δ(1)=1。对多分支链环或零多项式，不能无条件套用单结标准化。",
+          "formula": "P(t)\\sim\\varepsilon t^kP(t),\\qquad\\varepsilon\\in\\{1,-1\\}",
+          "references": [
+            {
+              "sourceId": "gardner-seifert-notes",
+              "locator": "§6.2，Corollaries6.2.2与6.2.4",
+              "supports": "对称性和单位歧义"
+            }
+          ]
+        },
+        {
+          "id": "iteration03-unique-proof",
+          "title": "完整证明：已有对称代表时为什么唯一",
+          "kind": "proof",
+          "body": "假设 P、Q 是非零 Laurent 多项式，二者都满足变量反演对称且在1取值1，并有 Q=εtᵏP。对等式作 t↦t⁻¹，得到 Q=εt⁻ᵏP。由于系数环是整环且 P≠0，可约去 εP，得到 tᵏ=t⁻ᵏ；比较单项式的指数，k=−k，故 k=0。再在 t=1 处代入，得 ε=1，于是 Q=P。此证明建立在“存在对称代表”和非零条件上，不把这些几何定理或通用标准化实现混为一个已证明命题。",
+          "formula": "Q=\\varepsilon t^kP,\\quad P(t^{-1})=P(t),\\ Q(t^{-1})=Q(t)\\Longrightarrow k=0,\\ \\varepsilon=1"
+        },
+        {
+          "id": "iteration03-seifert-reciprocity",
+          "title": "矩阵表达式为什么会出现变量反演",
+          "kind": "proof",
+          "body": "给定交换环中的任意 n×n 方阵 S 与互逆元素 t、u，逐项检查 S−tSᵀ=(−t)(S−uSᵀ)ᵀ。行列式对转置不变，对标量整体乘法产生 n 次幂，所以 det(S−tSᵀ)=(−t)ⁿdet(S−uSᵀ)。当 S 是亏格 g 曲面的 2g×2g Seifert 矩阵、u=t⁻¹ 时，偶数维消去符号，乘 t⁻ᵍ 得到反演对称的表达式。Lean 证明的是任意有限方阵的精确行列式恒等式；它没有证明任意所给整数矩阵都来自某张 Seifert 曲面，也没有完成基选择无关性的拓扑证明。",
+          "formula": "\\det(S-tS^T)=(-t)^n\\det(S-uS^T),\\quad tu=1",
+          "lean": [
+            "KnotLab.ClassicalCourse.seifert_reciprocity"
+          ]
+        },
+        {
+          "id": "iteration03-seifert-proof",
+          "title": "完整算例：从给定 Seifert 矩阵复算三叶",
+          "kind": "proof",
+          "body": "选项目已核对的定向基与正推离约定，固定 S=[[-1,0],[1,−1]]。先转置再相减，S−tSᵀ=[[t−1,−t],[1,t−1]]；行列式为 (t−1)²+t=1−t+t²。乘单位 t⁻¹ 得 t⁻¹−1+t，反演对称且在1为1。这里完整算出了给定矩阵的结果；从任意输入图构造 Seifert 曲面、基环与链接数矩阵仍未实现。",
+          "formula": "\\det(S-tS^T)=(t-1)^2+t=1-t+t^2",
+          "references": [
+            {
+              "sourceId": "collins-seifert-2007",
+              "locator": "§3.2–3.3，pp.9–11",
+              "supports": "本固定三叶矩阵的正推离与取值约定"
+            }
+          ],
+          "lean": [
+            "KnotLab.ClassicalCourse.trefoil_seifert_polynomial"
+          ]
+        },
+        {
+          "id": "iteration03-burau-comparison",
+          "title": "与实时 Burau 算法核对，保留两条构造的边界",
+          "kind": "proof",
+          "body": "从末行 (0,1) 连续右乘三次项目正 Burau 块，删去首行首列后得到余子式1−t+t²。Lean 的 trefoilCofactor 在任意交换环中验证这条具体三层更新公式；正负块互逆则由 generatorRows_cancel 在 tu=1 前提下验证。这个固定例与 Seifert 结果一致，是有价值的独立复算，但不能据此推断所有闭辫、所有曲面和所有基选择下两构造已在 Lean 中一般等价。",
+          "formula": "\\Delta_{3_1}(t)=t^{-1}-1+t",
+          "lean": [
+            "KnotLab.LessonExamples.trefoilCofactor",
+            "KnotLab.LessonExamples.generatorRows_cancel"
+          ]
+        },
+        {
+          "id": "iteration03-burau-braid",
+          "title": "Burau 局部辫关系：比固定算例更一般的一步",
+          "kind": "theorem",
+          "body": "把项目的正 Burau 二阶块分别嵌入三个坐标的第1–2位与第2–3位，记为 B₁(t)、B₂(t)。直接按矩阵乘法逐格展开可验证 B₁B₂B₁=B₂B₁B₂，Lean 在任意交换环中完成这条三股局部辫关系。它加强了 Burau 的代数基础；闭包的 Markov 稳定化、一般删行列余子式及与 Alexander 不变量的对应还需要各自的证明，不能仅凭这条局部关系宣布完成全部理论。",
+          "formula": "B_1(t)B_2(t)B_1(t)=B_2(t)B_1(t)B_2(t)",
+          "lean": [
+            "KnotLab.ClassicalCourse.burauFirst",
+            "KnotLab.ClassicalCourse.burauSecond",
+            "KnotLab.ClassicalCourse.burau_braid_relation"
+          ]
+        },
+        {
+          "id": "iteration03-longitude-bridge",
+          "title": "继续学习：Seifert 曲面还选出了手术零标架",
+          "kind": "explanation",
+          "body": "Seifert 曲面与小管状邻域边界相交给出首选纬线；把领圈删掉后，纬线在结外部界定曲面，因此同调为零。Alexander 一章里的正推离和链接数并非孤立技巧，它们正是手术章节中“零标架”“给定 framing”和边界经纬基的前置知识。",
+          "references": [
+            {
+              "sourceId": "martelli-geometric-topology-2025",
+              "locator": "§11.3.2，Proposition11.3.4，p.356",
+              "supports": "Seifert 曲面与首选纬线"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "teachingTextReplacements": [
+    {
+      "nodeId": "r2-bracket",
+      "from": "Lemma 2.3与Proposition 2.4，p.398",
+      "to": "Lemma 2.3 与 Lemma 2.4 后参数特化段，p.398"
+    },
+    {
+      "nodeId": "r2-bracket",
+      "from": "Proposition 2.4，p.398",
+      "to": "Lemma 2.4 后的参数特化段，p.398"
+    }
+  ],
+  "sourceUpdates": {
+    "kauffman-state-models-1987": {
+      "locators": [
+        "Lemma2.3、Lemma2.4、Proposition2.5，p.398；Theorem2.6、Proposition2.7，p.399；Theorem2.8，p.400"
+      ],
+      "readNoteAppend": "Iteration03 实际重读原始论文 pp.397–400；纠正旧 r2-bracket 条目把 Lemma2.4 写成 Proposition2.4 的定位笔误。"
+    },
+    "martelli-geometric-topology-2025": {
+      "lessonIds": [
+        "alex-unit"
+      ]
+    },
+    "roberts-knotes-2015": {
+      "lessonIds": [
+        "local-moves"
+      ],
+      "locators": [
+        "§8.4“ The knot group ”开头，p.125"
+      ]
+    }
+  }
+}

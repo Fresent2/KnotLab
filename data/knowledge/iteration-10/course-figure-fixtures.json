@@ -1,0 +1,205 @@
+{
+  "trefoil-mirror-information": {
+    "sourceSha256": "81e64ddcafa37cf427578fcb19645387bb9e37a6a5bfdcf95ffc227b407bc85a",
+    "cases": [
+      "reference-trefoil",
+      "full-mirror-trefoil"
+    ],
+    "pointCount": 12,
+    "sameGeometricPoints": true,
+    "allCrossingsSwitched": true,
+    "rows": [
+      {
+        "case": "reference-trefoil",
+        "route": "jones",
+        "exponent": 1,
+        "coefficient": 1,
+        "x": 690,
+        "baseline": 155,
+        "y": 119
+      },
+      {
+        "case": "reference-trefoil",
+        "route": "jones",
+        "exponent": 3,
+        "coefficient": 1,
+        "x": 840,
+        "baseline": 155,
+        "y": 119
+      },
+      {
+        "case": "reference-trefoil",
+        "route": "jones",
+        "exponent": 4,
+        "coefficient": -1,
+        "x": 915,
+        "baseline": 155,
+        "y": 191
+      },
+      {
+        "case": "full-mirror-trefoil",
+        "route": "jones",
+        "exponent": -4,
+        "coefficient": -1,
+        "x": 315,
+        "baseline": 295,
+        "y": 331
+      },
+      {
+        "case": "full-mirror-trefoil",
+        "route": "jones",
+        "exponent": -3,
+        "coefficient": 1,
+        "x": 390,
+        "baseline": 295,
+        "y": 259
+      },
+      {
+        "case": "full-mirror-trefoil",
+        "route": "jones",
+        "exponent": -1,
+        "coefficient": 1,
+        "x": 540,
+        "baseline": 295,
+        "y": 259
+      },
+      {
+        "case": "both",
+        "route": "alexander",
+        "exponent": -1,
+        "coefficient": 1,
+        "x": 540,
+        "baseline": 435,
+        "y": 399
+      },
+      {
+        "case": "both",
+        "route": "alexander",
+        "exponent": 0,
+        "coefficient": -1,
+        "x": 615,
+        "baseline": 435,
+        "y": 471
+      },
+      {
+        "case": "both",
+        "route": "alexander",
+        "exponent": 1,
+        "coefficient": 1,
+        "x": 690,
+        "baseline": 435,
+        "y": 399
+      }
+    ],
+    "horizontalZero": 615,
+    "exponentSpacing": 75,
+    "coefficientScale": 36,
+    "claimScope": "One explicit pair has equal normalized Alexander polynomials and different Jones polynomials."
+  },
+  "cover-prefix-cycle": {
+    "sourceSha256": "81e64ddcafa37cf427578fcb19645387bb9e37a6a5bfdcf95ffc227b407bc85a",
+    "positiveEdges": [
+      {
+        "generator": "x",
+        "baseLayer": 0,
+        "fromLayer": 0,
+        "toLayer": 1
+      },
+      {
+        "generator": "y",
+        "baseLayer": 0,
+        "fromLayer": 0,
+        "toLayer": 1
+      },
+      {
+        "generator": "x",
+        "baseLayer": 1,
+        "fromLayer": 1,
+        "toLayer": 2
+      },
+      {
+        "generator": "y",
+        "baseLayer": 1,
+        "fromLayer": 1,
+        "toLayer": 2
+      }
+    ],
+    "layerPositions": {
+      "0": 300,
+      "1": 565,
+      "2": 830
+    },
+    "walkRows": [
+      {
+        "index": 0,
+        "y": 333,
+        "fromX": 300,
+        "toX": 565,
+        "coefficientLabel": "+eₓ"
+      },
+      {
+        "index": 1,
+        "y": 390,
+        "fromX": 565,
+        "toX": 830,
+        "coefficientLabel": "+t eᵧ"
+      },
+      {
+        "index": 2,
+        "y": 447,
+        "fromX": 830,
+        "toX": 565,
+        "coefficientLabel": "−t eₓ"
+      },
+      {
+        "index": 3,
+        "y": 504,
+        "fromX": 565,
+        "toX": 300,
+        "coefficientLabel": "−eᵧ"
+      }
+    ],
+    "word": [
+      {
+        "generator": "x",
+        "exponent": 1
+      },
+      {
+        "generator": "y",
+        "exponent": 1
+      },
+      {
+        "generator": "x",
+        "exponent": -1
+      },
+      {
+        "generator": "y",
+        "exponent": -1
+      }
+    ],
+    "attachedTwoCells": [],
+    "chain": {
+      "x": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ],
+      "y": [
+        [
+          0,
+          "-1"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ]
+    },
+    "scope": "A graph covering before adding relations; the SVG does not assert a nonzero knot Alexander homology class."
+  }
+}

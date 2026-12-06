@@ -1,0 +1,42 @@
+{
+  "runs": [
+    {
+      "file": "motion-safe.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "elapsedSeconds": 3.531
+    },
+    {
+      "file": "motion-blocked.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "elapsedSeconds": 2.802
+    },
+    {
+      "file": "motion-uncertain.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "elapsedSeconds": 3.081
+    },
+    {
+      "file": "projection-trefoil.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true,
+      "elapsedSeconds": 4.144
+    },
+    {
+      "file": "projection-omission.invalid.json",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "passed": true,
+      "elapsedSeconds": 3.115
+    }
+  ],
+  "passed": true,
+  "humanParticipants": 0,
+  "sourceRoot": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07"
+}

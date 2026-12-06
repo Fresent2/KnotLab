@@ -1,0 +1,2896 @@
+{
+  "sourceHash": "ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896",
+  "newModuleSha256": "69c60d10ac6d6c06f5c18ac85edfbf6a520486a005e37b2ceae1885637638916",
+  "declarations": [
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.Move",
+      "theorem": false,
+      "type": "Type",
+      "typeDependencies": [],
+      "valueDependencies": []
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.Claim",
+      "theorem": false,
+      "type": "Type",
+      "typeDependencies": [],
+      "valueDependencies": []
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.decodeWord",
+      "theorem": false,
+      "type": "List ℤ → Option (List (KnotLab.MatchingStates.SignedCrossing 3))",
+      "typeDependencies": [
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.instDecidableGeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeWord.match_1"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.below"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.brecOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.cons"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.nil"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Not"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.none"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.mk"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Unit"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "dite"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ]
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.decodeKind",
+      "theorem": false,
+      "type": "ℕ → Option KnotLab.SixPortLayers.MoveKind",
+      "typeDependencies": [
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind.match_1"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.mirror"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.nnp"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.npp"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.pnn"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.positive"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind.ppn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.none"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Unit"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.heightList",
+      "theorem": false,
+      "type": "KnotLab.SixPortLayers.MoveKind → List ℕ",
+      "typeDependencies": [
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Fin"
+        },
+        {
+          "module": "Init.Data.Fin.Basic",
+          "name": "Fin.instOfNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Fin.val"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.heightList._proof_1"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.heightRank"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.cons"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.nil"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ]
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.strandIds",
+      "theorem": false,
+      "type": "List (KnotLab.MatchingStates.SignedCrossing 3) → List ℕ",
+      "typeDependencies": [
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.natAbs"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.strandIds.match_1"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.cons"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.foldl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.nil"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instDecidableEqNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "ite"
+        }
+      ]
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.sourceWord",
+      "theorem": false,
+      "type": "KnotLab.SixPortLayers.MoveKind → Bool → List (KnotLab.MatchingStates.SignedCrossing 3)",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.leftWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.rightWord"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instDecidableEqBool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "ite"
+        }
+      ]
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.targetWord",
+      "theorem": false,
+      "type": "KnotLab.SixPortLayers.MoveKind → Bool → List (KnotLab.MatchingStates.SignedCrossing 3)",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.leftWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.rightWord"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instDecidableEqBool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "ite"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.CoreFacts",
+      "theorem": false,
+      "type": "KnotLab.R3Check.Claim →\n  KnotLab.SixPortLayers.MoveKind →\n    List (KnotLab.MatchingStates.SignedCrossing 3) → List (KnotLab.MatchingStates.SignedCrossing 3) → Prop",
+      "typeDependencies": [
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.strands"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.after"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heightType"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heights"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.offset"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.orientation"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.reverse"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.heightList"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.length"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "String"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ]
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.Header",
+      "theorem": false,
+      "type": "KnotLab.R3Check.Claim → Prop",
+      "typeDependencies": [
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.valid"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.after"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.version"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.Claim.braid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.checkCore",
+      "theorem": false,
+      "type": "KnotLab.R3Check.Claim → Bool",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.false"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heightType"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.offset"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore.match_1"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.instDecidableCoreFacts"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.drop"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.take"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instAddNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.check",
+      "theorem": false,
+      "type": "KnotLab.R3Check.Claim → Bool",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.and"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Header"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.instDecidableHeader"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.check"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.context_invariance",
+      "theorem": true,
+      "type": "∀ (kind : KnotLab.SixPortLayers.MoveKind) (reverse : Bool)\n  (leftCtx rightCtx : List (KnotLab.MatchingStates.SignedCrossing 3)),\n  KnotLab.StateWiring.wiredBracket ⋯ (leftCtx ++ KnotLab.R3Check.sourceWord kind reverse ++ rightCtx) =\n    KnotLab.StateWiring.wiredBracket ⋯ (leftCtx ++ KnotLab.R3Check.targetWord kind reverse ++ rightCtx)",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.casesOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.false"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.ndrec"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.symm"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.leftWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.rightWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.wiredBracket_context_r3"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.checkCore_sound",
+      "theorem": true,
+      "type": "∀ {c : KnotLab.R3Check.Claim},\n  KnotLab.R3Check.checkCore c = true → ∃ kind leftCtx rightCtx, KnotLab.R3Check.CoreFacts c kind leftCtx rightCtx",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.false"
+        },
+        {
+          "module": "Init.Data.Bool",
+          "name": "Bool.false_eq_true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mp"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.ndrec"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.symm"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.trans"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "False"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "False.elim"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heightType"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.offset"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore.match_1"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.instDecidableCoreFacts"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.drop"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.take"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.casesOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.none"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instAddNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.check_sound",
+      "theorem": true,
+      "type": "∀ {c : KnotLab.R3Check.Claim},\n  KnotLab.R3Check.check c = true →\n    KnotLab.R3Check.Header c ∧\n      ∃ kind leftCtx rightCtx,\n        KnotLab.R3Check.CoreFacts c kind leftCtx rightCtx ∧\n          KnotLab.StateWiring.wiredBracket ⋯ (leftCtx ++ KnotLab.R3Check.sourceWord kind c.move.reverse ++ rightCtx) =\n              KnotLab.StateWiring.wiredBracket ⋯\n                (leftCtx ++ KnotLab.R3Check.targetWord kind c.move.reverse ++ rightCtx) ∧\n            KnotLab.SmoothingCheck.check c.beforeState = true ∧ KnotLab.SmoothingCheck.check c.afterState = true",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Header"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.reverse"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.check"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.left"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.right"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.and"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "Bool.and_eq_true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mp"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.trans"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.casesOn"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Header"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.reverse"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.checkCore_sound"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.context_invariance"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.instDecidableHeader"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.check"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.accepted_heights",
+      "theorem": true,
+      "type": "∀ {c : KnotLab.R3Check.Claim},\n  KnotLab.R3Check.check c = true →\n    ∃ kind,\n      c.move.heights = KnotLab.R3Check.heightList kind ∧ Function.Injective (KnotLab.SixPortLayers.heightRank kind)",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Fin"
+        },
+        {
+          "module": "Init.Data.Function",
+          "name": "Function.Injective"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heights"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.heightList"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.heightRank"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.casesOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.left"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.right"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.casesOn"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Fin"
+        },
+        {
+          "module": "Init.Data.Function",
+          "name": "Function.Injective"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.strands"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.after"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Header"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heightType"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heights"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.offset"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.orientation"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.reverse"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check_sound"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.heightList"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.heightRank"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.heightRank_injective"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.check"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.length"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "String"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.bracket_of_values",
+      "theorem": true,
+      "type": "∀ (word : List (KnotLab.MatchingStates.SignedCrossing 3)),\n  KnotLab.AnnularBraid.bracket { strands := 3, word := List.map Subtype.val word } ⋯ =\n    KnotLab.StateWiring.wiredBracket ⋯ word",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.AnnularBraid",
+          "name": "KnotLab.AnnularBraid.bracket"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.mk"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.casesOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mp"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mpr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.symm"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.casesOn"
+        },
+        {
+          "module": "Init.Data.Function",
+          "name": "Function.Injective"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Iff.mp"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Iff.mpr"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.AnnularBraid",
+          "name": "KnotLab.AnnularBraid.bracket"
+        },
+        {
+          "module": "KnotLab.AnnularStateSum",
+          "name": "KnotLab.AnnularBraid.bracket_eq_wiredBracket"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.mk"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.strands"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.checkedWord"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.checkedWord_values"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "KnotLab.AnnularStateSum",
+          "name": "KnotLab.StateWiring.wiredBracket.congr_simp"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instMembership"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.map"
+        },
+        {
+          "module": "Mathlib.Data.List.Basic",
+          "name": "List.map_injective_iff"
+        },
+        {
+          "module": "Init.Data.List.Lemmas",
+          "name": "List.mem_map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Membership.mem"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.property"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "Mathlib.Data.Subtype",
+          "name": "Subtype.val_injective"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.R3Check",
+      "name": "KnotLab.R3Check.bracket_of_check",
+      "theorem": true,
+      "type": "∀ {c : KnotLab.R3Check.Claim},\n  KnotLab.R3Check.check c = true →\n    ∃ (beforePositive : 0 < c.before.strands) (afterPositive : 0 < c.after.strands),\n      KnotLab.AnnularBraid.bracket c.before beforePositive = KnotLab.AnnularBraid.bracket c.after afterPositive",
+      "typeDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.AnnularBraid",
+          "name": "KnotLab.AnnularBraid.bracket"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.strands"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.after"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Init.Prelude",
+          "name": "And"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.casesOn"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.left"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "And.right"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Bool.true"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Decidable.decide"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mpr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.casesOn"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Exists.intro"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAppend.hAppend"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instSemiring"
+        },
+        {
+          "module": "KnotLab.AnnularBraid",
+          "name": "KnotLab.AnnularBraid.bracket"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.mk"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.strands"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.Diagram.word"
+        },
+        {
+          "module": "KnotLab.Braid",
+          "name": "KnotLab.Braid.GeneratorValid"
+        },
+        {
+          "module": "KnotLab.MatchingStates",
+          "name": "KnotLab.MatchingStates.SignedCrossing"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.after"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.afterState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.before"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.beforeState"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Claim.move"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.CoreFacts"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Header"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heightType"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.heights"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.offset"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.orientation"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.reverse"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.Move.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.bracket_of_values"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.check_sound"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.context_invariance"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.decodeKind"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.heightList"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.sourceWord"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.strandIds"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "KnotLab.R3Check.targetWord"
+        },
+        {
+          "module": "KnotLab.SixPortLayers",
+          "name": "KnotLab.SixPortLayers.MoveKind"
+        },
+        {
+          "module": "KnotLab.SmoothingCheck",
+          "name": "KnotLab.SmoothingCheck.check"
+        },
+        {
+          "module": "KnotLab.StateWiring",
+          "name": "KnotLab.StateWiring.wiredBracket"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "LT.lt"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Laurent",
+          "name": "LaurentPolynomial"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.instAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "List.length"
+        },
+        {
+          "module": "Init.Data.List.Basic",
+          "name": "List.map"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat.decLt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Option.some"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "String"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Subtype.val"
+        },
+        {
+          "module": "KnotLab.R3Check",
+          "name": "_private.KnotLab.R3Check.0.KnotLab.R3Check.diagram_eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAppendOfAppend"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instLTNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instOfNatNat"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "of_decide_eq_true"
+        }
+      ]
+    }
+  ]
+}

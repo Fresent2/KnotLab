@@ -1,0 +1,177 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 formal:verify
+> node scripts/formalize.mjs verify
+
+✔ [265/395] Built KnotLab.Braid (272ms)
+✔ [658/818] Built KnotLab.Certificates (294ms)
+✔ [1481/1524] Built KnotLab.TemperleyLieb (5.1s)
+✔ [1484/1524] Built KnotLab.FoxCoverage (1.1s)
+✔ [1487/1530] Built KnotLab.FoxDerivative (6.6s)
+✔ [1488/1530] Built KnotLab.GroupCourse (1.1s)
+✔ [1490/1530] Built KnotLab.TwoStrand (1.0s)
+✔ [1491/1530] Built KnotLab.Kauffman (1.2s)
+✔ [1492/1530] Built KnotLab.FoxAlexanderExamples (1.6s)
+✔ [1493/1533] Built KnotLab.FoxAlgebra (2.1s)
+✔ [1496/3028] Built KnotLab.Braid:c.o (111ms)
+✔ [1497/3028] Built KnotLab.Certificates:c.o (110ms)
+✔ [2797/3028] Built KnotLab.TemperleyLieb:c.o (126ms)
+✔ [2798/3028] Built KnotLab.TwoStrand:c.o (68ms)
+✔ [2905/3028] Built KnotLab.FoxDerivative:c.o (121ms)
+✔ [2965/3028] Built KnotLab.FoxAlgebra:c.o (196ms)
+✔ [2966/3028] Built KnotLab.Surgery (2.9s)
+✔ [2967/3028] Built KnotLab.FoxCoverage:c.o (87ms)
+✔ [2968/3028] Built KnotLab.SmoothingWeight (1.4s)
+✔ [2969/3028] Built KnotLab.BraidState (2.4s)
+✔ [2970/3028] Built KnotLab.Tangle (2.1s)
+✔ [2971/3028] Built KnotLab.SmoothingWeight:c.o (150ms)
+✔ [2972/3028] Built KnotLab.BraidState:c.o (118ms)
+✔ [2973/3028] Built KnotLab.Tangle:c.o (91ms)
+✔ [2974/3028] Built KnotLab.FoxDiagram (2.3s)
+✔ [2975/3028] Built KnotLab.TrefoilPresentation (2.0s)
+✔ [2976/3028] Built KnotLab.PeripheralAlgebra (1.4s)
+✔ [2977/3028] Built KnotLab.LocalSkein (1.8s)
+✔ [2978/3028] Built KnotLab.MatchingSurgery (1.0s)
+✔ [2979/3028] Built KnotLab.Gluing (2.2s)
+✔ [2980/3028] Built KnotLab.BraidMatching (2.1s)
+✔ [2981/3028] Built KnotLab.MatchingSurgery:c.o (99ms)
+✔ [2982/3028] Built KnotLab.Gluing:c.o (134ms)
+✔ [2983/3028] Built KnotLab.BraidMatching:c.o (128ms)
+✔ [2984/3028] Built KnotLab.FoxDiagram:c.o (1.1s)
+✔ [2985/3028] Built KnotLab.FiniteConnectivity (1.5s)
+✔ [2986/3028] Built KnotLab.FoxCheck (2.0s)
+✔ [2987/3028] Built KnotLab.MatchingConnectivity (1.4s)
+✔ [2988/3028] Built KnotLab.FiniteConnectivity:c.o (184ms)
+✔ [2989/3028] Built KnotLab.GluingPaths (1.9s)
+✔ [2990/3028] Built KnotLab.MatchingConnectivity:c.o (46ms)
+✔ [2991/3028] Built KnotLab.GluingPaths:c.o (72ms)
+✔ [2992/3028] Built KnotLab.FoxCheck:c.o (734ms)
+✔ [2993/3028] Built KnotLab.GluingClosure (1.5s)
+✔ [2994/3028] Built KnotLab.GluingClosure:c.o (51ms)
+✔ [2995/3028] Built KnotLab.FoxJson (1.9s)
+✔ [2996/3028] Built KnotLab.BraidGluing (1.9s)
+✔ [2997/3028] Built KnotLab.GluingPlanarity (2.1s)
+✔ [2998/3028] Built KnotLab.GluingIdentity (1.4s)
+✔ [2999/3028] Built KnotLab.GluingAssociativity (1.9s)
+✔ [3000/3028] Built KnotLab.BraidGluing:c.o (155ms)
+✔ [3001/3028] Built KnotLab.GluingPlanarity:c.o (149ms)
+✔ [3002/3028] Built KnotLab.GluingIdentity:c.o (106ms)
+✔ [3003/3028] Built KnotLab.GluingAssociativity:c.o (97ms)
+✔ [3004/3028] Built KnotLab.FoxJson:c.o (1.4s)
+✔ [3005/3028] Built KnotLab.VerticalStack (1.5s)
+✔ [3006/3028] Built KnotLab.VerticalStack:c.o (72ms)
+✔ [3007/3028] Built KnotLab.VerticalUnit (1.9s)
+✔ [3008/3028] Built KnotLab.VerticalUnit:c.o (82ms)
+✔ [3009/3028] Built KnotLab.MatchingStates (1.6s)
+✔ [3010/3028] Built KnotLab.MatchingStates:c.o (97ms)
+✔ [3011/3028] Built KnotLab.StateWiring (1.3s)
+✔ [3012/3028] Built KnotLab.StateWiring:c.o (257ms)
+✔ [3013/3028] Built KnotLab.MatchingAlgebra (3.6s)
+✔ [3014/3028] Built KnotLab.PortDiagram (2.7s)
+✔ [3015/3028] Built KnotLab.AnnularBraid (6.6s)
+✔ [3016/3028] Built KnotLab.PortDiagram:c.o (397ms)
+✔ [3017/3028] Built KnotLab.SmoothingCheck (1.8s)
+✔ [3018/3028] Built KnotLab.SixPort (6.9s)
+✔ [3019/3028] Built KnotLab.LessonExamples (1.6s)
+✔ [3020/3028] Built KnotLab.SmoothingCheck:c.o (441ms)
+✔ [3021/3028] Built KnotLab.AnnularStateSum (1.7s)
+✔ [3022/3028] Built Main (1.7s)
+✔ [3023/3028] Built Main:c.o (604ms)
+✔ [3024/3028] Built KnotLab.ClassicalCourse (4.3s)
+✔ [3025/3028] Built KnotLab.SixPortLayers (2.4s)
+✔ [3026/3028] Built knotcheck:exe (775ms)
+✔ [3027/3028] Built KnotLab (1.4s)
+Build completed successfully (3028 jobs).
+'KnotLab.Certificate.check_sound' depends on axioms: [propext]
+'KnotLab.TL.r2_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.TL.inverse_crossings_context' depends on axioms: [propext]
+'KnotLab.TwoStrand.invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Tangle.closeAgainst_through_eq_twoStrand_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Tangle.close_generator_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackDegree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.exteriorPartner_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.stackExteriorClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingSurgery.splice_noncrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalMatching_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.exteriorNoncrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalClosedWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.LoopMatching.stack_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.LoopMatching.stack_turnback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidGluing.turnbackStack_closedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Gluing.verticalMatching_identity_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingAlgebra.compose_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.MatchingAlgebra.basis_turnback_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.StateWiring.wiredBracket_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.localSmoothing_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.localSmoothing_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.smoothedCircleCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.globalPort_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.annularSkeleton_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.smoothedCircleCount_eq_annular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.PortDiagram.annularSkeletonEdges_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingCheck.portFit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingWeight.coefficients_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SmoothingCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.realize_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.bracket_eq_stateSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.bracket_eq_wiredBracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.wiredBracket_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.AnnularBraid.invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidMatching.loopCount_turnback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidState.universal_expansion_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.BraidState.universal_invariants_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.trefoil_wirtinger_iff' depends on axioms: [propext]
+'KnotLab.Surgery.trefoilAbelianEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.fillingQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.bezout_completion' depends on axioms: [propext, Quot.sound]
+'KnotLab.Surgery.hopfCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.singularHopfCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.slide_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.positive_curl_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.negative_curl_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.burau_braid_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.ClassicalCourse.seifert_reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Surgery.torus_commutator_iff' depends on axioms: [propext]
+'KnotLab.Surgery.peripheralQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxDerivative.groupDerivative_mul' depends on axioms: [propext, Quot.sound]
+'KnotLab.FoxDerivative.group_fundamental_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxDerivative.wirtinger_positive' depends on axioms: [propext, Quot.sound]
+'KnotLab.FoxDerivative.wirtinger_negative' depends on axioms: [propext, Quot.sound]
+'KnotLab.GroupCourse.reduced_representative_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.GroupCourse.presentedGroup_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlexanderExamples.figure_eight_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlgebra.derivative_freeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxAlgebra.determinant_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCoverage.unique_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxDiagram.presentation_port_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_arc_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.FoxCheck.check_port_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.TrefoilPresentation.exists_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.LocalSkein.braid_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.LocalSkein.mirror_braid_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.LocalSkein.closure_braid_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.left_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.right_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.positive_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.mirror_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.close_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPort.close_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.portLayer_eq_stateTerms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.heightRank_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.portExpansion_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.stateSum_context_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.wiredBracket_context_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.SixPortLayers.close_portExpansion_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KnotLab.Kauffman.positive_curl_normalization' depends on axioms: [propext, Quot.sound]
+'KnotLab.Kauffman.negative_curl_normalization' depends on axioms: [propext, Quot.sound]
+'KnotLab.Kauffman.circle_normalization' depends on axioms: [propext]
+'KnotLab.Kauffman.positive_curled_circle' depends on axioms: [propext, Quot.sound]
+'KnotLab.Kauffman.negative_curled_circle' depends on axioms: [propext, Quot.sound]
+'KnotLab.Kauffman.circle_sum_skein' depends on axioms: [propext, Quot.sound]
+Lean executable: 8 positive and negative certificate cases passed.
+Lean executable: 9 accepted smoothing states and 12 rejected changes.
+Actual Lean Fox CLI: 9 accepted, 33 rejected; executable SHA-256 b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f.
+Exported 479 declarations, including 293 theorems.

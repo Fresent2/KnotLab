@@ -1,0 +1,1542 @@
+{
+  "reviewedAt": "2026-12-04",
+  "reviewer": "Iteration06 AI证明执行代理；高风险条目另由独立AI代理交叉复核。不是外部专家评审或真人试教。",
+  "humanTrials": {
+    "teachers": 0,
+    "students": 0
+  },
+  "criteria": [
+    "保留输入包106个唯一ID、100个教学定理及6个单列实例，完整数学陈述逐字比较。",
+    "逐条核对定义域、假设、推导是否覆盖结论及反向/边界情形；不以证明字数作为完成判据。",
+    "完整自然语言推导可明确引用经典定理；注册表单独记录尚未在项目内完成的传递依赖。",
+    "A必须与实际审计类型同范围；B明确列出已形式化的特化和未覆盖的几何；大型提纲保持D。",
+    "人工数学依赖、学习前置、后续应用条件和Lean实际证明项依赖分别处理。",
+    "所有形式验证结论仍以固定Lean/Mathlib 4.24.0的实际构建、公理与源码哈希为正式证据。"
+  ],
+  "warning": "本文件重新统计既有人工编写审查条目及内容哈希；运行生成器本身不构成新的数学审稿。",
+  "baselinePath": "evidence/iteration-06/curriculum/baseline-theorems.json",
+  "proofSource": "data/knowledge/iteration-06/author-proof-reviews.py",
+  "summary": {
+    "registryRecords": 106,
+    "independentTeachingTheorems": 100,
+    "instanceRecords": 6,
+    "naturalComplete": 90,
+    "leanComplete": 48,
+    "dualComplete": 48,
+    "partialFormalization": 13,
+    "awaitingFormalization": 29,
+    "proofIncomplete": 10,
+    "byStatus": {
+      "A": 48,
+      "B": 13,
+      "C": 29,
+      "D": 10,
+      "E": 6
+    },
+    "dualCoveragePercent": 48,
+    "naturalProofsWithOpenDependencies": 4
+  },
+  "records": [
+    {
+      "id": "mirror",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "crossing-sign-reversal",
+        "state-expansion-order"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "71f75bcc4512110d1c007e06539909ed5976cddfa71ae73b26e285be6dac1867",
+      "assessment": "逐态交换A/B、保留圈数并反转writhe；自然推导完整，未形式化任意图镜像。"
+    },
+    {
+      "id": "r2-algebra",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "3e7a7b75f4dce0f09d6c3304585a878fdb22e38f3611d04e3940ccce3f0b7730",
+      "assessment": "分别计算贯通与回接坐标，显式使用ab=1及中央圈系数；完整匹配两股代数类型。"
+    },
+    {
+      "id": "r2-bracket",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "r2-algebra"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "161f271171456b14bf9aa74d696ed96b557373aa4131e90110075061fed8a024",
+      "assessment": "整数Laurent互逆单项式代入两股恒等式；四项展开包含内部圈项。"
+    },
+    {
+      "id": "certificate-splice",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e959b5a572106cd2457dc8c1df924e5b94d3ecb092a84e4416f9e8fd3553a684",
+      "assessment": "从布尔拼接接受提取take/drop分解及合法生成元，构造实际插入见证。"
+    },
+    {
+      "id": "certificate-sound",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "certificate-splice"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "2c8fb053d01c45e740cf13a7aacf1309563213eed91ca4894ceb27298a3a033b",
+      "assessment": "插入、消去两个分支均给正式关系；没有从多项式相同推断合法移动。"
+    },
+    {
+      "id": "r2-two-strand-bracket",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "r2-bracket"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "15c77329085f4e7cabc93b707bce5958f93f15f6d51952b594b42e00ec0efcc9",
+      "assessment": "仅两股正式闭包，逆交叉局部相等送入同一闭合线性评价。"
+    },
+    {
+      "id": "r2-two-strand-jones",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "r2-two-strand-bracket"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "cae84e398be5b9439261bf37d4dc44a8ad6654d92ec85d20541f6693870a60a3",
+      "assessment": "两股bracket保持加上逆对符号和零，得到同一个writhe校正因子。"
+    },
+    {
+      "id": "r2-two-strand",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "certificate-sound",
+        "r2-two-strand-jones"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "be3cc517245d45918f6735bba351f0834682e193aed11968e4d7972a1141bc5d",
+      "assessment": "以实际接受证书和两股条件合成可靠性、bracket及Jones等式。"
+    },
+    {
+      "id": "r2-exterior-closure",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "r2-bracket"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "2478597d9c2d6fbb2cb9ff4254da63942f78a418d52c7d44741f26d51fbf3dc6",
+      "assessment": "任意有限四端外部配对展开的双线性闭合；不冒充所有空间嵌入识别。"
+    },
+    {
+      "id": "seam-component-count",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "7d91877c5e35c0adacdaf1cb56af1bdb493dc57b1da3d3e80c0c6d715784faa0",
+      "assessment": "新补内部类/触边类的不交分类与压缩展开双射，含空边界情形。"
+    },
+    {
+      "id": "seam-boundary-partner",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "aa1d2f6258a17fe46c082dfe960f71e0e5e36c6d7017670df36f1ee0b372af63",
+      "assessment": "新补有限度1/2图路径必终止、唯一另一端点及反向追踪，推出无不动点对合。"
+    },
+    {
+      "id": "seam-planarity",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [
+        "seam-boundary-partner"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "704ca0a623846ca7a14f569f390f914ad42793c50c221b8e1ae50ad17cfb0fde",
+      "assessment": "新补相邻接缝两种剪接情形、无交叉细通道与连通关系限制，按宽度归纳。"
+    },
+    {
+      "id": "seam-bracket-weight",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 5,
+      "dependencies": [
+        "seam-component-count",
+        "seam-planarity"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "1a21f6c3195edae2335db3c996484ba2305167269e3368a4786e424cc05b3ab5",
+      "assessment": "圈数分解后分别处理自然数减一；非空闭包前提没有被省略。"
+    },
+    {
+      "id": "seam-associativity",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [
+        "seam-component-count",
+        "seam-planarity"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "08fb4531b124829c524eedc12e6cf98d78dfe671eb31d7e475a82b549680be29",
+      "assessment": "新补共同三层图、路径压缩不变及内部圈早/晚脱离的互斥穷尽计数。"
+    },
+    {
+      "id": "braid-layer-loops",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "6ae08acd6b3236a167e6e0e1ccebd481b94631f83d16a16cef168ea8682dabf7",
+      "assessment": "贯通/回接闭包的有限端点追踪；证明范围保持已定义的合法辫层。"
+    },
+    {
+      "id": "braid-turnback-square",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "ac6ccbf16e80a4e6d1ab981464b459ec3370487d96fbc2033d1d9628ada059ef",
+      "assessment": "重复回接精确形成一个内部圈，其他伙伴逐项保留。"
+    },
+    {
+      "id": "state-product-expansion",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "6df8b8f26266232ac7291bb06a3ec67a8add93438ae2056db28912a64d1fe987",
+      "assessment": "字长归纳与分配律枚举全部状态，重复配对的系数相加而不删状态。"
+    },
+    {
+      "id": "r2-universal-expansion",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [
+        "r2-algebra",
+        "certificate-sound",
+        "state-product-expansion"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "3aca7930745f29f4e19103c5705ef00f692e8cd06379a06b996e25b873bdac60",
+      "assessment": "新补非交换商代数逆对计算及固定前后文，最后调用接受证书的精确语义。"
+    },
+    {
+      "id": "matching-algebra",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 5,
+      "dependencies": [
+        "seam-planarity",
+        "braid-turnback-square"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "7f404ce1c1106c84716fdee22482aaecabf153582d31a6de45f92f6574bb91b9",
+      "assessment": "有限支撑线性延拓、圈指数加法与原配对结合律共同给代数乘法。"
+    },
+    {
+      "id": "annular-state-sum",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [
+        "state-product-expansion",
+        "seam-bracket-weight",
+        "matching-algebra"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "bf255d3340787b5a85c20317c596fd6ba444ed764016891767fca5157bfb6ca8",
+      "assessment": "新补状态项保乘、完整有限枚举和非零股数保证闭包圈数至少1。"
+    },
+    {
+      "id": "port-local-smoothing",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "655d736f71f5f2648d9047b8367dde67260c4dc19532e1075e0c7b6fd7bc4c2a",
+      "assessment": "正负交叉的实际四端口伙伴与指数约定逐项匹配；不只比较图形外观。"
+    },
+    {
+      "id": "port-circle-count",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "seam-component-count"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5894767cef65e3d57faf640f7dc6fa38a7fe653bb280c384f77d269341c4be3a",
+      "assessment": "新补连通关系限制与无端口类数两个必要前提；正式port类型允许非单射映射。"
+    },
+    {
+      "id": "port-annular-count",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "port-circle-count",
+        "port-local-smoothing"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "35812603d87204945481e7e2f8278fe47463a6f2f017f7bd53ae3a742fb6afab",
+      "assessment": "新补交叉内平滑、层间接缝及闭合边的恢复，再应用一般端口压缩公式。"
+    },
+    {
+      "id": "smoothing-state-check",
+      "status": "A",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 5,
+      "dependencies": [
+        "port-annular-count",
+        "port-local-smoothing"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "b930909f2c17c76ec7262d6c79948764c8aa94c7b6a40a9eea51f8315c081be5",
+      "assessment": "新补解析成功、全部端口对检查、独立圈、状态成员与精确贡献；范围只是一态。"
+    },
+    {
+      "id": "r2-annular",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "certificate-sound",
+        "r2-universal-expansion",
+        "matching-algebra"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "0a9360a997d045d2f3d51e76e45b6bec88a0fbe898a2faa7e90522f328847819",
+      "assessment": "合法全股数RII接受证书经代数实现和同一环带闭合保持不变量；未扩大到任意图。"
+    },
+    {
+      "id": "braid-r3",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "49fee56be1c110bed15fb909ca0d53308b62162456402a0301bca0c5aa274b67",
+      "assessment": "显式三股空间路径保持端点且无碰撞，投影交叉时刻交换；自然证明完整。"
+    },
+    {
+      "id": "braid-permutation-count",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "fadbb147c98ab3dfcd0b6b4cfb15a765ef0addcf1b33a92d6eb437aa661365bd",
+      "assessment": "闭包分支与端点置换循环实际双射，含固定点和空辫；删去不相关圈权前提。"
+    },
+    {
+      "id": "pd-relabeling",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [
+        "state-expansion-order"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e83c4115b7bdb1e9fbf6ecccb9d8262707c9f19ee5a0bf5adbf74507cb2c3576",
+      "assessment": "弧标签双射同时保留端口顺序、方向、上穿及独立圈，逐态构造图同构。"
+    },
+    {
+      "id": "state-expansion-order",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [
+        "extra-loop-normalization"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "3521e2b03707fc3cd1d435883ba032c91f9ff868762e16e408e0dcd579a3d734",
+      "assessment": "展开树叶与完整状态双射，权重和圈数由状态固定，给存在与唯一性。"
+    },
+    {
+      "id": "extra-loop-normalization",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "f0239b7386800fb4465c983712771015222d5e7bff48114092800855f8182281",
+      "assessment": "从单圈值1对非空圈数归纳，保持k-1指数；不非法求逆圈因子。"
+    },
+    {
+      "id": "smoothing-circle-change",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "005518f82cd0379ba8f7fba70e438a51e5a8cc19754c1749573bc03a44d7c0c4",
+      "assessment": "盘外平面性只允许两种无交错配对，明确数为m+1/m+2；删除检查器作为证明前提。"
+    },
+    {
+      "id": "crossing-sign-reversal",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 3,
+      "dependencies": [
+        "crossing-determinant-identity"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "7e780ddcd3390d0435cd25b4aebf797ad6aaa3d31e5908a43ec558a54e29c5bf",
+      "assessment": "行列式非零假设控制符号，单列反向及交换列完整；Lean仍只覆盖代数部分。"
+    },
+    {
+      "id": "curl-normalization",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 4,
+      "dependencies": [
+        "extra-loop-normalization",
+        "ri-normalization-compensation",
+        "writhe-regular-isotopy"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "0763b15fe6cec0c0ead6a18e90731168a1b66efc8612391110f14a7a8f236f00",
+      "assessment": "正负局部平滑因子与任意writhe补偿均处理；一般图RI解释仍未完整形式化。"
+    },
+    {
+      "id": "jones-chirality-test",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "mirror",
+        "jones-topological-invariance"
+      ],
+      "unprovedDependencies": [
+        "reidemeister-theorem"
+      ],
+      "statementPreserved": true,
+      "contentHash": "23b8a073962259b0d27a3e6d53e560ad0b578363ad733417863b9f558a2bdcd8",
+      "assessment": "不等不变量排除镜像等价；显式保留Jones/未完Reidemeister依赖及逆命题反例。"
+    },
+    {
+      "id": "burau-inverse-block",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5e4b1528050f77b1e8c2e64f8f0e576ebcde4bc842bc9389e2fecf474f65c202",
+      "assessment": "任意行向量正负更新双向复合恢复；一般维矩阵包装未在原Lean类型中。"
+    },
+    {
+      "id": "alexander-fixed-vector",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5fdd910012a048896a51caa56c5b5f641fd7b7c7b0310056bd876837878e183e",
+      "assessment": "逐块行和与乘积归纳证明全一向量固定，进而奇异；余子式识别另列D应用链接。"
+    },
+    {
+      "id": "alexander-unit-normalization",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "laurent-integer-units",
+        "alexander-knot-symmetry"
+      ],
+      "unprovedDependencies": [
+        "alexander-knot-symmetry",
+        "seifert-alexander-formula",
+        "covering-space-classification"
+      ],
+      "statementPreserved": true,
+      "contentHash": "d30e2e9483822555cd7b3b3300e910a325a19e77975eaa438a0959698264cbbf",
+      "assessment": "指数中心与在1处符号唯一性；Alexander互反/取值经典输入明确显示未闭合依赖。"
+    },
+    {
+      "id": "van-kampen",
+      "status": "C",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 6,
+      "dependencies": [
+        "free-group-universal-property",
+        "presentation-universal-property"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "814246c0a62815ef6616b346e945cb73bb98f267ce71c3fa3c65d24d1ccccb52",
+      "assessment": "新补开覆盖细分、辅助路径选择无关、同伦网格逐格核分析及泛性质双逆。"
+    },
+    {
+      "id": "abelianization-h-one",
+      "status": "C",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "2ff43d68856ea03e099dff6354265acd437736b4857bfe67fa780b23df7e8cb8",
+      "assessment": "新补闭路链映射、基点路径逆映射、二维边界消失与两次合成；不假定待证Hurewicz。"
+    },
+    {
+      "id": "meridian-longitude",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 4,
+      "dependencies": [
+        "mayer-vietoris-sequence"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "198a5aef84cc134fdf75d16757f9990bf7ccaecb90aa2e5ac21124a47ce1b4fe",
+      "assessment": "Mayer–Vietoris同构限制到经线核给外部H1及首选纬线；Lean仅整数映射部分。"
+    },
+    {
+      "id": "wirtinger-presentation",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "van-kampen",
+        "presentation-universal-property"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "3b7ed0d3923decfec17493e8259da180089073ffdbfec7a78f7f17ebc1ef0a05",
+      "assessment": "几何桥弧/下穿通道路线仍缺完整开集和关系核识别；保留D并链接van Kampen。"
+    },
+    {
+      "id": "trefoil-group",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 3,
+      "dependencies": [
+        "presentation-universal-property",
+        "wirtinger-presentation"
+      ],
+      "unprovedDependencies": [
+        "wirtinger-presentation"
+      ],
+      "statementPreserved": true,
+      "contentHash": "c274451e1ebb71d263938753622d88098b4dc87561e6b7e4d75ef10d2db39e8e",
+      "assessment": "可逆关系消元完整，但补空间群识别仍用Wirtinger D；本轮补上这一可跳转依赖。"
+    },
+    {
+      "id": "trefoil-abelianization",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5eed080622fbd629df9eb2cd1f3b582db790d4c1d1565d86eaf18e93646a20f7",
+      "assessment": "总指数的核、满射及逆映射给整数关系商；不把它当一般几何Hurewicz证明。"
+    },
+    {
+      "id": "primitive-slope",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 5,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9e1d283983c220de3f3957d0583f4a07193b8ea9d3c5ab139f402567917d6319",
+      "assessment": "Bézout补基与共同变号匹配整数Lean类型；额外嵌入论证在独立B条目区分。"
+    },
+    {
+      "id": "surgery-group",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "van-kampen",
+        "primitive-slope",
+        "solid-torus-fundamental-group",
+        "torus-fundamental-group"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9d0cb7e9b95fe77647d4fa3023e9a71601840102f4b5612d20dbe8bb3a5f6126",
+      "assessment": "领圈明确满足van Kampen开覆盖/连通假设，新核心可逆消去给正规商，无外围单射要求。"
+    },
+    {
+      "id": "surgery-homology",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 6,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e47eaa7580c4f8279f6c1765d78f3790a903f3e32bfd7b5afad240f4ee74a4af",
+      "assessment": "显式已知外部同调/纬线零像下的整数循环商；零与负分子边界都包含。"
+    },
+    {
+      "id": "linking-matrix",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "mayer-vietoris-sequence",
+        "meridian-longitude",
+        "surgery-group",
+        "integer-presentation-abelianization"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5e17aa8fa6594b1b3886dfe8ac86ead0a5f1d6524806465195d36a8f626469ad",
+      "assessment": "补强多边界Mayer–Vietoris核计算、链接数对偶坐标与逐个填充的列关系余核。"
+    },
+    {
+      "id": "surgery-trace",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "19c2a402db1a78ecfcc7fa17e7f6d3be79bac2d9744837cb33e920ab1acdfee7",
+      "assessment": "边界替换与二柄核心交数仍只是路线；横截代表、自交与完整几何识别保持D。"
+    },
+    {
+      "id": "handle-slide",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "8fcf1011874ced7c4c03062d103c7535ec3a2befab1a72691e94a97208d50d24",
+      "assessment": "一般整数k的合同矩阵与整数逆明确；不从矩阵恒等式推出几何滑动带存在。"
+    },
+    {
+      "id": "fox-product-rule",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 2,
+      "dependencies": [
+        "fox-free-cancellation"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "4dfb646fa40bd20d3840ff2bfc75bb5d0aa0c52b08f58ca0867dee5085e11a99",
+      "assessment": "前缀和按拼接分段给非交换乘积及逆元；依赖独立自由消去，Lean只交换化。"
+    },
+    {
+      "id": "fox-fundamental-identity",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 2,
+      "dependencies": [
+        "fox-product-rule"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "909db304a6ffba522b1d337f1bf36a22b9ac6602b70b7cf27c21c8f754aaa497",
+      "assessment": "按有序前缀差望远镜求和，负字母处理保留乘法次序；Lean特化边界明确。"
+    },
+    {
+      "id": "fox-wirtinger-row",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "abelianized-fox-generator-rules",
+        "abelianized-fox-product-rule"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "bcea3f8044078a7008092d242e4b8fe200a03a76f973cdf7197f765e085d57df",
+      "assessment": "正负关系逐位置贡献，重复标签相加；完整匹配任意同名生成元Lean公式。"
+    },
+    {
+      "id": "alexander-cofactor-theorem",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 2,
+      "dependencies": [
+        "alexander-cover-chain-model",
+        "alexander-boundary-kernel-basis",
+        "fox-relator-consequence",
+        "wirtinger-redundant-relation"
+      ],
+      "unprovedDependencies": [
+        "alexander-cover-chain-model",
+        "wirtinger-presentation",
+        "covering-space-classification",
+        "wirtinger-redundant-relation"
+      ],
+      "statementPreserved": true,
+      "contentHash": "d81407cd71db78b0097f13b32d07af45196307a7a5da5842c52e109013b325b1",
+      "assessment": "标准图的几何呈示、覆盖边界及平面冗余尚未全部建立；保持D且依赖逐项可见。"
+    },
+    {
+      "id": "abelianized-fox-generator-rules",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "1a19a05c61b8e42347c0b9d7354515c4ab87392e318f0f678a9935b40f00a961",
+      "assessment": "空字、正字母、负字母三种一般类型，未假设标签互异。"
+    },
+    {
+      "id": "abelianized-fox-product-rule",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "abelianized-fox-generator-rules",
+        "fox-free-group-descent"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "71d6503ec4b9edd4026bb9fe2c0851a0a9728da46cb3fe75e047c7093c42e557",
+      "assessment": "字级递归及自由群商归纳，正式对象是Mathlib.FreeGroup而非仅预设字。"
+    },
+    {
+      "id": "abelianized-fox-free-cancellation",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "abelianized-fox-generator-rules"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "78e3002fccd7c8cf737d6d7643d7833b3a131fe1aaeee79ef6e87c805a4289b7",
+      "assessment": "两种相邻逆对、后缀前缀与任意上下文都处理，完整匹配实际消去定理。"
+    },
+    {
+      "id": "fox-free-group-descent",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "abelianized-fox-free-cancellation"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "ecfbe4bce8328e43581e021ff54efb0a6bd3d71910e9b72c901df213666d13fa",
+      "assessment": "尊重生成消去关系后经Quot.lift，涵盖其对称传递闭包。"
+    },
+    {
+      "id": "abelianized-fox-inverse-rule",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "abelianized-fox-product-rule"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "01d99aa51290e1418831c5913f357f9e9a6fff58ad349b5f949510ba74b3b7aa",
+      "assessment": "在g逆乘g上使用已证明乘积式，移项给精确前缀与负号。"
+    },
+    {
+      "id": "abelianized-fox-fundamental-identity",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "fox-free-group-descent",
+        "abelianized-fox-product-rule"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "140549f6803567d6d490e45340a30180a749f6f95c773851f55a25afc174bec5",
+      "assessment": "有限全部生成元求和、正负字母、字长归纳及商归纳均有明确步骤。"
+    },
+    {
+      "id": "fox-row-sum-zero",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [
+        "fox-wirtinger-row"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9df4fe0c9d0a7f09e87ec4370582f6c9e9da725585adc0cd7134da4af0745601",
+      "assessment": "有限列基向量和为1后线性合并；同名列不影响证明。"
+    },
+    {
+      "id": "smoothing-state-count",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "4cbdf743bd5f5e74ac9566278aa2a236ecf9307b2383384034fb3b074f60bfa2",
+      "assessment": "全部编号交叉的函数集合，归纳/有限函数基数给2^n；同权状态不混同。"
+    },
+    {
+      "id": "opposite-port-involution",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 2,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "4a02cd4f7c403c45984e1bcfc6ecaea479f0a414ecbaa14ffb982e0bbc836f84",
+      "assessment": "四个有限端口全量枚举覆盖完整定义域，非从少数未穷尽样本推一般结论。"
+    },
+    {
+      "id": "crossing-determinant-identity",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9ba65b2ac27d1f102322b704cd3a4176b2f140a2bc9266892a4871d3740cfc80",
+      "assessment": "任意交换环二维双线性展开；不声称浮点交点判定已形式化。"
+    },
+    {
+      "id": "ri-normalization-compensation",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "4c3390fcf74b3f4ca0f1081d43dd63f4440256e3cdbaadc1bf9253e5141506ff",
+      "assessment": "任意整数writhe与任意Laurent输入，正负因子互逆；局部几何另列。"
+    },
+    {
+      "id": "burau-braid-relation",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e8810e239bb65943a7fd426b2020076472a82a357cfa0e52964a6630a2967ee5",
+      "assessment": "三阶一般参数矩阵九项同一多项式，保留非交换矩阵乘法次序。"
+    },
+    {
+      "id": "seifert-determinant-reciprocity",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 2,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "faffbcc307f2daedbac8c613cb544205fa9eb2e7b8657de2e24a054ad6772e90",
+      "assessment": "矩阵转置、数乘行列式和tu=1给任意阶代数式；不等于真实结的互反定理。"
+    },
+    {
+      "id": "fox-free-cancellation",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "eee457f5b651a5a25e482c0894eb6e671d1f67dbe4b2534a220816b2f54caa63",
+      "assessment": "两种逆对在完整非交换群环逐项抵消并下降；删除对乘积定理的循环前提。"
+    },
+    {
+      "id": "reidemeister-theorem",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "braid-r3"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5942e2bbbf48ba97faf7e979cb5d9252782bfa8230839776c874927b6bed6d33",
+      "assessment": "补四步路线，明确相对一般位置、有限奇异事件及局部环境同痕延拓尚缺；保持D。"
+    },
+    {
+      "id": "jones-topological-invariance",
+      "status": "B",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 4,
+      "dependencies": [
+        "state-expansion-order",
+        "r2-exterior-closure",
+        "bracket-r3-invariance",
+        "curl-normalization",
+        "reidemeister-theorem"
+      ],
+      "unprovedDependencies": [
+        "reidemeister-theorem"
+      ],
+      "statementPreserved": true,
+      "contentHash": "a2812a1433d8be659b851e1c88361d97b4e0e1017a9cd697e4ebd85f1ec135bb",
+      "assessment": "新补四类变化及两种RI后沿Reidemeister序列传递；经典Reidemeister仍D可直接跳转。"
+    },
+    {
+      "id": "bracket-r3-invariance",
+      "status": "B",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 6,
+      "dependencies": [
+        "r2-exterior-closure",
+        "seam-planarity",
+        "state-expansion-order"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "a113acfaddb46f182a3ca99ba15c476560717473bfdbef80502e7b72a5654aa1",
+      "assessment": "新补六端配对、efe全路径、八项展开、六种合法高度型和任意外部线性闭合；Lean局部部分B。"
+    },
+    {
+      "id": "burau-alexander-closure",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "burau-inverse-block",
+        "burau-braid-relation",
+        "alexander-cover-chain-model"
+      ],
+      "unprovedDependencies": [
+        "alexander-cover-chain-model",
+        "wirtinger-presentation",
+        "covering-space-classification"
+      ],
+      "statementPreserved": true,
+      "contentHash": "8c8e8d32bce655bb190e3b930c72ea6d885137eca334161ba5d6e9fc6deee5e3",
+      "assessment": "补作用/覆盖/比例/闭包独立性的路线，未用有限Fox对照冒充拓扑识别；保持D。"
+    },
+    {
+      "id": "seifert-alexander-formula",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [
+        "covering-space-classification",
+        "regular-cover-deck-group",
+        "seifert-circle-band-euler"
+      ],
+      "unprovedDependencies": [
+        "covering-space-classification"
+      ],
+      "statementPreserved": true,
+      "contentHash": "bfbd62b5ed2c3615f86f609a249c2b8012aff8a26fa58a4e8d1094dec6aba8aa",
+      "assessment": "补切开曲面、无限覆盖及两侧推离矩阵的明确待证步骤；真实几何输入仍D。"
+    },
+    {
+      "id": "alexander-knot-symmetry",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "seifert-alexander-formula",
+        "seifert-determinant-reciprocity",
+        "laurent-integer-units"
+      ],
+      "unprovedDependencies": [
+        "seifert-alexander-formula",
+        "covering-space-classification"
+      ],
+      "statementPreserved": true,
+      "contentHash": "a8692bf8dfb55e6c3e9129cafbfb60b109ed29bb3165e6e7e36dc5e9afbdc92b",
+      "assessment": "区分已证偶数阶矩阵互反与缺失Seifert公式/曲面辛交叉配对；仍D。"
+    },
+    {
+      "id": "smith-cokernel-decomposition",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9cd5c047efada062e61b174654c8448b036fd5b8961911f738dcd99e1fed6f99",
+      "assessment": "在已给定幺模分解前提下构造两次商同构和对角分解；不宣称Smith存在性已证明。"
+    },
+    {
+      "id": "integer-presentation-abelianization",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "presentation-universal-property"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5b568eda4773e59a2159fbdbcd7e7540f5c63d0cab5ce55706ee869c3529f555",
+      "assessment": "自由交换群泛性质及正规闭包指数像，双向生成元同态给完整商同构。"
+    },
+    {
+      "id": "primitive-torus-embedding",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 3,
+      "dependencies": [
+        "primitive-slope"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "f018d350b0d94d409880e4e976abe4fe7f3e0d16d12f25e112140190082ff0ad",
+      "assessment": "Bézout排除提前返回、紧Hausdorff单射成嵌入、非互素反例；Lean只整数部分。"
+    },
+    {
+      "id": "torus-fundamental-group",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "van-kampen"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e058d316488305b8d45e4fa1fc58373092d702513dadc23ef43169bf6136c731",
+      "assessment": "补穿孔正方形与小盘开覆盖，交集生成元的交换子像及Z²双向同态。"
+    },
+    {
+      "id": "solid-torus-fundamental-group",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 2,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "45996cc18be70d32a6bc408acbcaff24a3120b48673eeb242f9ba81335b0040a",
+      "assessment": "显式产品形变收缩和经线填充圆盘；基本群同伦不变性用途清楚。"
+    },
+    {
+      "id": "wirtinger-redundant-relation",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "wirtinger-presentation",
+        "presentation-universal-property"
+      ],
+      "unprovedDependencies": [
+        "wirtinger-presentation"
+      ],
+      "statementPreserved": true,
+      "contentHash": "cbf999056a3379f1a774396be9dbaa01025d7d68634f89ab9edd72b31e764a34",
+      "assessment": "补关系共轭乘积路线并列出尚未构造的几何身份；保持D，不用行和代替。"
+    },
+    {
+      "id": "jones-knot-exponent-integrality",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 2,
+      "dependencies": [
+        "smoothing-circle-change"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "407e4e1f3fe5c8344153556f21ffd96d60ceea614b3514bd0528c2d492c939f8",
+      "assessment": "单次平滑模4差为0，再由有向平滑分支奇偶性确定指数余类。"
+    },
+    {
+      "id": "invariant-separation",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "e56bdc550ee15b45b4dff1922a9b78649ab6ae0c82fd01a877d717341c9f4eb4",
+      "assessment": "保持性作为显式独立假设，反证只用函数值矛盾，证明与Lean范围一致。"
+    },
+    {
+      "id": "dehn-surgery-homology",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 3,
+      "dependencies": [
+        "meridian-longitude",
+        "surgery-group",
+        "abelianization-h-one",
+        "surgery-homology"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "fc7aa61fb6f67f97af3ba3361d469fd618e962f6dccc42628fd51aed89dc107c",
+      "assessment": "外部H1、正规填充、第一Hurewicz及循环商的完整自然推导；拓扑Lean链仍缺。"
+    },
+    {
+      "id": "meridian-filling-sphere",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "05669ca6c7e1727d931e1118e7c0a9917e69e0905cfddec85a281ca19e7d485e",
+      "assessment": "明确恢复原管状邻域，补充纬线差异由实心环面内扭转延拓吸收。"
+    },
+    {
+      "id": "unknot-zero-surgery",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "meridian-filling-sphere"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "bbac0d64fea4611bcede941d7ae298d01c430f8b6ff31960930e6bd589808b8a",
+      "assessment": "两个实心环面产品粘合直接给S²×S¹，并调用经线扭转延拓控制代表选择。"
+    },
+    {
+      "id": "mayer-vietoris-sequence",
+      "status": "C",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 7,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "6134853e761ac0cf143a038e469825e13946285ae1fdf5055b9b9543eda16100",
+      "assessment": "新补支撑保持细分链同伦、小链同调双向、真实短正合列、连接映射、三处正合及自然性。"
+    },
+    {
+      "id": "covering-space-classification",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 4,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "356ad5bbceacfdec2064f03ecb512b3ce1e2a824bfd720c53351f3bf087297cb",
+      "assessment": "补路径类拓扑基、均匀覆盖、双向同构和共轭分类的待证路线；保持D。"
+    },
+    {
+      "id": "regular-cover-deck-group",
+      "status": "C",
+      "previousStatus": "D",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 6,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "9e69fb8e67665972a5746bd83017c88cf37f17b2daed7a7a84ffb455e192a889",
+      "assessment": "新补提升、右陪集Hg纤维、正规化子条件、连续延拓与群律；给定覆盖不需分类存在性。"
+    },
+    {
+      "id": "seifert-circle-band-euler",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 5,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "8e33eac9cd8ed5cf43e35204a60479042a2cf6f23f3515bd583721590af22370",
+      "assessment": "盘/带Euler计数、带边界亏格公式、生成树基本循环独立生成；不声称最小结亏格。"
+    },
+    {
+      "id": "fox-certificate-soundness",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 7,
+      "dependencies": [
+        "abelianized-fox-free-cancellation",
+        "abelianized-fox-product-rule"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "74d560ce3de107cc5948d2fe6e4e5c2ede45268700aed5b55db5bbe843c3fc73",
+      "assessment": "覆盖地址唯一性、Laurent列表语义、自由群Fox及Laplace行列式，接受推出完整代数结论。"
+    },
+    {
+      "id": "trefoil-presentation-equivalence",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 5,
+      "dependencies": [
+        "presentation-universal-property"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "6145b3bc09b60f3a25f69ff479c3b908a06a46dd6c8abd04563efd594714e7ce",
+      "assessment": "两个实际PresentedGroup逐关系下降、双向同态与生成元上的复合恒等；几何识别另列。"
+    },
+    {
+      "id": "free-word-normal-form",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "87d42ddb9c8f2fc88213fdb5bd11d58a338456091d1c28e947b5361e541c1698",
+      "assessment": "约化栈读逆对恢复的两种情况控制所有消去顺序，终止性和唯一性都证明。"
+    },
+    {
+      "id": "free-group-universal-property",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "93944ddb094e7e6986aa6b348342ff1c85cb69bf27dc0f68d5324a6530d68e74",
+      "assessment": "逐字评价尊重逆对消去，下降成同态，生成元像强制唯一性。"
+    },
+    {
+      "id": "presentation-universal-property",
+      "status": "A",
+      "previousStatus": "A",
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "proofSteps": 1,
+      "dependencies": [
+        "free-group-universal-property"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "80c93f00990edb8d8e7b4914383f99a715804311e6dbe2b79060b57be4ce3421",
+      "assessment": "自由延拓、正规闭包进核、商映射良定义及唯一性；补实际自由群定理依赖。"
+    },
+    {
+      "id": "ambient-isotopy-complement-homeomorphism",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "f80ee9faa190d8a7cd0bf08f89ba6e87a566db5c4f70b30a85ab38c85ccf5e0a",
+      "assessment": "限制映射与限制逆均落在补空间且连续；不推断反向补空间识别。"
+    },
+    {
+      "id": "writhe-regular-isotopy",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 2,
+      "dependencies": [
+        "crossing-sign-reversal"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "48b00cf466ea5a738b23ea3af4b49ef556889c2c10fb8f2a72117226845a3608",
+      "assessment": "RI新增一符号，RII成对反号，RIII按三对股追踪横截行列式不变。"
+    },
+    {
+      "id": "alexander-cover-chain-model",
+      "status": "D",
+      "previousStatus": "D",
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "proofSteps": 1,
+      "dependencies": [
+        "wirtinger-presentation",
+        "abelianization-h-one",
+        "fox-fundamental-identity",
+        "covering-space-classification",
+        "regular-cover-deck-group"
+      ],
+      "unprovedDependencies": [
+        "wirtinger-presentation",
+        "covering-space-classification"
+      ],
+      "statementPreserved": true,
+      "contentHash": "1b2df06397e9d46d278bbd5a637197f263cd0970e244bc9c35cc966013caf6c9",
+      "assessment": "H1/甲板链已有新基础，但Fox胞腔边界与真实补空间相容仍缺；保持D。"
+    },
+    {
+      "id": "alexander-boundary-kernel-basis",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "b3946f35943f09aa651b4f8a73db55cf85a8f40997be2ef80b346ef34bacfe23",
+      "assessment": "消去非零t-1而不求其逆，坐标给差基生成与独立，包含n=1空基。"
+    },
+    {
+      "id": "fox-relator-consequence",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 3,
+      "dependencies": [
+        "fox-product-rule",
+        "fox-free-cancellation"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "3dcba1dfb47798ccee9fb41f181772e6ad69415ef333ff56bc36f38bc3274a47",
+      "assessment": "重写为一般正规闭包假设下的共轭/逆关系线性组合；Wirtinger几何仅后续应用条件。"
+    },
+    {
+      "id": "laurent-integer-units",
+      "status": "C",
+      "previousStatus": "C",
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "proofSteps": 1,
+      "dependencies": [],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "869014d2d901427ec097c41a2c44926ed3408abc3d79ac41bcbba65b2d6dfa90",
+      "assessment": "最高最低支撑相加逼迫宽度零，整数系数互逆只能±1；完整双向论证。"
+    },
+    {
+      "id": "wirtinger-abelianization",
+      "status": "B",
+      "previousStatus": "B",
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "proofSteps": 1,
+      "dependencies": [
+        "integer-presentation-abelianization"
+      ],
+      "unprovedDependencies": [],
+      "statementPreserved": true,
+      "contentHash": "5b5c404c3aec205af098c359d1005105df0bb931a953cd910197bdabfe65eadf",
+      "assessment": "单分支下穿循环传播所有经线类，总指数映射排除额外有限阶；Lean仅局部交换化。"
+    }
+  ]
+}

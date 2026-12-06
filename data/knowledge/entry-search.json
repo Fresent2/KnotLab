@@ -1,0 +1,962 @@
+{
+  "projection": {
+    "aliases": [
+      "正则投影",
+      "顶投影",
+      "一般位置",
+      "generic projection",
+      "上下穿"
+    ],
+    "use": "从空间闭辫取得可用于读取 PD 编码或做平滑的平面纽结图。",
+    "example": "载入平凡纽结并切到侧投影，可以触发退化提示。返回 XY 顶投影后可读出一个无交叉圆环。"
+  },
+  "pd": {
+    "aliases": [
+      "PD",
+      "PD code",
+      "平面图编码",
+      "入射下穿",
+      "四元组",
+      "旋转系统"
+    ],
+    "use": "把平面图的交叉和有向弧接到平滑与闭环计算。",
+    "example": "三叶结的 $C_{2}$ 先读入射下穿弧，再读后三端，得到 (1, 5, 2, 4)。单独的无交叉平凡纽结需要一个独立圈记录。"
+  },
+  "braid": {
+    "aliases": [
+      "闭合辫",
+      "辫词",
+      "闭辫",
+      "braid closure",
+      "分支数",
+      "循环分解"
+    ],
+    "use": "从辫词直接数链环分支，设计闭包，并为环带接线或 Burau 矩阵提供同一个输入。",
+    "example": "两股 $[1,1]$ 的置换是恒等，正 Hopf 链环因此有两个分支。两股 $[1,1,1]$ 有一个循环。"
+  },
+  "smoothing": {
+    "aliases": [
+      "平滑",
+      "A平滑",
+      "B平滑",
+      "状态选择",
+      "skein",
+      "端口重接"
+    ],
+    "use": "把一个交叉拆成两个带权接法，借由闭合圈数算出 bracket 的单态贡献。",
+    "example": "三叶结只把 $C_{2}$ 从 $A$ 改成 $B$，得到 AAA 的两个圈与 ABA 的一个圈。"
+  },
+  "bracket": {
+    "aliases": [
+      "括号多项式",
+      "Kauffman 括号",
+      "bracket",
+      "状态和",
+      "态和",
+      "δ",
+      "delta",
+      "Laurent"
+    ],
+    "use": "算出当前图的 bracket，用于 Jones 归一化及合法 RII 前后计算的交叉核对。",
+    "example": "三叶结的八态相加为 $-A^{5}-A^{-3}+A^{-7}$。一个无交叉圆环只有空状态，其权重为 1。"
+  },
+  "writhe": {
+    "aliases": [
+      "writhe",
+      "扭数",
+      "扭转数",
+      "交叉正负",
+      "w(D)",
+      "符号和"
+    ],
+    "use": "为 Jones 的 writhe 校正提供整数指数，并检查 RII 的归一化因子为什么保持。",
+    "example": "正三叶结 $w=3$，镜像三叶结 $w=-3$。一次合法 RII 插入不改原来的和。"
+  },
+  "jones": {
+    "aliases": [
+      "Jones",
+      "Jones polynomial",
+      "琼斯多项式",
+      "归一化",
+      "writhe 校正",
+      "分数指数"
+    ],
+    "use": "从有向图计算 Jones，并可借助经典不变性以不同系数区分部分结或镜像。",
+    "example": "正三叶结 $w=3$，校正因子为 $-A^{-9}$，换元后 $V(t)=t+t^{3}-t^{4}$。可和镜像逐项比较。"
+  },
+  "mirror": {
+    "aliases": [
+      "镜像",
+      "手性",
+      "mirroring",
+      "变量取逆",
+      "t逆",
+      "A逆",
+      "镜像三叶结",
+      "Jones mirror"
+    ],
+    "use": "在经典 Jones 不变性的适用范围内，用反演前后不同的 Jones 多项式证明某些结具有手性。",
+    "example": "正三叶结的 $t^{1}$ 系数是 1，镜像的相同系数为 0。两者的 Jones 不同，经典理论可据此区分这对镜像。"
+  },
+  "r2-step": {
+    "aliases": [
+      "R2",
+      "RⅡ",
+      "RII",
+      "第二类变换",
+      "插入逆交叉",
+      "消去逆交叉",
+      "Reidemeister II"
+    ],
+    "use": "指定何时能在有向闭辫窗口合法插入或消去逆交叉，并作为证书检查的目标关系。",
+    "example": "在 $[1,1,1]$ 的第一个位置前插入 $1,-1$，得到 $[1,-1,1,1,1]$。该窗口可反向消去。"
+  },
+  "tl": {
+    "aliases": [
+      "Temperley–Lieb",
+      "Temperley Lieb",
+      "TL",
+      "贯通",
+      "回接",
+      "配对乘法",
+      "E²"
+    ],
+    "use": "用两项 Laurent 系数记两股窗口，为互逆交叉抵消提供可计算的乘法。",
+    "example": "回接接贯通仍是回接，只有两个回接相接会增加 $\\delta$ 因子。"
+  },
+  "r2-algebra": {
+    "aliases": [
+      "逆权重",
+      "inverse_crossings",
+      "互逆展开",
+      "交换环",
+      "局部抵消",
+      "ab=1"
+    ],
+    "use": "把局部消去归结为任意交换环中的恒等式，并给 Laurent 特化提供通用证明。",
+    "example": "令 $a=A$、$b=A^{-1}$，就能直接得到 RII 局部 Laurent 恒等式。"
+  },
+  "r2-bracket": {
+    "aliases": [
+      "r2_laurent",
+      "R2",
+      "RⅡ",
+      "RII",
+      "Reidemeister II",
+      "第二类变换",
+      "消去逆交叉",
+      "Laurent 恒等式",
+      "局部恒等式"
+    ],
+    "use": "在能合法消去逆交叉的窗口先化简局部展开，然后与相同的四端外部闭合。",
+    "example": "三叶结插入一对合法逆交叉后可枚举 32 个状态。先把局部对化为贯通，再与相同外部接回，只需按原图的 8 个状态求得同一个 bracket。"
+  },
+  "certificate": {
+    "aliases": [
+      "核验器",
+      "check",
+      "证书 JSON",
+      "R2",
+      "RII 检查",
+      "组合核验"
+    ],
+    "use": "为用户导入或在图上做出的 RII 操作重建组合见证，并发现错误的方向、边界与长侧辫词。",
+    "example": "短词 $[1]$ 在位置 0 插入 $[1,-1]$ 时应得到 $[1,-1,1]$。把长词误报为 $[1,1,1]$ 会得到拒绝。"
+  },
+  "certificate-splice": {
+    "aliases": [
+      "checkInsert_sound",
+      "拼接证明",
+      "RII 插入",
+      "take drop"
+    ],
+    "use": "把检查器的相等比较桥接到数学上的 RII 插入，为消去证明提供可反用的见证。",
+    "example": "$P=[1]$、$Q=[1,1]$、$g=1$ 时，长侧必须是 $[1,1,-1,1,1]$。只有核对到整条相同的词，才依此证明得到插入。"
+  },
+  "certificate-sound": {
+    "aliases": [
+      "check_sound",
+      "证书正确性",
+      "证书可靠性",
+      "Reidemeister II",
+      "第二类变换",
+      "消去逆交叉",
+      "本次证书"
+    ],
+    "use": "由实际通过核验的证书推出两侧辫词之间的 RII 步骤，再将该步骤传给保持性定理。",
+    "example": "在历史中打开三叶结 $3\\to 5$ 的证书并提交 Lean。得到接受后，可点击当前环带闭包定理，查看为何该实例满足它的前提。"
+  },
+  "r2-two-strand-bracket": {
+    "aliases": [
+      "bracket_of_step",
+      "两股 bracket",
+      "两股环带闭包",
+      "交换子"
+    ],
+    "use": "比较两股辫在一次合法 RII 前后的 bracket，并作为两股 Jones 保持性的输入。",
+    "example": "在正三叶结辫词中加一对逆交叉后，闭包的 bracket 仍为 $-A^{5}-A^{-3}+A^{-7}$。"
+  },
+  "r2-two-strand-jones": {
+    "aliases": [
+      "jones_of_step",
+      "两股 Jones",
+      "RII 归一化",
+      "两股不变量"
+    ],
+    "use": "把一次两股 RII 对 bracket 的保持性转成对归一化 Jones 的保持性。",
+    "example": "正三叶结的每次合法 RII 插入使交叉数加二，$w$ 保持为 3，故 Jones 归一化因子不变。"
+  },
+  "r2-two-strand": {
+    "aliases": [
+      "TwoStrand.invariants_of_check",
+      "两股证书",
+      "两股 RII"
+    ],
+    "use": "从一次具体的本机两股证书接受回执推出模型中的两个保持性结论。",
+    "example": "两股三叶结的 $3\\to 5$ 操作适用这条直接证明。三股证书请用任意股数版本。"
+  },
+  "boundary-matching": {
+    "aliases": [
+      "边界匹配",
+      "对合",
+      "noncrossing matching",
+      "无交错",
+      "tangle"
+    ],
+    "use": "用可比较的有限端点配对保存开放平滑态，以便合并同类项和做局部拼接。",
+    "example": "四端口的贯通和回接是合法状态。交错的两个对径配对无法作为该圆盘内的无交叉平滑态。"
+  },
+  "matching-closure": {
+    "aliases": [
+      "loopCount",
+      "closeAgainst",
+      "配对闭合",
+      "闭合圈数",
+      "boundary closure"
+    ],
+    "use": "把带边界的展开转成闭包的多项式，并解释两股闭合评价 $\\delta x+y$ 的来源。",
+    "example": "外部取同侧贯通，内部的 xI 贡献 $\\delta x$，yE 贡献 $y$，因此线性闭合等于 $\\delta x+y$。"
+  },
+  "r2-exterior-closure": {
+    "aliases": [
+      "close_generator_inverse",
+      "四端外部",
+      "外部展开",
+      "局部替换",
+      "固定上下文"
+    ],
+    "use": "在较大图中复用局部 RII 证明，而不必重枚举窗外所有接法。",
+    "example": "选一个合法三叶结 RII 实例。证书里的四端窗口展开比较会显示贯通与逆交叉对接回同一外部时的 bracket 一致。"
+  },
+  "seam-component-count": {
+    "aliases": [
+      "stackClosedComponentCount_eq",
+      "接缝压缩",
+      "分支分解",
+      "内部环",
+      "外露连通"
+    ],
+    "use": "只追踪开放部分就能计算闭包圈数，已成圈的部分在接缝处直接累计。",
+    "example": "两层同位回接的内部有一个圈，外露是 $E$。外部用 $I$ 闭合 $E$ 又形成一圈，最终共有两个圈。"
+  },
+  "seam-boundary-partner": {
+    "aliases": [
+      "exteriorPartner",
+      "唯一伙伴",
+      "外露端点",
+      "握手引理",
+      "外露点数"
+    ],
+    "use": "把粘合后从外露点可达的关系变成真正的边界配对，保证每端只接一条路径。",
+    "example": "图中两端之间有多个接缝点。压缩时舍去这些中间点，得到外露两端的一条伙伴边。"
+  },
+  "seam-planarity": {
+    "aliases": [
+      "verticalMatching_represents",
+      "splice_noncrossing",
+      "接缝消元",
+      "平面性",
+      "垂直拼接"
+    ],
+    "use": "为任意宽度的平面配对乘法提供合法的输出配对。",
+    "example": "把两个同位回接沿接缝粘合，外露仍为无交错的 $E$，接缝里的一圈单独累计。"
+  },
+  "seam-bracket-weight": {
+    "aliases": [
+      "verticalClosedWeight_eq",
+      "圆环权重",
+      "δ幂",
+      "闭包因子"
+    ],
+    "use": "在逐层代数中早计内部圈，最后只对外露配对施加闭包权。",
+    "example": "同位回接叠成一内部圈，外部用贯通闭合出一圈。总权 $\\delta$ 等于内部 $\\delta$ 与外部权 1 的乘积。"
+  },
+  "seam-associativity": {
+    "aliases": [
+      "stack_assoc",
+      "结合律",
+      "三层接缝",
+      "重新括号",
+      "空边界"
+    ],
+    "use": "允许长辫分块运算，并给 Laurent 配对乘法的结合律提供几何依据。",
+    "example": "取三层同位回接。每增加一层就再合一个内部圈，两种括号最终都给外露 $E$ 和两个内部圈。"
+  },
+  "braid-layer-loops": {
+    "aliases": [
+      "loopCount_turnback",
+      "环带回接",
+      "n−1",
+      "旁路股",
+      "任意股数"
+    ],
+    "use": "读取单个回接层的闭包权，为单交叉 bracket 或基底闭包求值提供中间量。",
+    "example": "三股标准闭合下，贯通得到三圈，前两股回接得到两圈。"
+  },
+  "braid-turnback-square": {
+    "aliases": [
+      "stack_turnback",
+      "回接平方",
+      "Eᵢ²",
+      "turnback square",
+      "回接一圈"
+    ],
+    "use": "在任意股数时计算同位回接的平方，是逆交叉对抵消的局部代数来源。",
+    "example": "三股取第一对回接。叠两层保留第三股贯通，并在第一对的接缝多出一圈。"
+  },
+  "state-product-expansion": {
+    "aliases": [
+      "sum_stateProducts",
+      "分配律",
+      "非交换半环",
+      "状态树",
+      "状态枚举",
+      "逐层展开"
+    ],
+    "use": "解释逐层代数乘积何以覆盖所有平滑选择，并且能在计算中合并同一配对的多项式系数。",
+    "example": "两个交叉得到 AA、AB、BA、BB 四种状态，AB 与 BA 是两条不同的有序路径。"
+  },
+  "r2-universal-expansion": {
+    "aliases": [
+      "universal_expansion_of_check",
+      "非交换商代数",
+      "普适",
+      "转接关系",
+      "逆生成元"
+    ],
+    "use": "把 RII 的局部代数证明推广到任意股数，只要求目标代数实现同位回接的平方关系。",
+    "example": "三股在第二、第三股之间消去 $(2,-2)$。该计算可以映到真实平面配对代数，再做环带闭合。"
+  },
+  "matching-algebra": {
+    "aliases": [
+      "basis_mul_basis",
+      "Laurent代数",
+      "基底乘积",
+      "平面配对代数",
+      "双线性"
+    ],
+    "use": "把辫词平滑从逐态枚举改为对相同边界配对合并贡献，并为环带求值与状态和的等价提供代数承载。",
+    "example": "两张同位回接基底相乘产生一项 $\\delta [E]$，两类混合平滑得到的 $E$ 还可继续合并。"
+  },
+  "annular-state-sum": {
+    "aliases": [
+      "bracket_eq_wiredBracket",
+      "环带状态和",
+      "wiredBracket",
+      "逐态数圈",
+      "线性求值"
+    ],
+    "use": "连接 Lean 环带配对代数与完整接线上的态和，使局部代数证明可以传到全图语义。",
+    "example": "正三叶结的 AAA 全接线闭合两圈。按层压缩再闭合得到同样的圈指数 1，对应状态项 $A^{3}\\delta$。"
+  },
+  "port-local-smoothing": {
+    "aliases": [
+      "localSmoothing_partner",
+      "端口嵌入",
+      "标准编号",
+      "A/B平滑对应",
+      "交叉层"
+    ],
+    "use": "把已核对的闭辫图中的局部 A/B 接法传给完整 Lean 接线。",
+    "example": "在标准正三叶结的一个交叉，端口 0 的 $A$ 伙伴是 3，$B$ 伙伴是 1。负交叉交换这两个结果。"
+  },
+  "port-circle-count": {
+    "aliases": [
+      "smoothedCircleCount_eq",
+      "圈数对应",
+      "压缩端口图",
+      "独立圈",
+      "骨架限制"
+    ],
+    "use": "在明确的端口连通和独立圈前提下，改用较小的端口图计算一态圈数。",
+    "example": "给一张有交叉的图额外放一个独立圆环。端口弧完全相同，独立环计数加一才能得到正确状态权。"
+  },
+  "port-annular-count": {
+    "aliases": [
+      "smoothedCircleCount_eq_annular",
+      "完整环带接线",
+      "端口压缩定理",
+      "annular skeleton"
+    ],
+    "use": "把当前投影的端口数圈和 Lean 完整闭辫接线的数圈联系起来，并明确实时检查器要建立的两个前提。",
+    "example": "核对三叶结 ABA 时，检查端口弧和无端口分支都与环带骨架一致后，才可用该定理比较圈数。"
+  },
+  "smoothing-state-check": {
+    "aliases": [
+      "check_sound",
+      "单态证书",
+      "bracket.state",
+      "平滑态核验",
+      "Lean数圈",
+      "Laurent 系数核验"
+    ],
+    "use": "对通过 XY 逐端口核对的当前平滑态，取得可追溯的圈数和贡献的 Lean 实例回执。",
+    "example": "三叶结选 ABA 提交，接受后可核对一圈和贡献 $A$。若把该状态的圈数改成两圈，检查器会拒绝。"
+  },
+  "r2-annular": {
+    "aliases": [
+      "AnnularBraid.invariants_of_check",
+      "任意股数 RII",
+      "RII 不变性",
+      "环带闭包定理",
+      "Jones 保持性"
+    ],
+    "use": "解释任意受支持股数的已接受证书为何保持 Lean 环带模型的 bracket 和归一化 Jones。",
+    "example": "三股证书通过时可应用此条。工作台展示的当前前后系数由 TypeScript 独立计算，可在同一证书里交叉核对。"
+  },
+  "alexander": {
+    "aliases": [
+      "Alexander",
+      "亚历山大多项式",
+      "Burau",
+      "未约化 Burau",
+      "余子式",
+      "矩阵",
+      "主子式",
+      "Δ(t)"
+    ],
+    "use": "由闭辫精确计算 Alexander，并查看是哪些股、矩阵列与乘加贡献到余子式。",
+    "example": "三叶结的余子式乘 $t^{-1}$ 得 $t^{-1}-1+t$。Hopf 有两个分支，$1-t$ 仅作为单变量单位类代表。"
+  },
+  "kauffman-two": {
+    "aliases": [
+      "二变量 Kauffman",
+      "双变量 Kauffman",
+      "F(a,z)",
+      "Λ",
+      "和式关系",
+      "skein",
+      "Dubrovnik"
+    ],
+    "use": "在“不变量对照”中读四图共同窗外、正负卷曲校正与历史原文。Jones和Alexander来自同一固定十二点三叶Diagram；编辑实验请转到自由绘图区。二元本地求值只支持单圆及正负卷曲。",
+    "example": "单圆和正负卷曲圆的$F$都为1。固定正三叶的文献$F_T$另可精确代换为$t+t^3-t^4$；这一核算没有实现任意绘图的二元多项式算法。"
+  },
+  "braid-r3": {
+    "aliases": [
+      "R3",
+      "RⅢ",
+      "RIII",
+      "第三类变换",
+      "Artin braid relation",
+      "三股辫关系",
+      "Yang–Baxter"
+    ],
+    "use": "在经典辫群里重排相邻三层，也为检验矩阵或平滑代数是否满足相邻生成元关系提供目标。",
+    "example": "$[1,2,1]$ 和 $[2,1,2]$ 给同一三股辫的两个表达。当前工作台的实时局部证书用于 RII。"
+  },
+  "knot-link-components": {
+    "aliases": [
+      "几根绳",
+      "分支",
+      "链环",
+      "link",
+      "component",
+      "平凡纽结",
+      "一个圆"
+    ],
+    "use": "先识别当前对象是一个结还是多分支链环，并给出最直接的不等价证据。",
+    "example": "三叶结有3个交叉却只有1个分支；Hopf只有2个交叉却有2个分支。交叉数与绳子条数不能混用。"
+  },
+  "braid-permutation-count": {
+    "aliases": [
+      "股数不是分支数",
+      "置换循环",
+      "braid permutation",
+      "T(2,3)",
+      "Hopf分支",
+      "空辫"
+    ],
+    "use": "用很小的置换表核对图上的分支追踪，并发现漏算的独立圆。",
+    "example": "三股辫$[1]$给(1 2)(3)，分支数2；第三股没有任何交叉，仍必须在后续态和中计入一圈。"
+  },
+  "pd-relabeling": {
+    "aliases": [
+      "PD编号",
+      "弧编号",
+      "重标号",
+      "relabel",
+      "PD code",
+      "整体改名"
+    ],
+    "use": "比较程序与文献的图编码时，先核对连接结构和约定，再看数字是否一致。",
+    "example": "标准三叶$C_{2}$可以写(1,5,2,4)，整体换名后可写(6,5,2,4)。它们的数字不同但来自同一个被严格指定的标签双射。"
+  },
+  "projection-degeneracy": {
+    "aliases": [
+      "侧投影退化",
+      "重叠",
+      "相切",
+      "深度",
+      "一般位置失败",
+      "degenerate projection"
+    ],
+    "use": "理解退化提示，并知道是换数学投影还是旋转观察相机。",
+    "example": "选择平凡纽结$\\to$侧投影，应见退化提示；返回XY后看到独立圆计数1。过期的交叉、状态或当前证书回执不能冒充这次新投影结果。"
+  },
+  "state-expansion-order": {
+    "aliases": [
+      "良定义",
+      "选择无关",
+      "展开次序",
+      "递归唯一性",
+      "state sum",
+      "well-defined bracket"
+    ],
+    "use": "解释为什么点选先后不会改变最终精确结果，也说明重复值的状态不能被漏掉。",
+    "example": "Hopf四态按$C_{1}\\to C_{2}$或$C_{2}\\to C_{1}$展开，AA与BB的圈权相同，AB与BA交换位置，最终bracket仍为$-A^{4}-A^{-4}$。"
+  },
+  "extra-loop-normalization": {
+    "aliases": [
+      "为什么k减一",
+      "额外圈",
+      "独立圆",
+      "δ",
+      "delta",
+      "空图",
+      "圈权"
+    ],
+    "use": "避免最常见的一圈幂次误差，并检查无交叉旁路股的贡献。",
+    "example": "三叶AAA的$k=2$，只乘一次$\\delta$，得$A^{3}\\delta =-A^{5}-A$；若错误地乘$\\delta ^{2}$，会多造出不属于该状态的一个圆。"
+  },
+  "trefoil-eight-states": {
+    "aliases": [
+      "三叶八态",
+      "AAA",
+      "ABA",
+      "C₂",
+      "C2",
+      "系数抵消",
+      "同次幂来源",
+      "八态账本"
+    ],
+    "use": "把三叶结的图、每态圈数、Laurent行与最终多项式完整对照。",
+    "example": "$A^{-3}$总系数来自ABB、BAB、BBA各$-1$以及BBB的+2，所以最后是$-1$。$A^{1}$则由$-1+3-3+1$完全抵消。"
+  },
+  "smoothing-circle-change": {
+    "aliases": [
+      "合圈",
+      "分圈",
+      "圈数加一",
+      "圈数减一",
+      "单处切换",
+      "smoothing circle count"
+    ],
+    "use": "在点击A/B时预测圈数变化，并快速定位图解和计算状态不一致的问题。",
+    "example": "$AAA\\to ABA$应2圈$\\to 1$圈；反向$ABA\\to AAA$应1圈$\\to 2$圈。原三叶结仍是一分支，平滑圈数并非原结分支数。"
+  },
+  "crossing-sign-reversal": {
+    "aliases": [
+      "交叉变号",
+      "反向",
+      "reverse orientation",
+      "镜像不是反向",
+      "上下穿交换",
+      "行列式符号"
+    ],
+    "use": "读原图符号、解释镜像writhe变号，并避免把取向反转误当成镜像。",
+    "example": "取$v_o=(1,0)$、$v_u=(0,1)$，原符号+1；交换上下穿后$-1$；同时反向两股后仍+1。三叶全部镜像使$w$从3变$-3$。"
+  },
+  "curl-normalization": {
+    "aliases": [
+      "RI",
+      "RⅠ",
+      "卷曲",
+      "curl",
+      "正卷曲",
+      "负卷曲",
+      "归一化为什么"
+    ],
+    "use": "解释归一化指数为什么必须取$-w$，检查程序与纸笔计算的正负号。",
+    "example": "一个圆添两正一负卷曲，bracket$=(-A^{3})^{2}(-A^{-3})=-A^{3}$，$w=1$；校正后为1。"
+  },
+  "jones-term-trace": {
+    "aliases": [
+      "Jones末项",
+      "末项回溯",
+      "-A^-16",
+      "-t^4",
+      "三叶Jones",
+      "负号来源"
+    ],
+    "use": "把最终项的系数和指数逐一返回当前bracket项，定位归一化或换元错误。",
+    "example": "点击$-t^{4}$应看到$-A^{-16}$，再看到$+A^{-7}$与共同因子$-A^{-9}$；不是把$A^{-7}$直接换成$t^{4}$。"
+  },
+  "jones-chirality-test": {
+    "aliases": [
+      "手性判据",
+      "Jones一样",
+      "相同多项式",
+      "9_42",
+      "942",
+      "充分条件",
+      "镜像判别"
+    ],
+    "use": "正确解释原结/镜像比较结果，并把数值相等、算法正确性和空间同痕分开。",
+    "example": "三叶比较足以证明手性。八字$t^{-2}-t^{-1}+1-t+t^{2}$的对称只表示该检验未区分；$9_{42}$说明这条逻辑限制是实质性的。"
+  },
+  "burau-inverse-block": {
+    "aliases": [
+      "Burau逆矩阵",
+      "负生成元",
+      "两列更新",
+      "G+G-",
+      "矩阵消去",
+      "generatorRows_cancel"
+    ],
+    "use": "核对负生成元实现、逐层缓存结果和受限RII两端的Burau矩阵。",
+    "example": "行$(1,t)$先右乘$G_{+}$得$(1,t)$，再右乘$G_{-}$仍为$(1,t)$；一般行的等式由上面符号计算保证。"
+  },
+  "alexander-fixed-vector": {
+    "aliases": [
+      "全1向量",
+      "行和",
+      "I-B奇异",
+      "为什么删行列",
+      "主余子式",
+      "冗余方向"
+    ],
+    "use": "在每个矩阵步骤用行和1定位算错的格，并理解为什么取指定余子式。",
+    "example": "三叶$B_{22}=t-t^{2}$，故留下的$(I-B)_{22}=1-t+t^{2}$；一股空辫留下$0\\times 0$行列式1。"
+  },
+  "alexander-unit-normalization": {
+    "aliases": [
+      "单位歧义",
+      "±t^k",
+      "规范化",
+      "归一化",
+      "多分支",
+      "Hopf Alexander",
+      "零多项式",
+      "Δ(1)"
+    ],
+    "use": "比较不同软件或不同构造的Alexander输出，并识别单结归一化的适用范围。",
+    "example": "八字$P=-t^{-2}+3t^{-1}-1$，$m=-2,M=0,P(1)=1$，故乘$t$得$-t^{-1}+3-t$。Spherogram的$t^{2}-3t+1$乘$-t^{-1}$得到同式。"
+  },
+  "seifert-matrix-check": {
+    "aliases": [
+      "Seifert",
+      "塞弗特",
+      "正推离",
+      "push-off",
+      "曲面矩阵",
+      "曲面Alexander",
+      "另一种算法",
+      "两盘三带"
+    ],
+    "use": "从曲面理解Alexander的另一来源，并用独立的$2\\times 2$整数矩阵核对三叶算例。",
+    "example": "在$t=-1$处，$\\operatorname{det}(S+S^{T})=3$；对称Alexander的绝对值也为3。这个不变量无法区分三叶与镜像。"
+  },
+  "based-loops": {
+    "aliases": [
+      "基点",
+      "闭路",
+      "路径同伦",
+      "环境同痕",
+      "homotopy",
+      "isotopy"
+    ],
+    "use": "先确定闭路允许经过哪些点，才能判断一条经线是否可缩；这也是研究补空间而非只研究绳子本身的起点。",
+    "example": "三叶结作为 $S^{3}$ 中的普通闭路可缩，但经线在 $S^{3}\\setminus K$ 中具有非零链接数，不能跨过 $K$ 缩成一点。"
+  },
+  "van-kampen": {
+    "aliases": [
+      "van Kampen",
+      "范坎彭",
+      "自由积",
+      "正规闭包"
+    ],
+    "use": "边界上的同一条闭路从两边看必须相同；这个原则把拓扑粘合转为精确群关系。",
+    "example": "正方形内部沿交换子附加后，两个自由生成元变成可交换生成元，得到环面群 $\\mathbb{Z}^{2}$。"
+  },
+  "abelianization-h-one": {
+    "aliases": [
+      "交换化",
+      "Hurewicz",
+      "第一同调",
+      "H1",
+      "commutator"
+    ],
+    "use": "群关系在交换化后变成整数指数关系；这一过程保留环绕次数，却会丢失非交换的路径次序。",
+    "example": "环面 $H_{1}=\\mathbb{Z}^{2}$；三叶结外部与平凡结外部的 $H_{1}$ 都为 $\\mathbb{Z}$，但基本群不同。"
+  },
+  "torus-boundary": {
+    "aliases": [
+      "环面",
+      "实心环面",
+      "torus",
+      "solid torus"
+    ],
+    "use": "Dehn 填充的全部参数都记录在二维边界上；必须区别边界的两方向和内部只剩的一方向。",
+    "example": "在普通实心环面中 $\\mu$ 被杀死；若这个实心环面是平凡结外部，其自身经线对应原结的首选 $\\lambda$。"
+  },
+  "knot-exterior": {
+    "aliases": [
+      "外部",
+      "补空间",
+      "管状邻域",
+      "exterior",
+      "complement"
+    ],
+    "use": "保留一个真正可粘合的边界环面，才能把研究补空间的群与 Dehn 填充接起来。",
+    "example": "平凡结的外部仍为实心环面；三叶结的外部虽然同样边界为 $T^{2}$，却有不同的基本群。"
+  },
+  "meridian-longitude": {
+    "aliases": [
+      "经线",
+      "纬线",
+      "零标架",
+      "meridian",
+      "longitude",
+      "preferred longitude"
+    ],
+    "use": "边界的二维整数坐标进入外部后只保留经向坐标，正是单结手术同调只看分子 $p$ 的原因。",
+    "example": "若候选纬线 $\\lambda _{0}$ 的链接数为 3，则 $\\lambda =\\lambda _{0}-3\\mu$ 是首选纬线。$\\lambda$ 同调为零不意味着其基本群元素为单位。"
+  },
+  "wirtinger-presentation": {
+    "aliases": [
+      "Wirtinger",
+      "维尔廷格",
+      "knot group",
+      "共轭关系"
+    ],
+    "use": "点击一条弧就定位一个群生成元，点击交叉就定位相应关系，让结图与代数表示可以双向核对。",
+    "example": "本项目 $\\sigma _{1}^{3}$ 的 $C_{2}$ 读为 $z=xyx^{-1}$；$C_{1}$ 读为 $x=yzy^{-1}$；$C_{3}$ 读为 $y=zxz^{-1}$。"
+  },
+  "trefoil-group": {
+    "aliases": [
+      "三叶结群",
+      "trefoil group",
+      "xyx=yxy",
+      "Tietze消元"
+    ],
+    "use": "这里的 Lean 定理只证明一般群中的可逆代数变换；把原三条关系识别为纽结群仍使用 Wirtinger 的拓扑论证。",
+    "example": "取 $x=(12)$、$y=(23)$、$z=(13)$ 满足三条关系，却给出非交换的 $S_{3}$ 像，说明三叶群不是 $\\mathbb{Z}$。"
+  },
+  "trefoil-abelianization": {
+    "aliases": [
+      "三叶交换化",
+      "指数和",
+      "无限循环",
+      "trefoilAbelianEquiv"
+    ],
+    "use": "这一步补足“所有经线都相等”之后仍需排除有限阶关系的证明，是三叶 $H_{1}$ 计算的完整代数核心。",
+    "example": "$[(3,2)]$ 与 $[(5,0)]$ 相同，因为两者差 $(-2,2)$ 是 $-2(1,-1)$；两者都映到 5。"
+  },
+  "primitive-slope": {
+    "aliases": [
+      "本原",
+      "斜率",
+      "Bézout",
+      "Bezout",
+      "gcd",
+      "primitive"
+    ],
+    "use": "简单边界经线需要一个本原整数向量；补成整数基说明为什么它能成为环面粘合矩阵的一列。",
+    "example": "对 (5,2)，第二列取 (2,1)；对 (2,4)，任意 $2s-4r$ 都为偶数，不可能等于 1。"
+  },
+  "dehn-filling": {
+    "aliases": [
+      "Dehn filling",
+      "Dehn surgery",
+      "德恩手术",
+      "填充",
+      "粘合"
+    ],
+    "use": "同一个外部配上不同被填平的边界曲线，会产生不同的闭三维流形。",
+    "example": "无穷斜率 $\\mu$ 允许按原映射把邻域放回，因此恢复 $S^{3}$；零斜率则填平首选 $\\lambda$。"
+  },
+  "surgery-group": {
+    "aliases": [
+      "正规闭包",
+      "filling group",
+      "μᵖλᑫ",
+      "手术群"
+    ],
+    "use": "新实心环面的经线界定圆盘；其核心通过另一条边界关系与原群元素识别，因此只剩一条正规关系。",
+    "example": "平凡结 5/2 填充给 $\\langle \\mu ,c|\\mu ^{5}=1,c=\\mu ^{2}\\rangle$，消去 $c$ 得 $\\mathbb{Z}/5$；一般结的 $\\lambda$ 不能先在群中删去。"
+  },
+  "surgery-homology": {
+    "aliases": [
+      "手术同调",
+      "H1 surgery",
+      "ZMod",
+      "fillingQuotientEquiv"
+    ],
+    "use": "先确认拓扑前提，再由精确整数商得到自由或有限循环群；$q$ 在这个不变量中消失但仍影响手术斜率。",
+    "example": "$p=0$ 给 $\\mathbb{Z}$；$p=\\pm 1$ 给零群；$p=5$ 给 $\\mathbb{Z}/5$。Poincaré 同调球与 $S^{3}$ 都有 $H_{1}=0$，却不同胚。"
+  },
+  "linking-matrix": {
+    "aliases": [
+      "linking matrix",
+      "framing",
+      "标架",
+      "链接矩阵",
+      "coker"
+    ],
+    "use": "每一次填充都贡献一条经线的线性关系；多条分支的纬线相互链接，产生非对角条目。",
+    "example": "正 Hopf 的链接数为 +1，标架 (2,2) 给 $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$；无链接环没有非对角项。"
+  },
+  "smith-normal-form": {
+    "aliases": [
+      "Smith",
+      "SNF",
+      "史密斯",
+      "整数矩阵",
+      "挠群",
+      "自由部分"
+    ],
+    "use": "可逆整数行列变换分别更换目标基和关系基，既显示自由部分，也显示有限循环因子。",
+    "example": "$\\operatorname{diag}(2,4)$ 与 $\\operatorname{diag}(1,8)$ 行列式同为8，但分别给 $\\mathbb{Z}/2\\oplus \\mathbb{Z}/4$ 与 $\\mathbb{Z}/8$。"
+  },
+  "hopf-surgery-homology": {
+    "aliases": [
+      "Hopf",
+      "Z/3",
+      "hopfCokernelEquiv",
+      "三阶循环"
+    ],
+    "use": "本例既显示整数 Smith 变换，也构造完整加法商群同构，是三维手术第一同调的可核对代数案例。",
+    "example": "$A(1,0)=(2,1)$ 与 $A(0,1)=(1,2)$ 都映到0；(1,0) 的商类映到1并生成三个元素。"
+  },
+  "singular-surgery-homology": {
+    "aliases": [
+      "奇异矩阵",
+      "free rank",
+      "singularHopfCokernelEquiv",
+      "自由秩"
+    ],
+    "use": "零行列式不是计算失败；它告诉我们至少有一个自由方向，Smith 形把这个方向准确保留下来。",
+    "example": "$[(4,1)]$ 映到3，且等于 $[(3,0)]$，因为差 (1,1) 属于关系子群。"
+  },
+  "surgery-trace": {
+    "aliases": [
+      "二柄",
+      "2-handle",
+      "交叉形式",
+      "intersection form",
+      "surgery trace"
+    ],
+    "use": "同一张带整数的链环图，同时描述一个三维边界与一个四维二柄体；这解释了 Kirby 图的双重角色。",
+    "example": "单个标架2的平凡结给一阶交叉形式 $[2]$；Hopf (2,2) 给 $\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，其边界 $H_{1}$ 为 $\\mathbb{Z}/3$。"
+  },
+  "handle-slide": {
+    "aliases": [
+      "handle slide",
+      "柄滑动",
+      "P^TAP",
+      "slide_congruence"
+    ],
+    "use": "这个精确恒等式描述 $e_{2}\\mapsto ke_{1}+e_{2}$ 的基变换；几何柄滑动若合法，会产生相应代数效果。",
+    "example": "对 $a=c=2$、$b=1$、$k=1$ 得 $\\begin{pmatrix}2&3\\\\3&6\\end{pmatrix}$；它的 Smith 因子仍为1、3。"
+  },
+  "free-group": {
+    "aliases": [
+      "Free groups and reduced words",
+      "自由群与约化字",
+      "free-group"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：一次约化与一次不能做的交换"
+  },
+  "group-presentation": {
+    "aliases": [
+      "Group presentations and normal closure",
+      "群表示与正规闭包",
+      "group-presentation"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：群呈示与交换化不能混用"
+  },
+  "group-ring": {
+    "aliases": [
+      "Group rings and meridional abelianization",
+      "群环与经线交换化",
+      "group-ring"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶第一条关系与重复标签"
+  },
+  "fox-derivative": {
+    "aliases": [
+      "Fox free differential calculus",
+      "Fox自由微分",
+      "fox-derivative"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶第一条关系与重复标签"
+  },
+  "fox-product-rule": {
+    "aliases": [
+      "Fox product and inverse rules",
+      "Fox乘积与逆元公式",
+      "fox-product-rule"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶第一条关系与重复标签"
+  },
+  "fox-fundamental-identity": {
+    "aliases": [
+      "Fundamental identity of Fox calculus",
+      "Fox基本公式",
+      "fox-fundamental-identity"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶第一条关系与重复标签"
+  },
+  "fox-wirtinger-row": {
+    "aliases": [
+      "Fox row of a Wirtinger relator",
+      "Wirtinger关系的Fox矩阵行",
+      "fox-wirtinger-row"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶第一条关系与重复标签"
+  },
+  "alexander-module": {
+    "aliases": [
+      "Alexander module of the infinite cyclic cover",
+      "无限循环覆盖的Alexander模",
+      "alexander-module"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：从三维关系向量到两维核坐标"
+  },
+  "alexander-matrix": {
+    "aliases": [
+      "Fox–Alexander matrix",
+      "Fox–Alexander矩阵",
+      "alexander-matrix"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶换一个余子式会发生什么"
+  },
+  "alexander-cofactor-theorem": {
+    "aliases": [
+      "Wirtinger cofactor theorem for knots",
+      "单结Wirtinger余子式定理",
+      "alexander-cofactor-theorem"
+    ],
+    "use": "在完整学习路径中解释从有向结图到群与精确Alexander计算的这一环。",
+    "example": "完整手算：三叶换一个余子式会发生什么"
+  }
+}

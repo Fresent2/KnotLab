@@ -1,0 +1,8 @@
+KnotLab/Surgery.lean:139:38: error: failed to synthesize
+  Subsingleton (ZMod (Int.natAbs 1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Try this:
+  abel_nf
+Try this:
+  abel_nf

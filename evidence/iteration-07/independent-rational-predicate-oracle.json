@@ -1,0 +1,10 @@
+{
+  "oracle": "independent exact linear feasibility",
+  "triangleCases": 128,
+  "triangleIntersections": 78,
+  "segmentCases": 96,
+  "segmentIntersections": 63,
+  "fixtureSha256": "a77734a2329daa09712101bb4025c24f0e9473b7b1e8773e37a115f9dd6611bf",
+  "humanParticipants": 0,
+  "scope": "Finite deterministic predicate examples; not a proof of all rational inputs."
+}

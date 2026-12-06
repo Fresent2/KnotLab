@@ -1,0 +1,390 @@
+--- Iteration09/scripts/freeze-release.py
++++ Iteration10/scripts/freeze-release.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Record the tested Iteration 09 source and static-build bytes.
++"""Record the tested Iteration 10 source and static-build bytes.
+ 
+     python scripts/freeze-release.py
+     python scripts/check-release-freeze.py
+@@ -71,6 +71,22 @@
+     "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+     "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+     "docs/iteration-09/EDITABLE-INDEPENDENT-REVIEW.md",
++    "evidence/iteration-10/input-identity.json",
++    "evidence/iteration-10/curriculum/baseline-curriculum.json",
++    "evidence/iteration-10/curriculum/baseline-theorems.json",
++    "evidence/iteration-10/curriculum/baseline-sources.json",
++    "evidence/iteration-10/curriculum/baseline-textbook-figures.json",
++    "evidence/iteration-10/curriculum/baseline-course-study.json",
++    "evidence/iteration-10/lean/baseline-audit.json",
++    "evidence/iteration-10/baseline/snapshot-provenance.json",
++    "evidence/iteration-10/proof-contracts.json",
++    "evidence/iteration-10/invariant-reference.json",
++    "evidence/iteration-10/review/baseline-independent-review.json",
++    "docs/iteration-10/CURRICULUM-REVIEW.md",
++    "docs/iteration-10/MATHEMATICAL-REVIEW.md",
++    "docs/iteration-10/HISTORY-INDEPENDENT-REVIEW.md",
++    "docs/iteration-10/HISTORY-SOURCE-REVIEW.md",
++    "evidence/iteration-10/history/reading-ledger.json",
+ )
+ 
+ 
+@@ -149,7 +165,7 @@
+         except ValueError as error:
+             parser.error(str(error))
+     root = args.root.resolve()
+-    output = args.output or root / "evidence/iteration-09/release-freeze.json"
++    output = args.output or root / "evidence/iteration-10/release-freeze.json"
+     if not output.is_absolute():
+         output = root / output
+     for name in ("package.json", "package-lock.json", "apps/web/src/main.tsx",
+@@ -166,7 +182,7 @@
+         parser.error(str(error))
+     frozen = {
+         "schemaVersion": 1,
+-        "iteration": "09",
++        "iteration": "10",
+         "freezeRecordedUtc": recorded.isoformat() if args.recorded_utc else datetime.now(timezone.utc).isoformat(),
+         "timestampSource": "Explicit authoritative session UTC clock" if args.recorded_utc else "Execution host UTC clock",
+         "rawHostTimestamp": datetime.now(timezone.utc).isoformat(),
+--- Iteration09/scripts/check-release-freeze.py
++++ Iteration10/scripts/check-release-freeze.py
+@@ -1,5 +1,5 @@
+ #!/usr/bin/env python3
+-"""Compare runtime sources and built assets with the Iteration 09 release freeze.
++"""Compare runtime sources and built assets with the Iteration 10 release freeze.
+ 
+ This deliberately excludes handoff documents and evidence generated after the
+ freeze. Run after extracting the archive, and again after a clean rebuild.
+@@ -16,7 +16,7 @@
+ parser.add_argument('--manifest', type=Path)
+ args = parser.parse_args()
+ root = args.root.resolve()
+-manifest = args.manifest or root / 'evidence/iteration-09/release-freeze.json'
++manifest = args.manifest or root / 'evidence/iteration-10/release-freeze.json'
+ frozen = json.loads(manifest.read_text(encoding='utf-8'))
+ spec = importlib.util.spec_from_file_location('release_freeze', root / 'scripts/freeze-release.py')
+ module = importlib.util.module_from_spec(spec)
+--- Iteration09/scripts/package-release.py
++++ Iteration10/scripts/package-release.py
+@@ -2,7 +2,7 @@
+ """Package the complete source and built site without dependency caches.
+ 
+ Run from any directory with Python 3.10+:
+-    python scripts/package-release.py --output /path/to/KnotLab-Iteration-09.zip
++    python scripts/package-release.py --output /path/to/KnotLab-Iteration-10.zip
+ 
+ The archive includes an independent SHA-256 manifest. All payloads retain their original bytes, including raw logs and mathematical evidence.
+ """
+@@ -38,7 +38,7 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--source", type=Path, default=Path(__file__).resolve().parent.parent)
+     parser.add_argument("--output", type=Path, required=True)
+-    parser.add_argument("--name", default="KnotLab-Iteration-09")
++    parser.add_argument("--name", default="KnotLab-Iteration-10")
+     parser.add_argument("--created-utc", help="Authoritative ISO-8601 UTC timestamp, if the execution host clock is known to differ.")
+     args = parser.parse_args()
+     if args.created_utc:
+@@ -80,11 +80,12 @@
+                 raise RuntimeError(f"Unexpected symlink outside excluded caches: {relative}")
+             if not path.is_file() or path == output or path.name in EXCLUDED_NAMES:
+                 continue
+-            # Preserve current raw Playwright failure traces. Nested release
++            # Preserve inherited09 and current10 raw Playwright failure traces. Nested release
+             # archives and downloaded dependency archives remain excluded.
+-            current_trace = (relative.parts[:2] == ("evidence", "iteration-09")
+-                             and path.name == "trace.zip")
+-            if path.name == ".env" or path.name.startswith(".env.") or path.suffix.lower() in {".lnk", ".pyc", ".tmp", ".pid"} or (path.suffix.lower() == ".zip" and not current_trace):
++            retained_trace = (len(relative.parts) > 2 and relative.parts[0] == "evidence"
++                              and relative.parts[1] in {"iteration-09", "iteration-10"}
++                              and path.name == "trace.zip")
++            if path.name == ".env" or path.name.startswith(".env.") or path.suffix.lower() in {".lnk", ".pyc", ".tmp", ".pid"} or (path.suffix.lower() == ".zip" and not retained_trace):
+                 continue
+             body = path.read_bytes()
+             if re.search(rb"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|sk-proj-[A-Za-z0-9_-]{24,}|ghp_[A-Za-z0-9]{30,}", body):
+--- Iteration09/scripts/verify-archive.py
++++ Iteration10/scripts/verify-archive.py
+@@ -1,8 +1,8 @@
+ #!/usr/bin/env python3
+ """Independently verify a KnotLab ZIP or an untouched extracted release.
+ 
+-    python scripts/verify-archive.py /path/to/KnotLab-Iteration-09.zip
+-    python scripts/verify-archive.py --root /path/to/extracted/KnotLab-Iteration-09
++    python scripts/verify-archive.py /path/to/KnotLab-Iteration-10.zip
++    python scripts/verify-archive.py --root /path/to/extracted/KnotLab-Iteration-10
+ 
+ Verification never extracts or executes archive contents. It refuses unsafe
+ paths, symlinks, special files, duplicate paths, missing files and extra files,
+--- Iteration09/scripts/release-inventory.py
++++ Iteration10/scripts/release-inventory.py
+@@ -2,13 +2,14 @@
+ """Record the release inventory and verify stable IDs against a supplied earlier ZIP."""
+ from pathlib import Path
+ import argparse
++import copy
+ import hashlib
+ import json
+ import zipfile
+ 
+ parser = argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--baseline', type=Path, required=True)
+-parser.add_argument('--output', type=Path, default=Path('evidence/iteration-09/release-inventory.json'))
++parser.add_argument('--output', type=Path, default=Path('evidence/iteration-10/release-inventory.json'))
+ args = parser.parse_args()
+ root = Path(__file__).resolve().parent.parent
+ 
+@@ -17,6 +18,9 @@
+ 
+ with zipfile.ZipFile(args.baseline) as archive:
+     prefix = next(name for name in archive.namelist() if name.endswith('/package.json') and name.count('/') == 1).split('/')[0] + '/'
++    baseline_manifest_bytes = archive.read(prefix + 'archive-manifest.json')
++    baseline_manifest = json.loads(baseline_manifest_bytes)
++    baseline_payload = {row['path']: row for row in baseline_manifest['files']}
+     def earlier(path):
+         return json.loads(archive.read(prefix + path))
+     chapters = current('data/knowledge/curriculum.json')
+@@ -24,6 +28,7 @@
+     old_lessons = [lesson for chapter in earlier('data/knowledge/curriculum.json') for lesson in chapter['lessons']]
+     nodes = current('data/knowledge/nodes.json')
+     sources = current('data/knowledge/sources.json')
++    old_sources = earlier('data/knowledge/sources.json')
+     audit = current('data/knowledge/lean-audit.json')
+     graph = current('data/knowledge/graph.json')
+     theorems = current('data/knowledge/theorems.json')
+@@ -70,15 +75,46 @@
+         {'kind': 'original section ID order within every lesson', 'changed': changed_section_order, 'passed': not changed_section_order},
+         {'kind': 'original structured worked examples', 'originalCount': sum(bool(x.get('workedExample')) for x in old_lessons), 'changed': changed_examples, 'passed': not changed_examples},
+     ])
+-    figure_paths = [x['path'] for x in earlier('data/knowledge/textbook-figures.json')['figures']]
+-    figure_paths += [x['path'] for x in earlier('data/knowledge/iteration-08/figure-catalog.json')['figures']]
+-    altered_figures = [path for path in figure_paths if archive.read(prefix+'apps/web/public/'+path) != (root/'apps/web/public'/path).read_bytes()]
+-    checks.append({'kind':'all 45 textbook and six local08 SVG bytes', 'originalCount':len(figure_paths), 'changed':altered_figures, 'passed':not altered_figures})
++    old_study = earlier('data/knowledge/course-study.json')
++    study = current('data/knowledge/course-study.json')
++    original_study = copy.deepcopy(old_study)
++    retained_study = copy.deepcopy(study)
++    metadata_failures = []
++    for lesson_id, original in old_study['lessons'].items():
++        actual = study['lessons'].get(lesson_id)
++        lesson = lessons_by_id.get(lesson_id)
++        if actual is None or lesson is None:
++            metadata_failures.append({'lesson':lesson_id, 'reason':'missing original course-study record'})
++            continue
++        expected = {'sectionCount':len(lesson.get('sections', [])),
++                    'lectureCharacters':sum(len(section['body']) for section in lesson.get('sections', []))}
++        if any(actual['completion'].get(key) != value for key, value in expected.items()):
++            metadata_failures.append({'lesson':lesson_id, 'reason':'derived completion counts differ', 'expected':expected})
++        for key in expected:
++            original_study['lessons'][lesson_id]['completion'].pop(key, None)
++            retained_study['lessons'][lesson_id]['completion'].pop(key, None)
++    checks.append({'kind':'course-study routes and metadata with freshly derived completion counts',
++                   'originalCount':len(old_study['lessons']),
++                   'preservedFieldsExcept':['completion.sectionCount','completion.lectureCharacters'],
++                   'allOtherFieldsPreserved':original_study == retained_study,
++                   'metadataFailures':metadata_failures,
++                   'passed':not metadata_failures and original_study == retained_study})
++    inherited_textbook_figures = earlier('data/knowledge/textbook-figures.json')['figures']
++    inherited_local_figures = earlier('data/knowledge/iteration-08/figure-catalog.json')['figures']
++    figure_paths = [x['path'] for x in inherited_textbook_figures + inherited_local_figures]
++    altered_figures = [path for path in figure_paths if not (root/'apps/web/public'/path).is_file()
++                      or archive.read(prefix+'apps/web/public/'+path) != (root/'apps/web/public'/path).read_bytes()]
++    checks.append({'kind':'all inherited textbook and local Kauffman SVG bytes',
++                   'inheritedTextbookCount':len(inherited_textbook_figures),
++                   'inheritedLocalKauffmanCount':len(inherited_local_figures),
++                   'originalCount':len(figure_paths), 'changed':altered_figures, 'passed':not altered_figures})
+     for category in ['stages', 'goals']:
+         keep('learning route ' + category + ' IDs', [x['id'] for x in earlier('data/knowledge/learning-paths.json')[category]], [x['id'] for x in learning[category]])
+     keep('original textbook figure IDs', [x['id'] for x in earlier('data/knowledge/textbook-figures.json')['figures']], [x['id'] for x in figures])
++    keep('original local Kauffman figure IDs', [x['id'] for x in inherited_local_figures],
++         [x['id'] for x in current('data/knowledge/iteration-08/figure-catalog.json')['figures']])
+     keep('knowledge IDs', [x['id'] for x in earlier('data/knowledge/nodes.json')], [x['id'] for x in nodes])
+-    keep('source IDs', [x['id'] for x in earlier('data/knowledge/sources.json')], [x['id'] for x in sources])
++    keep('source IDs', [x['id'] for x in old_sources], [x['id'] for x in sources])
+     keep('theorem IDs', [x['id'] for x in earlier('data/knowledge/theorems.json')['records']], [x['id'] for x in theorems['records']])
+     keep('audited declaration names', [x['name'] for x in earlier('data/knowledge/lean-audit.json')['declarations']], [x['name'] for x in audit['declarations']])
+     def edge_keys(value):
+@@ -113,7 +149,7 @@
+                           and any(row.get(field) != old_records[row['id']].get(field)
+                                   for field in ('statement', 'formula', 'hypotheses', 'entryKind'))]
+     checks.append({'kind': 'original theorem statements and hypotheses', 'changed': changed_statements,
+-                   'scope': 'All original statement, formula, hypotheses and entryKind values must equal the supplied immutable Iteration08 baseline.',
++                   'scope': 'All original statement, formula, hypotheses and entryKind values must equal the supplied immutable baseline archive: ' + args.baseline.name,
+                    'passed': not changed_statements})
+     old_order = [row['id'] for row in earlier('data/knowledge/theorems.json')['records']]
+     retained_order = [row['id'] for row in theorems['records'] if row['id'] in old_records]
+@@ -121,7 +157,9 @@
+                    'passed':retained_order == old_order})
+     historical = []
+     historical_changed = []
+-    old_iterations = {f'iteration-{i:02d}' for i in range(1,9)}
++    old_iterations = {Path(path).parts[1] for path in baseline_payload
++                      if len(Path(path).parts) > 1 and Path(path).parts[0] in {'docs','evidence'}
++                      and Path(path).parts[1].startswith('iteration-')}
+     for name in archive.namelist():
+         if not name.startswith(prefix) or name.endswith('/'): continue
+         relative = name[len(prefix):]
+@@ -130,18 +168,30 @@
+             historical.append(relative)
+             if not (root/relative).is_file() or (root/relative).read_bytes() != archive.read(name):
+                 historical_changed.append(relative)
+-    checks.append({'kind':'all inherited iteration01–08 documentation and raw evidence bytes',
++    checks.append({'kind':'all inherited iteration documentation and raw evidence bytes',
++                   'inheritedIterations': sorted(old_iterations),
+                    'originalFiles':len(historical), 'changedOrMissing':historical_changed,
+                    'passed':not historical_changed})
+ 
+-inherited_local_figures = current('data/knowledge/iteration-08/figure-catalog.json')['figures']
+-new_figure_path = root / 'data/knowledge/iteration-09/figure-catalogue.json'
+-new_figures = json.loads(new_figure_path.read_text())['figures'] if new_figure_path.exists() else []
++old_figure_ids = {row['id'] for row in inherited_textbook_figures}
++new_figures = [row for row in figures if row['id'] not in old_figure_ids]
++old_source_ids = {row['id'] for row in old_sources}
++old_lessons_by_id = {lesson['id']: lesson for lesson in old_lessons}
++new_sections = [{'lessonId': lesson['id'], 'sectionId': section['id'], 'title': section.get('title')}
++                for lesson in lessons
++                for section in lesson.get('sections', [])
++                if section['id'] not in {x['id'] for x in old_lessons_by_id.get(lesson['id'], {}).get('sections', [])}]
++new_exercises = [{'lessonId': lesson['id'], 'position': index + 1, 'question': exercise.get('question')}
++                 for lesson in lessons
++                 for index, exercise in enumerate(lesson.get('exercises', []))
++                 if index >= len(old_lessons_by_id.get(lesson['id'], {}).get('exercises', []))]
+ 
+ report = {
+     'baseline': args.baseline.name,
+     'baselineBytes': args.baseline.stat().st_size,
+     'baselineSha256': hashlib.sha256(args.baseline.read_bytes()).hexdigest(),
++    'baselinePayloadFiles': len(baseline_payload),
++    'baselineManifestSha256': hashlib.sha256(baseline_manifest_bytes).hexdigest(),
+     'inventory': {
+         'chapters': len(chapters), 'lessons': len(lessons), 'knowledgeNodes': len(nodes), 'graphEdges': len(graph['edges']),
+         'workedExamples': sum(bool(x.get('workedExample')) for x in lessons),
+@@ -150,11 +200,17 @@
+         'sources': len(sources), 'readSources': sum(x['readStatus'] == 'read' for x in sources),
+         'auditedDeclarations': len(audit['declarations']), 'auditedTheorems': sum(x['theorem'] for x in audit['declarations']),
+         'learningUnits': len(learning['stages']), 'questionRoutes': len(learning['goals']),
+-        'textbookFigures': len(figures), 'inheritedTextbookFigures': len(figure_paths) - 6, 'computedTextbookFigures': sum(x['computed'] for x in figures),
+-        'inherited08LocalFigures': len(inherited_local_figures), 'new09Figures': len(new_figures), 'totalCataloguedSvgFigures': len(figures) + len(inherited_local_figures),
+-        'figureScope': '45 inherited textbook figures and six inherited08 local Kauffman figures remain separately counted; any09 additions have an explicit separate catalog.',
++        'textbookFigures': len(figures), 'inheritedTextbookFigures': len(inherited_textbook_figures), 'computedTextbookFigures': sum(x['computed'] for x in figures),
++        'inherited08LocalFigures': len(inherited_local_figures), 'newTextbookFigures': len(new_figures), 'totalCataloguedSvgFigures': len(figures) + len(inherited_local_figures),
++        'figureScope': 'Counts and additions are derived from the immutable supplied ZIP. Global textbook figures and the separate local Kauffman catalog retain separate counts.',
+         'teachingTheorems': theorems['summary']['independentTeachingTheorems'],
+         'naturalProofs': theorems['summary']['naturalComplete'], 'dualProofs': theorems['summary']['dualComplete'],
++    },
++    'newObjects': {
++        'textbookFigureIds': [row['id'] for row in new_figures],
++        'sourceIds': [row['id'] for row in sources if row['id'] not in old_source_ids],
++        'lectureSections': new_sections,
++        'exercises': new_exercises,
+     },
+     'preservationChecks': checks,
+     'passed': all(x['passed'] for x in checks),
+--- Iteration09/scripts/historical-evidence.py
++++ Iteration10/scripts/historical-evidence.py
+@@ -13,10 +13,10 @@
+ class HistoricalEvidence:
+     def __init__(self, root: Path, destination: Path):
+         self.root, self.destination = root, destination
+-        self.temporary = tempfile.TemporaryDirectory(prefix='knotlab09-inherited-evidence-')
++        self.temporary = tempfile.TemporaryDirectory(prefix='knotlab10-inherited-evidence-')
+         self.backup = Path(self.temporary.name)
+         self.paths = {}
+-        for iteration in range(1, 9):
++        for iteration in range(1, 10):
+             base = root / 'evidence' / f'iteration-{iteration:02d}'
+             if not base.exists():
+                 continue
+@@ -30,7 +30,7 @@
+ 
+     def restore(self):
+         candidates = set(self.paths)
+-        for iteration in range(1, 9):
++        for iteration in range(1, 10):
+             base = self.root / 'evidence' / f'iteration-{iteration:02d}'
+             if base.exists():
+                 candidates.update(p.relative_to(self.root) for p in base.rglob('*') if p.is_file())
+@@ -45,6 +45,8 @@
+                 target = self.destination / relative
+                 target.parent.mkdir(parents=True, exist_ok=True)
+                 shutil.copy2(path, target)
++                if hashlib.sha256(target.read_bytes()).hexdigest() != actual:
++                    raise RuntimeError(f'Current-run evidence copy differs: {relative}')
+             changed.append({'path': relative.as_posix(), 'inheritedSha256': before,
+                             'currentRunSha256': actual, 'currentOutputSaved': actual is not None})
+             if before is None:
+@@ -52,6 +54,19 @@
+             else:
+                 path.parent.mkdir(parents=True, exist_ok=True)
+                 shutil.copy2(self.backup / relative, path)
++        failures = []
++        for relative, expected in self.paths.items():
++            path = self.root / relative
++            actual = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
++            if actual != expected:
++                failures.append({'path': relative.as_posix(), 'reason': 'inherited bytes not restored'})
++        for iteration in range(1, 10):
++            base = self.root / 'evidence' / f'iteration-{iteration:02d}'
++            if base.exists():
++                failures.extend({'path': path.relative_to(self.root).as_posix(), 'reason': 'new output remains in inherited evidence'}
++                                for path in base.rglob('*') if path.is_file() and path.relative_to(self.root) not in self.paths)
+         self.temporary.cleanup()
+         return {'inheritedFiles': len(self.paths), 'changedOutputs': changed,
+-                'currentOutputDirectory': str(self.destination), 'originalBytesRestored': True}
++                'protectedIterations': [f'{iteration:02d}' for iteration in range(1, 10)],
++                'currentOutputDirectory': str(self.destination),
++                'restorationFailures': failures, 'originalBytesRestored': not failures}
+--- Iteration09/scripts/run-release-gates.py
++++ Iteration10/scripts/run-release-gates.py
+@@ -71,8 +71,13 @@
+         run('route-independent',['python3','evidence/iteration-08/lean/check-route-math.py'])
+         run('reference-independent',['python3','evidence/iteration-08/research/independent-reference.py'])
+         run('source-algebra-independent',['python3','evidence/iteration-08/research/independent-algebra.py'])
+-        run('cofactor-independent',['python3','scripts/check-alexander-cofactor-cases.py'])
+-        run('cofactor-figures-independent',['python3','scripts/check-cofactor-figures.py'])
++        run('cofactor-independent',['python3','scripts/check-alexander-cofactor-cases.py','--output',str(out/'cofactor-independent.json')])
++        run('cofactor-figures-independent',['python3','scripts/check-cofactor-figures.py','--output',str(out/'cofactor-figures-independent.json')])
++        run('learning-export-consistency',['node','scripts/export-iteration10-learning.mjs','--check'])
++        run('course-enrichment-independent',['python3','scripts/check-course-enrichment.py','--output',str(out/'course-enrichment-independent.json')])
++        run('course-figures-independent',['python3','scripts/check-course-figures-10.py','--output',str(out/'course-figures-independent.json')])
++        run('history-schema-and-links',['node','scripts/validate-knot-history.mjs'])
++        run('history-figures-independent',['python3','scripts/check-knot-history-figures.py'])
+         binary=root/'formalization/.lake/build/bin/knotcheck'
+         report['rebuiltChecker']={'bytes':binary.stat().st_size,'sha256':hashlib.sha256(binary.read_bytes()).hexdigest()};save()
+     else:
+@@ -91,4 +96,12 @@
+ except Exception as error:
+     report.update({'error':str(error),'endedUtc':now()});save();print(str(error),file=sys.stderr);sys.exit(1)
+ finally:
+-    report['historicalEvidence']=guard.restore();save()
++    try:
++        report['historicalEvidence']=guard.restore()
++        if not report['historicalEvidence']['originalBytesRestored']:
++            report.update({'passed':False,'error':'Inherited evidence did not restore byte for byte','endedUtc':now()})
++            save();sys.exit(1)
++        save()
++    except Exception as restoration_error:
++        report.update({'passed':False,'historicalEvidenceError':str(restoration_error),'endedUtc':now()})
++        save();print(str(restoration_error),file=sys.stderr);sys.exit(1)
+--- Iteration09/scripts/test-fox-checker.mjs
++++ Iteration10/scripts/test-fox-checker.mjs
+@@ -26,7 +26,7 @@
+     assert.equal(typeof decision.reason, 'string', name);
+   }
+ }
+-const directory = resolve(process.env.KNOTLAB_FOX_EVIDENCE_DIR ?? resolve(root, 'evidence/iteration-05/fox'));
++const directory = resolve(process.env.KNOTLAB_FOX_EVIDENCE_DIR ?? resolve(root, 'evidence/iteration-10/fox'));
+ mkdirSync(directory, { recursive: true });
+ const report = { verifiedAt: new Date().toISOString(), backend: 'actual compiled knotcheck stdin/stdout', mocked: false,
+   executableSha256: createHash('sha256').update(readFileSync(binary)).digest('hex'),
+--- Iteration09/scripts/test-r3-checker.mjs
++++ Iteration10/scripts/test-r3-checker.mjs
+@@ -33,7 +33,7 @@
+     assert.equal(typeof decision.reason, 'string', name);
+   }
+ }
+-const directory = resolve(process.env.KNOTLAB_R3_EVIDENCE_DIR ?? resolve(root, 'evidence/iteration-09/r3'));
++const directory = resolve(process.env.KNOTLAB_R3_EVIDENCE_DIR ?? resolve(root, 'evidence/iteration-10/r3'));
+ mkdirSync(directory, { recursive: true });
+ const report = { verifiedAt: new Date().toISOString(), backend: 'actual compiled knotcheck stdin/stdout', mocked: false,
+   executableSha256: createHash('sha256').update(readFileSync(binary)).digest('hex'),

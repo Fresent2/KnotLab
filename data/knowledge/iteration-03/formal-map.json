@@ -1,0 +1,96 @@
+{
+  "lessonSections": {
+    "loops-and-gluing": {
+      "torus-from-square": [
+        "torus_commutator_iff"
+      ]
+    },
+    "abelianization-homology": {
+      "abelianization-definition": [
+        "conjugation_abelianizes"
+      ],
+      "trefoil-abelian-proof": [
+        "trefoil_additive_relation",
+        "trefoil_relation_kernel",
+        "trefoilAbelianEquiv"
+      ]
+    },
+    "exterior-peripheral": {
+      "integer-peripheral-proof": [
+        "peripheralHom",
+        "peripheral_kernel",
+        "peripheralQuotientEquiv",
+        "preferred_longitude_unique"
+      ]
+    },
+    "wirtinger-trefoil": {
+      "trefoil-elimination": [
+        "trefoil_wirtinger_iff",
+        "trefoil_third_relation"
+      ],
+      "trefoil-abelianization": [
+        "wirtinger_abelianizes",
+        "trefoil_abelian_relation",
+        "trefoilAbelianEquiv"
+      ],
+      "noncommuting-example": [
+        "trefoil_noncommuting_permutations"
+      ]
+    },
+    "primitive-slopes": {
+      "slope-definition": [
+        "Primitive",
+        "primitive_neg_iff",
+        "slope_neg_relation"
+      ],
+      "completion": [
+        "bezout_completion"
+      ],
+      "parameter-cases": [
+        "primitive_five_two",
+        "nonprimitive_two_four"
+      ]
+    },
+    "dehn-filling-group": {
+      "slope-orientation": [
+        "peripheral_slope_inverse"
+      ],
+      "zero-versus-general": [
+        "filling_kills_iff"
+      ]
+    },
+    "dehn-homology-examples": {
+      "homology-proof": [
+        "filling_relation",
+        "filling_kills_iff",
+        "fillingQuotientEquiv",
+        "filling_class_zero_iff"
+      ],
+      "homology-theorem": [
+        "zeroFillingEquiv",
+        "unit_filling_trivial",
+        "filling_relations_neg"
+      ]
+    },
+    "framed-link-homology": {
+      "hopf-proof": [
+        "hopf_smith_factorization",
+        "hopf_unimodular",
+        "hopfCokernelEquiv"
+      ],
+      "handle-slide": [
+        "slide_congruence",
+        "slide_inverse"
+      ]
+    }
+  },
+  "nodeDeclarations": {
+    "trefoil-group": "trefoil_wirtinger_iff",
+    "trefoil-abelianization": "trefoilAbelianEquiv",
+    "primitive-slope": "bezout_completion",
+    "surgery-homology": "fillingQuotientEquiv",
+    "hopf-surgery-homology": "hopfCokernelEquiv",
+    "singular-surgery-homology": "singularHopfCokernelEquiv",
+    "handle-slide": "slide_congruence"
+  }
+}

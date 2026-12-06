@@ -1,0 +1,37 @@
+{
+  "format": "knotlab-independent-evidence-recheck",
+  "version": 1,
+  "file": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07/data/spatial/iteration-07/motion-blocked.json",
+  "accepted": true,
+  "positive": false,
+  "status": "blocked",
+  "scope": "One existing vertex follows its declared straight segment for every t in [0,1]; exact binary64 rational predicates; no time sampling; not a Lean or arbitrary-isotopy certificate.",
+  "issues": [],
+  "beforeGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,0,-1],[\"p0_2\",2,0,0],[\"p0_3\",2,-3,0],[\"p0_4\",-2,-3,0]]],[\"c1\",true,1,[[\"p1_0\",0,-1,0],[\"p1_1\",0,1,0],[\"p1_2\",0,1,2],[\"p1_3\",0,-1,2]]]]]",
+  "afterGeometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,0,1],[\"p0_2\",2,0,0],[\"p0_3\",2,-3,0],[\"p0_4\",-2,-3,0]]],[\"c1\",true,1,[[\"p1_0\",0,-1,0],[\"p1_1\",0,1,0],[\"p1_2\",0,1,2],[\"p1_3\",0,-1,2]]]]]",
+  "summary": {
+    "points": 9,
+    "fixedPairs": 36,
+    "sweepPairs": 4,
+    "movingPairs": 0,
+    "identityMotion": false
+  },
+  "collision": {
+    "kind": "swept-edge-contact",
+    "firstEdge": 0,
+    "secondEdge": 5,
+    "time": 0.5,
+    "timeExact": "1/2",
+    "point": [
+      0,
+      0,
+      0
+    ],
+    "pointExact": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "humanParticipants": 0
+}

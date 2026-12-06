@@ -1,0 +1,120 @@
+[
+  {
+    "id": "projection",
+    "name": "从空间到平面",
+    "workspace": "geometry",
+    "node": "projection",
+    "goal": "比较空间视角与数学投影，读取上下穿越和 PD 编码。",
+    "steps": [
+      "旋转相机，确认右侧 PD 元组保持不变。",
+      "切换到 24° 倾斜投影并选择交叉，查看两段空间弧的位置。",
+      "选取平凡纽结并切到侧投影，观察退化提示。"
+    ],
+    "question": "哪些信息在投影中丢失，哪些由上下穿越补充？"
+  },
+  {
+    "id": "states",
+    "name": "展开 bracket 态求和",
+    "workspace": "geometry",
+    "node": "bracket",
+    "goal": "在同一屏沿着三叶结数圈、相加并推出 Jones。",
+    "steps": [
+      "点原结图的 C2，在 A 平滑（AAA）和 B 平滑（ABA）之间切换并数圈。",
+      "点下一步，逐项相加。展开同次幂的系数，找到第一次抵消。",
+      "跟随三个正交叉计算 writhe，再乘归一化因子并将 A 换成 t 的幂。",
+      "在各步骤展开公式与 Lean 依据，核对适用范围。"
+    ],
+    "question": "为什么从 AAA 改成 ABA 时少了一圈？A 的系数在哪一项抵消？"
+  },
+  {
+    "id": "r2",
+    "name": "检验 RII 局部变换",
+    "workspace": "geometry",
+    "node": "certificate-sound",
+    "goal": "拖动两段绳生成并消去逆交叉，核验前后的闭辫重写。",
+    "steps": [
+      "在 XY 顶投影选择 RII 变换与拖动插入。",
+      "沿半径拉动手柄，在相切附近观察两弧。到达终点松手后，查看 3 到 5 的变化与图下 Lean 回执。",
+      "从历史回放或逆放，再用拖动消去把三叶结拉回三个交叉。"
+    ],
+    "question": "经过相切位置时，平面图与空间曲线分别发生什么变化？"
+  },
+  {
+    "id": "mirror",
+    "name": "镜像与手性",
+    "workspace": "algebra",
+    "node": "mirror",
+    "goal": "比较三叶结与其镜像的 Jones 和 Alexander 多项式。",
+    "steps": [
+      "选择三叶结，记录 Jones 指数以及对称化的 Alexander 多项式。",
+      "用镜像编辑翻转辫词，查看两种多项式。",
+      "比较 t 与 t⁻¹ 代换。"
+    ],
+    "question": "本例中，哪一种多项式区分了两个镜像？"
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander 矩阵计算",
+    "workspace": "algebra",
+    "node": "alexander",
+    "goal": "沿辫词构造 Burau 矩阵，检查余子式与单分支归一化。",
+    "steps": [
+      "选择八字结并打开 Alexander 矩阵。在展开辫图旁逐层推进，观察哪两列改变。",
+      "点乘后矩阵的一格查看乘加。再核对 I−B(β) 删去首行首列后的行列式展开。",
+      "切换到 Hopf 链环并查看单变量结果的单位约定。"
+    ],
+    "question": "把结果乘以 t 后，如何用对称性和 Δ(1)=1 重新选回标准代表？"
+  },
+  {
+    "id": "peripheral",
+    "name": "纽结外部与经纬线",
+    "workspace": "surgery",
+    "node": "meridian-longitude",
+    "goal": "理解紧外部、管状邻域和首选经纬线的同调像。",
+    "steps": [
+      "先分别指出 K、N(K)、E(K) 与公共边界。",
+      "比较 μ 在邻域和外部中的不同角色。",
+      "用首选 λ 的零同调条件预测填充关系。"
+    ],
+    "question": "为什么任意管道平行线不一定是首选纬线？"
+  },
+  {
+    "id": "wirtinger",
+    "name": "从弧到纽结群",
+    "workspace": "surgery",
+    "node": "trefoil-group",
+    "goal": "在已验证预设上将弧、交叉、生成元和关系双向定位。",
+    "steps": [
+      "选正三叶预设，逐条追踪 x、y、z。",
+      "点 C₂ 读 z=xyx⁻¹，再点 C₁ 代入。",
+      "检查第三关系冗余与交换化 ℤ。"
+    ],
+    "question": "为什么 PD 六条短弧只对应三个 Wirtinger 生成元？"
+  },
+  {
+    "id": "dehn",
+    "name": "Dehn 斜率与同调",
+    "workspace": "surgery",
+    "node": "surgery-homology",
+    "goal": "同时核对本原曲线、粘合经线和整数同调关系。",
+    "steps": [
+      "依次输入(0,1)、(1,0)、(1,1)、(5,2)。",
+      "共同反转两数，观察无向斜率不变。",
+      "输入(2,4)，确认非本原输入被明确拒绝。"
+    ],
+    "question": "为什么 q 影响曲线却不出现在单结 H₁ 的答案中？"
+  },
+  {
+    "id": "surgery-matrix",
+    "name": "整数标架与 Smith 标准形",
+    "workspace": "surgery",
+    "node": "linking-matrix",
+    "goal": "从几何预设和标架读出矩阵，计算自由部分与挠部分。",
+    "steps": [
+      "Hopf 标架(2,2)得到 diag(1,3)。",
+      "改成(1,1)，观察自由 ℤ。",
+      "比较无链接环(2,4)与(1,8)，说明同阶不意味着同构。"
+    ],
+    "question": "为什么只计算 det(A) 不够？"
+  }
+]

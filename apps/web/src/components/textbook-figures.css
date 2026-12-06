@@ -1,0 +1,15 @@
+.textbook-figure{margin:1.8rem 0 2.2rem;max-width:100%;min-width:0;color:var(--ink)}
+.textbook-figure-paper{background:#fff;border:1px solid var(--border);border-radius:3px;overflow:hidden}
+.textbook-figure img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.textbook-figure-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0 0 .4rem;font-size:.7rem;color:var(--muted)}
+.textbook-figure-actions button{font-size:.7rem;padding:4px 9px;background:transparent;border:1px solid var(--border);border-radius:4px;color:var(--good);cursor:pointer}
+.textbook-figure.is-enlarged .textbook-figure-paper{max-width:100%;overflow-x:auto}
+.textbook-figure.is-enlarged img{width:900px;max-width:none}
+.textbook-figure figcaption{margin:.8rem 0 0;padding:0 .1rem;font-size:.82rem;line-height:1.8}
+.textbook-figure figcaption>strong{font-size:.87rem;font-weight:600}
+.textbook-figure figcaption p{margin:.3rem 0;color:var(--muted);line-height:1.8}
+.textbook-figure-source{margin:.55rem 0 0;font-size:.72rem;color:var(--muted);line-height:1.7}
+.textbook-figure-source summary{cursor:pointer;color:var(--good)}
+.textbook-figure-source p{font-size:.76rem;margin:.45rem 0}
+.textbook-figure-source a{color:var(--good);overflow-wrap:anywhere}
+@media(max-width:650px){.textbook-figure{margin:1.3rem 0 1.7rem}.textbook-figure figcaption{font-size:.76rem}.textbook-figure figcaption>strong{font-size:.8rem}}

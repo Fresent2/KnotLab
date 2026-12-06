@@ -1,0 +1,193 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test --reporter=line
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 27 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/27] tests/e2e/course.spec.ts:37:33 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources
+[2/27] tests/e2e/course.spec.ts:37:33 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources
+[3/27] tests/e2e/course.spec.ts:37:33 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+[4/27] tests/e2e/course.spec.ts:37:33 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+[5/27] tests/e2e/course.spec.ts:78:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces
+[6/27] tests/e2e/course.spec.ts:122:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return
+[7/27] tests/e2e/course.spec.ts:154:1 › follows a research node back to its course and opens the selected RII window on the same knot
+[8/27] tests/e2e/course.spec.ts:173:1 › returns to the exact external Jones step and Burau cell that opened a lesson
+[9/27] tests/e2e/course.spec.ts:198:1 › uses the current projection and distinguishes independent links and the empty braid on mobile
+  1) tests/e2e/course.spec.ts:198:1 › uses the current projection and distinguishes independent links and the empty braid on mobile 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '载入Hopf 链环', exact: true })
+
+
+      199 | test('uses the current projection and distinguishes independent links and the empty braid on mobile', async ({ page }, info) => {
+      200 |   await page.setViewportSize({ width: 390, height: 844 });
+    > 201 |   await page.goto('/');
+          |                        ^
+      202 |   await loadPreset(page, '载入Hopf 链环');
+      203 |   await openCourse(page);
+      204 |   await choose(page, 'follow-components');
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:201:35
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:311) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[10/27] tests/e2e/course.spec.ts:231:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt
+[11/27] tests/e2e/course.spec.ts:253:1 › highlights a real loop and binds the Lean receipt to one exact bracket state
+[12/27] tests/e2e/kernel.spec.ts:43:1 › reuses an idle math worker across projections and recalculates the current diagram
+[13/27] tests/e2e/kernel.spec.ts:70:1 › ignores a queued old worker message after cancellation and then resumes on the current input
+[14/27] tests/e2e/kernel.spec.ts:89:1 › aborts an obsolete RII verification request and never restores its old receipt
+[15/27] tests/e2e/knowledge-workbench.spec.ts:6:1 › searches the local knot library by name, notation, family and mirror mark without loading on input
+[16/27] tests/e2e/knowledge-workbench.spec.ts:31:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source
+[17/27] tests/e2e/knowledge-workbench.spec.ts:72:1 › gives each of the 40 published knowledge nodes a figure, reasoning and application
+[18/27] tests/e2e/knowledge-workbench.spec.ts:96:1 › traces the current knot through a state-row selection, Jones terms and a checked Burau layer
+[19/27] tests/e2e/lab.spec.ts:9:1 › rotates actual Three.js geometry, selects a numerical crossing and inspects state contributions
+[20/27] tests/e2e/lab.spec.ts:46:1 › follows C2 smoothing through all eight bracket sums and computes Jones beside the original diagram
+[21/27] tests/e2e/lab.spec.ts:157:1 › keeps the original diagram and smoothing controls in view on a narrow screen
+  2) tests/e2e/lab.spec.ts:157:1 › keeps the original diagram and smoothing controls in view on a narrow screen 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '载入平凡纽结' })
+
+
+      169 |   await expect(optionB).toBeInViewport({ ratio: 0.9 });
+      170 |   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+    > 171 |
+          | ^
+      172 |   await loadPreset(page, '载入平凡纽结');
+      173 |   await expect(guide.getByTestId('smoothing-state')).toHaveText('空状态');
+      174 |   await expect(guide.getByTestId('smoothing-circle-count')).toHaveText('1');
+        at <PROJECT_ROOT>/tests/e2e/lab.spec.ts:171:54
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/lab-keeps-the-original-dia-b45d1--in-view-on-a-narrow-screen/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/lab-keeps-the-original-dia-b45d1--in-view-on-a-narrow-screen/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/lab-keeps-the-original-dia-b45d1--in-view-on-a-narrow-screen/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/lab-keeps-the-original-dia-b45d1--in-view-on-a-narrow-screen/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:595) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[22/27] tests/e2e/lab.spec.ts:181:1 › keeps every trefoil curve and crossing label inside its plot through all five lessons
+[23/27] tests/e2e/lab.spec.ts:243:1 › drags the actual RII window, verifies its certificate in place and replays the move
+[24/27] tests/e2e/lab.spec.ts:315:1 › shows each Burau layer and distinguishes knot normalization from the Hopf unit class
+  3) tests/e2e/lab.spec.ts:315:1 › shows each Burau layer and distinguishes knot normalization from the Hopf unit class 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '载入Hopf 链环' })
+
+
+      338 |   await expect(alexander.getByTestId('alexander-determinant').locator('annotation')).toHaveText('1-t+t^{2}');
+      339 |   await expect(alexander.getByTestId('alexander-normalized').locator('annotation')).toContainText(['t^{-1}-1+t']);
+    > 340 |
+          | ^
+      341 |   await loadPreset(page, '载入Hopf 链环');
+      342 |   await openInspector(page);
+      343 |   await expect(page.getByTestId('braid-word')).toHaveText('[1, 1]');
+        at <PROJECT_ROOT>/tests/e2e/lab.spec.ts:340:57
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/lab-shows-each-Burau-layer-a4da4-on-from-the-Hopf-unit-class/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/lab-shows-each-Burau-layer-a4da4-on-from-the-Hopf-unit-class/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/lab-shows-each-Burau-layer-a4da4-on-from-the-Hopf-unit-class/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/lab-shows-each-Burau-layer-a4da4-on-from-the-Hopf-unit-class/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[25/27] tests/e2e/lab.spec.ts:351:1 › applies, undoes and redoes RII, exports the certificate and navigates to audited math
+[26/27] tests/e2e/lab.spec.ts:408:1 › handles valid and invalid import, a corrupted certificate and a degenerate projection
+[27/27] tests/e2e/lab.spec.ts:464:1 › fits a narrow viewport and preserves independent view and theme controls
+  4) tests/e2e/lab.spec.ts:464:1 › fits a narrow viewport and preserves independent view and theme controls 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: '载入八字结' })
+
+
+      465 |
+      466 | test('fits a narrow viewport and preserves independent view and theme controls', async ({ page }) => {
+    > 467 |   await page.setViewportSize({ width: 390, height: 844 });
+          |                                                     ^
+      468 |   await page.goto('/');
+      469 |   await loadPreset(page, '载入八字结');
+      470 |   await openInspector(page);
+        at <PROJECT_ROOT>/tests/e2e/lab.spec.ts:467:53
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/lab-fits-a-narrow-viewport-0f324-ent-view-and-theme-controls/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/lab-fits-a-narrow-viewport-0f324-ent-view-and-theme-controls/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/lab-fits-a-narrow-viewport-0f324-ent-view-and-theme-controls/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/lab-fits-a-narrow-viewport-0f324-ent-view-and-theme-controls/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  4 failed
+    tests/e2e/course.spec.ts:198:1 › uses the current projection and distinguishes independent links and the empty braid on mobile 
+    tests/e2e/lab.spec.ts:157:1 › keeps the original diagram and smoothing controls in view on a narrow screen 
+    tests/e2e/lab.spec.ts:315:1 › shows each Burau layer and distinguishes knot normalization from the Hopf unit class 
+    tests/e2e/lab.spec.ts:464:1 › fits a narrow viewport and preserves independent view and theme controls 
+  23 passed (4.7m)

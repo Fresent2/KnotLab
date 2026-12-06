@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ❯ tests/unit/seifert.test.ts (13 tests | 1 failed) 95ms
+   ❯ actual oriented Seifert smoothing, bands and graph cycle basis (13)
+     × computes torus-2-5 circles/bands/boundary/surface/genus from its real diagram 3ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/seifert.test.ts > actual oriented Seifert smoothing, bands and graph cycle basis > computes torus-2-5 circles/bands/boundary/surface/genus from its real diagram
+Error: 未知的绘图案例。
+ ❯ makeDrawingExample packages/geometry-engine/drawing-examples.ts:31:24
+     29| export function makeDrawingExample(id: string): KnotDrawing {
+     30|   const selected = DRAWING_EXAMPLES.find(example => example.id === id);
+     31|   if (!selected) throw new Error('未知的绘图案例。');
+       |                        ^
+     32|   if (id === 'trefoil' || id === 'mirror-trefoil') {
+     33|     let drawing = trefoilDrawingShadow();
+ ❯ tests/unit/seifert.test.ts:14:28
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 12 passed (13)
+   Start at  22:17:01
+   Duration  385ms (tests 46%, transform 39%, import 14%, worker 2%)
+

@@ -1,0 +1,47 @@
+.workspace-header[hidden], .journal[hidden] { display: none; }
+.app-grid.document-layout-host { display: block; }
+.document-layout-host > .workspace { width: 100%; padding: 0; min-width: 0; }
+.academy-route-tools { display: flex; flex-wrap: wrap; gap: 12px; max-width: 1040px; width: 100%; margin: 0 auto; padding: 24px 38px 0; }
+.academy-route-tools button { padding: 7px 12px; border: 1px solid var(--border); border-radius: 5px; background: var(--surface); color: var(--muted); font-size: 12px; }
+@media (max-width: 700px) { .academy-route-tools { padding: 18px 19px 0; gap: 8px; } }
+.reading-session .knowledge-reader .knowledge-content { grid-template-columns: minmax(0, 1fr); }
+.reading-session .knowledge-reader .knowledge-layout { min-width: 0; }
+
+.knowledge-reader .reader-source-navigation h3 { margin: .15rem 0 .5rem; font-size: .9rem; }
+.knowledge-reader .reader-source-navigation > p { font-size: .78rem; line-height: 1.75; margin-block: .6rem; }
+.knowledge-reader .reader-source-navigation .source-catalog-tools { grid-template-columns: minmax(0, 1fr); gap: .85rem; margin-block: 1rem; }
+.knowledge-reader .reader-source-navigation .source-catalog-tools > label { display: grid; gap: .4rem; font-size: .78rem; }
+.knowledge-reader .reader-source-navigation .source-catalog-tools select { margin: 0; width: 100%; min-width: 0; font-size: .8rem; }
+.knowledge-reader .reader-source-count { font-weight: 650; color: var(--violet); }
+.reading-session .knowledge-reader .teaching-section > h3 { font-size: 1.06rem; margin-block: .35rem .85rem; }
+.knowledge-reader .reader-return { margin-bottom: 1.2rem; }
+.knowledge-reader .reader-empty { padding-block: 2rem; }
+.knowledge-reader .reader-empty p { line-height: 1.9; margin-block: 1rem; color: var(--muted); }
+.reading-session .knowledge-reader .course-practice .course-drawings,
+.reading-session .knowledge-reader .course-intro .course-drawings { position: sticky; top: .6rem; z-index: 2; align-self: start; background: var(--panel); padding-bottom: .2rem; }
+
+.reader-object-dialog { width: min(440px, calc(100vw - 2rem)); max-height: min(820px, 86dvh); padding: 0; margin: auto; overflow: auto; color: var(--ink); background: var(--panel); border: 1px solid var(--border-strong); border-radius: 12px; box-shadow: 0 18px 70px #15122935; }
+.reader-object-dialog::backdrop { background: #15122955; }
+.reader-object-dialog .library { width: 100%; border: 0; }
+.reader-object-dialog .pane-heading { position: sticky; top: 0; z-index: 1; background: var(--panel); padding: .8rem 1rem; }
+.reader-object-dialog .library-body { padding: .6rem 1rem 1.1rem; }
+.reader-object-dialog .knot-list { display: grid; overflow: visible; }
+.reader-object-dialog .knot-list button { width: 100%; min-width: 0; min-height: 48px; }
+.reader-object-dialog .knot-name small { display: block; }
+.reader-object-dialog .experiment-list { display: grid; overflow: visible; white-space: normal; }
+.reader-object-dialog .torus-anchor { display: block; }
+.reader-object-dialog .torus-button { width: 100%; }
+.reader-object-dialog .torus-panel { position: static; width: auto; margin-block: .5rem; box-shadow: none; }
+
+@media (max-width: 680px) {
+  .reading-session .top-tabs { height: auto; flex-basis: 100%; }
+}
+
+@media (max-height: 639px) and (max-width: 680px) {
+  .reading-session .knowledge-reader .course-practice .course-drawings,
+  .reading-session .knowledge-reader .course-intro .course-drawings { position: static; }
+}
+.registered-proof-link { display:flex; gap:.8rem 1.4rem; flex-wrap:wrap; padding:.8rem 0; font-size:.8rem; }
+.proof-route-tools { display:flex; gap:1rem; align-items:center; padding:.7rem 1.5rem; font-size:.8rem; background:var(--panel); border-bottom:1px solid var(--border); }
+.proof-route-tools button { font-size:.78rem; }
+@media(max-width:600px){.proof-route-tools{gap:.6rem;padding:.6rem;flex-wrap:wrap;font-size:.72rem}}

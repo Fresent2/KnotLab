@@ -1,0 +1,65 @@
+[
+  {
+    "name": "unknot",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 0
+  },
+  {
+    "name": "trefoil",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 2
+  },
+  {
+    "name": "mirror-trefoil",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 2
+  },
+  {
+    "name": "figure-eight",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 3
+  },
+  {
+    "name": "cinquefoil",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 4
+  },
+  {
+    "name": "ri-unknot",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 0
+  },
+  {
+    "name": "negative-ri-unknot",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 0
+  },
+  {
+    "name": "reversed-trefoil",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 2
+  },
+  {
+    "name": "six-crossing-stabilized-cinquefoil",
+    "exit": 0,
+    "accepted": true,
+    "reason": null,
+    "dimension": 5
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "version": 2,
+  "relationSource": "curated-learning-prerequisite",
+  "description": "人工策划的七单元先修路线。传统八章及所有历史课程ID保留；学习先修、证明依赖、文献与Lean依赖分别记录。",
+  "stages": [
+    {
+      "id": "geometric-intuition",
+      "number": 1,
+      "title": "从空间曲线到纽结",
+      "subtitle": "为什么闭合不等于无结？",
+      "question": "为什么闭合不等于无结？",
+      "lessons": [
+        "read-diagram",
+        "follow-components"
+      ],
+      "motivation": "先把数学对象说清，区分闭路、嵌入、空间碰撞与投影交叉；暂不要求群论或同调。",
+      "outcome": "能从空白空间画布画出不同深度的闭曲线，解释每项嵌入检查的含义。",
+      "capstone": "保存一个自己画的空间单圆和两个观察角度，指出曲线未变而影子已变。",
+      "example": "unknot",
+      "experimentHref": "#spatial?example=unknot"
+    },
+    {
+      "id": "diagram-combinatorics",
+      "number": 2,
+      "title": "将空间几何写成组合数据",
+      "subtitle": "连续的绳子怎样变成有限输入？",
+      "question": "连续的绳子怎样变成有限输入？",
+      "lessons": [
+        "crossing-arrows",
+        "oriented-sign",
+        "writhe-sum",
+        "braid-ports",
+        "four-ports",
+        "local-moves",
+        "invariant-test"
+      ],
+      "motivation": "固定投影定向和深度约定，再按对径端口追踪原分支；合法局部圆盘解释允许的图变换。",
+      "outcome": "能读出有向交叉、端口、弧和PD，区分普通编辑与具有见证的局部变换。",
+      "capstone": "从同一空间三叶生成正则投影，选一交叉核对深度、符号和四端口，再读出PD。",
+      "example": "trefoil",
+      "experimentHref": "#spatial?example=trefoil"
+    },
+    {
+      "id": "combinatorial-invariants",
+      "number": 3,
+      "title": "组合不变量与 Jones 多项式",
+      "subtitle": "为什么有限状态可以测量结型？",
+      "question": "为什么有限状态可以测量结型？",
+      "lessons": [
+        "ab-smoothing",
+        "whole-state",
+        "loop-weight",
+        "state-sum",
+        "regular-isotopy",
+        "curl-correction",
+        "jones-normalize",
+        "jones-variable",
+        "mirror-jones"
+      ],
+      "motivation": "先亲手数平滑圈，再由递推得到态和；writhe校正把卷曲因子抵消，经典几何定理连接拓扑不变性。",
+      "outcome": "能完整手算三叶八态，解释RI校正，区分图的bracket与结的Jones。",
+      "capstone": "独立算出$V=t+t^3-t^4$，比较同一空间结的两个投影与真正镜像。",
+      "example": "mirror-trefoil",
+      "experimentHref": "#spatial?example=mirror-trefoil"
+    },
+    {
+      "id": "groups-and-exteriors",
+      "number": 4,
+      "title": "为什么纽结与基本群有关",
+      "subtitle": "固定绳子后，周围哪些路径无法缩掉？",
+      "question": "固定绳子后，周围哪些路径无法缩掉？",
+      "lessons": [
+        "free-groups",
+        "group-presentations",
+        "loops-and-gluing",
+        "abelianization-homology",
+        "exterior-peripheral",
+        "diagram-wirtinger",
+        "wirtinger-trefoil"
+      ],
+      "motivation": "自由字保留路径次序，正规闭包处理关系，van Kampen把局部经线粘成全局群；明确经典证明与软件追踪的接口。",
+      "outcome": "能画基点经线、解释共轭、写三叶群并双向消元，证明单结经线交换化为整数群。",
+      "capstone": "从实际三叶生成元图写三条关系，再把三元呈示化为二元辫关系，核对两个方向的映射。",
+      "example": "trefoil",
+      "experimentHref": "#spatial?example=trefoil"
+    },
+    {
+      "id": "alexander-theory",
+      "number": 5,
+      "title": "从覆盖空间到 Alexander 多项式",
+      "subtitle": "变量t为什么代表向下一层移动？",
+      "question": "变量t为什么代表向下一层移动？",
+      "lessons": [
+        "fox-calculus",
+        "alexander-module",
+        "fox-alexander-matrix",
+        "cut-braid",
+        "generator-block",
+        "row-column",
+        "burau-product",
+        "alex-minor"
+      ],
+      "motivation": "先由经线指数构造循环覆盖，Fox前缀记录提升边界，差基解释删列，关系冗余解释删行；最后比较单位类。",
+      "outcome": "能逐字计算Fox行，解释绝对与相对模，求真实余子式并完成单结规范化。",
+      "capstone": "在八字例上比较Fox与Burau，指出它们的矩阵来源、单位差及一般拓扑识别的依赖。",
+      "example": "figure-eight",
+      "experimentHref": "#spatial?example=figure-eight"
+    },
+    {
+      "id": "seifert-surfaces",
+      "number": 6,
+      "title": "Seifert 曲面与进一步几何结构",
+      "subtitle": "纽结能围住怎样的定向曲面？",
+      "question": "纽结能围住怎样的定向曲面？",
+      "lessons": [
+        "alex-unit"
+      ],
+      "motivation": "这一单元是一节较长的连续讲义：由有向圈带构造曲面，继而讨论循环基、推离配对、固定矩阵与单位归一化。",
+      "outcome": "能从圈、带、边界求构造亏格，并解释为什么图循环基尚不足以给出Seifert矩阵。",
+      "capstone": "比较三叶、Hopf与分裂双环的圈带，复算有来源的固定矩阵；不把构造亏格当成最小亏格。",
+      "example": "trefoil",
+      "experimentHref": "#spatial?example=trefoil"
+    },
+    {
+      "id": "low-dimensional-manifolds",
+      "number": 7,
+      "title": "从纽结构造三维与四维流形",
+      "subtitle": "沿哪个边界斜率粘回实心环面？",
+      "question": "沿哪个边界斜率粘回实心环面？",
+      "lessons": [
+        "primitive-slopes",
+        "dehn-filling-group",
+        "dehn-homology-examples",
+        "framed-link-homology"
+      ],
+      "motivation": "保留经线与首选纬线，先从van Kampen推群关系，再用交换化和整数链接矩阵算第一同调，最后看二柄迹。",
+      "outcome": "能检查本原斜率、写填充正规商、计算Smith余核，并明确这些不变量的分类限制。",
+      "capstone": "比较平凡结零/经线填充与Hopf(2,2)整数手术，解释同调相同为何不能判同胚。",
+      "example": "hopf",
+      "experimentHref": "#spatial?example=hopf"
+    }
+  ],
+  "lessonPrerequisites": {
+    "read-diagram": [],
+    "follow-components": [
+      "read-diagram"
+    ],
+    "local-moves": [
+      "read-diagram"
+    ],
+    "crossing-arrows": [
+      "read-diagram"
+    ],
+    "braid-ports": [
+      "follow-components",
+      "crossing-arrows"
+    ],
+    "four-ports": [
+      "braid-ports"
+    ],
+    "invariant-test": [
+      "local-moves"
+    ],
+    "oriented-sign": [
+      "crossing-arrows"
+    ],
+    "writhe-sum": [
+      "oriented-sign"
+    ],
+    "ab-smoothing": [
+      "four-ports"
+    ],
+    "whole-state": [
+      "ab-smoothing"
+    ],
+    "loop-weight": [
+      "whole-state"
+    ],
+    "state-sum": [
+      "loop-weight"
+    ],
+    "regular-isotopy": [
+      "state-sum",
+      "local-moves"
+    ],
+    "curl-correction": [
+      "regular-isotopy",
+      "writhe-sum"
+    ],
+    "jones-normalize": [
+      "curl-correction"
+    ],
+    "jones-variable": [
+      "jones-normalize"
+    ],
+    "mirror-jones": [
+      "jones-variable"
+    ],
+    "free-groups": [
+      "read-diagram"
+    ],
+    "group-presentations": [
+      "free-groups"
+    ],
+    "loops-and-gluing": [
+      "group-presentations"
+    ],
+    "abelianization-homology": [
+      "loops-and-gluing"
+    ],
+    "exterior-peripheral": [
+      "abelianization-homology"
+    ],
+    "diagram-wirtinger": [
+      "group-presentations",
+      "exterior-peripheral",
+      "four-ports"
+    ],
+    "wirtinger-trefoil": [
+      "diagram-wirtinger"
+    ],
+    "fox-calculus": [
+      "diagram-wirtinger",
+      "group-presentations"
+    ],
+    "alexander-module": [
+      "fox-calculus",
+      "exterior-peripheral"
+    ],
+    "fox-alexander-matrix": [
+      "alexander-module"
+    ],
+    "cut-braid": [
+      "braid-ports",
+      "fox-calculus"
+    ],
+    "generator-block": [
+      "cut-braid"
+    ],
+    "row-column": [
+      "generator-block"
+    ],
+    "burau-product": [
+      "row-column"
+    ],
+    "alex-minor": [
+      "burau-product",
+      "fox-alexander-matrix"
+    ],
+    "alex-unit": [
+      "alex-minor",
+      "fox-alexander-matrix"
+    ],
+    "primitive-slopes": [
+      "exterior-peripheral"
+    ],
+    "dehn-filling-group": [
+      "primitive-slopes",
+      "loops-and-gluing"
+    ],
+    "dehn-homology-examples": [
+      "dehn-filling-group",
+      "abelianization-homology"
+    ],
+    "framed-link-homology": [
+      "dehn-homology-examples"
+    ]
+  },
+  "traditionalChapterIds": [
+    "topology-bridge",
+    "basics",
+    "bracket",
+    "jones",
+    "alexander",
+    "knot-exteriors",
+    "dehn-surgery",
+    "framed-surgery"
+  ],
+  "goals": [
+    {
+      "id": "model-space",
+      "title": "我想自己绘制三维纽结",
+      "why": "从闭合与嵌入开始，再学习方向和正则投影。",
+      "targets": [
+        "read-diagram",
+        "crossing-arrows"
+      ],
+      "experimentHref": "#spatial"
+    },
+    {
+      "id": "calculate-jones",
+      "title": "我想手算 Jones 多项式",
+      "why": "先掌握四端口和平滑圈，再读态和与writhe校正。",
+      "targets": [
+        "jones-variable"
+      ],
+      "experimentHref": "#draw?example=trefoil"
+    },
+    {
+      "id": "understand-group",
+      "title": "我想理解纽结基本群",
+      "why": "从自由群和粘合进入补空间，最后推导交叉共轭关系。",
+      "targets": [
+        "wirtinger-trefoil"
+      ],
+      "experimentHref": "#draw?example=trefoil"
+    },
+    {
+      "id": "calculate-alexander",
+      "title": "我想计算 Alexander 多项式",
+      "why": "逐项补齐结外部、经线指数、循环覆盖、Fox边界和余子式的先修。",
+      "targets": [
+        "fox-alexander-matrix"
+      ],
+      "experimentHref": "#draw?example=figure-eight"
+    },
+    {
+      "id": "understand-seifert",
+      "title": "我想理解 Seifert 曲面",
+      "why": "在有向图与Alexander背景上学习圈带、循环基及推离配对。",
+      "targets": [
+        "alex-unit"
+      ],
+      "experimentHref": "#draw?example=trefoil"
+    },
+    {
+      "id": "learn-surgery",
+      "title": "我想学习 Dehn 手术",
+      "why": "从结外部的外围结构进入本原斜率和van Kampen正规商。",
+      "targets": [
+        "dehn-filling-group"
+      ],
+      "experimentHref": "#surgery/dehn?p=5&q=2&preset=unknot"
+    },
+    {
+      "id": "read-proofs",
+      "title": "我想阅读完整数学证明",
+      "why": "先理解允许的局部变换及不变量逻辑，再进入全库定理的准确状态与依赖。",
+      "targets": [
+        "invariant-test"
+      ],
+      "experimentHref": "#proofs"
+    }
+  ]
+}

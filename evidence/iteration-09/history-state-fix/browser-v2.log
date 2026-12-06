@@ -1,0 +1,77 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:57) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+[WebServer]   - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+[WebServer]   - JSON import "../../../data/schemas/r3-certificate.schema.json" without import attributes (server/lean-bridge.ts:12:33). Add `with { type: 'json' }`
+[WebServer]   - JSON import "../../../data/schemas/smoothing-state.schema.json" without import attributes (server/lean-bridge.ts:13:34). Add `with { type: 'json' }`
+[WebServer]   - JSON import "../../../data/schemas/braid.schema.json" without import attributes (server/lean-bridge.ts:14:25). Add `with { type: 'json' }`
+[WebServer]   - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+[WebServer]   - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+[WebServer]   - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+[WebServer]   - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+[WebServer]   - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+[WebServer] Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+Running 1 test using 1 worker
+
+(node:97) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/proof-trace-acceptance.spec.ts:107:1 › history has exact substitutions and primary locators, and five proof pages remain usable at 390px in both themes (3.2s)
+
+
+  1) tests/e2e/proof-trace-acceptance.spec.ts:107:1 › history has exact substitutions and primary locators, and five proof pages remain usable at 390px in both themes 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.proof-scope')
+    Expected substring: "Iteration08加入的 A 级声明"
+    Error: strict mode violation: locator('.proof-scope') resolved to 2 elements:
+        1) <p class="proof-scope">Iteration08加入的 A 级声明只证明“给定正负卷曲律时的归一化抵消”。本节点的一般 Λ …</p> aka getByText('Iteration08加入的 A')
+        2) <p class="proof-scope">一般存在唯一性、RII/RIII及几何卷曲律引用1990年原文。kauffman-ri-norma…</p> aka getByText('一般存在唯一性、RII/RIII及几何卷曲律引用1990')
+
+    Call log:
+      - Expect "toContainText" locator('.proof-scope') with timeout 5000ms
+      - waiting for locator('.proof-scope')
+
+
+      114 |   await expect(index).toContainText('最早原始基线的49个独立教学节点');
+      115 |   await page.goto('/#knowledge/kauffman-two');
+    > 116 |   await expect(page.locator('.proof-scope')).toContainText('Iteration08加入的 A 级声明');
+          |                                              ^
+      117 |   await page.goto('/#invariants');
+      118 |   const routes=page.getByTestId('invariant-routes');
+      119 |   await routes.getByRole('button',{name:'历史与关系',exact:true}).click();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/tests/e2e/proof-trace-acceptance.spec.ts:116:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-09/history-state-fix/browser-artifacts/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-09/history-state-fix/browser-artifacts/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-09/history-state-fix/browser-artifacts/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-09/history-state-fix/browser-artifacts/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/proof-trace-acceptance.spec.ts:107:1 › history has exact substitutions and primary locators, and five proof pages remain usable at 390px in both themes 

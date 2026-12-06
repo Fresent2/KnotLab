@@ -1,0 +1,115 @@
+{
+  "startedUtc": "2026-12-06T05:46:25.626469+00:00",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+  "inputArchiveSha256": "6a9f5af7c24582493a12a2d01aed029a445a190fa52ff3a88ec85b8a5b1f8b27",
+  "commands": [
+    {
+      "label": "node-version",
+      "argv": [
+        "node",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:46:25.626513+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/node-version.log",
+      "exitCode": 0,
+      "seconds": 0.006,
+      "endedUtc": "2026-12-06T05:46:25.632768+00:00"
+    },
+    {
+      "label": "npm-version",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:46:25.633296+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/npm-version.log",
+      "exitCode": 0,
+      "seconds": 8.58,
+      "endedUtc": "2026-12-06T05:46:34.213447+00:00"
+    },
+    {
+      "label": "npm-ci",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:46:34.213760+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/npm-ci.log",
+      "exitCode": 0,
+      "seconds": 10.87,
+      "endedUtc": "2026-12-06T05:46:45.084762+00:00"
+    },
+    {
+      "label": "data-validate",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "data:validate"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:46:45.085882+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/data-validate.log",
+      "exitCode": 0,
+      "seconds": 19.853,
+      "endedUtc": "2026-12-06T05:47:04.940384+00:00"
+    },
+    {
+      "label": "unit",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "test"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:47:04.942371+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/unit.log",
+      "exitCode": 0,
+      "seconds": 8.016,
+      "endedUtc": "2026-12-06T05:47:12.959741+00:00"
+    },
+    {
+      "label": "build",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-06T05:47:12.961327+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/baseline/build.log",
+      "exitCode": 0,
+      "seconds": 36.209,
+      "endedUtc": "2026-12-06T05:47:49.170868+00:00"
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-06T05:47:49.172976+00:00"
+}

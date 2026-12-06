@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/kernel.spec.ts --reporter=line
+
+[WebServer] (node:33) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:46) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 3 tests using 1 worker
+
+(node:86) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/3] tests/e2e/kernel.spec.ts:43:1 › reuses an idle math worker across projections and recalculates the current diagram
+[2/3] tests/e2e/kernel.spec.ts:70:1 › ignores a queued old worker message after cancellation and then resumes on the current input
+[3/3] tests/e2e/kernel.spec.ts:89:1 › aborts an obsolete RII verification request and never restores its old receipt
+  3 passed (20.5s)

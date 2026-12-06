@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-03T16:07:03.681Z",
+  "screenshots": [
+    "01-geometry.png",
+    "02-keyboard-focus.png",
+    "03-bracket-aaa.png",
+    "04-bracket-aba.png",
+    "05-jones-last-term.png",
+    "06-alexander-cell.png",
+    "07-course.png",
+    "08-theorem-proof.png",
+    "09-mobile-geometry.png",
+    "10-mobile-polynomials.png",
+    "11-dark-polynomials.png"
+  ],
+  "pageErrors": [],
+  "measurements": {
+    "focus": {
+      "outlineStyle": "none",
+      "outlineWidth": "3px",
+      "localStroke": "rgb(93, 65, 189)",
+      "diagramWidth": 452.15625
+    },
+    "mobile": {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "diagramTop": 440.21875
+    }
+  },
+  "browser": "158.0.8127.0"
+}

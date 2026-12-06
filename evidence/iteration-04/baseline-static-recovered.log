@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:56) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (4.4s)
+  ✓   2 [static-root] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (4.7s)
+  ✓   3 [static-root] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (1.5s)
+  ✓   4 [static-root] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (965ms)
+  ✓   5 [static-root] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (3.1s)
+(node:221) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (4.8s)
+  ✓   7 [static-subpath] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (4.1s)
+  ✓   8 [static-subpath] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (1.8s)
+  ✓   9 [static-subpath] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (1.3s)
+  ✓  10 [static-subpath] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (4.1s)
+
+  10 passed (32.7s)

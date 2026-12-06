@@ -1,0 +1,117 @@
+.app-shell.reading-session { height: 100dvh; min-height: 0; overflow: hidden; }
+.reading-session > .app-header { flex: 0 0 auto; }
+.reading-session > .app-grid.reading-layout { flex: 1 1 auto; min-height: 0; grid-template-columns: minmax(0, 1fr); overflow: hidden; }
+.reading-session .app-grid.reading-layout > .workspace { width: 100%; max-width: none; margin: 0; padding: 0; min-height: 0; overflow: hidden; }
+.reading-session > .app-footer { display: none; }
+
+.knowledge-reader { position: relative; isolation: isolate; display: grid; grid-template-columns: 264px minmax(0, 1fr); width: 100%; flex: 1 1 0; min-height: 0; min-width: 0; background: var(--panel); }
+.knowledge-reader[hidden], .knowledge-reader [hidden] { display: none !important; }
+.knowledge-reader.directory-closed { grid-template-columns: minmax(0, 1fr); }
+.knowledge-reader .reader-sidebar { display: flex; flex-direction: column; min-height: 0; min-width: 0; background: var(--subtle); border-right: 1px solid var(--border); }
+.knowledge-reader .reader-sidebar-heading { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: 1.05rem 1rem .65rem; }
+.knowledge-reader .reader-sidebar-heading small { display: block; color: var(--faint); letter-spacing: .1em; font-size: .62rem; font-weight: 700; }
+.knowledge-reader .reader-sidebar-heading h2 { margin-top: .2rem; font-size: .98rem; }
+.knowledge-reader .reader-view-switch { display: grid; flex: 0 0 auto; gap: .22rem; margin: 0; padding: .25rem .7rem .8rem; border-bottom: 1px solid var(--border); }
+.knowledge-reader .reader-view-switch button { justify-content: flex-start; min-height: 38px; padding: .5rem .65rem; font-size: .86rem; border-radius: 7px; }
+.knowledge-reader .reader-view-switch button[aria-pressed="true"] { border-color: transparent; background: var(--violet-wash); }
+.knowledge-reader .reader-navigation-slot { min-height: 0; min-width: 0; flex: 1 1 auto; overflow-y: auto; overflow-x: hidden; overscroll-behavior-y: contain; padding: .8rem .7rem 1rem; scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; scrollbar-gutter: stable; }
+.knowledge-reader .reader-navigation-slot > * { min-width: 0; }
+.knowledge-reader .reader-sidebar-note { flex: 0 0 auto; padding: .7rem .85rem; border-top: 1px solid var(--border); color: var(--faint); font-size: .71rem; line-height: 1.55; }
+.knowledge-reader .reader-navigation-slot .node-index { display: grid; max-height: none; overflow: visible; gap: .2rem; }
+.knowledge-reader .reader-navigation-slot .node-index button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; text-align: left; white-space: normal; padding: .55rem .6rem; font-size: .84rem; line-height: 1.45; }
+.knowledge-reader .reader-navigation-slot .node-index button small { font-size: .68rem; }
+.knowledge-reader .reader-navigation-slot .filter-row { display: grid; gap: .55rem; margin: .7rem 0; }
+.knowledge-reader .reader-navigation-slot .filter-row label { display: flex; align-items: center; justify-content: space-between; gap: .4rem; font-size: .78rem; }
+.knowledge-reader .reader-navigation-slot .filter-row select { width: 70%; min-width: 0; font-size: .77rem; }
+.knowledge-reader .reader-navigation-slot .knowledge-results { margin-block: .55rem; font-size: .74rem; }
+.knowledge-reader .reader-navigation-slot .workbench-search { min-height: 2.5rem; background: var(--panel); }
+.knowledge-reader .reader-navigation-slot .workbench-search input { font-size: .8rem; }
+.knowledge-reader .reader-navigation-slot .course-navigation { margin: 0; }
+.knowledge-reader .reader-navigation-slot .course-chapters { display: grid; grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+.knowledge-reader .reader-navigation-slot .course-chapters button { padding: .58rem .65rem; border-color: transparent; background: transparent; font-size: .83rem; }
+.knowledge-reader .reader-navigation-slot .course-chapters button[aria-pressed="true"] { background: var(--panel); border-color: var(--border); }
+.knowledge-reader .reader-navigation-slot .course-chapters small { font-size: .67rem; }
+.knowledge-reader .reader-navigation-slot .course-outline { display: grid; gap: .15rem; margin-top: .8rem; padding: .65rem 0 0; border-top: 1px solid var(--border); }
+.knowledge-reader .reader-navigation-slot .course-outline h3 { font-size: .75rem; font-weight: 650; color: var(--muted); margin: .2rem .55rem .45rem; }
+.knowledge-reader .reader-navigation-slot .course-outline button { min-height: 38px; padding: .47rem .55rem; font-size: .83rem; }
+.knowledge-reader .reader-navigation-slot .course-picker { display: none; }
+
+.knowledge-reader .reader-main { min-width: 0; min-height: 0; display: flex; flex-direction: column; position: relative; }
+.knowledge-reader .reader-toolbar { position: relative; z-index: 3; flex: 0 0 auto; min-height: 65px; padding: .65rem clamp(.75rem, 2vw, 1.6rem); display: flex; align-items: center; justify-content: space-between; gap: .6rem; background: var(--panel); border-bottom: 1px solid var(--border); }
+.knowledge-reader .reader-toolbar-title { display: flex; align-items: center; gap: .65rem; min-width: 0; }
+.knowledge-reader .reader-toolbar-title > div { display: grid; gap: .17rem; }
+.knowledge-reader .reader-toolbar-title span { font-size: .67rem; color: var(--faint); }
+.knowledge-reader .reader-toolbar-title strong { font-size: .9rem; font-weight: 650; }
+.knowledge-reader .reader-directory-toggle { flex-shrink: 0; }
+.knowledge-reader .reader-toolbar-actions { display: flex; align-items: center; gap: .45rem; min-width: 0; }
+.knowledge-reader .reader-toolbar-actions button { min-height: 34px; font-size: .77rem; padding: .36rem .55rem; background: transparent; border-color: transparent; }
+.knowledge-reader .reader-toolbar-actions button:hover { background: var(--subtle); }
+.knowledge-reader .reader-toolbar-actions .reader-object { border: 1px solid var(--border); border-radius: 6px; min-width: 0; max-width: 15rem; }
+.knowledge-reader .reader-object > span { color: var(--faint); font-size: .68rem; }
+.knowledge-reader .reader-object > strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .77rem; }
+.knowledge-reader .reader-toc { position: absolute; z-index: 5; top: calc(100% - .25rem); right: 1rem; width: min(300px, calc(100vw - 2rem)); max-height: min(60dvh, 520px); overflow-y: auto; padding: .55rem; border: 1px solid var(--border-strong); border-radius: 9px; background: var(--panel); box-shadow: 0 10px 32px #1f174b1c; scrollbar-width: thin; }
+.knowledge-reader .reader-toc > div { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .2rem .35rem .5rem; color: var(--muted); font-size: .8rem; }
+.knowledge-reader .reader-toc > button { width: 100%; justify-content: flex-start; text-align: left; white-space: normal; padding: .5rem .6rem; font-size: .8rem; border: 0; background: transparent; }
+.knowledge-reader .reader-toc > button[aria-current] { color: var(--violet); background: var(--violet-wash); }
+
+.knowledge-reader .reader-scroll { flex: 1 1 0; min-height: 0; min-width: 0; overflow-y: scroll; overflow-x: hidden; overscroll-behavior-y: contain; scrollbar-gutter: stable; scrollbar-width: auto; scrollbar-color: var(--border-strong) var(--panel); background: var(--panel); }
+.knowledge-reader .reader-scroll:focus { outline: none; }
+.knowledge-reader .reader-scroll:focus-visible { outline: 2px solid var(--violet); outline-offset: -3px; }
+.knowledge-reader .reader-scroll::-webkit-scrollbar { width: 12px; }
+.knowledge-reader .reader-scroll::-webkit-scrollbar-track { background: var(--panel); }
+.knowledge-reader .reader-scroll::-webkit-scrollbar-thumb { background: var(--border-strong); border: 3px solid var(--panel); border-radius: 8px; min-height: 36px; }
+.knowledge-reader .reader-scroll::-webkit-scrollbar-thumb:hover { background: var(--faint); }
+.knowledge-reader .reader-document { width: min(100%, 990px); margin: 0 auto; min-width: 0; padding: clamp(1.35rem, 2.8vw, 2.4rem) clamp(1rem, 3vw, 2.75rem) 5rem; }
+.reading-session .knowledge-reader .knowledge-content .knowledge-layout, .reading-session .knowledge-reader .course-reader { display: block; }
+.reading-session .knowledge-reader .node-detail, .reading-session .knowledge-reader .course-article { min-width: 0; padding: 0; background: transparent; border: 0; border-radius: 0; }
+.reading-session .knowledge-reader .node-detail > h2, .reading-session .knowledge-reader .course-heading h2, .reading-session .knowledge-reader .reading-header h2 { font-size: clamp(1.5rem, 2.4vw, 1.95rem); line-height: 1.42; letter-spacing: -.025em; }
+.reading-session .knowledge-reader .course-heading { margin-bottom: .85rem; padding-bottom: .85rem; border-bottom: 1px solid var(--border); }
+.reading-session .knowledge-reader .course-intro { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 1.25rem; }
+.reading-session .knowledge-reader .course-drawings { position: static; }
+.reading-session .knowledge-reader .teaching-section { margin-top: 1.55rem; padding-top: .85rem; padding-bottom: 1rem; }
+.reading-session .knowledge-reader .teaching-section > h4 { font-size: 1.06rem; margin-block: .35rem .85rem; }
+.reading-session .knowledge-reader .teaching-section > p, .reading-session .knowledge-reader .teaching-steps p, .reading-session .knowledge-reader .course-prose > p { font-size: .96rem; line-height: 1.9; }
+.reading-session .knowledge-reader .statement-card { margin-block: 1.1rem 1.3rem; padding: 1rem 1.1rem; }
+.reading-session .knowledge-reader .statement-card p { line-height: 1.9; }
+.reading-session .knowledge-reader .teaching-steps li { margin-block: 1rem; }
+.reading-session .knowledge-reader .lean-source pre, .reading-session .knowledge-reader .json-details pre { max-height: none; overflow-y: hidden; overflow-x: auto; }
+.reading-session .knowledge-reader .dependency-list { max-height: none; overflow-y: visible; }
+.reading-session .knowledge-reader .math-block, .reading-session .knowledge-reader .katex-display, .reading-session .knowledge-reader .matrix-frame { max-width: 100%; }
+.reading-session .knowledge-reader .source-catalog-list { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+.reading-session .knowledge-reader .source-card { padding: 1.1rem; }
+.reading-session .knowledge-reader .reading-header { max-width: none; padding-top: 0; }
+.reading-session .knowledge-reader [data-reader-heading], .reading-session .knowledge-reader .teaching-section, .reading-session .knowledge-reader .course-heading { scroll-margin-top: 1.4rem; }
+.knowledge-reader .reader-footer { position: relative; flex: 0 0 auto; min-height: 31px; display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .35rem 1rem; background: var(--panel); color: var(--faint); font-size: .67rem; }
+.knowledge-reader .reader-footer .text-button { font-size: .69rem; font-weight: 500; min-height: 22px; }
+.knowledge-reader .reader-progress-track { position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--border); }
+.knowledge-reader .reader-progress-track > span { display: block; height: 100%; background: var(--violet); transition: width 120ms linear; }
+
+@media (max-width: 1100px) {
+  .knowledge-reader { grid-template-columns: 240px minmax(0, 1fr); }
+  .knowledge-reader .reader-workbench span { display: none; }
+  .knowledge-reader .reader-toolbar-actions .reader-object { max-width: 12rem; }
+}
+@media (max-width: 680px) {
+  .knowledge-reader, .knowledge-reader.directory-open { grid-template-columns: minmax(0, 1fr); }
+  .knowledge-reader .reader-sidebar { position: absolute; z-index: 12; inset: 0 auto 0 0; width: min(86vw, 300px); border-right: 1px solid var(--border-strong); box-shadow: 12px 0 32px #21174624; }
+  .knowledge-reader .reader-directory-backdrop { position: absolute; inset: 0; z-index: 11; padding: 0; border: 0; border-radius: 0; background: #15122938; }
+  .knowledge-reader .reader-sidebar-heading { padding-top: .8rem; }
+  .knowledge-reader .reader-toolbar { min-height: 66px; padding: .55rem .6rem; gap: .4rem; }
+  .knowledge-reader .reader-toolbar-title { gap: .38rem; }
+  .knowledge-reader .reader-toolbar-title strong { font-size: .81rem; }
+  .knowledge-reader .reader-toolbar-title span { font-size: .61rem; }
+  .knowledge-reader .reader-toolbar-actions { gap: .15rem; }
+  .knowledge-reader .reader-toolbar-actions button { min-height: 36px; padding: .35rem; }
+  .knowledge-reader .reader-object > span, .knowledge-reader .reader-workbench, .knowledge-reader .reader-toc-toggle > span { display: none; }
+  .knowledge-reader .reader-toolbar-actions .reader-object { max-width: 8rem; padding-inline: .45rem; }
+  .knowledge-reader .reader-object > strong { max-width: 5.3rem; font-size: .72rem; }
+  .knowledge-reader .reader-document { padding: 1.3rem .9rem 3.75rem; }
+  .reading-session .knowledge-reader .course-intro, .reading-session .knowledge-reader .course-work { grid-template-columns: minmax(0, 1fr); }
+  .reading-session .knowledge-reader .course-drawings { position: static; }
+  .reading-session .knowledge-reader .teaching-section > p, .reading-session .knowledge-reader .teaching-steps p, .reading-session .knowledge-reader .course-prose > p { font-size: .91rem; }
+  .reading-session .knowledge-reader .node-detail > h2, .reading-session .knowledge-reader .course-heading h2, .reading-session .knowledge-reader .reading-header h2 { font-size: 1.42rem; }
+  .knowledge-reader .reader-footer { padding-inline: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .knowledge-reader .reader-progress-track > span { transition: none; }
+}

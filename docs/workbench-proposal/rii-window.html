@@ -1,0 +1,171 @@
+<div id="knotlab-rii-window" class="viz-dotted-background" lang="zh-CN">
+  <style>
+    #knotlab-rii-window {
+      --paper: light-dark(#fff, #202131); --ink: light-dark(#24253b, #f0eef7);
+      --quiet: light-dark(#595c72, #c0bdce); --rule: light-dark(#dedde9, #464558);
+      --purple: light-dark(#5239ab, #b5a2ff); --track: light-dark(#596878, #b1bfcd);
+      padding: 10px; font-family: Inter, "Microsoft YaHei", system-ui, sans-serif; color: var(--ink);
+    }
+    #knotlab-rii-window * { box-sizing: border-box; }
+    #knotlab-rii-window .study { background: var(--paper); border: 1px solid var(--rule); border-radius: 11px; overflow: hidden; }
+    #knotlab-rii-window header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 12px; padding: 13px 18px; border-bottom: 1px solid var(--rule); }
+    #knotlab-rii-window strong { font-size: 18px; }
+    #knotlab-rii-window .hint, #knotlab-rii-window .key { color: var(--quiet); font-size: 13px; }
+    #knotlab-rii-window .drawing { width: 100%; max-width: 560px; margin: 0 auto; }
+    #knotlab-rii-window .drawing svg { width: 100%; height: auto; display: block; }
+    #knotlab-rii-window .fixed { fill: none; stroke: var(--track); stroke-width: 4; stroke-linecap: round; }
+    #knotlab-rii-window .moving { fill: none; stroke: var(--purple); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    #knotlab-rii-window .halo { fill: none; stroke: var(--paper); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+    #knotlab-rii-window .endpoint { fill: var(--paper); stroke: var(--quiet); stroke-width: 1.5; }
+    #knotlab-rii-window .grip { touch-action: none; cursor: grab; }
+    #knotlab-rii-window .grip:active { cursor: grabbing; }
+    #knotlab-rii-window .ring { fill: var(--paper); stroke: var(--purple); stroke-width: 2; }
+    #knotlab-rii-window .sign { text-anchor: middle; font: 500 17px Inter, system-ui, sans-serif; fill: var(--ink); }
+    #knotlab-rii-window .controls { display: grid; grid-template-columns: auto minmax(75px,1fr) auto; align-items: center; gap: 12px; padding: 0 18px 14px; }
+    #knotlab-rii-window button { font: inherit; font-size: 14px; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); }
+    #knotlab-rii-window input { width: 100%; accent-color: var(--purple); }
+    #knotlab-rii-window .key { min-width: 11.6em; text-align: right; }
+    @media(max-width: 510px) {
+      #knotlab-rii-window { padding: 4px; }
+      #knotlab-rii-window .controls { grid-template-columns: auto minmax(60px,1fr); gap: 6px 12px; }
+      #knotlab-rii-window .key { grid-column: 1 / -1; text-align: left; }
+    }
+    @media(pointer: coarse) { #knotlab-rii-window button, #knotlab-rii-window input { min-height: 44px; } }
+  </style>
+  <section class="study" aria-label="RII 局部变换的设计示意">
+    <header><strong>RII 局部窗口</strong><span class="hint">上下拖动圆形手柄，两股均向右。</span></header>
+    <div class="drawing">
+      <svg viewBox="0 0 400 164" role="img" aria-label="两根有向弧的投影，固定四个端点。动弧在交叉处上穿。">
+        <path class="fixed" d="M36 88H364"/>
+        <path class="halo" d="M36 46H364"/>
+        <path class="moving" d="M36 46H364"/>
+        <g class="endpoints" aria-hidden="true">
+          <circle class="endpoint" cx="36" cy="46" r="3.1"/><circle class="endpoint" cx="364" cy="46" r="3.1"/>
+          <circle class="endpoint" cx="36" cy="88" r="3.1"/><circle class="endpoint" cx="364" cy="88" r="3.1"/>
+        </g>
+        <g class="signs" style="display:none" aria-hidden="true">
+          <text class="sign plus" x="140" y="115">+</text><text class="sign minus" x="260" y="115">−</text>
+        </g>
+        <g class="grip" transform="translate(200 46)" aria-hidden="true">
+          <circle r="25" fill="transparent"/><circle class="ring" r="7"/><circle r="2.4" fill="var(--purple)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="controls">
+      <button class="cursor-interaction" type="button">播放插入</button>
+      <input type="range" min="0" max="100" step="1" value="0" aria-label="RII 局部变换进度"/>
+      <span class="key" role="status">局部有 0 个交叉</span>
+    </div>
+  </section>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('knotlab-rii-window');
+  const svg = root.querySelector('svg');
+  const stroke = root.querySelector('.moving');
+  const halo = root.querySelector('.halo');
+  const grip = root.querySelector('.grip');
+  const signs = root.querySelector('.signs');
+  const plus = root.querySelector('.plus');
+  const minus = root.querySelector('.minus');
+  const status = root.querySelector('[role="status"]');
+  const slider = root.querySelector('input');
+  const play = root.querySelector('button');
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let progress = 0;
+  let frame = null;
+  let pointer = null;
+  let gripOffset = 0;
+
+  // The fixed strand has height zero. The moving strand has positive height
+  // proportional to (1-u²)² away from the fixed endpoints u = ±1.
+  function setProgress(value) {
+    progress = Number.isFinite(value) ? Math.max(0, Math.min(100, Math.round(value))) : 0;
+    const t = progress / 100;
+    let d = '';
+    for (let i = 0; i <= 80; i++) {
+      const u = i / 40 - 1;
+      const x = 200 + 164 * u;
+      const y = 46 + 84 * t * (1 - u * u) ** 2;
+      d += (i === 0 ? 'M' : 'L') + x.toFixed(2) + ' ' + y.toFixed(2);
+    }
+    stroke.setAttribute('d', d);
+    halo.setAttribute('d', d);
+    grip.setAttribute('transform', 'translate(200 ' + (46 + 84 * t) + ')');
+    const dx = t > .5 ? 164 * Math.sqrt(1 - Math.sqrt(.5 / t)) : 0;
+    signs.style.display = dx >= 24 ? '' : 'none';
+    plus.setAttribute('x', String(200 - dx - 11));
+    minus.setAttribute('x', String(200 + dx + 11));
+    const label = t < .5 ? '局部有 0 个交叉' : t === .5 ? '临界投影 · 两弧相切' : '局部有 2 个交叉（+、−）';
+    if (status.textContent !== label) status.textContent = label;
+    slider.value = String(progress);
+    slider.setAttribute('aria-valuetext', progress + '%，' + label);
+    play.textContent = frame !== null ? '暂停' : reduced.matches ? '下一关键帧' : progress === 100 ? '播放消去' : '播放插入';
+  }
+  function stop() {
+    if (frame !== null) cancelAnimationFrame(frame);
+    frame = null;
+    setProgress(progress);
+  }
+  function save() {
+    window.openai?.setWidgetState?.({ modelContent: { riiProgress: progress }, privateContent: null })?.catch(() => {});
+  }
+  function yInDiagram(event) {
+    const point = svg.createSVGPoint();
+    point.x = event.clientX;
+    point.y = event.clientY;
+    return point.matrixTransform(svg.getScreenCTM().inverse()).y;
+  }
+  grip.addEventListener('pointerdown', event => {
+    if (pointer !== null || event.button !== 0) return;
+    stop();
+    pointer = event.pointerId;
+    gripOffset = yInDiagram(event) - (46 + .84 * progress);
+    grip.setPointerCapture(pointer);
+    event.preventDefault();
+  });
+  grip.addEventListener('pointermove', event => {
+    if (event.pointerId === pointer) setProgress((yInDiagram(event) - gripOffset - 46) / .84);
+  });
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
+    grip.addEventListener(type, event => {
+      if (event.pointerId !== pointer) return;
+      pointer = null;
+      save();
+    });
+  }
+  slider.addEventListener('input', () => {
+    const selected = Number(slider.value);
+    stop();
+    setProgress(selected);
+  });
+  slider.addEventListener('change', save);
+  play.addEventListener('click', () => {
+    if (frame !== null) { stop(); save(); return; }
+    if (reduced.matches) {
+      setProgress(progress < 50 ? 50 : progress < 100 ? 100 : 0);
+      save();
+      return;
+    }
+    const start = progress;
+    const end = start === 100 ? 0 : 100;
+    const started = performance.now();
+    function tick(now) {
+      const fraction = Math.min(1, (now - started) / 1900);
+      setProgress(start + (end - start) * fraction);
+      if (fraction < 1) frame = requestAnimationFrame(tick);
+      else { stop(); save(); }
+    }
+    frame = requestAnimationFrame(tick);
+    setProgress(start);
+  });
+  reduced.addEventListener('change', stop);
+  setProgress(window.openai?.widgetState?.modelContent?.riiProgress);
+  window.addEventListener('openai:set_globals', event => {
+    if (event.detail?.globals && 'widgetState' in event.detail.globals) {
+      stop();
+      setProgress(event.detail.globals.widgetState?.modelContent?.riiProgress);
+    }
+  });
+})();
+</script>

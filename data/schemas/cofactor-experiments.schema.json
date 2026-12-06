@@ -1,0 +1,741 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/cofactor-experiments/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "convention",
+    "sources",
+    "cases",
+    "proofScope",
+    "checker"
+  ],
+  "properties": {
+    "format": {
+      "const": "KnotLab-alexander-cofactor-experiments"
+    },
+    "version": {
+      "const": 1
+    },
+    "convention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ring",
+        "moduleSide",
+        "coordinates",
+        "programGenerator",
+        "integerCharacter",
+        "ringMap",
+        "matrixRows",
+        "matrixColumns",
+        "boundaryTwo",
+        "absolutePresentation"
+      ],
+      "properties": {
+        "ring": {
+          "type": "string"
+        },
+        "moduleSide": {
+          "type": "string"
+        },
+        "coordinates": {
+          "type": "string"
+        },
+        "programGenerator": {
+          "type": "string"
+        },
+        "integerCharacter": {
+          "type": "string"
+        },
+        "ringMap": {
+          "type": "string"
+        },
+        "matrixRows": {
+          "type": "string"
+        },
+        "matrixColumns": {
+          "type": "string"
+        },
+        "boundaryTwo": {
+          "type": "string"
+        },
+        "absolutePresentation": {
+          "type": "string"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "inputSource",
+          "pointCount",
+          "drawing",
+          "drawingSha256",
+          "inputKey",
+          "diagramKey",
+          "diagram",
+          "presentation",
+          "derivatives",
+          "matrix",
+          "matrixLatex",
+          "normalized",
+          "normalizedLatex",
+          "defaultDeletedRow",
+          "defaultDeletedColumn",
+          "choices",
+          "scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "inputSource": {
+            "type": "string"
+          },
+          "pointCount": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 640
+          },
+          "drawing": {
+            "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/drawing"
+          },
+          "drawingSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "inputKey": {
+            "type": "string"
+          },
+          "diagramKey": {
+            "type": "string"
+          },
+          "diagram": {
+            "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/diagram"
+          },
+          "presentation": {
+            "$ref": "#/definitions/presentation"
+          },
+          "derivatives": {
+            "type": "array",
+            "items": {
+              "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/derivative"
+            }
+          },
+          "matrix": {
+            "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/matrix"
+          },
+          "matrixLatex": {
+            "type": "string"
+          },
+          "normalized": {
+            "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/polynomial"
+          },
+          "normalizedLatex": {
+            "type": "string"
+          },
+          "defaultDeletedRow": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 11
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "defaultDeletedColumn": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 11
+          },
+          "choices": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "deletedRow",
+                "deletedColumn",
+                "retainedRows",
+                "retainedColumns",
+                "minor",
+                "raw",
+                "rawLatex",
+                "normalized",
+                "shift",
+                "sign",
+                "atOne"
+              ],
+              "properties": {
+                "deletedRow": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 11
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "deletedColumn": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 11
+                },
+                "retainedRows": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 11
+                  },
+                  "uniqueItems": true
+                },
+                "retainedColumns": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 11
+                  },
+                  "uniqueItems": true
+                },
+                "minor": {
+                  "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/matrix"
+                },
+                "raw": {
+                  "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/polynomial"
+                },
+                "rawLatex": {
+                  "type": "string"
+                },
+                "normalized": {
+                  "$ref": "https://knotlab.local/schema/fox-certificate/v1#/definitions/polynomial"
+                },
+                "shift": {
+                  "type": "integer"
+                },
+                "sign": {
+                  "enum": [
+                    -1,
+                    1
+                  ]
+                },
+                "atOne": {
+                  "type": "string",
+                  "pattern": "^-?[0-9]+$"
+                }
+              }
+            }
+          },
+          "scope": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "proofScope": {
+      "type": "string"
+    },
+    "checker": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "generatorIndex": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "port": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 23
+    },
+    "exponent": {
+      "type": "integer",
+      "minimum": -64,
+      "maximum": 64
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "polynomial": {
+      "type": "array",
+      "maxItems": 128,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": [
+          {
+            "$ref": "#/definitions/exponent"
+          },
+          {
+            "type": "string",
+            "pattern": "^-?[1-9][0-9]*$",
+            "maxLength": 200
+          }
+        ],
+        "additionalItems": false
+      }
+    },
+    "polynomialRow": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "$ref": "#/definitions/polynomial"
+      }
+    },
+    "matrix": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "$ref": "#/definitions/polynomialRow"
+      }
+    },
+    "letter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generator",
+        "exponent"
+      ],
+      "properties": {
+        "generator": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "exponent": {
+          "enum": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "position",
+        "generator",
+        "letterExponent",
+        "prefixExponent",
+        "nextPrefixExponent",
+        "contribution"
+      ],
+      "properties": {
+        "position": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "generator": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "letterExponent": {
+          "enum": [
+            -1,
+            1
+          ]
+        },
+        "prefixExponent": {
+          "$ref": "#/definitions/exponent"
+        },
+        "nextPrefixExponent": {
+          "$ref": "#/definitions/exponent"
+        },
+        "contribution": {
+          "$ref": "#/definitions/polynomial"
+        }
+      }
+    },
+    "derivative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derivatives",
+        "steps",
+        "exponentSum"
+      ],
+      "properties": {
+        "derivatives": {
+          "$ref": "#/definitions/polynomialRow"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/definitions/step"
+          }
+        },
+        "exponentSum": {
+          "const": 0
+        }
+      }
+    },
+    "generator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "index",
+        "id",
+        "arcIndices",
+        "ports",
+        "startCrossing",
+        "endCrossing"
+      ],
+      "properties": {
+        "index": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^x_\\{[1-6]\\}$"
+        },
+        "arcIndices": {
+          "type": "array",
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 11
+          }
+        },
+        "ports": {
+          "type": "array",
+          "maxItems": 24,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/port"
+          }
+        },
+        "startCrossing": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/generatorIndex"
+            }
+          ]
+        },
+        "endCrossing": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/definitions/generatorIndex"
+            }
+          ]
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "crossing",
+        "over",
+        "underIn",
+        "underOut",
+        "exponent",
+        "word",
+        "wordLatex",
+        "latex",
+        "abelianizedLatex",
+        "abelianizedExponent"
+      ],
+      "properties": {
+        "crossing": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "over": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "underIn": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "underOut": {
+          "$ref": "#/definitions/generatorIndex"
+        },
+        "exponent": {
+          "enum": [
+            -1,
+            1
+          ]
+        },
+        "word": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/definitions/letter"
+          }
+        },
+        "wordLatex": {
+          "type": "string"
+        },
+        "latex": {
+          "type": "string"
+        },
+        "abelianizedLatex": {
+          "type": "string"
+        },
+        "abelianizedExponent": {
+          "type": "integer"
+        }
+      }
+    },
+    "presentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generators",
+        "relations",
+        "generatorOfArc",
+        "generatorOfPort",
+        "diagramKey",
+        "componentCount",
+        "presentationLatex",
+        "convention",
+        "scope"
+      ],
+      "properties": {
+        "generators": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/definitions/generator"
+          }
+        },
+        "relations": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/definitions/relation"
+          }
+        },
+        "generatorOfArc": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/definitions/generatorIndex"
+          }
+        },
+        "generatorOfPort": {
+          "type": "array",
+          "maxItems": 24,
+          "items": {
+            "$ref": "#/definitions/generatorIndex"
+          }
+        },
+        "diagramKey": {
+          "type": "string"
+        },
+        "componentCount": {
+          "type": "integer",
+          "const": 1
+        },
+        "presentationLatex": {
+          "type": "string"
+        },
+        "convention": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        }
+      }
+    },
+    "drawing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "version",
+        "name",
+        "components",
+        "choices"
+      ],
+      "properties": {
+        "format": {
+          "const": "knotlab-drawing"
+        },
+        "version": {
+          "const": 1
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "choices": {
+          "type": "object",
+          "maxProperties": 6,
+          "propertyNames": {
+            "maxLength": 420
+          },
+          "additionalProperties": {
+            "type": "string",
+            "maxLength": 210
+          }
+        },
+        "components": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "closed",
+              "points"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/definitions/id"
+              },
+              "closed": {
+                "const": true
+              },
+              "points": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 640,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "x",
+                    "y"
+                  ],
+                  "properties": {
+                    "id": {
+                      "$ref": "#/definitions/id"
+                    },
+                    "x": {
+                      "type": "number",
+                      "minimum": -1000,
+                      "maximum": 1000
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": -1000,
+                      "maximum": 1000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "diagram": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "crossings",
+        "arcs",
+        "isolatedCircles"
+      ],
+      "properties": {
+        "crossings": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "over",
+              "incoming"
+            ],
+            "properties": {
+              "over": {
+                "enum": [
+                  0,
+                  1
+                ]
+              },
+              "incoming": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "arcs": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from",
+              "to"
+            ],
+            "properties": {
+              "from": {
+                "$ref": "#/definitions/port"
+              },
+              "to": {
+                "$ref": "#/definitions/port"
+              }
+            }
+          }
+        },
+        "isolatedCircles": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    }
+  }
+}

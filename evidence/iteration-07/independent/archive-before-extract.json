@@ -1,0 +1,14 @@
+{
+  "mode": "zip",
+  "archive": "KnotLab-Iteration-07-candidate-01.zip",
+  "archiveBytes": 89158413,
+  "archiveSha256": "893cffe9a6b38df941412ae386594a064a76f04e2eedfc12c9279ff43b7b1963",
+  "externalHashChecked": true,
+  "archiveRoot": "KnotLab-Iteration-07",
+  "manifestRecords": 2191,
+  "checkedFiles": 2191,
+  "checkedBytes": 132147158,
+  "failures": [],
+  "checkedAt": "2026-12-05T04:32:32.922834+00:00",
+  "passed": true
+}

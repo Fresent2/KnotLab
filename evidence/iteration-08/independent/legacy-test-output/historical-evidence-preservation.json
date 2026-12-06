@@ -1,0 +1,142 @@
+{
+  "baseline": "KnotLab-Iteration-07.zip",
+  "baselineSha256": "427932084411aa34418621e185de0f24e990ed65530bf5dd7ecb8624b6d8b9af",
+  "historicalScope": "docs/evidence iteration01 through iteration07, exact original bytes",
+  "preservedCurrentOutputs": [
+    {
+      "historicalPath": "evidence/iteration-05/fox/cli-receipts.json",
+      "baselineSha256": "db23a4193c4ad2a2eb27986dcbe3b861dc7d936f34d355f667440f3967831353",
+      "currentRunSha256": "8a7b6d753da8d9cf1e02a05dfa411e4fd0cdd5a7ecf704481e3f41b089754997",
+      "capturedBytes": 87700,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/course-dom-audit.json",
+      "baselineSha256": "305dcd5b105fec99e1f89f5fa6b7c2c10e724688d43f3289c3cd48313095c17a",
+      "currentRunSha256": "00d9e09f58050b090e7b17eacef7f1793b604e512089314275655203e11121e2",
+      "capturedBytes": 3751,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/knowledge-dom-audit.json",
+      "baselineSha256": "27866c99d124f2e66b90730e92cb287eab33fbcc269e2ec2ea5a458dc1c3a17c",
+      "currentRunSha256": "1c3b8806e5e5fc01b82b7c657dd5448e98190d6e6fac563b0af2cbee946f5602",
+      "capturedBytes": 8477,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/knowledge-fox-1440.png",
+      "baselineSha256": "b747f9385e6018b8378c6c5d03033ca7f2883c99428c361eff560982f3936fd6",
+      "currentRunSha256": "693545f92f42cfa896bedcc51760e4042e204e497be9cba614350cd91919f195",
+      "capturedBytes": 155577,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+      "baselineSha256": "da27333ee606e268c163bd516574a634f296991a687570d7141459b449454acc",
+      "currentRunSha256": "0ccdfb7e3edb3601064eab5c832de43dd1b063e06f69d280753a09e1dddd2e62",
+      "capturedBytes": 63871,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/seifert-reading-1440.png",
+      "baselineSha256": "ece15ca31160d8787f616231587e1dc15b426603e6232009bf223123cfef39d2",
+      "currentRunSha256": "4a52031555765684e28c2db16fefb4381cbe57d2ba71fe9e886219d02be0153d",
+      "capturedBytes": 168629,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/seifert-reading-390-dark.png",
+      "baselineSha256": "79e64eba514083f1fcdcba9cb1d21e3251b67049f8dd940b7bc55fc8fe79ed9b",
+      "currentRunSha256": "d176bc5904810aa8ecdefb14aeeb6fab5b7dba71a49f2b2a440cb0367be06f8e",
+      "capturedBytes": 72109,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-05/latex/theorem-dom-audit.json",
+      "baselineSha256": "3dcf7e36b7f05a90a548c77eab2c2993f66effae5e4fd822eeac9da50af486f7",
+      "currentRunSha256": "acf2574bfe9b9a879047481f6855c95b04992756d000bc7ea630bcdf21565d13",
+      "capturedBytes": 13324,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-06/curriculum/projection-comparison-mobile-dark.png",
+      "baselineSha256": "05a2f9d4b5c6e454ac5455c3d664d980a7b70e29ec1a173a6b253ded5a627a5c",
+      "currentRunSha256": "fe00d1ba1a14cc82a3fcfb60e8c1a7b291572db55ae61b5f5f19c547a8f61868",
+      "capturedBytes": 69400,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+      "baselineSha256": "48aee05c140d8c286d665abe38480c39f794c3dd7dbf4f579cad77dd99d6fa6e",
+      "currentRunSha256": "0d65097ffd97f008b1ab2dc0e3769490947b84758f99fd9e14590163ff065721",
+      "capturedBytes": 95443,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/firefox/course-mobile-dark.png",
+      "baselineSha256": "8bb4ded15e8c58f6878c5c475383bbb94db0d164cbac0a38e3ff53653deddad9",
+      "currentRunSha256": "05a32ac4d79de45428f96cc8e8521b83072cc49fb105b5964b690d20c68fd54e",
+      "capturedBytes": 120554,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/firefox/evidence-mobile-dark.png",
+      "baselineSha256": "e3d0b524b265aa05160a20cda7b0fac2ecb09978263580f52c346c6b02910c5e",
+      "currentRunSha256": "d0c634cd856080716fa83b557dae9bf6d55cca59240e57fceb6fee9b7dd3468d",
+      "capturedBytes": 174342,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/firefox/fallback-and-real-jones.png",
+      "baselineSha256": "3fbc669b781be2c26df96908a2c4c5591c6b34ac39fcb95eb30d703579d4db6f",
+      "currentRunSha256": "2f33e1e3b2442eaee5aacfd4d14b61aba1987cb6f49ff8a02b16df6c92f9a219",
+      "capturedBytes": 248720,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+      "baselineSha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+      "currentRunSha256": "3b7b0c26a4c7528748ec1e769e2dbf2ae7140caacca802ec1e933f770793fbc0",
+      "capturedBytes": 387007,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/motion-mobile-390.png",
+      "baselineSha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+      "currentRunSha256": "4cf7e3463b8d3cfff5053172078359b15f00f49eb6f3d12c9c9b29d43ce19fa8",
+      "capturedBytes": 199808,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/motion-near-degenerate.png",
+      "baselineSha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+      "currentRunSha256": "69d748f76f7f7d7d61f29eaa441eb705831cbc6137c090b6bc70eeecc68c1972",
+      "capturedBytes": 268598,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+      "baselineSha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+      "currentRunSha256": "dc6494e7df38c8e75d0cd83cde3d51a1f2dff9ad29cb01f0be67e2c82618b0e1",
+      "capturedBytes": 373857,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/projection-complete-evidence.png",
+      "baselineSha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+      "currentRunSha256": "0261113c4c6a5769a2de3c3cf167967587bd57169b97a96c582ad42b32d9ae92",
+      "capturedBytes": 371233,
+      "action": "restored baseline bytes"
+    },
+    {
+      "historicalPath": "evidence/iteration-07/screenshots/projection-mobile-390.png",
+      "baselineSha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+      "currentRunSha256": "43f98e18ae7e81c3d2a865cd3d792241cc2f42c434a9f22a81f3a894cecc9262",
+      "capturedBytes": 171771,
+      "action": "restored baseline bytes"
+    }
+  ],
+  "historicalFilesChecked": 1782,
+  "passed": true
+}

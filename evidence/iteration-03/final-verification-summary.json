@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-12-04T06:36:09.166435+00:00",
+  "phase": "Final post-caption source validation and independent extracted-directory validation passed; final archive manifest is checked separately at delivery",
+  "node": "24.22.3",
+  "npm": "11.13.0",
+  "browser": "158.0.8127.0",
+  "distIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033",
+  "unit": {
+    "files": 8,
+    "passed": 102,
+    "failed": 0
+  },
+  "production": {
+    "startTime": "2026-12-04T06:29:43.861Z",
+    "duration": 280266.396,
+    "expected": 76,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "static": {
+    "startTime": "2026-12-04T06:30:32.882Z",
+    "duration": 38452.828,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "screenshots": {
+    "scenes": 16,
+    "reader": 12,
+    "jsErrors": 0,
+    "httpErrors": 0,
+    "pageHorizontalOverflow": 0
+  },
+  "reader": {
+    "cases": 6,
+    "specialProbes": 8,
+    "failures": 0,
+    "distributionUnchanged": true
+  },
+  "formal": {
+    "status": "passed",
+    "lakeJobs": 2937,
+    "auditedDeclarations": 288,
+    "auditedTheorems": 182,
+    "newDeclarations": 61,
+    "newTheorems": 40,
+    "sourceHash": "4b1288d42c0b833c4d4387a7bf117beabf3e9acf6a15a6c51ca4c8c1630590b1",
+    "checkerCases": {
+      "riiPositiveAndNegative": 8,
+      "smoothingAccepted": 9,
+      "smoothingMutationsRejected": 12
+    }
+  },
+  "inventory": {
+    "chapters": 8,
+    "lessons": 32,
+    "knowledgeNodes": 75,
+    "graphEdges": 203,
+    "workedExamples": 26,
+    "exercises": 66,
+    "lectureSections": 72,
+    "sources": 37,
+    "readSources": 37,
+    "auditedDeclarations": 288,
+    "auditedTheorems": 182
+  },
+  "baselinePreserved": true,
+  "humanParticipants": {
+    "teachers": 0,
+    "students": 0,
+    "sessions": 0
+  },
+  "unpacked": {
+    "status": "passed",
+    "candidateSha256": "28e17bbf23eb9413aa13313a6584ca467dcf4192b71ef24cc6ee34d1c252959e",
+    "candidateBytes": 49274634,
+    "manifestFiles": 979,
+    "freshNodeModules": true,
+    "leanCacheProvided": false,
+    "freshLeanBuild": false,
+    "unitTests": {
+      "passed": 102,
+      "total": 102
+    },
+    "freezeAfterBuild": {
+      "checkedAt": "2026-12-04T06:35:27.290953+00:00",
+      "groups": {
+        "runtime": {
+          "checkedFiles": 163
+        },
+        "dist": {
+          "checkedFiles": 99
+        }
+      },
+      "failures": [],
+      "passed": true
+    },
+    "staticStats": {
+      "startTime": "2026-12-04T06:35:28.558Z",
+      "duration": 29004.314000000002,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "representativeStats": {
+      "startTime": "2026-12-04T06:36:38.847Z",
+      "duration": 77611.44799999999,
+      "expected": 38,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "representativeCountsByFile": {
+      "academy.spec.ts": 12,
+      "reader-scroll.spec.ts": 11,
+      "surgery-worker.spec.ts": 3,
+      "surgery.spec.ts": 9,
+      "wirtinger.spec.ts": 3
+    },
+    "formalLakeAbsentAfterTests": true,
+    "finalDistIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033"
+  }
+}

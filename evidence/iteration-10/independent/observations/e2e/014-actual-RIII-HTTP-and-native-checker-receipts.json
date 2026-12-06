@@ -1,0 +1,261 @@
+{
+  "verifiedAt": "2026-12-06T06:55:16.255Z",
+  "mocked": false,
+  "productionPreview": true,
+  "executableSha256": "f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be",
+  "receipts": [
+    {
+      "name": "height-0-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-0-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-0-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":0,\"reverse\":true,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-1-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":false,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-1-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-1-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":1,\"reverse\":true,\"heights\":[0,1,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-2-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":false,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-2-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-2-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":2,\"reverse\":true,\"heights\":[2,0,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-3-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":false,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-3-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-3-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"move\":{\"offset\":1,\"heightType\":3,\"reverse\":true,\"heights\":[1,2,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":3,\"contribution\":[[1,\"1\"],[5,\"2\"],[9,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[5,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-4-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"after\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":false,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-4-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-4-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"after\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"move\":{\"offset\":1,\"heightType\":4,\"reverse\":true,\"heights\":[1,0,2],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,-1,2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,1,-2,-1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-5-forward-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-forward-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"after\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":false,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "height-5-reverse-nonempty-context",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:height-5-reverse-nonempty-context\",\"before\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"after\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"move\":{\"offset\":1,\"heightType\":5,\"reverse\":true,\"heights\":[0,2,1],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,2,-1,-2,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":5},{\"from\":7,\"to\":9},{\"from\":11,\"to\":0},{\"from\":3,\"to\":8},{\"from\":10,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-1,-2,1,-2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":5},{\"from\":7,\"to\":12},{\"from\":14,\"to\":16},{\"from\":18,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":0},{\"from\":3,\"to\":4},{\"from\":6,\"to\":8},{\"from\":10,\"to\":17},{\"from\":19,\"to\":1}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":2,\"contribution\":[[3,\"-1\"],[7,\"-1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "twelve-crossing-existing-budget",
+      "httpStatus": 200,
+      "expectedAccepted": true,
+      "payload": {
+        "status": "accepted",
+        "theorem": "KnotLab.R3Check.check_sound",
+        "inputKey": "{\"kind\":\"braid.r3\",\"version\":1,\"intent\":\"fixture:twelve-crossing-existing-budget\",\"before\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"after\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"move\":{\"offset\":5,\"heightType\":0,\"reverse\":false,\"heights\":[2,1,0],\"strandIds\":[1,0,2],\"orientation\":\"forward\"},\"beforeState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,1,2,1,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":21},{\"from\":23,\"to\":28},{\"from\":30,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":25},{\"from\":27,\"to\":29},{\"from\":31,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":20},{\"from\":22,\"to\":24},{\"from\":26,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]},\"afterState\":{\"kind\":\"bracket.state\",\"version\":1,\"braid\":{\"strands\":3,\"word\":[1,-2,2,1,-1,2,1,2,-2,-1,2,2]},\"diagram\":{\"crossings\":[{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":1,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]},{\"over\":0,\"incoming\":[true,true,false,false]}],\"arcs\":[{\"from\":2,\"to\":4},{\"from\":6,\"to\":9},{\"from\":11,\"to\":13},{\"from\":15,\"to\":16},{\"from\":18,\"to\":20},{\"from\":22,\"to\":29},{\"from\":31,\"to\":32},{\"from\":34,\"to\":41},{\"from\":43,\"to\":44},{\"from\":46,\"to\":5},{\"from\":7,\"to\":8},{\"from\":10,\"to\":21},{\"from\":23,\"to\":25},{\"from\":27,\"to\":36},{\"from\":38,\"to\":40},{\"from\":42,\"to\":45},{\"from\":47,\"to\":1},{\"from\":3,\"to\":12},{\"from\":14,\"to\":17},{\"from\":19,\"to\":24},{\"from\":26,\"to\":28},{\"from\":30,\"to\":33},{\"from\":35,\"to\":37},{\"from\":39,\"to\":0}],\"isolatedCircles\":0},\"choices\":[\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\",\"A\"],\"circles\":1,\"contribution\":[[12,\"1\"]]}}",
+        "strands": 3
+      }
+    },
+    {
+      "name": "equal-height-strands",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-strand-identities",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-window-offset",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "different-exterior-with-valid-state",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "cyclic-height-window-with-valid-states",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-before-circle-count",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-after-coefficient",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "incomplete-before-state",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "state-ledger-for-another-input",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "wrong-orientation",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    },
+    {
+      "name": "invalid-height-type",
+      "httpStatus": 200,
+      "expectedAccepted": false,
+      "payload": {
+        "status": "rejected",
+        "stage": "lean",
+        "reason": "the Lean checker rejected the RIII window, exterior, heights or state ledger"
+      }
+    }
+  ]
+}

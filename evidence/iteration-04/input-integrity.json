@@ -1,0 +1,18 @@
+{
+  "input": "KnotLab-Iteration-03.zip",
+  "bytes": 49306441,
+  "sha256": "00825e1620d4ef545a922514bba36b515f6d81ed4e1b4676d5e5f14e38dc2be9",
+  "manifestFiles": 999,
+  "manifestVerifiedBeforeEdits": true,
+  "node": "v24.22.3",
+  "baseline": {
+    "chapters": 8,
+    "lessons": 32,
+    "nodes": 75,
+    "relations": 203,
+    "sources": 37,
+    "leanDeclarations": 288,
+    "leanTheorems": 182,
+    "unitTests": 102
+  }
+}

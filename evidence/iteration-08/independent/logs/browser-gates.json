@@ -1,0 +1,92 @@
+{
+  "mode": "browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08",
+  "startedUtc": "2026-12-05T07:48:34.764379+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/test-results/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08",
+      "startedUtc": "2026-12-05T07:48:34.764553+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T07:58:02.375243+00:00",
+      "seconds": 567.61,
+      "exitCode": 0
+    },
+    {
+      "label": "static",
+      "argv": [
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/test-results/static"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08",
+      "startedUtc": "2026-12-05T07:58:02.376004+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/static.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T07:59:01.771044+00:00",
+      "seconds": 59.395,
+      "exitCode": 0
+    },
+    {
+      "label": "firefox",
+      "argv": [
+        "npm",
+        "run",
+        "test:firefox",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/test-results/firefox"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08",
+      "startedUtc": "2026-12-05T07:59:01.771817+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/firefox.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T07:59:21.159041+00:00",
+      "seconds": 19.387,
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-after-browser",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/KnotLab-Iteration-08",
+      "startedUtc": "2026-12-05T07:59:21.160088+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/iteration08-independent-01/logs/freeze-after-browser.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T07:59:21.443261+00:00",
+      "seconds": 0.283,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-05T07:59:21.443709+00:00"
+}

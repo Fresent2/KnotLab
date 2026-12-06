@@ -1,0 +1,14 @@
+{
+  "written": true,
+  "manifest": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-freeze.json",
+  "groups": {
+    "runtime": {
+      "files": 464,
+      "bytes": 15975400
+    },
+    "dist": {
+      "files": 171,
+      "bytes": 7282491
+    }
+  }
+}

@@ -1,0 +1,597 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 build
+> npm run data:validate && npm run typecheck && vite build apps/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/apply-course-enrichment.mjs --check && node scripts/export-iteration10-learning.mjs --check && node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check && node scripts/export-textbook-figures-07.mjs --check && node scripts/export-spatial-witnesses.mjs --check && node scripts/validate-proof-traces.mjs && node scripts/export-invariant-reference.mjs --check && node scripts/export-invariant-figures.mjs --check && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs --check && node scripts/export-alexander-cofactor-cases.mjs --check && python3 scripts/export-cofactor-figures.py --check && node scripts/validate-knot-history.mjs && python3 scripts/check-course-enrichment.py && node scripts/export-course-history-experiments.mjs --check && python3 scripts/export-course-figures-10.py --check && node scripts/export-knot-history-figures.mjs --check && python3 scripts/check-course-figures-10.py && python3 scripts/check-knot-history-figures.py
+
+{"mode":"check","baselineSha256":"90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80","lessonsEnriched":8,"addedSections":24,"addedExercises":16,"preservedLessons":38,"totalSections":434,"totalExercises":207}
+{"mode":"check","sources":48,"newSources":4,"figures":51,"newFigures":4}
+Validated 85 knowledge nodes, 229 edges, 497 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 47 read works; 45 cited in lesson/entry text; 1 metadata-only.
+Validated theorem registry: 101 teaching theorems, 49 complete dual proofs, 6 separately counted instances.
+Validated 8 geometric drawing files, schema, full round trips and exact casebook ledgers.
+{"mode":"checked","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+2:20:55 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+{"mode":"check","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"9c5c08b594fa7f24fb7f927c8c1bdd105efb5aa43fec95dad6619638367cbd44"}
+2:20:58 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"check","newFigures":10,"computed":8,"schematic":2,"totalFigures":51,"ids":["motion-swept-safe","motion-intermediate-collision","motion-boundary-uncertain","projection-evidence-ports","projection-pair-completeness","meridian-handle-change","lifted-cell-boundary","fox-prefix-lift","alexander-kernel-basis","seifert-normal-push-off"]}
+{"mode":"check","motion":[["safe","certified"],["blocked","blocked"],["uncertain","uncertain"]],"projectionCrossings":3,"enumeratedPairs":630,"rejectedOmission":true,"finitePerturbations":9,"fixedDirectionGeometryPerturbations":6,"motionStatuses":["certified","certified","certified","certified","certified","certified"],"projectionStatuses":["verified","verified","verified","verified","verified","verified"],"neighbourhoodCertificate":false,"files":8}
+{"corePropositions":5,"contracts":13,"automaticDependencySource":"Lean type.getUsedConstants and value.getUsedConstants","sourceHash":"ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896"}
+{"mode":"check","destination":"evidence/iteration-10/invariant-reference.json","pointCount":12,"crossings":3,"states":8,"writhe":3,"sameDiagram":true,"bracket":[[-7,"1"],[-3,"-1"],[5,"-1"]],"jonesA":[[-16,"-1"],[-12,"1"],[-4,"1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]],"closureCounts":{"crossing":1,"zero":1,"infinity":2}}
+{"mode":"check","figures":6,"unoriented":4,"oriented":2,"catalog":"data/knowledge/iteration-08/figure-catalog.json","identicalOutsideWiring":true,"exactByteComparison":true}
+Invariant history schema, primary-source locators, retained IDs and audited declaration references passed.
+2:21:13 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+RIII fixtures: 13 accepted candidates, 12 deliberate rejections; maximum 6214 bytes.
+{"mode":"check","destination":"data/knowledge/iteration-09/cofactor-cases.json","sha256":"364b6a2040414882d8f136fea2df70a4c43b643ac97354bd6bd20a60586e1929","cases":[{"id":"trefoil","points":12,"crossings":3,"cofactorChoices":9,"normalized":"t^{-1}-1+t"},{"id":"figure-eight","points":384,"crossings":4,"cofactorChoices":16,"normalized":"-t^{-1}+3-t"},{"id":"cinquefoil","points":318,"crossings":5,"cofactorChoices":25,"normalized":"t^{-2}-t^{-1}+1-t+t^{2}"},{"id":"unknot","points":16,"crossings":0,"cofactorChoices":1,"normalized":"1"},{"id":"ri-unknot","points":70,"crossings":1,"cofactorChoices":1,"normalized":"1"}]}
+{"mode": "check", "newFigures": 2, "totalTextbookFigures": 51, "computedNew": 2, "ids": ["alexander-underarc-cycle", "fitting-generator-stabilization"], "sha256": ["b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83", "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb"]}
+{"passed":true,"milestones":13,"relations":14,"retainedHistoryIds":["history-alexander-1928","history-jones-1985","history-bracket-1987","history-kauffman-1988"],"newSourceWorks":4,"originalHistoryFigures":2,"scope":"Schema, references, preserved IDs, real routes, explicit citation scope. Chinese mathematical/historical correspondence still needs independent review."}
+{"passed": true, "mode": "applied-course", "checks": 298, "counts": {"chapters": 8, "lessons": 38, "inheritedSections": 410, "inheritedExercises": 191, "inheritedWorkedExamples": 38, "enrichedLessons": 8, "addedSections": 24, "addedExercises": 16, "expectedSections": 434, "expectedExercises": 207}, "output": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/curriculum/check.json"}
+{"mode":"check","destination":"data/knowledge/iteration-10/course-experiments.json","cases":[{"id":"reference-trefoil","points":12,"crossings":3,"states":8,"writhe":3,"jonesT":[[1,"1"],[3,"1"],[4,"-1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]]},{"id":"full-mirror-trefoil","points":12,"crossings":3,"states":8,"writhe":-3,"jonesT":[[-4,"-1"],[-3,"1"],[-1,"1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]]}],"coverFinalLayer":0,"coverChain":{"x":[[0,"1"],[1,"-1"]],"y":[[0,"-1"],[1,"1"]]}}
+{"mode": "check", "newFigures": 2, "figures": [{"id": "trefoil-mirror-information", "number": 48, "sha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d"}, {"id": "cover-prefix-cycle", "number": 49, "sha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978"}]}
+{"mode":"check","figures":2,"inputs":2,"changedCrossings":1,"statesPerInput":[8,8],"span":12,"catalogue":"data/knowledge/iteration-10/history-figure-catalogue.json"}
+{"passed": true, "checks": 25, "counts": {"figures": 2, "actualDrawingCases": 2, "independentlyEnumeratedStates": 16, "actualFoxMatrices": 2, "explicitCoverSteps": 4, "rejectedCorruptions": 4}, "output": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/curriculum/figure-check.json"}
+{
+  "format": "KnotLab-history-figure-independent-review",
+  "version": 1,
+  "passed": true,
+  "fixtureSha256": "4f1184f5698aa6f4f438ce7b5b3212ddc499931642608ca3778e212b3384bee4",
+  "figures": [
+    {
+      "id": "history-shadow-switch",
+      "number": 50,
+      "sha256": "186f100415bc929e93aa1cba5c92438f2aca19f433f7ef1feda30c402681fc6a",
+      "svgDataMatchesRecomputedLedger": true
+    },
+    {
+      "id": "history-bracket-span",
+      "number": 51,
+      "sha256": "549e6ad1192a8cada772bf607506d864ad9a868981bb00f2b232fc58a89e0f10",
+      "svgDataMatchesRecomputedLedger": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "original-trefoil",
+      "nonadjacentPairsExactlyChecked": 54,
+      "completeCrossingCount": 3,
+      "diagramReconstructed": true,
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "writhe": 3,
+      "states": 8,
+      "alternatingEncounterSequence": true,
+      "noLoopEdgeOrCutCrossing": true,
+      "bracket": [
+        [
+          -7,
+          "1"
+        ],
+        [
+          -3,
+          "-1"
+        ],
+        [
+          5,
+          "-1"
+        ]
+      ],
+      "jonesInA": [
+        [
+          -16,
+          "-1"
+        ],
+        [
+          -12,
+          "1"
+        ],
+        [
+          -4,
+          "1"
+        ]
+      ],
+      "statesRecomputed": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 2,
+          "contribution": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 3,
+          "contribution": [
+            [
+              -7,
+              "1"
+            ],
+            [
+              -3,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "switch-crossing-c1",
+      "nonadjacentPairsExactlyChecked": 54,
+      "completeCrossingCount": 3,
+      "diagramReconstructed": true,
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "writhe": 1,
+      "states": 8,
+      "alternatingEncounterSequence": false,
+      "noLoopEdgeOrCutCrossing": true,
+      "bracket": [
+        [
+          3,
+          "-1"
+        ]
+      ],
+      "jonesInA": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "statesRecomputed": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ]
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 2,
+          "contribution": [
+            [
+              -5,
+              "-1"
+            ],
+            [
+              -1,
+              "-1"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "onlyChangedCrossing": "c0:p0>p1|c0:p7>p8",
+  "bracketSpan": 12,
+  "scope": "Independent exact finite geometry and integer state arithmetic for these two drawings. General invariance/span theorems are cited classical inputs; no new general proof or Lean acceptance is claimed."
+}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+  - JSON import "../../../data/schemas/r3-certificate.schema.json" without import attributes (server/lean-bridge.ts:12:33). Add `with { type: 'json' }`
+  - JSON import "../../../data/schemas/smoothing-state.schema.json" without import attributes (server/lean-bridge.ts:13:34). Add `with { type: 'json' }`
+  - JSON import "../../../data/schemas/braid.schema.json" without import attributes (server/lean-bridge.ts:14:25). Add `with { type: 'json' }`
+  - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+  - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+  - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+  - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+  - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+  - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+  - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+  - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+  - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+  - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+  - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+  - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+  - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+  - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.4.1 building client environment for production...
+transforming...
+✓ 1876 modules transformed.
+rendering chunks...
+computing gzip size...
+apps/web/dist/index.html                                           0.56 kB │ gzip:   0.41 kB
+apps/web/dist/assets/KaTeX_Size3-Regular-CTq5MqoE.woff             4.42 kB
+apps/web/dist/assets/surgery.worker-DL5TEa9X.js                    4.87 kB
+apps/web/dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2            4.92 kB
+apps/web/dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2            5.20 kB
+apps/web/dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2            5.46 kB
+apps/web/dist/assets/KaTeX_Size4-Regular-BF-4gkZK.woff             5.98 kB
+apps/web/dist/assets/KaTeX_Size2-Regular-oD1tc_U0.woff             6.18 kB
+apps/web/dist/assets/KaTeX_Size1-Regular-C195tn64.woff             6.49 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2      6.90 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2         6.91 kB
+apps/web/dist/assets/KaTeX_Size3-Regular-DgpXs0kz.ttf              7.58 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Regular-CTRA-rTL.woff       7.65 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Bold-BEiXGLvX.woff          7.71 kB
+apps/web/dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2           9.64 kB
+apps/web/dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2       10.34 kB
+apps/web/dist/assets/KaTeX_Size4-Regular-DWFBv043.ttf             10.36 kB
+apps/web/dist/assets/KaTeX_Script-Regular-D5yQViql.woff           10.58 kB
+apps/web/dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2         11.31 kB
+apps/web/dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2            11.34 kB
+apps/web/dist/assets/KaTeX_Size2-Regular-B7gKUWhC.ttf             11.50 kB
+apps/web/dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2        12.02 kB
+apps/web/dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2          12.21 kB
+apps/web/dist/assets/KaTeX_Size1-Regular-Dbsnue_I.ttf             12.22 kB
+apps/web/dist/assets/KaTeX_SansSerif-Regular-CS6fqUqJ.woff        12.31 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Regular-wX97UBjC.ttf       12.34 kB
+apps/web/dist/assets/math.worker-0sSrA2o-.js                      12.35 kB
+apps/web/dist/assets/KaTeX_Caligraphic-Bold-ATXxdsX0.ttf          12.36 kB
+apps/web/dist/assets/KaTeX_Fraktur-Regular-Dxdc4cR9.woff          13.20 kB
+apps/web/dist/assets/KaTeX_Fraktur-Bold-BsDP51OF.woff             13.29 kB
+apps/web/dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2      13.56 kB
+apps/web/dist/assets/KaTeX_SansSerif-Italic-DN2j7dab.woff         14.11 kB
+apps/web/dist/assets/KaTeX_SansSerif-Bold-DbIhKOiC.woff           14.40 kB
+apps/web/dist/assets/KaTeX_Typewriter-Regular-C0xS9mPB.woff       16.02 kB
+apps/web/dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2         16.40 kB
+apps/web/dist/assets/KaTeX_Math-Italic-t53AETM-.woff2             16.44 kB
+apps/web/dist/assets/KaTeX_Script-Regular-C5JkGWo-.ttf            16.64 kB
+apps/web/dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2         16.78 kB
+apps/web/dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2             16.98 kB
+apps/web/dist/assets/KaTeX_Math-BoldItalic-iY-2wyZ7.woff          18.66 kB
+apps/web/dist/assets/KaTeX_Math-Italic-DA0__PXp.woff              18.74 kB
+apps/web/dist/assets/KaTeX_Main-BoldItalic-SpSLRI95.woff          19.41 kB
+apps/web/dist/assets/KaTeX_SansSerif-Regular-BNo7hRIc.ttf         19.43 kB
+apps/web/dist/assets/KaTeX_Fraktur-Regular-CB_wures.ttf           19.57 kB
+apps/web/dist/assets/KaTeX_Fraktur-Bold-BdnERNNW.ttf              19.58 kB
+apps/web/dist/assets/KaTeX_Main-Italic-BMLOBm91.woff              19.67 kB
+apps/web/dist/assets/KaTeX_SansSerif-Italic-YYjJ1zSn.ttf          22.36 kB
+apps/web/dist/assets/KaTeX_SansSerif-Bold-CFMepnvq.ttf            24.50 kB
+apps/web/dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2               25.32 kB
+apps/web/dist/assets/KaTeX_Main-Regular-B22Nviop.woff2            26.27 kB
+apps/web/dist/assets/KaTeX_Typewriter-Regular-D3Ib7_Hf.ttf        27.55 kB
+apps/web/dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2             28.07 kB
+apps/web/dist/assets/KaTeX_Main-Bold-Jm3AIy58.woff                29.91 kB
+apps/web/dist/assets/KaTeX_Main-Regular-Dr94JaBh.woff             30.77 kB
+apps/web/dist/assets/KaTeX_Math-BoldItalic-B3XSjfu4.ttf           31.19 kB
+apps/web/dist/assets/KaTeX_Math-Italic-flOr_0UB.ttf               31.30 kB
+apps/web/dist/assets/drawing.worker-CrDey5sW.js                   32.22 kB
+apps/web/dist/assets/KaTeX_Main-BoldItalic-DzxPMmG6.ttf           32.96 kB
+apps/web/dist/assets/KaTeX_AMS-Regular-DMm9YOAa.woff              33.51 kB
+apps/web/dist/assets/KaTeX_Main-Italic-3WenGoN9.ttf               33.58 kB
+apps/web/dist/assets/ri.worker-A9M1kJJ6.js                        37.82 kB
+apps/web/dist/assets/spatial-evidence.worker-BGGTxLVU.js          37.89 kB
+apps/web/dist/assets/spatial.worker-CmxuBfNn.js                   44.63 kB
+apps/web/dist/assets/KaTeX_Main-Bold-waoOVXN0.ttf                 51.33 kB
+apps/web/dist/assets/KaTeX_Main-Regular-ypZvNtVU.ttf              53.58 kB
+apps/web/dist/assets/KaTeX_AMS-Regular-DRggAlZN.ttf               63.63 kB
+apps/web/dist/assets/DrawingFoxCertificate-CoPZ9SHM.css            1.33 kB │ gzip:   0.52 kB
+apps/web/dist/assets/InvariantHistory-CHnU6lm1.css                 1.76 kB │ gzip:   0.61 kB
+apps/web/dist/assets/LearningRoadmap-A_CPkLRd.css                  2.23 kB │ gzip:   0.68 kB
+apps/web/dist/assets/TheoremRegistryView-D2uPR6xw.css              9.84 kB │ gzip:   2.51 kB
+apps/web/dist/assets/drawing-DWSP3F12.css                         11.58 kB │ gzip:   2.70 kB
+apps/web/dist/assets/InvariantRoutes-DiF5P699.css                 14.54 kB │ gzip:   3.25 kB
+apps/web/dist/assets/SpatialWorkbench-RiMqShr3.css                14.76 kB │ gzip:   3.36 kB
+apps/web/dist/assets/index-q_LBPhYP.css                          133.81 kB │ gzip:  28.41 kB
+apps/web/dist/assets/FoxAlexanderExamples-D4LJaecc.js              1.92 kB │ gzip:   0.84 kB
+apps/web/dist/assets/Braid-BYF__HwZ.js                             2.00 kB │ gzip:   0.87 kB
+apps/web/dist/assets/KnowledgeTeaching-CJzfpOLJ.js                 2.35 kB │ gzip:   1.03 kB
+apps/web/dist/assets/PeripheralAlgebra-tlhrc8Wb.js                 2.37 kB │ gzip:   1.10 kB
+apps/web/dist/assets/FoxCoverage-BQeUG1lO.js                       2.63 kB │ gzip:   1.10 kB
+apps/web/dist/assets/GroupCourse-Cxlpj1tU.js                       2.73 kB │ gzip:   1.14 kB
+apps/web/dist/assets/TemperleyLieb-CVDBDfS5.js                     3.15 kB │ gzip:   1.28 kB
+apps/web/dist/assets/Certificates-DMqWdP3R.js                      3.25 kB │ gzip:   1.30 kB
+apps/web/dist/assets/SmoothingWeight-BTPk5cLj.js                   3.30 kB │ gzip:   1.22 kB
+apps/web/dist/assets/MatchingConnectivity-CeEtvkWs.js              3.36 kB │ gzip:   1.27 kB
+apps/web/dist/assets/use-drawing-calculation-CbxoL7GJ.js           3.53 kB │ gzip:   1.66 kB
+apps/web/dist/assets/LocalSkein-C5KWm3hp.js                        3.86 kB │ gzip:   1.31 kB
+apps/web/dist/assets/LessonExamples-C40b1k3m.js                    4.06 kB │ gzip:   2.10 kB
+apps/web/dist/assets/VerticalStack-CPfv7J0U.js                     4.28 kB │ gzip:   1.32 kB
+apps/web/dist/assets/Kauffman-Cf9qqFkd.js                          4.36 kB │ gzip:   1.70 kB
+apps/web/dist/assets/GeometryView-D6skOpI_.js                      4.74 kB │ gzip:   2.45 kB
+apps/web/dist/assets/ClassicalCourse-Do0SHjQ2.js                   5.16 kB │ gzip:   1.77 kB
+apps/web/dist/assets/StateWiring--DT5fY97.js                       6.27 kB │ gzip:   1.95 kB
+apps/web/dist/assets/TrefoilPresentation-BkMvuxJD.js               6.39 kB │ gzip:   1.85 kB
+apps/web/dist/assets/GluingClosure-BTD3hbkz.js                     6.40 kB │ gzip:   1.76 kB
+apps/web/dist/assets/FoxAlgebra-I7SDbtK5.js                        6.70 kB │ gzip:   2.27 kB
+apps/web/dist/assets/AnnularStateSum-CFtvsJTV.js                   6.70 kB │ gzip:   2.01 kB
+apps/web/dist/assets/FoxDiagram-DYgO6Ee6.js                        6.74 kB │ gzip:   2.35 kB
+apps/web/dist/assets/GluingIdentity-CmjXISIl.js                    6.87 kB │ gzip:   1.98 kB
+apps/web/dist/assets/AnnularBraid-Cxb1ZVSJ.js                      7.27 kB │ gzip:   2.43 kB
+apps/web/dist/assets/MatchingAlgebra-D3W4Y3Wo.js                   7.75 kB │ gzip:   2.11 kB
+apps/web/dist/assets/MatchingStates-DUIJu7qL.js                    8.08 kB │ gzip:   2.67 kB
+apps/web/dist/assets/FoxCheck-RcR0Bv0q.js                          8.40 kB │ gzip:   2.66 kB
+apps/web/dist/assets/TwoStrand-nW2DGXkH.js                         8.50 kB │ gzip:   2.59 kB
+apps/web/dist/assets/R3Check-CQB-9v-e.js                           8.74 kB │ gzip:   2.90 kB
+apps/web/dist/assets/FoxJson-CipUV6AN.js                           8.84 kB │ gzip:   2.61 kB
+apps/web/dist/assets/FiniteConnectivity-BH2YPJNS.js                9.65 kB │ gzip:   3.10 kB
+apps/web/dist/assets/FoxDerivative-BEhTiNWN.js                     9.98 kB │ gzip:   2.80 kB
+apps/web/dist/assets/SixPort-BIMpjnE4.js                          10.63 kB │ gzip:   2.76 kB
+apps/web/dist/assets/GluingPaths-DQ8WJcJn.js                      11.24 kB │ gzip:   3.42 kB
+apps/web/dist/assets/VerticalUnit-B1kfEQW5.js                     11.34 kB │ gzip:   3.00 kB
+apps/web/dist/assets/SmoothingCheck--4TBA_6l.js                   11.93 kB │ gzip:   3.90 kB
+apps/web/dist/assets/KnotHistory-DjG-7mjz.js                      12.33 kB │ gzip:   4.42 kB
+apps/web/dist/assets/DrawingFoxCertificate-XHaJGWHu.js            12.43 kB │ gzip:   5.00 kB
+apps/web/dist/assets/RiiiCertificatePanel-BXKSggek.js             12.74 kB │ gzip:   4.99 kB
+apps/web/dist/assets/SixPortLayers-CaITQDJy.js                    13.39 kB │ gzip:   3.77 kB
+apps/web/dist/assets/BraidMatching-DnNjHkEx.js                    13.40 kB │ gzip:   3.37 kB
+apps/web/dist/assets/Surgery-Bnx8PJiu.js                          13.84 kB │ gzip:   4.41 kB
+apps/web/dist/assets/BraidState-lZs8a0Iz.js                       14.40 kB │ gzip:   4.06 kB
+apps/web/dist/assets/MatchingSurgery-vE6XEUHm.js                  15.43 kB │ gzip:   3.90 kB
+apps/web/dist/assets/Tangle-mZYcI33t.js                           15.87 kB │ gzip:   4.39 kB
+apps/web/dist/assets/Gluing-75aI7Ko9.js                           17.38 kB │ gzip:   4.06 kB
+apps/web/dist/assets/TheoremRegistryView-B1K9LqLg.js              17.88 kB │ gzip:   6.37 kB
+apps/web/dist/assets/GluingPlanarity-QGIZocJm.js                  17.99 kB │ gzip:   4.52 kB
+apps/web/dist/assets/InvariantHistory-jD4rTAKC.js                 21.47 kB │ gzip:   9.30 kB
+apps/web/dist/assets/BraidGluing-D_gckPjh.js                      21.53 kB │ gzip:   4.65 kB
+apps/web/dist/assets/drawing-Cp-fXaQS.js                          27.36 kB │ gzip:   9.71 kB
+apps/web/dist/assets/GluingAssociativity-CQEdOIUu.js              32.15 kB │ gzip:   6.14 kB
+apps/web/dist/assets/PortDiagram-D7BpajG4.js                      34.72 kB │ gzip:   8.33 kB
+apps/web/dist/assets/DrawingWorkbench-5tiHFCxV.js                 38.82 kB │ gzip:  14.62 kB
+apps/web/dist/assets/InvariantRoutes-Cu085hjA.js                  49.47 kB │ gzip:  16.25 kB
+apps/web/dist/assets/LearningRoadmap-DBSprA5P.js                  91.36 kB │ gzip:  21.57 kB
+apps/web/dist/assets/SpatialWorkbench-D23IExy2.js                102.61 kB │ gzip:  34.00 kB
+apps/web/dist/assets/teaching-Dck7n_MB.js                        223.57 kB │ gzip:  76.15 kB
+apps/web/dist/assets/OrbitControls-4Ls_lH8b.js                   543.49 kB │ gzip: 139.27 kB
+apps/web/dist/assets/index-Cxf_Ntcn.js                         4,659.03 kB │ gzip: 893.63 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 770ms

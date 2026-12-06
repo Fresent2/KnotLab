@@ -1,0 +1,19 @@
+.drawing-fox-certificate { min-width:0; border-top:1px solid var(--border); padding-top:1rem; margin-top:1.2rem; font-size:.81rem; line-height:1.75; }
+.drawing-fox-certificate h3 { font-size:.96rem; margin:0 0 .5rem; font-weight:650; }
+.drawing-fox-certificate p { margin:.55rem 0; }
+.drawing-fox-certificate .verification-row { align-items:flex-start; }
+.drawing-fox-certificate button { font-size:.75rem; max-width:100%; white-space:normal; text-align:left; }
+.drawing-fox-certificate .status { white-space:normal; }
+.drawing-fox-certificate details { margin-top:.7rem; }
+.drawing-fox-certificate summary { color:var(--violet); cursor:pointer; }
+.drawing-fox-certificate code { overflow-wrap:anywhere; }
+.drawing-fox-certificate .math { display:inline-block; max-width:100%; overflow-x:auto; vertical-align:middle; }
+.drawing-fox-certificate a { display:inline-block; margin-top:.5rem; }
+
+.fox-coefficient-experiment{margin-top:16px;padding:16px;border:1px solid var(--border-strong);border-radius:8px;background:var(--panel)}
+.fox-coefficient-experiment h4{font-size:14px;margin:0 0 10px}
+.fox-coefficient-controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px}
+.fox-coefficient-controls label{display:grid;gap:5px}
+.fox-coefficient-controls input{width:9em;max-width:100%}
+.fox-coefficient-experiment>button{margin:5px 8px 0 0}
+.declaration-actual-type pre{max-width:100%;overflow-x:auto;font-size:12px}

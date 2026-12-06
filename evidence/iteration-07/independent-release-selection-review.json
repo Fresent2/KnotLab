@@ -1,0 +1,58 @@
+{
+  "scope": "Pre-freeze selection and source review only; no release package or independent rebuild claimed.",
+  "humanParticipants": 0,
+  "scriptSHA256": {
+    "freeze-release.py": "d1f45f1b5ccee69819ba1717c1f86028a54b506ab242fbdfb3cedae48158b930",
+    "check-release-freeze.py": "07376d23bf7dfefe0001d61f02329caa2db192442de1a3a4385e071d90a21cb2",
+    "package-release.py": "d5c04006a14c37d57b63351a778754b55eb7a7f12f1cda14ad7e6e86019d1360",
+    "verify-archive.py": "78ffb0185c65eb9bdbcb36c29fcb3dc175cdd663fb42c5eb8c3837349236fafb",
+    "check-package.py": "0c8cf140a7e41a26b93ad444b7ad95d895671ddd856bfa7adaf4df104ef22f1a",
+    "release-inventory.py": "0e29e3b27af7757ca99d17f7cb793da1b84613b21181be05e4ab6884a81899ab"
+  },
+  "freezeCounts": {
+    "runtime": 464,
+    "dist": 171
+  },
+  "prospectivePackagedCount": 2101,
+  "frozenNotPackaged": [],
+  "packagedButUnfrozenOutsideDocsEvidence": [
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    "FORMALIZATION_STATUS.md",
+    "HANDOFF.md",
+    "PROGRESS.md",
+    "README.md",
+    "REQUIREMENTS.md",
+    "ROADMAP.md",
+    "START-HERE.md",
+    "conventions.md"
+  ],
+  "unfrozenRuntimePathCandidates": [],
+  "archiveNameValidationComparison": [
+    {
+      "name": "KnotLab-Iteration-07",
+      "packagerRegexAccepts": true,
+      "verifierAccepts": true
+    },
+    {
+      "name": ".",
+      "packagerRegexAccepts": true,
+      "verifierAccepts": false
+    },
+    {
+      "name": "..",
+      "packagerRegexAccepts": true,
+      "verifierAccepts": false
+    },
+    {
+      "name": "CON",
+      "packagerRegexAccepts": true,
+      "verifierAccepts": false
+    },
+    {
+      "name": "release.",
+      "packagerRegexAccepts": true,
+      "verifierAccepts": false
+    }
+  ]
+}

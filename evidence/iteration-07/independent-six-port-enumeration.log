@@ -1,0 +1,265 @@
+{
+  "kind": "independent-finite-enumeration-not-Lean-build",
+  "humanParticipants": 0,
+  "sourceSHA256": {
+    "formalization/KnotLab/SixPort.lean": "bf991ec119663bb946e51591b28d8b3f33f316171b20dd57654efd83fdc7d4bd",
+    "formalization/KnotLab/SixPortLayers.lean": "f0141b4ee0e2fb7138aa2ec4d6bec91dd7541563ff3ca550e69d48f4faf46ee7"
+  },
+  "seamProducts": [
+    {
+      "product": "EE",
+      "partner": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4
+      ],
+      "internalCircles": 1
+    },
+    {
+      "product": "FF",
+      "partner": [
+        5,
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "internalCircles": 1
+    },
+    {
+      "product": "EF",
+      "partner": [
+        1,
+        0,
+        5,
+        4,
+        3,
+        2
+      ],
+      "internalCircles": 0
+    },
+    {
+      "product": "FE",
+      "partner": [
+        3,
+        2,
+        1,
+        0,
+        5,
+        4
+      ],
+      "internalCircles": 0
+    },
+    {
+      "product": "(EF)E",
+      "partner": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4
+      ],
+      "internalCircles": 0
+    },
+    {
+      "product": "(FE)F",
+      "partner": [
+        5,
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "internalCircles": 0
+    }
+  ],
+  "heightCases": [
+    {
+      "kind": "positive",
+      "rank": [
+        2,
+        1,
+        0
+      ],
+      "left": [
+        1,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        2
+      ],
+      "eightStateExpansionsEqual": true
+    },
+    {
+      "kind": "mirror",
+      "rank": [
+        0,
+        1,
+        2
+      ],
+      "left": [
+        -1,
+        -2,
+        -1
+      ],
+      "right": [
+        -2,
+        -1,
+        -2
+      ],
+      "eightStateExpansionsEqual": true
+    },
+    {
+      "kind": "ppn",
+      "rank": [
+        2,
+        0,
+        1
+      ],
+      "left": [
+        1,
+        2,
+        -1
+      ],
+      "right": [
+        -2,
+        1,
+        2
+      ],
+      "eightStateExpansionsEqual": true
+    },
+    {
+      "kind": "npp",
+      "rank": [
+        1,
+        2,
+        0
+      ],
+      "left": [
+        -1,
+        2,
+        1
+      ],
+      "right": [
+        2,
+        1,
+        -2
+      ],
+      "eightStateExpansionsEqual": true
+    },
+    {
+      "kind": "pnn",
+      "rank": [
+        1,
+        0,
+        2
+      ],
+      "left": [
+        1,
+        -2,
+        -1
+      ],
+      "right": [
+        -2,
+        -1,
+        2
+      ],
+      "eightStateExpansionsEqual": true
+    },
+    {
+      "kind": "nnp",
+      "rank": [
+        0,
+        2,
+        1
+      ],
+      "left": [
+        -1,
+        -2,
+        1
+      ],
+      "right": [
+        2,
+        -1,
+        -2
+      ],
+      "eightStateExpansionsEqual": true
+    }
+  ],
+  "excludedCyclicPatternsHaveUnequalExpansions": [
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ]
+  ],
+  "outsideMatchings": [
+    [
+      1,
+      0,
+      3,
+      2,
+      5,
+      4
+    ],
+    [
+      1,
+      0,
+      5,
+      4,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      0,
+      5,
+      4
+    ],
+    [
+      5,
+      2,
+      1,
+      4,
+      3,
+      0
+    ],
+    [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "closureComparisons": 30,
+  "readExistingAudit": {
+    "file": "data/knowledge/lean-audit.json",
+    "sourceHash": "91e10a0a958b825aa3d8986e899080f1ff7667850b51f3a3f6eca35ff043536d",
+    "newDeclarations": 54,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "pass": true,
+  "scope": "Concrete finite tables, exact Laurent arithmetic, and source/audit review. No new Lean run; no arbitrary geometric RIII parser or current-input certificate proof."
+}

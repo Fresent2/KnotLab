@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "registryRecords": 106,
+    "independentTeachingTheorems": 100,
+    "instanceRecords": 6,
+    "naturalComplete": 90,
+    "leanComplete": 48,
+    "dualComplete": 48,
+    "partialFormalization": 13,
+    "awaitingFormalization": 29,
+    "proofIncomplete": 10,
+    "byStatus": {
+      "A": 48,
+      "B": 13,
+      "C": 29,
+      "D": 10,
+      "E": 6
+    },
+    "dualCoveragePercent": 48,
+    "naturalProofsWithOpenDependencies": 4
+  },
+  "baseline": {
+    "reviewScope": "Iteration06直接以验证过的输入Iteration05注册表为基线；原49节点与更早课程回审保留为历史口径。新增登记、中文补全和新增形式证明分别计数。",
+    "iteration05": {
+      "registryRecords": 106,
+      "independentTeachingTheorems": 100,
+      "instanceRecords": 6,
+      "naturalComplete": 75,
+      "leanComplete": 48,
+      "dualComplete": 39,
+      "partialFormalization": 11,
+      "awaitingFormalization": 25,
+      "proofIncomplete": 25,
+      "byStatus": {
+        "A": 39,
+        "B": 11,
+        "C": 25,
+        "D": 25,
+        "E": 6
+      },
+      "dualCoveragePercent": 39
+    },
+    "iteration05Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "a1c12541cd5cf01a525da7df246fd2d39f8e70d1c53adebaca3ea51d946833ce",
+      "declarations": 410,
+      "theorems": 246,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-05/lean/formal-verify-release.log"
+    },
+    "originalTeachingNodeCount": 49,
+    "originalExplicitCourseClaims": 12,
+    "originalLeanDeclarations": 288,
+    "originalLeanTheorems": 182,
+    "oldNodeReview": {
+      "registryRecords": 49,
+      "independentTeachingTheorems": 49,
+      "instanceRecords": 0,
+      "naturalComplete": 47,
+      "leanComplete": 28,
+      "dualComplete": 28,
+      "partialFormalization": 5,
+      "awaitingFormalization": 14,
+      "proofIncomplete": 2,
+      "byStatus": {
+        "A": 28,
+        "B": 5,
+        "C": 14,
+        "D": 2,
+        "E": 0
+      },
+      "dualCoveragePercent": 57.14,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "expandedInheritedReview": {
+      "registryRecords": 79,
+      "independentTeachingTheorems": 75,
+      "instanceRecords": 4,
+      "naturalComplete": 68,
+      "leanComplete": 34,
+      "dualComplete": 34,
+      "partialFormalization": 9,
+      "awaitingFormalization": 25,
+      "proofIncomplete": 7,
+      "byStatus": {
+        "A": 34,
+        "B": 9,
+        "C": 25,
+        "D": 7,
+        "E": 4
+      },
+      "dualCoveragePercent": 45.33,
+      "naturalProofsWithOpenDependencies": 4
+    }
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 15,
+    "newDualProofs": 9,
+    "naturalCompletionsWithExistingLean": [
+      "seam-component-count",
+      "seam-boundary-partner",
+      "seam-planarity",
+      "seam-associativity",
+      "r2-universal-expansion",
+      "annular-state-sum",
+      "port-circle-count",
+      "port-annular-count",
+      "smoothing-state-check"
+    ],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 6,
+    "newLeanTheorems": 5
+  },
+  "courseClaimCount": 127,
+  "sourceHash": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6"
+}

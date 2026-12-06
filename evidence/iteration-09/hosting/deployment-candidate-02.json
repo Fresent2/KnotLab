@@ -1,0 +1,19 @@
+{
+  "id": "appgdep_6b143c9ef20481918811ae104e9b1201",
+  "project_id": "appgprj_6b13b75d08a081919802535197bf4724",
+  "title": "KnotLab · 证明追溯与不变量脉络",
+  "version_id": "appgprj_6b13b75d08a081919802535197bf4724~appgver_bbb28ddb6c788191b3b2974f2b138cc0",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "release---6b13c0ed13548191a6a1a5656bcfbc61",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-12-05T16:32:37.407140+00:00",
+  "sourceCommit": "72fd4b21cbcebe045dd3088d1f1a6a08707bb1c5",
+  "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+  "audience": "Existing owner-only custom policy; no access-policy change.",
+  "verificationScope": "Native deployment succeeded. Cloud browser observed the ordinary owner-only sign-in gate; authenticated hosted application UI was not inspected. Exact candidate static assets were inspected with CUA in the managed local preview and tested by the independent production/static browser suites."
+}

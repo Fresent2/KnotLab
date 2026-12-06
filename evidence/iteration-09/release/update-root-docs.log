@@ -1,0 +1,58 @@
+{
+  "mode": "applied",
+  "verificationSummary": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/release/final-verification-summary.json",
+  "freezeUtc": "2026-12-05T16:25:54.016709+00:00",
+  "unitPassed": 401,
+  "browserPassed": {
+    "production-e2e": 196,
+    "static": 34,
+    "firefox": 7
+  },
+  "frozenRuntimeFiles": 567,
+  "distFiles": 189,
+  "distBytes": 7735074,
+  "hostedEntry": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site/#invariants",
+  "access": "existing owner-only policy; authenticated hosted UI not tested",
+  "files": [
+    {
+      "path": "START-HERE.md",
+      "beforeSha256": "a1be33ecde62bcc6122cef244284a94d5c503e2da8e850a10b43b16f56da5e73",
+      "afterSha256": "a0780a02953d305e4e9628c6d71d1130671389539138dd41bec80cfc36c205ba"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "60032644d4d753ce9d389c5d91c5a44b21412c0dd9053777c9109af964254b35",
+      "afterSha256": "de336d6178619d4a14c30dac1ddbc4eee62cb9143432269d6e8ae9eb659eff4d"
+    },
+    {
+      "path": "HANDOFF.md",
+      "beforeSha256": "d91f4d1af728fdd78542fb412b4c6f48541127657748b8ef49d2278ad557c246",
+      "afterSha256": "3cac3483eb4f3d05a433f93b2c9fb155a9bdfab68176b63488474eda5bc24216"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "beforeSha256": "3f02706a50cf22e8490df0bae951b8539dd60b1283dbc24a340f36342a24fc70",
+      "afterSha256": "1c3ae8913914630cc5664af81bdc877323961d8dae6c0eccfe1b14d9595c99bf"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "beforeSha256": "bcf313d3f065ed618025a4b0ebe3f3fa0becb020d60bec97d1aeba511233ae60",
+      "afterSha256": "7beefc506e644a328544c2917195f95edf4b2e0e94ac20846b00dbaf16167867"
+    },
+    {
+      "path": "PROGRESS.md",
+      "beforeSha256": "99bb2ef1f5508f090b8ca1786f3667e73fda282734620a3a6b36566b1b132173",
+      "afterSha256": "5fb0a8e28049a6ff7697ae6df473c323716f94cbd6499c1e068bb824ad6d29b4"
+    },
+    {
+      "path": "ROADMAP.md",
+      "beforeSha256": "7d99e6db74276afa82edfda39e183a778db9593a539714a1857f86f91d818b52",
+      "afterSha256": "00899daf814c0ebdc5d51cc1f71764a88296a9d8808d7c338870581ccabc3023"
+    },
+    {
+      "path": "docs/iteration-09/POST-FREEZE-ERRATUM.md",
+      "beforeSha256": "68619ec3e3ffdb9b68752254e2899159ba4effefd4e6a853139755da15c3d20f",
+      "afterSha256": "70a880e4574fcff5f2ee6fb34dbf164068372180fa511b06049084ba3839dc48"
+    }
+  ]
+}

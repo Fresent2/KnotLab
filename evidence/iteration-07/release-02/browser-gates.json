@@ -1,0 +1,92 @@
+{
+  "mode": "browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07",
+  "startedUtc": "2026-12-05T04:55:31.603135+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/test-results/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:55:31.603384+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T05:05:15.259696+00:00",
+      "seconds": 583.656,
+      "exitCode": 0
+    },
+    {
+      "label": "static",
+      "argv": [
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/test-results/static"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T05:05:15.260569+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/static.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T05:06:10.550686+00:00",
+      "seconds": 55.29,
+      "exitCode": 0
+    },
+    {
+      "label": "firefox",
+      "argv": [
+        "npm",
+        "run",
+        "test:firefox",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/test-results/firefox"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T05:06:10.551508+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/firefox.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T05:06:26.852791+00:00",
+      "seconds": 16.301,
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-after-browser",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T05:06:26.853300+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/release-02/freeze-after-browser.log",
+      "environmentOverrides": {},
+      "endedUtc": "2026-12-05T05:06:27.036790+00:00",
+      "seconds": 0.183,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-05T05:06:27.037106+00:00"
+}

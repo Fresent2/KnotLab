@@ -1,0 +1,252 @@
+{
+  "inputArchiveSha256": "17ad97536f46cb41d2a82d11c1f2e1cd6e372da80f90a2064f143836929385d9",
+  "compared": 40,
+  "unchanged": 37,
+  "modified": [
+    "formalization/Audit.lean",
+    "formalization/KnotLab.lean",
+    "formalization/Main.lean"
+  ],
+  "files": [
+    {
+      "path": "formalization/Audit.lean",
+      "unchanged": false,
+      "before": "ecea71f5d9a1327320b4c25acb6599e4c5b70344f7da2690b6ac097922fb4b50",
+      "after": "922f29f1b9c0f9f56e1d115094620b77bea290eb86a736d01b873eab64f7b6d1"
+    },
+    {
+      "path": "formalization/KnotLab.lean",
+      "unchanged": false,
+      "before": "2ddbfd21422b0486e6a790fdb62b96694f178618febc12a173b94dd5e559470e",
+      "after": "6bd3bcc78dd46ee7c2e5cb20398bfb7e89b28bd3bd17a12981365247898dc464"
+    },
+    {
+      "path": "formalization/Main.lean",
+      "unchanged": false,
+      "before": "ead2ea0121486e7071aa1585e96f0da297b08c13e5f8a780da05d94dad4206b7",
+      "after": "8f73f86d15904169e171fa5f6306423fcd097e78d8e1d06f2309b31a0c2289b2"
+    },
+    {
+      "path": "formalization/lake-manifest.json",
+      "unchanged": true,
+      "before": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d",
+      "after": "8d4dabfc00011f5271fd6c0867373f2030ff8f02f808cb3a87534ce460960c5d"
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "unchanged": true,
+      "before": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d",
+      "after": "4c9584d86288d14bc98961d79238b600b9ac2bff0c7c8393c156903c61146e5d"
+    },
+    {
+      "path": "formalization/lean-toolchain",
+      "unchanged": true,
+      "before": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+      "after": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434"
+    },
+    {
+      "path": "formalization/KnotLab/AnnularBraid.lean",
+      "unchanged": true,
+      "before": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e",
+      "after": "75aff6ac49516c54a8061f0948c6d016ab589d7bc8541796ada40a41bd91b71e"
+    },
+    {
+      "path": "formalization/KnotLab/AnnularStateSum.lean",
+      "unchanged": true,
+      "before": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337",
+      "after": "46736793b2ead4889f0f31a56a567dbe61e1adffa1630b069692768658d2e337"
+    },
+    {
+      "path": "formalization/KnotLab/Braid.lean",
+      "unchanged": true,
+      "before": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3",
+      "after": "a4505deb41418ce1b10ed8ee1d5a3b236a64c0f68ed1cf656e15185907a804a3"
+    },
+    {
+      "path": "formalization/KnotLab/BraidGluing.lean",
+      "unchanged": true,
+      "before": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4",
+      "after": "1a955cfae9f12f21fe699741016525e9247e6cd806a52cdbfdbf0058924f66b4"
+    },
+    {
+      "path": "formalization/KnotLab/BraidMatching.lean",
+      "unchanged": true,
+      "before": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff",
+      "after": "28a7c09a683d7ddf2e676d716495acf762b08a2414ddb90573199d892e32e0ff"
+    },
+    {
+      "path": "formalization/KnotLab/BraidState.lean",
+      "unchanged": true,
+      "before": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277",
+      "after": "2a17ebebdc217525f05afe0ce7bdfd949a6fa520711362af25ca93a3c236c277"
+    },
+    {
+      "path": "formalization/KnotLab/Certificates.lean",
+      "unchanged": true,
+      "before": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b",
+      "after": "cbaede7475c87ccae47208e358f6bb4c227cfbaf47a2fe2276530bf1c4eeb62b"
+    },
+    {
+      "path": "formalization/KnotLab/ClassicalCourse.lean",
+      "unchanged": true,
+      "before": "86adedea2743b98fa602ee8c2fd1447cd508937787bedd1f2d92bcf9b93b4803",
+      "after": "86adedea2743b98fa602ee8c2fd1447cd508937787bedd1f2d92bcf9b93b4803"
+    },
+    {
+      "path": "formalization/KnotLab/FiniteConnectivity.lean",
+      "unchanged": true,
+      "before": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04",
+      "after": "cef90f1d6d7fc1811f47b36aa610c37791d38ff2ae4e31de5f7fdcada94cdf04"
+    },
+    {
+      "path": "formalization/KnotLab/FoxAlexanderExamples.lean",
+      "unchanged": true,
+      "before": "88e00b617fbbda535bcb60b768aa4b286d1be21a8a439d9d58b4d2f28115e135",
+      "after": "88e00b617fbbda535bcb60b768aa4b286d1be21a8a439d9d58b4d2f28115e135"
+    },
+    {
+      "path": "formalization/KnotLab/FoxDerivative.lean",
+      "unchanged": true,
+      "before": "9ad9a735396f5c6430c1ea6aea65ebc9bb99bee8b1757564003275f9c1d72efe",
+      "after": "9ad9a735396f5c6430c1ea6aea65ebc9bb99bee8b1757564003275f9c1d72efe"
+    },
+    {
+      "path": "formalization/KnotLab/Gluing.lean",
+      "unchanged": true,
+      "before": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74",
+      "after": "57662019087e12d5e3aa1f21a74ec319851e2d952285aee91efd79a9966dfb74"
+    },
+    {
+      "path": "formalization/KnotLab/GluingAssociativity.lean",
+      "unchanged": true,
+      "before": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4",
+      "after": "39de711f12cbebdc98bd081b74b628bdd708eef6ca3173e79d86e4733bdaffa4"
+    },
+    {
+      "path": "formalization/KnotLab/GluingClosure.lean",
+      "unchanged": true,
+      "before": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d",
+      "after": "fb6e85ffec0c8ff16215f3822da303d69b3d86f8605351723d88a5afe991400d"
+    },
+    {
+      "path": "formalization/KnotLab/GluingIdentity.lean",
+      "unchanged": true,
+      "before": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8",
+      "after": "9d5893d8e1a3c26a36c8f8b0067c3607a0b607b858ffb676e728388b2d8987c8"
+    },
+    {
+      "path": "formalization/KnotLab/GluingPaths.lean",
+      "unchanged": true,
+      "before": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc",
+      "after": "c0d4515d9dad84dcd00caaad1135aaac8707ed1134a066e0d47dd62b85b39edc"
+    },
+    {
+      "path": "formalization/KnotLab/GluingPlanarity.lean",
+      "unchanged": true,
+      "before": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223",
+      "after": "24fad354540400cde87568f4b60a3b033621a54c0b91495a4a8a30d8b9271223"
+    },
+    {
+      "path": "formalization/KnotLab/GroupCourse.lean",
+      "unchanged": true,
+      "before": "bc76f15dd42236523b78e38fb683f6c48b53cb623af5df6d0eba7655ab57a51f",
+      "after": "bc76f15dd42236523b78e38fb683f6c48b53cb623af5df6d0eba7655ab57a51f"
+    },
+    {
+      "path": "formalization/KnotLab/LessonExamples.lean",
+      "unchanged": true,
+      "before": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578",
+      "after": "50bcfc7a49273b2fdf61956ec782182864e7f9488942ae0cb5a7f94234708578"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingAlgebra.lean",
+      "unchanged": true,
+      "before": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733",
+      "after": "301db6f509505720ca98a2632e2fa89135d4fe8588c8233fe98b872609d8e733"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingConnectivity.lean",
+      "unchanged": true,
+      "before": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b",
+      "after": "24c5e82bf88616f2aab9592388a8c43cab4c5f7ab9ff8fbfaf970e1220b99b1b"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingStates.lean",
+      "unchanged": true,
+      "before": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7",
+      "after": "7dfdc7665b865465f3ea78d4445fd273a4bdde5cf19a88201289cb7c1f8ab3a7"
+    },
+    {
+      "path": "formalization/KnotLab/MatchingSurgery.lean",
+      "unchanged": true,
+      "before": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e",
+      "after": "0804279e18cacf70f966fbd4ce50055faaca3829740a8abbe3106ba478b7f59e"
+    },
+    {
+      "path": "formalization/KnotLab/PeripheralAlgebra.lean",
+      "unchanged": true,
+      "before": "255ce8537471fb3f532dabfe8bb42d0501436beeaad8dd85e9ada19bf89c0061",
+      "after": "255ce8537471fb3f532dabfe8bb42d0501436beeaad8dd85e9ada19bf89c0061"
+    },
+    {
+      "path": "formalization/KnotLab/PortDiagram.lean",
+      "unchanged": true,
+      "before": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b",
+      "after": "c30a9abd701cd4ff50108fdf2a091730b4583c2e0141d593a85ddaa8326af77b"
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingCheck.lean",
+      "unchanged": true,
+      "before": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9",
+      "after": "b5b80c10354483048ae9d83d93b8588d3d9702abe7ce7e6e4e16098de9cf36d9"
+    },
+    {
+      "path": "formalization/KnotLab/SmoothingWeight.lean",
+      "unchanged": true,
+      "before": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119",
+      "after": "ac49b98b6a0fa1d2610b9d81a5aab203d1e2b708efafa2616a8cd5f199dda119"
+    },
+    {
+      "path": "formalization/KnotLab/StateWiring.lean",
+      "unchanged": true,
+      "before": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98",
+      "after": "5df7ce251bb514a78c5a4a62180078889ce4158fb91188579e12d9e9f5072c98"
+    },
+    {
+      "path": "formalization/KnotLab/Surgery.lean",
+      "unchanged": true,
+      "before": "95845725975e98aa2166ab37d5287ff4f5b15437041c68d8c4c04ddd26d9802e",
+      "after": "95845725975e98aa2166ab37d5287ff4f5b15437041c68d8c4c04ddd26d9802e"
+    },
+    {
+      "path": "formalization/KnotLab/Tangle.lean",
+      "unchanged": true,
+      "before": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50",
+      "after": "8136f5d10295a6eaee688f3f5dcf16d3db3f5a202f13deba899b2ceba7e45f50"
+    },
+    {
+      "path": "formalization/KnotLab/TemperleyLieb.lean",
+      "unchanged": true,
+      "before": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53",
+      "after": "3a6dd2cc6f01406534f90f0b8bde7bb26691324b9a1590b1ea3224d1b2e15b53"
+    },
+    {
+      "path": "formalization/KnotLab/TwoStrand.lean",
+      "unchanged": true,
+      "before": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e",
+      "after": "74e9aae13dfce1058e75b8d76cef07798bdda5af4a43cb509ee9bada992d195e"
+    },
+    {
+      "path": "formalization/KnotLab/VerticalStack.lean",
+      "unchanged": true,
+      "before": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b",
+      "after": "1c010fe9cda73076eb880fbf567c2fb12ced1d48894f0a5a9ae88a34d844a56b"
+    },
+    {
+      "path": "formalization/KnotLab/VerticalUnit.lean",
+      "unchanged": true,
+      "before": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736",
+      "after": "37a9b3d034e6d442fad3c16e2a957eccac9b4e038b6c03cafbb93f5b14b9b736"
+    }
+  ]
+}

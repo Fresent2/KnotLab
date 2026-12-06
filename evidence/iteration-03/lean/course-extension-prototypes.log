@@ -1,0 +1,6 @@
+<WORKSPACE>/task-tools/lean/ClassicalCoursePrototype.lean:36:15: error: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<WORKSPACE>/task-tools/lean/ClassicalCoursePrototype.lean:41:11: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

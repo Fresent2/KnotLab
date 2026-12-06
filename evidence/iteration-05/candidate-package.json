@@ -1,0 +1,30 @@
+{
+  "archive": "KnotLab-Iteration-05-candidate.zip",
+  "bytes": 64515497,
+  "sha256": "5b19396ec02ef750fe61aa9c609b8ab287b4f22dc83c09cf2abe70b0d3236d96",
+  "payloadFiles": 1494,
+  "normalizedTextFiles": [
+    "evidence/iteration-05/baseline-unit.log",
+    "evidence/iteration-05/browser-production-first.log",
+    "evidence/iteration-05/build-integrated-first.log",
+    "evidence/iteration-05/build-ri-first.log",
+    "evidence/iteration-05/fox-certificate-unit-first.log",
+    "evidence/iteration-05/fox-certificate-unit.log",
+    "evidence/iteration-05/freeze-record.log",
+    "evidence/iteration-05/independent-geometry-unit.log",
+    "evidence/iteration-05/ri-seifert-browser-first.log",
+    "evidence/iteration-05/ri-unit-first.log",
+    "evidence/iteration-05/seifert-unit-corrected.log",
+    "evidence/iteration-05/seifert-unit-first.log",
+    "evidence/iteration-05/unit-integrated-corrected.log",
+    "evidence/iteration-05/unit-integrated-first.log",
+    "evidence/iteration-05/unit-release.log",
+    "evidence/iteration-05/curriculum/first-export-corrected.log",
+    "evidence/iteration-05/curriculum/first-export-final.log",
+    "evidence/iteration-05/curriculum/first-export.log",
+    "evidence/iteration-05/curriculum/latex-browser-first.log",
+    "evidence/iteration-05/curriculum/latex-unit-first.log",
+    "evidence/iteration-05/curriculum/reading-unit-first.log",
+    "evidence/iteration-05/curriculum/reading-unit-second.log"
+  ]
+}

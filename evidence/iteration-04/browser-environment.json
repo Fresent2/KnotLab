@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "purpose": "Actual Chromium used for Playwright release tests in this workspace",
+  "systemChromium": "/usr/bin/chromium wrapper exists, target /usr/lib/chromium/chromium missing",
+  "officialPlaywrightInstall": "npx playwright install chromium attempted; official CDN returned HTTP 403, not a successful install",
+  "recovery": {
+    "source": "npm registry package @sparticuz/chromium",
+    "packageVersion": "158.0.0",
+    "tarballBytes": 77870789,
+    "tarballSha256": "216d1badc4df6595fd12a5fc4553f78e041a5c24eee313a251d35b63a1737ed4",
+    "browserVersion": "Chromium 158.0.8127.0",
+    "executablePath": "<WORKSPACE>/browser-runtime/chromium",
+    "unpack": "Node built-in Brotli streams unpack bin/chromium.br and bin/swiftshader.tar.br; shared libraries extracted beside executable"
+  },
+  "repositoryDependenciesChanged": false,
+  "runtimeIncludedInDelivery": false,
+  "namespaceNote": "Each exec_command has isolated process/loopback namespaces. Playwright must start its webServer in the same command; external servers from earlier commands cannot be reached."
+}

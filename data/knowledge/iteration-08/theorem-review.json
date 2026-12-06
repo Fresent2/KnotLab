@@ -1,0 +1,4549 @@
+{
+  "version": 1,
+  "reviews": {
+    "r2-algebra": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TL.inverse_crossings"
+      ],
+      "hypotheses": [
+        "$R$ 是交换环；$a,b\\in R$ 且 $ab=1$；两股配对按项目 stack 定义相乘；$\\delta =-(a^{2}+b^{2})$。"
+      ],
+      "obligations": [],
+      "statement": "在交换环中，若 $ab=1$ 且 $\\delta =-(a^{2}+b^{2})$，局部交叉的两个展开互逆。"
+    },
+    "r2-bracket": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TL.r2_laurent"
+      ],
+      "hypotheses": [
+        "系数环为 $\\mathbb{Z}[A,A^{-1}]$；局部四端口的贯通/回接基、A/B 约定与 conventions.md 一致。"
+      ],
+      "obligations": [],
+      "statement": "将局部两股恒等式特化到整数 Laurent 环的互逆权 $A$ 与 $A^{-1}$，得到一个正交叉和一个负交叉堆叠后等于贯通配对。"
+    },
+    "certificate-splice": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Certificate.checkInsert_sound"
+      ],
+      "hypotheses": [
+        "证书的完整前后闭辫、股数、位置和生成元满足 checkInsert 的布尔检查。"
+      ],
+      "obligations": [],
+      "statement": "长侧确实由短侧在给定位置拼入合法逆生成元对，则存在一个 RII 插入构造。"
+    },
+    "certificate-sound": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Certificate.check_sound"
+      ],
+      "hypotheses": [
+        "输入是正式 Certificate 类型；check $c=$true；结论仅为该模块定义的相邻逆生成元 RII 关系。"
+      ],
+      "obligations": [],
+      "statement": "对已解码的证书，若 Lean 检查器返回 true，其两个完整的闭辫编码由一条定义明确的局部 RII 关系连接。"
+    },
+    "r2-two-strand-bracket": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TwoStrand.bracket_of_step"
+      ],
+      "hypotheses": [
+        "两侧为合法的两股有向闭辫；有一条 Braid.ReidemeisterStep 连接它们。"
+      ],
+      "obligations": [],
+      "dependencies": [
+        "r2-bracket"
+      ],
+      "statement": "两股辫词中的有向 RII 步骤保持环带闭包的 bracket。"
+    },
+    "r2-two-strand-jones": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TwoStrand.jones_of_step"
+      ],
+      "hypotheses": [
+        "两侧为合法两股闭辫并由受支持的一步 RII 连接；Jones 保留内部整数 $A$ 指数。"
+      ],
+      "obligations": [],
+      "statement": "两股有向闭辫在一次 RII 步骤下保持其 $A$ 变量中的 writhe 归一化 Jones 多项式。"
+    },
+    "r2-two-strand": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TwoStrand.invariants_of_check"
+      ],
+      "hypotheses": [
+        "RII 证书已被正式检查器接受；两股条件成立；使用 Lean 的环带闭合模型。"
+      ],
+      "obligations": [],
+      "statement": "对于 Lean 检查器接受的两股 RII 证书，Lean 环带闭包模型中的 bracket 与归一化 Jones 分别相等。"
+    },
+    "r2-exterior-closure": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Tangle.close_generator_inverse"
+      ],
+      "hypotheses": [
+        "相同编号四端口；同一个有限外部配对展开；局部系数在整数 Laurent 环中。"
+      ],
+      "obligations": [],
+      "statement": "对四个公共端点上的任一有限外部展开，局部两股逆交叉对和贯通配对给出相同的闭包 bracket。"
+    },
+    "braid-layer-loops": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.BraidMatching.loopCount_turnback"
+      ],
+      "hypotheses": [
+        "$n\\ge 2$；选取存在的相邻两股；旁路贯通并按同列作环带闭合。"
+      ],
+      "obligations": [],
+      "statement": "在 $n$ 股贯通配对中把相邻两股换为一个杯帽配对，再作环带闭包，得到 $n-1$ 个圆环。"
+    },
+    "braid-turnback-square": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.LoopMatching.stack_turnback"
+      ],
+      "hypotheses": [
+        "两层等宽平面配对；选择同一对合法相邻股的回接；圆环计数与外露匹配同时记录。"
+      ],
+      "obligations": [],
+      "statement": "在任意宽度的两层上，同一对相邻股的回接复合保留原回接配对，且恰好产生一个内部圆环。"
+    },
+    "state-product-expansion": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.BraidState.sum_stateProducts"
+      ],
+      "hypotheses": [
+        "系数取任意半环，乘法可不交换；二项层序列有限；每态的乘积保持原层次序。"
+      ],
+      "obligations": [],
+      "statement": "对任意二项层序列，逐层乘开等于对全部平滑选择的有序乘积求和。结论适用于非交换半环。"
+    },
+    "port-local-smoothing": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.PortDiagram.localSmoothing_partner",
+        "KnotLab.PortDiagram.localSmoothing_exponent"
+      ],
+      "hypotheses": [
+        "合法有符号闭辫层；标准四端口嵌入；A/B 选择取正式 Smoothing 类型。"
+      ],
+      "obligations": [],
+      "statement": "给定合法的有符号闭辫交叉，把四个标准端口嵌入相应的 Lean 配对层。先按 $A$ 或 $B$ 连接端口再映射，与在该层直接寻找配对伙伴相同。"
+    },
+    "r2-annular": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.AnnularBraid.invariants_of_check"
+      ],
+      "hypotheses": [
+        "合法正股数有向闭辫；Lean 检查器接受完整 RII 证书；使用经形式化的环带配对闭合。"
+      ],
+      "obligations": [],
+      "dependencies": [
+        "certificate-sound",
+        "r2-universal-expansion",
+        "matching-algebra"
+      ],
+      "statement": "对通过 Lean 检查的有向闭辫 RII 证书，两侧在 Lean 环带配对模型中的 bracket 与归一化 Jones 分别相等。定理覆盖检查器支持的全部股数。"
+    },
+    "handle-slide": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Surgery.slide_congruence",
+        "KnotLab.Surgery.slide_inverse"
+      ],
+      "hypotheses": [
+        "$a,b,c,k$ 是任意整数；$A=\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$，$P=\\begin{pmatrix}1&k\\\\0&1\\end{pmatrix}$；本命题仅断言矩阵代数，不断言几何滑动带存在。"
+      ],
+      "obligations": [],
+      "statement": "对 $A=\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 与 $P=\\begin{pmatrix}1&k\\\\0&1\\end{pmatrix}$，整数矩阵恒等式 $P^{T}AP=\\begin{pmatrix}a&ak+b\\\\ak+b&ak^{2}+2bk+c\\end{pmatrix}$ 成立，且 $P$ 的逆为把 $k$ 改为 $-k$。"
+    },
+    "seam-component-count": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.stackClosedComponentCount_eq"
+      ],
+      "hypotheses": [
+        "有限端点与有限无不动点配对；上下层接缝宽度一致，外部匹配作用于全部外露端点。",
+        "内部圈定义为不接触外露边界的连通分支，所有已有圈均独立计入。"
+      ],
+      "obligations": [],
+      "motivation": "逐层平滑时，接缝内部可能已经形成圆环。若只保留外露端点，圆环会从画面消失；必须证明怎样把它们准确地计回来。",
+      "strategy": "先证明任意有限连通关系的分支分解，再把上下层配对的接缝图代入。关键是建立分支集合的双射，不能只比较某个图的计数。",
+      "proofSteps": [
+        {
+          "id": "seam-component-count-i06-1",
+          "title": "明确三个有限集合",
+          "text": "记完整栈的顶点集为 $V$，原连通等价关系为 $\\sim$，外露端点集为 $B$，端点映入图的函数为 $b:B\\to V$。外部配对只在 $b(B)$ 上加边。记 $\\approx$ 为加入这些边后生成的等价关系。原来不遇到 $b(B)$ 的 $\\sim$ 类组成集合 $I$；在 $B$ 上，以 $b(i)\\sim b(j)$ 和外部配对边生成等价关系 $\\simeq$。"
+        },
+        {
+          "id": "seam-component-count-i06-2",
+          "title": "内部类不会在闭合时被改变",
+          "text": "取 $C\\in I$。新增边的每个端点都在 $b(B)$，因而没有新增边接触 $C$。任何从 $C$ 出发的 $\\approx$ 路径若第一次使用新增边，其先前部分必须已经把 $C$ 连到一个外露端点，这与 $C\\in I$ 矛盾。因此 $C$ 仍恰是一个完整闭合分支，不会与另一内部类合并。"
+        },
+        {
+          "id": "seam-component-count-i06-3",
+          "title": "其余分支与边界分支一一对应",
+          "text": "对一个遇到外露端点的闭合分支，选其中一个 $b(i)$ 并送到 $[i]_{\\simeq}$。若另选 $b(j)$，将一条连接路径按新增边分段：原图内的每段给出一次 $b(i_k)\\sim b(i_{k+1})$，新增边给出一次外部配对，故 $i\\simeq j$，映射与选择无关。反过来，每条生成 $\\simeq$ 的原连通关系可展开成原图路径，每条外部边本来就在闭合图中；所以同一边界类只对应一个闭合分支。每个边界类都由某个端点代表，映射也满射。"
+        },
+        {
+          "id": "seam-component-count-i06-4",
+          "title": "不交并给出所需加法",
+          "text": "上述两类分支不相交且穷尽全部分支。因此得到实际集合双射 $V/{\\approx}\\cong I\\sqcup(B/{\\simeq})$。有限集合取基数便得到公式。把 $V,\\sim,b$ 分别换成上下层的接缝顶点、接缝连通关系和外露端点包含映射，就得到本条结论；没有外露端点时右侧第二项为零，论证仍然成立。",
+          "formula": "\\#(V/{\\approx})=\\# I+\\#(B/{\\simeq}).",
+          "lean": [
+            "KnotLab.Gluing.stackClosedComponentCount_eq"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "“压缩前后圈数相同”只有另加内部圈数才成立；删除一条已脱离边界的圆环会使 bracket 少一个 $\\delta$ 因子。"
+      ],
+      "statement": "将上下两层沿接缝对接，再接入外部匹配。闭合后的连通分支数等于原本完全位于内部的分支数加上边界分区闭合后的分支数。"
+    },
+    "seam-boundary-partner": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.exteriorPartner_involutive"
+      ],
+      "hypotheses": [
+        "有限两层配对沿等宽接缝粘合；每个外露顶点度数1，每个接缝顶点度数2。",
+        "伙伴由含该外露端点的连通分支中的另一个外露端点定义。"
+      ],
+      "obligations": [],
+      "motivation": "压缩接缝以后为什么仍能用“两两配对”表示边界，而不会出现一个端点连到三个端点？这取决于原配对图的度数条件。",
+      "strategy": "从外露端点沿唯一出边追踪有限图；证明这条路必须在另一个外露端点终止，然后利用同一路径的反向追踪。",
+      "proofSteps": [
+        {
+          "id": "seam-boundary-partner-i06-1",
+          "title": "把两层配对变为有度数控制的图",
+          "text": "先将上下层所有端点作为不同顶点，配对给出层内边，接缝的对应端点再加接缝边。外露顶点只有一条配对边，度数为 $1$；接缝顶点有一条配对边及一条接缝边，度数为 $2$。上下层在加接缝边前不相交，因此不存在被误合并的层内边与接缝边。"
+        },
+        {
+          "id": "seam-boundary-partner-i06-2",
+          "title": "外露分支恰有两个端点",
+          "text": "从外露点 $i$ 出发，第一步唯一；以后在度数 $2$ 的顶点沿未刚走过的另一条边继续。若在终止前首次重复顶点，则得到一个圈，并有从起点进入该圈的支路；首次入圈点便至少有三条相接边，矛盾。若重复的正是起点，则起点需两条边，也矛盾。顶点有限，所以追踪必在一个新的度数 $1$ 顶点 $j$ 终止。这个连通分支不能再有其他点或分支接入路径，否则接入点的度数也超过允许值。"
+        },
+        {
+          "id": "seam-boundary-partner-i06-3",
+          "title": "定义伙伴并验证唯一性和往返",
+          "text": "定义 $p(i)=j$。上一段证明 $j\\ne i$，且 $j$ 是该连通分支唯一的另一个外露端点。反向沿同一路径，从 $j$ 必到达 $i$；因为 $j$ 的分支也只有这两个端点，$p(j)=i$。于是 $p$ 无不动点且是对合，外露端点确实被分成二元组。",
+          "formula": "p(i)\\ne i,\\qquad p(p(i))=i.",
+          "lean": [
+            "KnotLab.Gluing.exteriorPartner_involutive"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "此论证不能用于任意图。若某个接缝顶点有三条边，边界分支可以包含三个端点，就不再是配对。"
+      ],
+      "statement": "相接边界压缩后，每个外露端点恰与一个其他端点相连。沿诱导的配对往返一次回到起点。"
+    },
+    "seam-planarity": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.verticalMatching_represents"
+      ],
+      "hypotheses": [
+        "两层均为圆周有序边界上的无交错无不动点配对；被粘接边界宽度一致，粘合次序按模型定义。"
+      ],
+      "obligations": [],
+      "motivation": "伙伴关系仍是配对，并不自动保证它能画在平面上而没有交错。本条说明按正确边界次序粘接的平面配对确实保留平面性和连通语义。",
+      "strategy": "按接缝宽度归纳。每次只粘接圆周上相邻的两个端点；分析它们是否已经互为伙伴，证明局部剪接既不引入交叉，也保留剩余端点的连通关系。",
+      "proofSteps": [
+        {
+          "id": "seam-planarity-i06-1",
+          "title": "先说明边界次序为何重要",
+          "text": "将两张圆盘沿待粘接边界展开成一张圆盘，使用上下层各自的圆周边界次序。两组接缝端点以相反方向列出，因此最内侧的一对 $a,b$ 在展平后的边界上相邻。此时可先删除这对端点，再处理余下接缝；余下端点的圆周相对次序保持不变。若把下边界方向写反，这个归纳入口就不成立。"
+        },
+        {
+          "id": "seam-planarity-i06-2",
+          "title": "相邻剪接只有两种情形",
+          "text": "若 $p(a)=b$，加入接缝边后，这条配对边闭成内部圈，删除 $a,b$ 不改变任何其他伙伴。若 $p(a)=c$、$p(b)=d$ 且 $c,d$ 不等于 $a,b$，删除 $a,b$，将两条边 $c-a$、$b-d$ 接成新边 $c-d$。其他配对边不变。沿原两条弧与紧贴相邻边界区间 $a-b$ 的细通道得到新弧；该区间没有第三个端点，通道可取得不遇到其他弧，故新弧没有交叉。"
+        },
+        {
+          "id": "seam-planarity-i06-3",
+          "title": "逐条证明压缩与展开互逆",
+          "text": "比较任意两个保留端点之间的路径。若原路径经过 $a,b$，用新边 $c-d$ 替换这段；不经过时原样保留。反向把新边展开成 $c-a-b-d$。在已成内部圈的情形，该圈从来不通到保留端点。由此，剪接后的连通关系恰等于加入这一接缝边后的连通关系在保留端点上的限制，而不是仅仅画法相似。"
+        },
+        {
+          "id": "seam-planarity-i06-4",
+          "title": "对全部接缝作归纳",
+          "text": "接缝宽度 $0$ 时没有操作，结论显然成立。宽度 $n+1$ 时先执行上述一次相邻剪接，再对剩余宽度 $n$ 使用归纳假设。每次保留圆周次序、无交错性和路径压缩/展开的等价，最终得到合法平面配对 $p_{\\mathrm{out}}$，并且两个外露端点在完整栈连通，当且仅当它们相等或互为该配对的伙伴。",
+          "formula": "i\\sim_{\\partial}j\\iff i=j\\ \\text{或}\\ p_{\\mathrm{out}}(i)=j.",
+          "lean": [
+            "KnotLab.Gluing.verticalMatching_represents"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "本条的“平面”指圆周有序端点的无交错配对。任意置换接缝编号可能改变这个结构，不能只核对端点个数。"
+      ],
+      "dependencies": [
+        "seam-boundary-partner"
+      ],
+      "statement": "沿等宽接缝粘合任意两张无交错配对时，逐对消去接缝端点所得的无交错配对精确表示外露端点间的连通关系。"
+    },
+    "seam-bracket-weight": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.verticalClosedWeight_eq"
+      ],
+      "hypotheses": [
+        "相容平面配对与同一外部匹配；外露边界非空。",
+        "采用每一额外闭圈乘$\\delta$、保留一个基准圈的归一化闭包权。"
+      ],
+      "obligations": [],
+      "proofSteps": [
+        {
+          "id": "seam-bracket-open-components",
+          "title": "固定开放接线与两类连通分支",
+          "text": "设两层配对粘合后得到有限接线图 $G$，外露端点集合为 $B\\ne\\varnothing$。接缝处为二度点；外露端点为一度点。记完全不含 $B$ 的连通分支数为 $m$。这些分支已是封闭圆环，后来添加的外部配对只能接在 $B$ 上，所以它们既不会彼此合并，也不会与其余分支合并。记其余闭包分支的数目为 $k$。"
+        },
+        {
+          "id": "seam-bracket-compression",
+          "title": "压缩路径给出可逆的连通关系对应",
+          "text": "在 $B$ 上定义 $i\\sim j$ 当且仅当它们在 $G$ 中连通。添加外部配对后，一条接线道路可逐段分解成 $G$ 内部道路和外部匹配边；把每段内部道路缩成一个 $\\sim$ 关系，就得到 $B$ 上由 $\\sim$ 和外部边生成的关系链。反过来，每个 $\\sim$ 步骤都有一条实际内部道路可选，把这些道路与外部边连接即可恢复一条闭包道路。因此两个外露端点在完整闭包中连通，当且仅当在这个压缩关系中连通。每个非内部闭包分支都接触 $B$，故这个对应在连通分支层面既满射又单射。",
+          "basis": "seam-component-count"
+        },
+        {
+          "id": "seam-bracket-computed-matching",
+          "title": "把压缩关系换成实际计算出的平面配对",
+          "text": "垂直拼接定理给出配对 $P$，并逐对证明 $i\\sim j$ 等价于 $i=j$ 或 $P$ 把 $i$ 与 $j$ 配对。给 $P$ 接上同一个外部匹配后，生成的关系与上一步完全相同。所以 $k$ 正是该边界配对的闭包圈数，完整闭包圈数是 $m+k$。由于 $B$ 非空，选一个外露端点所在的闭包分支即知 $k\\ge1$；这一步正是不能删掉非空边界假设的原因。",
+          "basis": "seam-planarity",
+          "lean": [
+            "KnotLab.Gluing.verticalMatching_represents"
+          ]
+        },
+        {
+          "id": "seam-bracket-power",
+          "title": "只减去一次基准圆环并拆分乘方",
+          "text": "按单圈值 $1$ 的规则，完整闭包权是 $\\delta^{m+k-1}$。由 $k\\ge1$，自然数减法满足 $m+k-1=m+(k-1)$，故幺半群乘方律给 $\\delta^{m+k-1}=\\delta^m\\delta^{k-1}$。右边第一项记录先闭合的内部圈，第二项才是剩余边界闭包的归一化权。这只使用乘方律，既不要求 $\\delta$ 可逆，也不把 $\\delta=0$ 排除；正式库因此可在任意幺半群证明此结论。",
+          "formula": "\\delta^{m+k-1}=\\delta^{m+(k-1)}=\\delta^m\\delta^{k-1}\\qquad(k\\ge1)",
+          "lean": [
+            "KnotLab.Gluing.verticalClosedWeight_eq"
+          ]
+        },
+        {
+          "id": "seam-bracket-example",
+          "title": "检查回接两层的权",
+          "text": "两股回接叠合得到一个内部圈；外露回接再作同列闭包有一个圈。此时 $m=k=1$，完整图共两圈，权为 $\\delta^{2-1}=\\delta$；分层计算则为 $\\delta^1\\delta^{1-1}=\\delta$。若误把每层都归一化一次，就会少记内部的这个因子。"
+        }
+      ],
+      "statement": "给两层配对的非空外露边界接上外部匹配后，归一化闭包权等于内部圆环因子乘上计算所得边界配对的闭包权。"
+    },
+    "seam-associativity": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Gluing.LoopMatching.stack_assoc"
+      ],
+      "hypotheses": [
+        "三层有限平面配对，顶/中/底接缝宽度逐对相容；累计每一次脱离边界的内部圈。",
+        "允许宽度0；最终配对相等时使用相同外露顶点的自然重标号。"
+      ],
+      "obligations": [],
+      "motivation": "程序不断把若干层压成一层。若不同括号顺序给出不同的内部圈数，逐层算法就不是一个可靠的代数乘法。",
+      "strategy": "把三层全部放在同一个有限图中。最终连通关系只取决于所有边；压缩时每个最终内部分支在失去最后一个保留端点的那一步恰好被计数一次。",
+      "proofSteps": [
+        {
+          "id": "seam-associativity-i06-1",
+          "title": "在共同顶点集上比较两种顺序",
+          "text": "把三层顶点都保留为带层号的顶点，层内配对边记为 $E$，两条接缝边集记为 $S_1,S_2$。先后添加接缝得到的等价关系分别由 $(E\\cup S_1)\\cup S_2$ 与 $(E\\cup S_2)\\cup S_1$ 生成。任何有限路径都使用同一个总边集，所以两种关系相等。这一步不需要假定最终边界非空。"
+        },
+        {
+          "id": "seam-associativity-i06-2",
+          "title": "压缩不会遗失仍能接入的路径",
+          "text": "第一次压缩必须保留最终外露端点和另一条尚未粘接的接缝端点。由配对的精确边界表示，每条经过被压缩部分的路径可替换为一条压缩边；反向也能展开。因此第二次粘接后，最终外露端点的连通关系就是共同完整图上的关系限制。两边都是无不动点配对，且有相同的二元连通类，伙伴逐点相等。"
+        },
+        {
+          "id": "seam-associativity-i06-3",
+          "title": "把内部圈分为早脱离和晚脱离两类",
+          "text": "最终不遇到外露边界的每个分支有且只有以下两种情形：第一次压缩时就不遇到任何保留端点，因而当时计数；或者当时仍遇到保留端点，经过第二条接缝粘接后才完全脱离，因而第二次计数。第一类以后不可能接入任何新边，第二类没有在第一阶段计数，故既不重计也不漏计。换另一种括号顺序同样枚举完整图的全部内部分支。"
+        },
+        {
+          "id": "seam-associativity-i06-4",
+          "title": "加上输入中已有的圈",
+          "text": "三个输入可能各自携带先前已脱离边界的圈数 $c_U,c_M,c_L$。它们在任何后续粘接中都不改变。两种乘积的圈数均等于 $c_U+c_M+c_L$ 加完整三层图中新形成的内部分支数，而最终伙伴也已经相等，故带圈计数的整个对象相等。",
+          "formula": "(U\\ast M)\\ast L=U\\ast(M\\ast L).",
+          "lean": [
+            "KnotLab.Gluing.LoopMatching.stack_assoc"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "只证明外露伙伴相同不足以推出结合律；两条表达式还必须逐项计及完全在内部的圆环。"
+      ],
+      "dependencies": [
+        "seam-component-count",
+        "seam-planarity"
+      ],
+      "statement": "任意三层边界宽度相容的平面配对，无论先拼接上两层还是下两层，最后配对及累计的内部圆环数均相同，包括空外露边界。"
+    },
+    "r2-universal-expansion": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.BraidState.universal_expansion_of_check"
+      ],
+      "hypotheses": [
+        "完整有向闭辫证书由正式check接受；全部生成元合法，股数为正。",
+        "值域为正式定义的非交换Laurent二次商代数，只使用$e_{i}^{2}=\\delta e_{i}$。"
+      ],
+      "obligations": [],
+      "motivation": "局部RII恒等式必须能放进任意长度、任意合法股数的辫词中。非交换乘法要求保留前后文顺序，不能把不同位置的交叉随意交换。",
+      "strategy": "先算一对互逆交叉的两项展开，再利用乘法结合律嵌入前后文；最后使用检查器已经证明的证书语义。",
+      "proofSteps": [
+        {
+          "id": "r2-universal-expansion-i06-1",
+          "title": "明确非交换值域及中央系数",
+          "text": "令 $R=\\mathbb Z[A,A^{-1}]$，$\\delta=-A^2-A^{-2}$。在以相邻回接 $e_i$ 为生成元的自由 $R$ 代数中商去 $e_i^2=\\delta e_i$。这里没有把不同的 $e_i$ 当作可交换元素；只有来自系数环 $R$ 的标量与所有元素交换。正负局部层分别展开为 $X_i=A\\,1+A^{-1}e_i$ 和 $Y_i=A^{-1}1+A e_i$。"
+        },
+        {
+          "id": "r2-universal-expansion-i06-2",
+          "title": "逐项消去互逆对",
+          "text": "按分配律乘开，贯通项系数为 $AA^{-1}=1$，两项混合贡献为 $(A^2+A^{-2})e_i$，最后一项为 $e_i^2=\\delta e_i$。三项回接系数的和为零，因此 $X_iY_i=1$。反序乘积同样成立，因为所有出现的非标量项都是同一个 $e_i$，无须交换不同回接。",
+          "formula": "X_iY_i=1+(A^2+A^{-2}+\\delta)e_i=1."
+        },
+        {
+          "id": "r2-universal-expansion-i06-3",
+          "title": "从乘积回到全部态和",
+          "text": "每个交叉的两项展开相乘，反复使用分配律恰好枚举每层的一次二选一，并保留相同结果的重数。因此整段展开是按辫词顺序的乘积。若词为 $u\\,g\\,(-g)\\,v$，其值为 $E(u)X_iY_iE(v)=E(u)E(v)=E(uv)$；负号在前时使用反序恒等式。没有移动前缀、后缀或其他回接的次序。",
+          "formula": "E(u\\,g\\,(-g)\\,v)=E(u)E(v)."
+        },
+        {
+          "id": "r2-universal-expansion-i06-4",
+          "title": "使用接受证书的准确结论",
+          "text": "正式检查器的可靠性定理说：接受证书给出一个保持股数、合法生成元和前后文的实际RII插入或消去步骤。对插入应用上一恒等式的对称式，对消去直接应用恒等式，便得到提交前后整段辫词展开相等。结论只在此二次商代数成立；没有由本条自动得到一般RIII或任意空间纽结的完整不变性。",
+          "lean": [
+            "KnotLab.BraidState.universal_expansion_of_check"
+          ],
+          "basis": "certificate-sound"
+        }
+      ],
+      "pitfalls": [
+        "这里的“任意股数”只扩大RII所在辫词的宽度，不表示已经证明所有Reidemeister类型或任意手绘图的拓扑识别。"
+      ],
+      "dependencies": [
+        "r2-algebra",
+        "certificate-sound",
+        "state-product-expansion"
+      ],
+      "statement": "通过 Lean 检查的任意股数 RII 证书，在仅加入回接平方关系的非交换 Laurent 商代数中保持整段辫词的态展开。"
+    },
+    "matching-algebra": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.MatchingAlgebra.basis_mul_basis"
+      ],
+      "hypotheses": [
+        "固定相容的有限边界宽度；系数环为整数Laurent环；基底是无交错无不动点配对。",
+        "基底相乘先真实粘合，所有新增闭圈计数进入$\\delta$幂。"
+      ],
+      "obligations": [],
+      "proofSteps": [
+        {
+          "id": "matching-algebra-module",
+          "title": "把图的线性组合写成有限支撑函数",
+          "text": "固定上下各有 $n$ 个端点的平面配对集合 $\\mathcal P_n$，系数环取 $R=\\mathbb Z[A,A^{-1}]$。一个线性组合是有限支撑函数 $x:\\mathcal P_n\\to R$；记 $[p]$ 为在 $p$ 处取值 $1$、其余处取值 $0$ 的函数。因而每个 $x$ 都有逐坐标相等的有限展开 $x=\\sum_p x(p)[p]$。这一定义消除了“把不同图的系数相加”的歧义：只有同一个配对坐标才合并。正式库对任意交换环证明下述结论，本课的整数 Laurent 环是其特例。"
+        },
+        {
+          "id": "matching-algebra-gluing",
+          "title": "明确一个基底对产生的配对和圆环",
+          "text": "把 $p$ 的下边与 $q$ 的上边按位置粘合。沿匹配边与接缝走，连通分支分成完全在内部闭合的圈，以及连接两个外露端点的路径。设内部圈数为 $c(p,q)$；外露路径给出配对 $p\\circ q$。前置的垂直拼接定理保证它仍是无交错、无不动点的合法配对。定义这一对基底的输出为 $\\delta^{c(p,q)}[p\\circ q]$，其中 $\\delta=-A^2-A^{-2}$。这一乘子来自每个脱离外边界的圆环各贡献一个 $\\delta$，没有在此提前做最终闭包的单圆归一化。",
+          "basis": "seam-planarity"
+        },
+        {
+          "id": "matching-algebra-bilinear",
+          "title": "逐坐标定义双线性延拓并证明唯一",
+          "text": "对任意有限和 $x,y$，定义 $x*y=\\sum_{p\\in\\operatorname{supp}x}\\sum_{q\\in\\operatorname{supp}y}x(p)y(q)\\delta^{c(p,q)}[p\\circ q]$。两重指标集有限，故结果仍是有限支撑函数。扩大求和集合只增加系数为零的项，因此该定义不依赖写法。固定右边并使用 $R$ 的分配律，就得到 $(x+x^{\\prime})*y=x*y+x^{\\prime}*y$ 及 $(a x)*y=a(x*y)$；固定左边同理。任何符合基底规则的双线性映射都必须在有限展开上给出同一个双重和，所以延拓唯一。",
+          "formula": "(x*y)(r)=\\sum_{\\substack{p,q\\\\p\\circ q=r}}x(p)y(q)\\delta^{c(p,q)}",
+          "lean": [
+            "KnotLab.MatchingAlgebra.compose"
+          ]
+        },
+        {
+          "id": "matching-algebra-single",
+          "title": "只留下非零的一个指标对",
+          "text": "取 $x=a[p]$、$y=b[q]$。双重和中左指标不是 $p$ 或右指标不是 $q$ 时，至少有一个系数为零。唯一可能非零的一项是 $ab\\delta^{c(p,q)}[p\\circ q]$。即使这个环有零因子或 $\\delta=0$，结论仍成立，因为只用了加法与乘法，没有除法。令 $a=b=1$ 即得所述基底乘法。形式证明先在有限支撑系数函数上应用这条单项计算，再通过系数映射的单射性得到代数元素相等。",
+          "formula": "[p][q]=\\delta^{c(p,q)}[p\\circ q]",
+          "lean": [
+            "KnotLab.MatchingAlgebra.compose_single",
+            "KnotLab.MatchingAlgebra.basis_mul_basis"
+          ]
+        },
+        {
+          "id": "matching-algebra-application",
+          "title": "回接平方是一个直接应用",
+          "text": "对同一对相邻股的回接 $E$，两层粘合有一个内部圈，外露配对仍是 $E$。因此 $[E]^2=\\delta[E]$；贯通层与任一配对拼接没有新增圈，故给乘法单位。结合律还要使用三层拼接的配对一致与累计圈数恒等式；它由独立的拼接结合律定理提供，不是由“系数相乘可结合”单独推出。",
+          "basis": "braid-turnback-square"
+        }
+      ],
+      "statement": "两个平面配对基底的乘积是粘合后外露配对的基底向量，乘以 $\\delta$ 的新增圆环数次幂。有限和上的乘法由双线性延拓给出。"
+    },
+    "annular-state-sum": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.AnnularBraid.bracket_eq_wiredBracket"
+      ],
+      "hypotheses": [
+        "股数$n\\ge 1$、合法有限有符号生成元字；闭合按同列环带约定。",
+        "每个状态使用同一A/B权重并计全部闭圈，包括贯通旁路生成的圈。"
+      ],
+      "obligations": [],
+      "motivation": "实际程序有两种做法：逐层乘配对展开，或一次保留整张接线图并数圈。必须证明它们对每个态给出同一权重，才能把算法互相核对视为有数学依据。",
+      "strategy": "先给每个带内部圈的平滑态一个配对代数值，证明它保持拼接和闭合，再用有限分配律对所有状态求和。",
+      "proofSteps": [
+        {
+          "id": "annular-state-sum-i06-1",
+          "title": "给一个开放平滑态赋值",
+          "text": "设状态 $s$ 的A/B指数差为 $e(s)$，已经脱离上下边界的圈数为 $c(s)$，外露配对为 $p(s)$。在配对代数中定义 $T(s)=A^{e(s)}\\delta^{c(s)}[p(s)]$。若拼接两个态 $s,t$ 新形成 $r$ 个内部圈，则新指数为 $e(s)+e(t)$，内部圈数为 $c(s)+c(t)+r$，配对基向量乘法也正好给出 $\\delta^r[p(s)\\ast p(t)]$。",
+          "formula": "T(s\\ast t)=T(s)T(t).",
+          "lean": [
+            "KnotLab.AnnularBraid.stateTerm_stack"
+          ]
+        },
+        {
+          "id": "annular-state-sum-i06-2",
+          "title": "逐层分配与状态枚举一致",
+          "text": "每层的贯通/回接二项与该交叉的两种平滑态逐项对应，权重由同一个A/B约定决定。空词只有一个恒等态。对词长归纳，把首层的两种选择分别乘以余下全部状态；这恰好列出所有二进制选择一次，故配对代数中的乘积展开等于 $\\sum_s T(s)$。不同状态若碰巧得到相同配对，其系数相加，状态没有被删去。"
+        },
+        {
+          "id": "annular-state-sum-i06-3",
+          "title": "闭合一项时圈的指数正好相加",
+          "text": "设对 $p(s)$ 作同列环带闭合得到 $b(s)$ 个圈。完整接线图的圈数为 $k(s)=c(s)+b(s)$，这是分支分解的双射结论。股数非零保证 $b(s)\\ge1$，所以单圈归一化的闭合值是 $A^{e(s)}\\delta^{c(s)}\\delta^{b(s)-1}=A^{e(s)}\\delta^{k(s)-1}$。这里必须用 $b(s)\\ge1$，否则自然数截断减法不能随意拆开。",
+          "formula": "\\operatorname{cl}(T(s))=A^{e(s)}\\delta^{k(s)-1}."
+        },
+        {
+          "id": "annular-state-sum-i06-4",
+          "title": "线性闭合完成整张图的等式",
+          "text": "闭合映射按配对基定义并线性延拓，因此它把有限和送到逐项闭合的和。把前三步合起来，逐层线性求值等于完整接线图按实际闭圈数加权的态和。合法生成元保证每层的端点索引存在；本定理没有把非法辫词或空链环的另行归一化偷偷包含进来。",
+          "formula": "\\operatorname{cl}\\!\\left(\\prod_{j=1}^{c}(\\text{第 }j\\text{ 层的两项})\\right)=\\sum_{s\\in\\{A,B\\}^{c}}A^{e(s)}\\delta^{k(s)-1}.",
+          "lean": [
+            "KnotLab.AnnularBraid.bracket_eq_wiredBracket"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "无端口的贯通旁路闭合后也可能形成圆环；只数交叉附近看得见的圈会漏项。"
+      ],
+      "dependencies": [
+        "state-product-expansion",
+        "seam-bracket-weight",
+        "matching-algebra"
+      ],
+      "statement": "任意股数的非空环带闭辫中，先在配对代数中逐层展开再闭合，与为每个平滑态保留完整接线图、数出闭合圆环后加权求和相等。"
+    },
+    "port-circle-count": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.PortDiagram.smoothedCircleCount_eq"
+      ],
+      "hypotheses": [
+        "有限接线图与有限端口映射（不要求单射）；端口弧关系恰为接线连通关系在端口上的限制。",
+        "独立圈数恰为无端口连通分支数；比较两侧加入同一平滑配对。"
+      ],
+      "obligations": [],
+      "motivation": "四端口数据把长弧压成一条边，计算会更快。可靠性条件不是“画面差不多”，而是保留端口之间的全部连通关系，并单独保留无端口分支。",
+      "strategy": "将完整接线与压缩弧图都分解为内部类加边界类，再证明加入同一局部配对时两侧的边界等价关系完全相同。",
+      "proofSteps": [
+        {
+          "id": "port-circle-count-i06-1",
+          "title": "写清两个必要假设",
+          "text": "记完整接线的连通关系为 $S$，端口映射为 $p:P\\to V$，压缩弧生成的端口等价关系为 $A$。第一假设是 $A(i,j)\\iff S(p(i),p(j))$，对所有端口成立；第二假设是记录的独立圈数 $q$ 等于完整接线中不遇到 $p(P)$ 的分支数。这两个条件都必须成立，单有每端口度数条件并不够。"
+        },
+        {
+          "id": "port-circle-count-i06-2",
+          "title": "加入同一平滑配对",
+          "text": "记选定平滑的局部配对边为 $L$。压缩图的分支是端口集上由 $A\\cup L$ 生成的等价类。完整图中，一条使用接线与平滑边的路径，可以把每段接线内部路径压成一次 $A$ 关系；反向把 $A$ 关系展开成完整接线路径。因此，两侧在端口上的闭合等价关系相同。这个证明不要求端口映射单射；重复端口也必须由第一假设正确反映。"
+        },
+        {
+          "id": "port-circle-count-i06-3",
+          "title": "把不遇到端口的分支加回来",
+          "text": "使用分支分解，完整图加平滑后的总分支数等于原来不遇端口的分支数，加闭合端口等价类数。第一项按假设等于 $q$，第二项正是压缩算法数到的端口分支数，所以两种算法的总计数相同。对于真的平滑接线，每个顶点度数为二，这些分支就是平滑圆环；一般有限关系中的形式化结论本身只说连通分支数。",
+          "formula": "k_{\\mathrm{full}}=q+\\#\\bigl(P/\\langle A\\cup L\\rangle\\bigr)=k_{\\mathrm{compressed}}.",
+          "lean": [
+            "KnotLab.PortDiagram.smoothedCircleCount_eq"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "若独立圈数少记一个，即使所有端口之间的连通关系正确，最终计数仍会少一个；条件不是多余的。"
+      ],
+      "dependencies": [
+        "seam-component-count"
+      ],
+      "statement": "在有限接线中，若端口弧诱导的连通关系等于接线在这些端口上的限制，且独立圆环数等于不含端口的连通分支数，则加入相同平滑配对后，压缩图与完整接线的分支数相同。"
+    },
+    "port-annular-count": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.PortDiagram.smoothedCircleCount_eq_annular"
+      ],
+      "hypotheses": [
+        "合法闭辫的完整环带骨架及其标准交叉端口；采用一个完整A/B选择。",
+        "端口弧与骨架限制连通性相符，独立圈数计全无端口分支。"
+      ],
+      "obligations": [],
+      "motivation": "闭辫的真实接线包括每层交叉、层间接缝和环带闭合。把一般端口压缩定理用于它之前，还需要核对“补上平滑边”确实恢复同一个状态的完整接线。",
+      "strategy": "按边的种类比对完整接线和骨架加局部平滑，再应用一般端口压缩定理的两项明确前提。",
+      "proofSteps": [
+        {
+          "id": "port-annular-count-i06-1",
+          "title": "分解一张闭辫状态的全部边",
+          "text": "固定合法有符号辫词及每个交叉的一次A/B选择。完整状态的边分三类：交叉小盘内的平滑边、层间同列接缝边、最上层和最下层的环带闭合边。未参与某个交叉的旁路仍保留其贯通边。骨架恰好删除第一类局部边，其他边不动。"
+        },
+        {
+          "id": "port-annular-count-i06-2",
+          "title": "局部端口配对恢复选定状态",
+          "text": "每个交叉有按逆时针记录的四端口。先按实际正负交叉识别其局部A/B权重与平滑几何，再给骨架加入选定的那两条相邻端口边。每个交叉盘内恢复的正是该状态的平滑边；盘外边原本就相同。逐边比较后，两张完整接线的连通关系相同，故闭圈数相同。"
+        },
+        {
+          "id": "port-annular-count-i06-3",
+          "title": "应用一般压缩公式",
+          "text": "现在使用前提：输入端口弧生成的等价关系等于骨架在端口上的关系限制，独立圈数等于骨架中无端口的分支数。一般端口压缩定理给出压缩图加局部配对的计数等于骨架加局部配对的计数；第二步又把后者识别为完整环带状态的计数。两式传递即得结论。无交叉闭辫的所有圆环都属于独立圈，仍按同一逻辑处理。",
+          "lean": [
+            "KnotLab.PortDiagram.smoothedCircleCount_eq_annular"
+          ],
+          "basis": "port-circle-count"
+        }
+      ],
+      "pitfalls": [
+        "这是带明确压缩前提的结论；它不宣称任意用户提交的弧列表自动符合真实闭辫骨架。"
+      ],
+      "dependencies": [
+        "port-circle-count",
+        "port-local-smoothing"
+      ],
+      "statement": "在合法闭辫的环带接线骨架中，若端口弧恢复骨架在端口上的连通关系，且独立圈数计及所有无端口分支，加入同一 A/B 状态后，压缩图与完整接线的圈数相等。"
+    },
+    "smoothing-state-check": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.SmoothingCheck.check_sound"
+      ],
+      "hypotheses": [
+        "输入属于现行完整单态证书格式，检查器check返回true；合法闭辫、方向、端口及状态绑定为同一输入。",
+        "结论只覆盖此一完整状态的圈数与Laurent贡献，不断言所有状态总和或一般几何嵌入。"
+      ],
+      "obligations": [],
+      "motivation": "用户提交的圈数和多项式系数只是主张。检查器需要从自己重建的有限接线重新检查前提，才能让“接受”意味着真实数学结论。",
+      "strategy": "逐一解开检查器的成功分支；把有限布尔检查转换为关系等式，再调用已证明的计数和系数语义定理。",
+      "proofSteps": [
+        {
+          "id": "smoothing-state-check-i06-1",
+          "title": "成功返回迫使解析分支全部成功",
+          "text": "由 $\\operatorname{check}(c)=\\mathrm{true}$，最外层失败分支不可能发生，所以证书版本为 $1$，辫词合法。端口旋转与有向弧解码必须返回实际弧列表，平滑选择长度必须等于交叉数并返回完整选择函数。任何一项缺失都会走到返回 false 的分支，因此可以在证明中取出这些具体对象。"
+        },
+        {
+          "id": "smoothing-state-check-i06-2",
+          "title": "有限遍历证明两个压缩前提",
+          "text": "检查器独立构造闭辫骨架的连通分区，又构造提交弧的端口分区。它遍历所有有序端口对，检查两分区中“同类”的真假相等；由于枚举覆盖全部端口，接受蕴含两种连通关系逐对相同。它还统计骨架分区中没有端口代表的类，并与提交的独立圈数比较，因此第二个压缩前提也得到证明。",
+          "lean": [
+            "KnotLab.SmoothingCheck.portFit_sound"
+          ]
+        },
+        {
+          "id": "smoothing-state-check-i06-3",
+          "title": "核对的圈数就是完整状态的圈数",
+          "text": "检查器给提交弧加入选定的局部配对并重新计分支。前一步已证明端口压缩的两项前提，故闭辫端口定理把这个数识别为完整环带状态的闭圈数。再利用接受时提交圈数与重算值相等，得到证书圈数的数学含义。相同选择还逐层属于完整状态枚举，不能用不完整选择冒充一个状态。",
+          "lean": [
+            "KnotLab.SmoothingCheck.chosenState_mem"
+          ],
+          "basis": "port-annular-count"
+        },
+        {
+          "id": "smoothing-state-check-i06-4",
+          "title": "精确系数表的语义",
+          "text": "设该完整选择的指数差为 $e$，刚证明的圈数为 $k$。接受还要求提交的稀疏整数系数表逐项等于检查器对 $A^e\\delta^{k-1}$ 生成的表。系数生成器的语义定理证明，解释该表所得Laurent多项式确实等于这个乘积；因此证书记录的是该状态的精确贡献，而非浮点近似。",
+          "formula": "\\operatorname{value}(c.\\mathrm{contribution})=A^e\\delta^{k-1}.",
+          "lean": [
+            "KnotLab.SmoothingWeight.coefficients_value"
+          ]
+        },
+        {
+          "id": "smoothing-state-check-i06-5",
+          "title": "汇总范围而不扩大结论",
+          "text": "将成功解析的对象、两个压缩前提、状态成员性、圈数和系数等式合取，即得到正式可靠性定理。这个证明是“接受蕴含所列结论”；它没有断言所有合法几何输入都必被接受，也没有对全部状态之和或任意三维嵌入自动作证明。",
+          "lean": [
+            "KnotLab.SmoothingCheck.check_sound"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "一条状态回执不能作为整个Jones多项式的回执。换图或换状态后，旧回执绑定的输入也随之失效。"
+      ],
+      "dependencies": [
+        "port-annular-count",
+        "port-local-smoothing"
+      ],
+      "statement": "接受的单态证书满足压缩图与闭辫接线的端口连通和独立圈前提。证书里的圈数等于这一 A/B 状态的完整环带圈数，Laurent 系数等于该态的精确贡献。"
+    },
+    "mirror": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "非空定向经典平面链环图；反射时翻转所有上下穿，保留对应分支方向。",
+        "使用单圈bracket值1、$\\delta =-A^{2}-A^{-2}$及$f_D=(-A^{3})^{-w}\\langle D\\rangle$，$A=t^{-1/4}$。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [
+        "crossing-sign-reversal",
+        "state-expansion-order"
+      ],
+      "statement": "反射空间模型，翻转所有上下穿越。镜像的 Jones 多项式等于原多项式在 $t \\mapsto t^{-1}$ 下的值。"
+    },
+    "braid-permutation-count": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$n\\ge 1$；有限合法$n$股有向辫；每条股从顶端到末端，闭合连接同列末端与起点。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [],
+      "statement": "给定$n\\ge 1$股的合法有向辫$\\beta$，并按同列连接末端与起点。若$\\pi _{\\beta }$记录每一股走过整段辫后到达的列，则闭包分支与$\\pi _{\\beta }$的不交循环一一对应，包括固定点。"
+    },
+    "pd-relabeling": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "合法非空定向平面四端口图；弧标签双射。",
+        "每处逆时针端口循环、上下穿、入出方向、边连接及独立圈数同时保留。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "statement": "给定一个合法定向平面端口图。对全部弧标签作同一双射，并保留每个端口的圆周顺序、入出方向、上下穿和独立圆数量，则得到同构的图；对应平滑态的圈数、bracket与Jones计算值相同。"
+    },
+    "state-expansion-order": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "有限非空平面链环图，A/B局部平滑确定；系数在可交换的Laurent环中。",
+        "单圈取1，附加独立圈乘$\\delta$；完整状态保留每个交叉的选择，权重乘积按指数相加。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "statement": "对有$n$个交叉的非空平面链环图，固定A/B局部关系、单圈值1和额外圆环的乘子$\\delta$。无论以什么顺序展开交叉，每个完整状态恰好出现一次，得到相同的有限Laurent和；这些规则唯一决定bracket。"
+    },
+    "extra-loop-normalization": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "非空平面链环图；完整平滑后的总圈数$k\\ge 1$。",
+        "单圈bracket值1，附加独立无交叉圈乘$\\delta =-A^{2}-A^{-2}$。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "statement": "给定非空平面链环图$D$，采用单圈值1、添一个独立无交叉圆乘$\\delta$的bracket规则。则$k\\ge 1$个无交叉圆的值为$\\delta ^{k-1}$，每个完整状态贡献$A^{a-b}\\delta ^{k-1}$；独立无端口圆也计入$k$。"
+    },
+    "smoothing-circle-change": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "经典平面图，固定单个小盘外的完整平滑连接，盘内有四个不同端点。",
+        "盘外连接可在平面实现且无交叉；比较盘内A/B两种相邻配对，不用于任意非平面抽象接线。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "strategy": "把其他交叉全部平滑，利用平面性限制盘外配对，再比较同配对与异配对的闭圈数；最后在三叶结的 $C_2$ 交叉逐圈核对。",
+      "dependencies": [],
+      "statement": "固定一个经典平面链环图的所有平滑，唯独保留一个交叉的A/B选择未定，并固定盘外连接。两种完整状态的圈数恰好相差1：一次切换合并两圈或把一圈分成两圈。"
+    },
+    "jones-chirality-test": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$K$为经典单结；已采用Jones完整不变性与镜像变量反演关系。",
+        "比较相同变量和归一化下的精确Laurent多项式；仅不等方向推出不等价。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [
+        "mirror",
+        "jones-topological-invariance"
+      ],
+      "statement": "设$K$是经典纽结，Jones依项目约定定义。若$V_K(t)$与$V_K(t^{-1})$不同，则$K$不同痕于镜像，因而有手性。反向推理不成立。"
+    },
+    "alexander-fixed-vector": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$n\\ge 1$；$B$为项目未约化Burau正负生成元块的有限乘积；$t$可逆。",
+        "列向量的$n$个条目全为1；矩阵在$\\Lambda =\\mathbb{Z}[t,t^{-1}]$上。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "proofSteps": [
+        {
+          "id": "alexander-fixed-vector-step-1",
+          "title": "逐层核对行和",
+          "text": "正块两行和分别为$(1-t)+t$和1+0，都是1；负块分别为0+1和$t^{-1}+(1-t^{-1})$，也都是1。",
+          "formula": "G_\\pm(1,1)^T=(1,1)^T"
+        },
+        {
+          "id": "alexander-fixed-vector-step-2",
+          "title": "沿词归纳",
+          "text": "如果$B_{r-1}$固定全1向量，且$G_{r}$也固定它，则$B_{r-1}G_{r}$也固定它；起点$I$显然满足。",
+          "formula": "B_r\\mathbf1=B_{r-1}(G_r\\mathbf1)=\\mathbf1"
+        },
+        {
+          "id": "alexander-fixed-vector-step-3",
+          "title": "说明整块行列式为零",
+          "text": "Laurent环是整环，进入其分式域后全1向量给非零核向量，因此$\\operatorname{det}(I-B)=0$。也可直接看所有列的和为零。",
+          "formula": "\\sum_j(I-B)_{ij}=0"
+        },
+        {
+          "id": "alexander-fixed-vector-step-4",
+          "title": "再调用正确的闭包公式",
+          "text": "前面只证明奇异性；第一主余子式等于经典Alexander单位类是另一条文献定理。约化矩阵的行列式要配相应因子，不能将两种公式混搭。",
+          "formula": "\\Delta_{\\widehat\\beta}\\doteq\\det((I-B)_{\\widehat1,\\widehat1})",
+          "basis": "burau-alexander-closure",
+          "basisRole": "application"
+        }
+      ],
+      "statement": "对任意合法$n$股辫的未约化Burau矩阵$B$，$B$固定全1列向量。故$n\\ge 1$时$\\operatorname{det}(I-B)=0$。项目使用另有经典依据的第一主余子式计算Alexander，而不是整块行列式。"
+    },
+    "alexander-unit-normalization": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$P$为非零整数Laurent多项式，代表经典单结Alexander单位类；单位为$\\pm t^{k}$。",
+        "采用单结互反性和$P(1)=\\pm 1$；算法必须检查对称及取值条件，不能修改系数制造对称。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [
+        "laurent-integer-units",
+        "alexander-knot-symmetry"
+      ],
+      "statement": "设非零Laurent多项式$P$代表一个单结Alexander单位类，满足经典对称性及$P(1)=\\pm 1$。把最低最高指数的中心移到0，再唯一选择使值在1处为1的符号，得到唯一的对称代表。多分支和零多项式不得强行使用这套条件。"
+    },
+    "surgery-group": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$E(K)$为驯结外部，边界环面含固定基点及连接路径；$\\mu ,\\lambda$为同一外围同态的经纬线像。",
+        "$(p,q)$为非零本原整数对；附加实心环面把该斜率作为其经线杀死。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [
+        "van-kampen",
+        "primitive-slope",
+        "solid-torus-fundamental-group",
+        "torus-fundamental-group"
+      ],
+      "proofSteps": [
+        {
+          "id": "surgery-group-step-1",
+          "title": "群论结论：对斜率取正规商",
+          "text": "固定基点及从边界通往它的路径，令 $\\mu$、$\\lambda$ 也表示它们进入 $G=\\pi _{1}(E(K))$ 后的像。它们互相交换，因为来自同一个边界环面。则填充后的基本群为 $G$ 对 $\\mu ^{p}\\lambda ^{q}$ 的正规闭包取商。外围映射不必单射，结论仍成立。需要正规闭包，而不是通常的循环子群，因为所有共轭的基点版本都被同一个填充圆盘杀死。",
+          "formula": "\\pi_1(M_{p/q}(K))\\cong G/\\langle\\!\\langle\\mu^p\\lambda^q\\rangle\\!\\rangle"
+        },
+        {
+          "id": "surgery-group-step-2",
+          "title": "完整代数推导：新核心生成元如何被消去",
+          "text": "在两块共同边界上取乘积领圈，把结外部与填充实心环面各向对方扩开少许，得到覆盖填充流形的道路连通开集；它们分别形变收缩到两块，交集形变收缩到边界环面，且共同基点位于交集。因此上页van Kampen的三个道路连通假设与开覆盖假设都满足。把 $\\gamma$ 补成边界基 $(\\gamma ,\\delta )$，其中 $\\delta =r\\mu +s\\lambda$ 且 $ps-qr=1$。新实心环面的群由核心 $c$ 生成；其经线在群中为单位，纬线映到 $c$。应用 van Kampen 后，群表示可写成 $(G*\\langle c\\rangle )/\\langle\\!\\langle \\gamma ,\\delta c^{-1}\\rangle\\!\\rangle$。第二条关系强制 $c=\\delta$，允许消去新生成元 $c$；第一条留下 $\\gamma =1$。因此商群是 $G/\\langle\\!\\langle \\gamma \\rangle\\!\\rangle$。这一步可逆：从该商群把 $c$ 定义为 $\\delta$，就满足两条粘合关系。整个推导以 van Kampen 与边界同胚存在为前提，代码中验证的代数关系不能扩大成完整三维拓扑证明。 这里行列式 +1 只表示抽象整数基的补全。定向三维粘合需要反转两块的诱导边界定向；依所用边界坐标，可将第二列改成 $-\\delta$ 并把核心写成 $c^{-1}$，消元后同一个正规商结论不变。",
+          "formula": "\\frac{G*\\langle c\\rangle}{\\langle\\!\\langle\\gamma,\\delta c^{-1}\\rangle\\!\\rangle}\\cong\\frac{G}{\\langle\\!\\langle\\gamma\\rangle\\!\\rangle}"
+        },
+        {
+          "id": "surgery-group-step-3",
+          "title": "零手术与一般手术的关系不能混淆",
+          "text": "零手术添加 $\\lambda =1$；整数 $n$ 手术添加 $\\mu ^{n}\\lambda =1$；5/2 手术添加 $\\mu ^{5}\\lambda ^{2}=1$。虽然 $\\lambda$ 在 $H_{1}(E)$ 中为零，一般却不在 $\\pi _{1}(E)$ 中为单位。因此只有交换化以后才能把一般关系化成 $p[\\mu ]=0$。当前三叶群实验没有自动推导任意外围 longitude 字，故不会把其群商伪装成已经计算完的任意手术群。",
+          "formula": "0:\\lambda=1;\\qquad n:\\mu^n\\lambda=1;\\qquad5/2:\\mu^5\\lambda^2=1"
+        }
+      ],
+      "statement": "设 $G=\\pi _{1}(E(K))$，固定边界经纬线的像与基点路径。沿本原斜率 $p\\mu +q\\lambda$ 填充后，基本群为 $G/\\langle\\!\\langle \\mu ^{p}\\lambda ^{q}\\rangle\\!\\rangle$；不要求外围映射单射。"
+    },
+    "linking-matrix": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$S^{3}$中的定向$n$分支整数标架链环；经线采用相容方向，纬线按首选零链接约定。",
+        "$A$对角为整数标架，非对角为有符号链接数；只断言手术边界整数$H_{1}$。"
+      ],
+      "obligations": [
+        "仍需在正式 Lean 对象上陈述并证明本条完整结论；现有计算或邻近代数引理不能替代它。"
+      ],
+      "dependencies": [
+        "mayer-vietoris-sequence",
+        "meridian-longitude",
+        "surgery-group",
+        "integer-presentation-abelianization"
+      ],
+      "proofSteps": [
+        {
+          "title": "先识别链环外部的一阶同调",
+          "text": "记 $E$ 为 $n$ 分支链环外部，$N$ 为全部管状邻域之不交并，$T=\\partial N$ 为 $n$ 个环面的不交并。取领圈使它们成为 $S^3$ 的开覆盖模型。Mayer–Vietoris中 $H_2(S^3)=H_1(S^3)=0$，故 $H_1(T)\\to H_1(E)\\oplus H_1(N)$ 是同构。$H_1(T)=\\mathbb Z^{2n}$，$H_1(N)=\\mathbb Z^n$；每个 $\\mu_i$ 映入 $N$ 为零，每个初始纬线 $\\lambda_i^0$ 映为相应核心生成元。所以第二分量的核恰是由所有 $\\mu_i$ 生成的自由群，且被同构送到 $H_1(E)\\oplus0$，从而 $H_1(E)=\\bigoplus_i\\mathbb Z[\\mu_i]$。",
+          "formula": "H_1(E(L);\\mathbb Z)\\cong\\mathbb Z^n\\langle[\\mu_1],\\ldots,[\\mu_n]\\rangle.",
+          "basis": "mayer-vietoris-sequence"
+        },
+        {
+          "title": "链接数读出每条纬线的坐标",
+          "text": "用链接数的同调定义：包含 $E(L)\\to E(K_j)$ 后，在 $H_1(E(K_j))\\cong\\mathbb Z$ 中取正经线为 $1$ 的坐标。这个同构已由单结外部的Mayer–Vietoris证明给出，故得到明确的整数同态。在 $\\mu_j$ 上它为 $1$；当 $i\\ne j$，$\\mu_i$ 界定远离 $K_j$ 的小法向圆盘，所以像为 $0$。因此它是上述经线基的第 $j$ 个坐标。首选 $\\lambda_i$ 对 $K_i$ 的链接数为零；当 $j\\ne i$，$\\lambda_i$ 与 $K_i$ 在远离 $K_j$ 的管状邻域内同调，所以链接数仍为 $\\operatorname{lk}(K_i,K_j)$。由此得到全部纬线坐标。",
+          "formula": "[\\lambda_i]=\\sum_{j\\ne i}\\operatorname{lk}(K_i,K_j)[\\mu_j]."
+        },
+        {
+          "title": "逐个填充并保留所有整数关系",
+          "text": "相对于首选零链接纬线，整数标架 $f_i$ 的填充杀死 $f_i\\mu_i+\\lambda_i$。对每个边界环面使用上一填充群的领圈van Kampen推导，随后取交换化；也可以直接使用同调Mayer–Vietoris。所有新核心生成元被补充纬线消去，留下的恰是 $f_i[\\mu_i]+[\\lambda_i]=0$，没有其他生成元或关系。把第二步代入，第 $i$ 条关系向量正是矩阵 $A$ 的第 $i$ 列，其中对角为 $f_i$，非对角为链接数。",
+          "basis": "surgery-group"
+        },
+        {
+          "title": "把关系子群写成矩阵的像",
+          "text": "各列的整数线性组合组成 $A\\mathbb Z^n$，因此商群为 $\\mathbb Z^n/A\\mathbb Z^n$。链接数的对称性使行与列的习惯写法一致，但余核证明只需明确采用列关系。此结论针对整数标架；任意有理填充系数不能直接当成整数矩阵的对角。黑板推离的标架也必须先换算到首选零标架。",
+          "formula": "H_1(M_L;\\mathbb Z)\\cong\\operatorname{coker}(A).",
+          "basis": "integer-presentation-abelianization"
+        }
+      ],
+      "statement": "对 $S^{3}$ 中的整数标架链环 $L$，矩阵的对角为标架、非对角为两两链接数；手术边界的 $H_{1}$ 是该整数矩阵的余核 $\\mathbb{Z}^{n}/A\\mathbb{Z}^{n}$。"
+    },
+    "van-kampen": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$X=U\\cup V$；$U,V$均为$X$中含共同基点的开集；$U,V,U\\cap V$道路连通。",
+        "所有基本群与包含诱导同态使用该基点；商掉交集中同一环路的两像差异生成的正规子群。"
+      ],
+      "obligations": [],
+      "motivation": "环路可能先在一个开集运动、再进入另一个开集。如何把局部群合成整体群，同时只加入确实来自交集的关系？",
+      "strategy": "对任意兼容的两组目标群同态构造唯一延拓，证明它与路径分段、辅助路径及端点固定同伦无关。这给出自由积商的泛性质。",
+      "proofSteps": [
+        {
+          "id": "van-kampen-i06-1",
+          "title": "以泛性质确定候选群",
+          "text": "记 $G=\\pi_1(U,x_0)\\ast\\pi_1(V,x_0)$，令 $N$ 由交集环路的两种像 $i_*(a)j_*(a)^{-1}$ 正规生成。包含映射给出 $G/N\\to\\pi_1(X,x_0)$。为了证明它是同构，等价地证明：对任意群 $Q$ 以及在 $\\pi_1(U\\cap V,x_0)$ 上相容的同态 $f_U,f_V$，存在唯一 $F:\\pi_1(X,x_0)\\to Q$ 延拓它们。自由积商具有且仅具有同一泛性质。"
+        },
+        {
+          "id": "van-kampen-i06-2",
+          "title": "把路径划成落在开集内的段",
+          "text": "对闭路 $\\gamma$，开覆盖 $\\gamma^{-1}(U),\\gamma^{-1}(V)$ 覆盖紧区间。Lebesgue数给出有限分割，使每段的像落在 $U$ 或 $V$。连续同属一个开集的段可以合并；两类相邻段的共同端点必在交集。因为交集道路连通，可在交集中选择从 $x_0$ 到每个切换点的路径。把每段前后补上这些路径，得到属于对应开集的基点闭路；其目标值按路径顺序相乘，定义候选值。"
+        },
+        {
+          "id": "van-kampen-i06-3",
+          "title": "分割和辅助路径不影响值",
+          "text": "在一段内部再切分并使用同一开集中的辅助路径时，中间路径及其逆相邻消去，由同态性质得到相同乘积。若某段可同时归入两开集，给它补上的路径也可取在交集中，相容性保证两种值相等。改变切换点的交集辅助路径，会在相邻两项间插入一条交集闭路的像及其逆，同样抵消。任意两种分割有共同细分，因此候选值与所有选择无关。"
+        },
+        {
+          "id": "van-kampen-i06-4",
+          "title": "对同伦方形作足够细的网格",
+          "text": "设 $H:[0,1]^2\\to X$ 是固定端点同伦。用 $H^{-1}(U),H^{-1}(V)$ 的Lebesgue数取有限矩形网格，使每个小格都映入一个开集。相邻不同标签小格的公共边完全映入交集。对每个网格顶点选择从基点到其像的路径：若邻格标签混合，选在交集中；若全部是同一标签，选在该开集中。所有映到基点的边界顶点都取常值路径。这些选择存在，是三个道路连通假设的实际用途。"
+        },
+        {
+          "id": "van-kampen-i06-5",
+          "title": "每个小格边界的目标字等于单位元",
+          "text": "把小格的每条有向边用所选顶点路径变成基点闭路。它们全部落在该格的标签开集中，按边界方向相乘后，中间辅助路径相消，得到该小格边界的共轭闭路。小格经 $H$ 提供填充，所以这个值是 $1$。若同一边两侧标签不同，相容性保证它在两侧的值相同，方向相反时互逆。逐格把下边界路径替换为上边界路径，每次只使用一个已知为 $1$ 的小格边界关系，于是整个方形上下边界得到相同值；左右两边固定在基点，对乘积没有贡献。候选值因此只依赖闭路同伦类。"
+        },
+        {
+          "id": "van-kampen-i06-6",
+          "title": "存在、唯一及同构",
+          "text": "上述定义给出 $F$；拼接闭路时拼接其分割，故 $F$ 是同态。落在单个开集的闭路用一个分段便知 $F$ 限制为 $f_U$ 或 $f_V$。反过来，任意全局闭路都等于第二步那些局部闭路的乘积，所以任何延拓的值均被强制确定，得到唯一性。将泛性质分别用于 $Q=G/N$ 和 $Q=\\pi_1(X,x_0)$，所得互逆映射在两个局部群的像上为恒等，而这些像生成全群，因此合成为恒等。",
+          "formula": "\\pi_1(X,x_0)\\cong\\frac{\\pi_1(U,x_0)\\ast\\pi_1(V,x_0)}{\\langle\\!\\langle i_*(a)j_*(a)^{-1}:a\\in\\pi_1(U\\cap V,x_0)\\rangle\\!\\rangle}."
+        }
+      ],
+      "pitfalls": [
+        "若交集不道路连通，本页的单基点版本不能直接套用，需要增加基点及连线或使用基本群胚版本。",
+        "必须是适用的开覆盖；把一个空间随意画成两块且不检查邻域条件，不能直接获得群呈示。"
+      ],
+      "dependencies": [
+        "free-group-universal-property",
+        "presentation-universal-property"
+      ],
+      "figureIds": [
+        "van-kampen-cover"
+      ],
+      "statement": "若 $X=U\\cup V$，$U$、$V$、$U\\cap V$ 道路连通且 $U$、$V$ 为含共同基点的开集，则 $\\pi _{1}(X)$ 是两部分群的自由积对交集两像差异的正规闭包取商。"
+    },
+    "abelianization-h-one": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$X$为道路连通拓扑空间并选定基点；$H_{1}$是整数系数奇异同调。",
+        "从环路到奇异1循环的自然映射，目标同构是群交换化。"
+      ],
+      "obligations": [],
+      "motivation": "基本群保留闭路的先后顺序，第一同调只允许线性相加。我们要准确说明遗失的恰好是交换子，而不是凭几个例子猜测两者有关。",
+      "strategy": "先构造闭路到同调的映射，再用每个点到基点的辅助路径构造反向映射。两次合成可在链上直接计算。",
+      "proofSteps": [
+        {
+          "id": "abelianization-h-one-i06-1",
+          "title": "闭路给出同调类与群同态",
+          "text": "一条基点闭路 $\\gamma:[0,1]\\to X$ 是边界为零的奇异一链。端点固定同伦的方形可分成两个有向三角形；把同伦限制到这些三角形得到二链，其边界是两条闭路之差加两条常值边，常值边本身是常值二单形的边界。故闭路的同调类只依赖于其基本群类。类似地，把一条合成路径分成前后两半的三角形给出 $[\\alpha\\ast\\beta]=[\\alpha]+[\\beta]$，反向路径类为负。因此得到群同态 $h:\\pi_1(X,x_0)\\to H_1(X;\\mathbb Z)$，它因目标交换而经过 $G_{ab}=\\pi_1(X,x_0)^{ab}$。"
+        },
+        {
+          "id": "abelianization-h-one-i06-2",
+          "title": "为每条一单形补上基点路径",
+          "text": "道路连通性允许对每个 $x\\in X$ 选路径 $p_x:x_0\\to x$，令 $p_{x_0}$ 为常值。对从 $x$ 到 $y$ 的奇异一单形 $\\sigma$，定义 $\\Psi(\\sigma)$ 为闭路 $p_x\\ast\\sigma\\ast p_y^{-1}$ 在 $G_{ab}$ 中的类，并按整数线性延拓到全部奇异一链。这里先在交换化中相加，因此无需为各单形选择同一个书写次序。"
+        },
+        {
+          "id": "abelianization-h-one-i06-3",
+          "title": "二单形边界被送到零",
+          "text": "对奇异二单形 $\\tau$，记其三条边为 $\\sigma_{01},\\sigma_{12},\\sigma_{02}$。边界是 $\\sigma_{12}-\\sigma_{02}+\\sigma_{01}$。在交换化中可按路径顺序重排三项，辅助路径两两抵消，剩下 $p_{v_0}\\ast\\sigma_{01}\\ast\\sigma_{12}\\ast\\sigma_{02}^{-1}\\ast p_{v_0}^{-1}$。三角形边界由 $\\tau$ 本身填充，故该闭路零同伦。于是 $\\Psi$ 消灭所有二边界，在一循环上诱导 $\\bar\\Psi:H_1(X;\\mathbb Z)\\to G_{ab}$。"
+        },
+        {
+          "id": "abelianization-h-one-i06-4",
+          "title": "第一种合成在循环上是恒等",
+          "text": "对一循环 $z=\\sum n_i\\sigma_i$，用合成路径的链同调公式计算 $\\bar h\\bar\\Psi[z]$。除原来的 $\\sum n_i\\sigma_i$ 外，还多出每条单形起点的 $+n_i p_x$ 与终点的 $-n_i p_y$。一循环条件 $\\partial z=0$ 说每个点的终点总系数等于起点总系数，所以这些辅助路径逐点抵消。由此 $\\bar h\\bar\\Psi[z]=[z]$。这也证明 $h$ 满射。"
+        },
+        {
+          "id": "abelianization-h-one-i06-5",
+          "title": "另一种合成在闭路上是恒等",
+          "text": "若 $\\gamma$ 本来就是从 $x_0$ 到 $x_0$ 的闭路，则 $p_{x_0}$ 常值，故 $\\bar\\Psi\\bar h[\\gamma]=[\\gamma]$ 在 $G_{ab}$ 中成立。两映射互逆，所以 $\\bar h$ 是同构；原 $h$ 的核恰为交换化商映射的核，即交换子子群，而不是一个更大的正规子群。",
+          "formula": "H_1(X;\\mathbb Z)\\cong \\pi_1(X,x_0)/[\\pi_1(X,x_0),\\pi_1(X,x_0)]."
+        }
+      ],
+      "pitfalls": [
+        "结论要求道路连通；不连通空间的第一同调按分支分解，单个基点的基本群不能看到其他分支。",
+        "第一同调相同不意味着基本群同构。交换化会消去所有交换子，这正是信息损失所在。"
+      ],
+      "dependencies": [],
+      "figureIds": [
+        "basepoint-loops"
+      ],
+      "statement": "对道路连通空间 $X$，把闭路看成奇异一维循环得到满射 $\\pi _{1}(X)\\to H_{1}(X;\\mathbb{Z})$，其核为交换子子群；因此 $H_{1}(X;\\mathbb{Z})\\cong \\pi _{1}(X)^{ab}$。"
+    },
+    "wirtinger-presentation": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$S^{3}$中的定向驯单结及其正则平面图；所有交叉为横截二重点并指定上下穿。",
+        "生成元来自最大下穿间弧，使用相容基点路径及经线方向；无交叉时保留一个生成元。"
+      ],
+      "obligations": [
+        "完整自然语言论证已给出；覆盖空间、补空间及相容作用的完整 Lean 对象与证明尚未实现。"
+      ],
+      "dependencies": [
+        "van-kampen",
+        "presentation-universal-property"
+      ],
+      "courseProof": false,
+      "motivation": "交叉处的共轭式成立还不足以证明一个群表示；必须同时证明经线生成全部补空间群，而且不存在遗漏的关系。下面把这两点放在同一个开覆盖里证明。",
+      "strategy": "将每个短下穿弧降到切平面下，得到上下两个平凡弧系补空间；计算穿孔切平面对两边的基本群映射，van Kampen将下方映射的完整核变成恰好全部交叉关系。",
+      "proofSteps": [
+        {
+          "id": "wirtinger-presentation-i07-1",
+          "title": "把正则图变成两组边界平行弧",
+          "text": "先设交叉数为 $n>0$。取互不相交的小交叉圆盘 $D_c$；每盘只含这一横截交叉，其他投影弧不进入盘。把图放在 $z=0$ 附近，在每盘中把一小段下穿弧降到 $z=-1$，以两条短斜坡接回原图，其余弧在 $z=0$。取切平面 $z=-1/2$。每次下穿贡献两个切点；单结沿方向共有 $n$ 条上方最大下穿间弧和 $n$ 条下方短杯弧。上方弧的平面投影互不相交，因为每个交叉的下方短段已经移除；沿垂直方向把每条弧接到切平面，得到内部两两不交的桥圆盘。下方每个短杯也在自己的 $D_c$ 柱体中有桥圆盘。这是实际的边界平行弧系，而不只是抽象生成元图。"
+        },
+        {
+          "id": "wirtinger-presentation-i07-2",
+          "title": "构造用于van Kampen的开覆盖",
+          "text": "取足够大的长方体球 $B$，其中包含整条结；切平面将其分为两个球。移除结的小开管状邻域后，把上下两片向切平面两侧加薄领圈，得到开集 $U,V$。它们的交集形变收缩到大圆盘删去 $2n$ 个小开圆盘的穿孔盘 $F$；它们各自形变收缩到相应平凡 $n$ 弧系的补空间。$U,V,F$ 都道路连通，基点选在 $F$ 的外边界并用领圈推到上方。$S^3$ 中球 $B$ 的外部是另一个球，沿无结的外边界 $S^2$ 接回；给边界加领圈后，其基本群和交集基本群都平凡，由van Kampen接回不改变群。于是计算 $U\\cup V$ 就是在计算真实结外部。",
+          "basis": "van-kampen"
+        },
+        {
+          "id": "wirtinger-presentation-i07-3",
+          "title": "平凡弧系的补空间确有自由经线基",
+          "text": "对球中的一条边界平行弧，桥圆盘由这条弧和边界上的弧围成。移除弧的管状邻域后，沿桥圆盘余下的矩形切开，会把这条隧道打开成为边界上的凹槽；把凹槽沿圆盘向球边界推平，恢复一个球。多个桥圆盘内部互不相交，可逐个做这一步，最后仍是球。反向粘回每对切面恰添一个一柄；选每柄的芯和球内连接树，补空间形变收缩到 $n$ 圆的楔。横穿相应桥圆盘一次、避开其余圆盘的经线给这 $n$ 个自由生成元，切面记录给其逆映射。因此 $\\pi_1(U)=F(x_1,\\ldots,x_n)$，$\\pi_1(V)=F(y_1,\\ldots,y_n)$；$F$ 类似沿切线展开成盘，基本群自由于其 $2n$ 个小孔经线。"
+        },
+        {
+          "id": "wirtinger-presentation-i07-4",
+          "title": "计算下方映射的全部核",
+          "text": "每个下方杯弧在同一个 $D_c$ 柱体中连接一对切点。选不交的基点切线后，两孔经线进入 $V$，按孔边界方向分别给同一个杯经线及其逆；若基点切线不同，只相差明确的路径共轭。由围住这一对孔的圆周加基点须构成环路 $\\gamma_c$，把这一圆周沿 $D_c$ 外侧的柱壁降到杯弧最低点以下，再用该高度的水平盘封口，得到完全留在 $V$ 且避开杯弧的压缩盘，所以它在 $V$ 中零伦。故 $\\pi_1(F)\\to\\pi_1(V)$ 满射并杀掉全部 $\\gamma_c$。反过来在自由的 $2n$ 孔生成元中，以每条 $\\gamma_c=1$ 解掉这一对中的一个生成元，余下恰为 $n$ 个自由生成元；其像就是上一步的杯经线自由基。此商与 $\\pi_1(V)$ 的互逆映射在自由基上逐项为恒等，所以核恰为 $\\langle\\!\\langle\\gamma_1,\\ldots,\\gamma_n\\rangle\\!\\rangle$。这里得到的是完整核，而非仅找到若干有效关系。"
+        },
+        {
+          "id": "wirtinger-presentation-i07-5",
+          "title": "van Kampen把完整核送入上方自由群",
+          "text": "设 $i:\\pi_1(F)\\to\\pi_1(U)$，$j:\\pi_1(F)\\to\\pi_1(V)$。因 $j$ 满射，推出图的群可写为 $\\pi_1(U)/\\langle\\!\\langle i(\\ker j)\\rangle\\!\\rangle$：任意从上方群出发且杀掉 $i(\\ker j)$ 的同态，对 $j(z)$ 指定像为 $i(z)$ 的像，核条件保证良定义，于是唯一补出下方群的相容同态；反过来任何相容对都杀掉这个核。这正是van Kampen的推挤泛性质。因此结群由上方最大下穿间弧经线生成，关系恰为每个 $i(\\gamma_c)$。",
+          "formula": "\\pi_1(E)\\cong F(x_1,\\ldots,x_n)/\\langle\\!\\langle i(\\gamma_c):c\\text{为交叉}\\rangle\\!\\rangle.",
+          "basis": "presentation-universal-property"
+        },
+        {
+          "id": "wirtinger-presentation-i07-6",
+          "title": "先计算几何正经线的局部符号",
+          "text": "几何正经线 $\\mu$ 由右手定向取链接数 $+1$；路径乘积先左后右，基点须从图上方到达。对标准正交叉，把上股方向取为 $+x$，下股取为 $+y$，观察方向为 $+z$，故 $\\varepsilon=\\operatorname{sign}\\det(v_{\\rm over},v_{\\rm under})=+1$。在与上股垂直的 $yz$ 截面，令 $\\alpha_u,\\alpha_v$ 为上方到下股入/出侧的须，$\\beta$ 为沿下股的输运路径。闭路 $L=\\alpha_u\\beta\\alpha_v^{-1}$ 依次从上方到左下、右下、回上方，正绕 $+x$ 上股，故 $L=\\mu_o$。局部经线随下股输运给 $\\mu_v=L^{-1}\\mu_uL$，即 $\\mu_v=\\mu_o^{-1}\\mu_u\\mu_o$。反转任一股方向同时反转相应正经线或横截绕向，得到统一式 $\\mu_v=\\mu_o^{-\\varepsilon}\\mu_u\\mu_o^{\\varepsilon}$。"
+        },
+        {
+          "id": "wirtinger-presentation-i07-7",
+          "title": "把当前Diagram字与几何经线精确对应",
+          "text": "当前程序固定关系字为 $r_c=o^{\\varepsilon}u o^{-\\varepsilon}v^{-1}$。在上述坐标、上方基点和乘法约定下，它的弧生成元必须取 $x_j=\\mu_j^{-1}$，于是对上一式取逆即得 $x_v=x_o^{\\varepsilon}x_u x_o^{-\\varepsilon}$。围住下穿两切点的 $\\gamma_c$ 在上方自由群中正是此字或它的逆的共轭：沿圆周穿过对应桥圆盘，先后记录入侧经线、跨过上股导致的须变化、出侧逆经线，给出刚才计算的四段；改变圆周起点只作循环共轭，改变方向只取逆。这些操作不改变正规闭包。因此上一段中的完整关系恰为程序关系。几何正经线也可作生成元，只须同时使用相反共轭指数；本条原有“相容经线方向”的完整陈述覆盖这两种相容记法。",
+          "formula": "x_j=\\mu_j^{-1},\\qquad r_c=x_o^{\\varepsilon}x_u x_o^{-\\varepsilon}x_v^{-1}.",
+          "basis": "presentation-universal-property"
+        },
+        {
+          "id": "wirtinger-presentation-i07-8",
+          "title": "基点路径和胞腔选择没有增加关系",
+          "text": "上方切面自由基已经由实际桥圆盘和基点连接树固定；允许的相容须从切开全部桥圆盘后所得球内的一棵连接树取回，或由同一上方公共路径改变基点；若另选整套几何切盘基，上一步的切开/粘回证明重新保证它是自由基。两套已证明的自由基在同一个 $\\pi_1(U)$ 中有唯一互逆坐标映射，交叉附着字随之同时变化，故给同构的推挤。不声称任意逐生成元共轭都会构成自由基。$P$ 可取一个顶点、这些生成元一胞腔、沿全部 $r_c$ 附着的二胞腔。将一骨架送到实际经线环路，并用已证明零伦的交叉环路延拓二胞腔，所得 $P\\to E$ 在基本群上为上述同构；这里未声称 $P$ 与 $E$ 整体同伦等价。"
+        },
+        {
+          "id": "wirtinger-presentation-i07-9",
+          "title": "单独处理零交叉图",
+          "text": "无交叉的单结正则图是一条平面简单闭曲线；平面Jordan–Schoenflies定理将其连同平面内盘送到标准圆，沿法向厚化得到空间中的无结圆。它在 $S^3$ 中的外部是实心环面，收缩到圆，因此基本群为 $\\mathbb Z$。图中保留一个经线生成元而没有交叉关系，恰给同一群。此处使用的是平面简单闭曲线的经典定理，不使用一般Reidemeister定理，也不把无交叉输入误建成空生成元群。"
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Theorem 8.4.4及证明，印刷 pp.125–126",
+          "supports": "补空间自由生成元及交叉附着关系的几何来源。作者对图的镜像说明须单独核对；本项目符号由坐标截面重新推导。"
+        },
+        {
+          "sourceId": "cha-knot-theory-ch10-2026",
+          "locator": "Chapter 10: The knot group；Wirtinger presentation定理、证明及任一关系冗余的穿孔盘证明",
+          "supports": "上半空间自由群、交叉关系及穿孔盘边界身份的原始课程论证；本项目补出开覆盖、核和精确符号。"
+        }
+      ],
+      "pitfalls": [
+        "当前Diagram的 $x$ 是几何链接数 $+1$ 经线 $\\mu$ 的逆；不能同时保留上方基点、先左后右乘法、原交叉指数，又把 $x$ 不加说明地称为几何正经线。",
+        "本证明使用正则平面图的实际分解。任意共轭字列表未必来自这样的图；每条关系成立也不能单独证明呈示完整。",
+        "旧手术预设中的抽象生成元按各自外围数据解释，不能把本页Diagram字典机械套用于所有名为x的变量。"
+      ],
+      "figureIds": [
+        "wirtinger-conjugation",
+        "meridian-handle-change"
+      ],
+      "statement": "定向结图的每条最大下穿间弧给出一个经线生成元，每个交叉给出受方向约束的共轭关系；这些关系给出补空间基本群的表示。"
+    },
+    "surgery-trace": {
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "从定向$B^{4}$仅沿$n$分支整数标架链环附加二柄；无一柄或其他未列柄。",
+        "自然$H_{2}$生成元由二柄核心与$B^{4}$内封口曲面构成，交叉符号与边界方向约定一致。"
+      ],
+      "obligations": [
+        "目前有定位文献与证明提纲；完整的本地自然语言证明和匹配的拓扑 Lean 证明均未完成。"
+      ],
+      "statement": "从 $B^{4}$ 沿 $n$ 分支整数标架链环附加二柄得到 $W_L$，其边界为手术流形 $M_L$，$H_2(W_L)=\\mathbb{Z}^{n}$，在自然核心曲面基下交叉形式矩阵为链接矩阵 $A$。"
+    },
+    "braid-r3": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "几何辫以保持端点和辫方向的连续形变为等价；参与关系的三股相邻，其他股不进入局部窗口。"
+      ],
+      "obligations": [
+        "已有显式空间三股路径及投影交叉顺序的自然语言证明；尚未在Lean中构造几何辫路径、端点固定形变及两端词的对应。"
+      ],
+      "statement": "三个相邻股的两种三交叉排列 $\\sigma _{i}\\sigma _{i+1}\\sigma _{i}$ 与 $\\sigma _{i+1}\\sigma _{i}\\sigma _{i+1}$ 给出同一辫群元素。"
+    },
+    "crossing-sign-reversal": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.ClassicalCourse.crossing_swap",
+        "KnotLab.ClassicalCourse.crossing_reverse_one",
+        "KnotLab.ClassicalCourse.crossing_reverse_both"
+      ],
+      "hypotheses": [
+        "交点横截；投影平面定向固定；两条有向切线非共线。"
+      ],
+      "obligations": [
+        "Lean 证明精确的二维行列式恒等式；尚未把数值投影、拓扑交叉及 $\\operatorname{sgn}$ 的完整对象链形式化。"
+      ],
+      "dependencies": [
+        "crossing-determinant-identity"
+      ],
+      "statement": "设交叉在有向投影平面中横截，且两股都有方向。交换上下穿或只反向其中一股会使符号变号；同时反向两股则保留符号。"
+    },
+    "curl-normalization": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.ClassicalCourse.positive_curl_factor",
+        "KnotLab.ClassicalCourse.negative_curl_factor",
+        "KnotLab.ClassicalCourse.positive_curl_normalization",
+        "KnotLab.ClassicalCourse.negative_curl_normalization"
+      ],
+      "hypotheses": [
+        "两图在同一小盘外一致；盘内是合法定向 RI 卷曲；非空链环 bracket 约定固定。"
+      ],
+      "obligations": [
+        "Lean 完整覆盖局部 Laurent 因子与任意 $w$、$P$ 的代数补偿；尚缺一般图的卷曲/盘外上下文对应。"
+      ],
+      "dependencies": [
+        "extra-loop-normalization",
+        "ri-normalization-compensation",
+        "writhe-regular-isotopy"
+      ],
+      "statement": "设有向图$D$与$D_{\\pm}$只在一个固定边界的小盘中相差一个正或负RI卷曲，盘外连接相同。依项目A/B约定，bracket分别多乘$-A^{3}$或$-A^{-3}$；writhe分别增1或减1，故$f_D=(-A^{3})^{-w}\\langle D\\rangle$在这一步保持。"
+    },
+    "burau-inverse-block": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.LessonExamples.generatorRows_cancel"
+      ],
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$；正负块为项目给定的两阶矩阵。"
+      ],
+      "obligations": [
+        "现有正式定理覆盖任意一行的正负更新互逆；任意维嵌块的完整矩阵陈述尚未独立包装。"
+      ],
+      "statement": "在整数Laurent环$Z[t,t^{-1}]$中，$G_{+}=\\begin{pmatrix}1-t&t\\\\1&0\\end{pmatrix}$与$G_{-}=\\begin{pmatrix}0&1\\\\t^{-1}&1-t^{-1}\\end{pmatrix}$互为左右逆。把它们嵌入同一对相邻坐标，仍互逆。"
+    },
+    "meridian-longitude": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.Surgery.peripheral_kernel",
+        "KnotLab.Surgery.peripheralQuotientEquiv",
+        "KnotLab.Surgery.preferred_longitude_unique"
+      ],
+      "hypotheses": [
+        "$K$ 是 $S^{3}$ 中定向驯结；边界经线、初始纬线及其同调映射按课程选定。"
+      ],
+      "obligations": [
+        "Lean 覆盖明确给定的整数边界映射的核与商；Mayer–Vietoris、结外部与 Seifert 曲面的几何识别尚未覆盖。"
+      ],
+      "dependencies": [
+        "mayer-vietoris-sequence"
+      ],
+      "statement": "$S^{3}$ 中定向单结的外部 $H_{1}=\\mathbb{Z}$，由正经线 $\\mu$ 生成；首选纬线 $\\lambda$ 是零链接的纬线，边界包含映射的核为 $\\mathbb{Z}[\\lambda ]$。"
+    },
+    "trefoil-group": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.Surgery.trefoil_wirtinger_iff",
+        "KnotLab.Surgery.trefoil_third_relation",
+        "KnotLab.TrefoilPresentation.exists_equivalence"
+      ],
+      "hypotheses": [
+        "任意群 $G$；$x,y\\in G$；定义 $z=xyx^{-1}$；指定三叶呈示关系按原课程。"
+      ],
+      "obligations": [
+        "两个实际 PresentedGroup 的互逆同态现已在独立 A 条目 trefoil-presentation-equivalence 中完成；原节点仍含 $\\pi_1(E(3_1))$ 的几何识别，须形式化相应 Wirtinger 定理后才能计入完整双重证明。"
+      ],
+      "dependencies": [
+        "presentation-universal-property",
+        "wirtinger-presentation"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-group-step-1",
+          "title": "完整消元证明：从三元到二元",
+          "text": "用 $C_{2}$ 定义 $z=xyx^{-1}$，代入 $C_{1}$ 得 $x=yxyx^{-1}y^{-1}$；两边右乘 yx，得到 $xyx=yxy$。反过来，若 $x$、$y$ 满足辫关系，令 $z=xyx^{-1}$，便恢复 $C_{2}$；把辫关系两边右乘 $x^{-1}y^{-1}$ 恢复 $C_{1}$。第三条也自动成立，因为 $zxz^{-1}=xyxy^{-1}x^{-1}=(yxy)y^{-1}x^{-1}=y$。因此添加或删除 $z$ 只是一个可逆的生成元消去，群表示没有丢失关系。 上式中把三元呈示识别为 $\\pi_1(E(3_1))$ 时，使用的是标准正则结图的Wirtinger定理：最大下穿间弧的相容经线生成补空间群，每个交叉给相容共轭关系。当前Diagram的字母是几何正经线的逆，须按该字典解释；本轮已完整证明所需几何识别，链接见本步依据。这里完整完成的是识别之后的可逆代数消元。",
+          "formula": "\\pi_1(E(3_1))\\cong\\langle x,y\\mid xyx=yxy\\rangle",
+          "lean": [
+            "KnotLab.Surgery.trefoil_wirtinger_iff"
+          ],
+          "basis": "wirtinger-presentation"
+        },
+        {
+          "id": "trefoil-group-step-2",
+          "title": "单独核验第三关系",
+          "text": "在 $xyx=yxy$ 的假设下，取 $z=xyx^{-1}$，可用相邻逆元消去算得 $zxz^{-1}=y$。这证明第三关系冗余，与后面的非交换置换像是两件事。",
+          "formula": "(xyx^{-1})x(xyx^{-1})^{-1}=y",
+          "lean": [
+            "KnotLab.Surgery.trefoil_third_relation"
+          ],
+          "basis": "KnotLab.Surgery.trefoil_third_relation"
+        },
+        {
+          "id": "trefoil-group-step-3",
+          "title": "同调不够：一个真正非交换的像",
+          "text": "令 $x=(12)$、$y=(23)$ 是 $S_{3}$ 中的相邻换位，按同一个置换乘法约定，两侧 xyx 与 yxy 都是 (13)，故得到三叶群到 $S_{3}$ 的满同态。两个换位不交换，所以三叶群不交换。平凡结群为 $\\mathbb{Z}$，任何像都交换，故两群不同。这一证明不需要声称某个多项式能完整分类所有纽结。下方 Lean 精确核验 $xyx=yxy$、$xyx=(13)$ 和 $xy\\ne yx$；代码用 Fin 3 的标签 0、1、2 对应课文的 1、2、3。它不自动构造呈示群到 $S_{3}$ 的满同态，也不替代从结图识别基本群的拓扑论证。",
+          "formula": "xyx=yxy=(13),\\qquad xy\\ne yx",
+          "lean": [
+            "KnotLab.Surgery.trefoil_noncommuting_permutations"
+          ],
+          "basis": "KnotLab.Surgery.trefoil_noncommuting_permutations"
+        }
+      ],
+      "statement": "在任意群中，代入 $z=xyx^{-1}$ 后，关系 $x=yzy^{-1}$ 等价于 $xyx=yxy$；该辫关系还推出 $y=zxz^{-1}$。因此指定三叶 Wirtinger 表示可消去 $z$。"
+    },
+    "trefoil-abelianization": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Surgery.trefoil_relation_kernel",
+        "KnotLab.Surgery.trefoilAbelianEquiv"
+      ],
+      "hypotheses": [
+        "整数加法群 $\\mathbb{Z}^{2}$；关系子群由 $(1,-1)$ 生成；商同构的映射是总指数 $a+b$。"
+      ],
+      "obligations": [],
+      "statement": "整数群 $\\mathbb{Z}^{2}$ 对由 $(1,-1)$ 生成的子群取商，与 $\\mathbb{Z}$ 加法同构；总指数 $(a,b)\\mapsto a+b$ 的核恰是该关系子群。"
+    },
+    "primitive-slope": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Surgery.bezout_completion",
+        "KnotLab.Surgery.primitive_neg_iff"
+      ],
+      "hypotheses": [
+        "$p,q\\in \\mathbb{Z}$ 且 $\\operatorname{gcd}(p,q)=1$；此节点的完整形式结论是整数 $B$ézout 补基及共同变号保持本原性。"
+      ],
+      "obligations": [],
+      "statement": "若整数 $p$、$q$ 满足 $\\operatorname{gcd}(|p|,|q|)=1$，则存在整数 $r$、$s$ 使 $ps-qr=1$；因此 $(p,q)$ 可补成 $\\mathbb{Z}^{2}$ 的定向基。共同变号保持本原性。"
+    },
+    "surgery-homology": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.Surgery.filling_relation",
+        "KnotLab.Surgery.fillingQuotientEquiv",
+        "KnotLab.Surgery.zeroFillingEquiv"
+      ],
+      "hypotheses": [
+        "已经给定 $H_{1}(E)=\\mathbb{Z}[\\mu ]$ 与 $[\\lambda ]=0$ 的同调识别；结论为关系 $p\\mu =0$ 后的代数循环商。"
+      ],
+      "obligations": [],
+      "statement": "在已识别 $H_{1}(E)=\\mathbb{Z}[\\mu ]$ 且 $[\\lambda ]=0$ 的前提下，填充关系为 $p[\\mu ]=0$。其代数商 $\\mathbb{Z}/p\\mathbb{Z}$ 与 ZMod $|p|$ 同构，$p=0$ 时为 $\\mathbb{Z}$。"
+    },
+    "jones-knot-exponent-integrality": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$D$为经典非空定向平面链环图，分支数为$\\mu$；A/B平滑及writhe按项目约定。",
+        "已使用单圈值1、$\\delta =-A^{2}-A^{-2}$和writhe校正$N(w)$；这里只证明所得规范式的指数余类。"
+      ],
+      "obligations": [],
+      "english": "Parity of Jones exponents by component count",
+      "name": "Jones 指数的分支奇偶性",
+      "statement": "对经典定向$\\mu$分支链环，归一化Jones的$t$指数都属于$\\mathbb{Z}+(\\mu -1)/2$；特别单结指数为整数，偶数分支链环指数为半整数。",
+      "courseProof": true,
+      "dependencies": [
+        "smoothing-circle-change"
+      ]
+    },
+    "writhe-regular-isotopy": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "两张定向图在同一盘外一致，盘内为合法RI、RII或RIII局部窗口；股的方向和上下穿对应保留。"
+      ],
+      "obligations": [],
+      "english": "Writhe under oriented Reidemeister moves",
+      "name": "合法 Reidemeister 窗口中的 writhe 变化",
+      "statement": "合法定向RI增加符号为$\\varepsilon$的卷曲使$w$增加$\\varepsilon$；合法定向RII和RIII保持$w$。",
+      "dependencies": [
+        "crossing-sign-reversal"
+      ]
+    },
+    "free-word-normal-form": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.GroupCourse.reduced_representative_unique",
+        "KnotLab.GroupCourse.free_reduction_terminates"
+      ],
+      "hypotheses": [
+        "$\\alpha$是带可判等的生成元类型；自由字为`List(α×Bool)`；相邻逆对消去使用Mathlib.FreeGroup.Red.Step。"
+      ],
+      "obligations": [],
+      "english": "Unique reduced representative and termination",
+      "statement": "对有限字反复删除相邻逆字母一定终止；任意消去顺序都给出同一个约化字。因此插入或删除相邻逆对所生成的等价关系，其每个等价类恰有一个约化字。"
+    },
+    "free-group-universal-property": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.GroupCourse.freeGroup_universal"
+      ],
+      "hypotheses": [
+        "$S$是任意生成元类型，$G$是任意群，$f:S\\to G$是任意函数。"
+      ],
+      "obligations": [],
+      "english": "Universal property of the free group",
+      "statement": "给定任意群 $G$ 与集合映射 $f:S\\to G$，存在唯一群同态 $F(S)\\to G$ 在每个生成元 $x$ 上取 $f(x)$。无需假设这些像交换，也无需预先给生成元添加任何关系。"
+    },
+    "presentation-universal-property": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.GroupCourse.presentedGroup_universal"
+      ],
+      "hypotheses": [
+        "$S$是任意生成元类型；$R$是FreeGroup $S$中的关系集合；$G$是群，$f:S\\to G$是生成元赋值。"
+      ],
+      "obligations": [],
+      "english": "Universal property of a presented group",
+      "dependencies": [
+        "free-group-universal-property"
+      ],
+      "statement": "给每个 $x\\in S$ 指派 $G$ 中的 $g_{x}$。该赋值延拓为 $\\langle S\\mid R\\rangle \\to G$ 的群同态，当且仅当每个关系字代入后值为单位；若存在，则唯一。"
+    },
+    "ambient-isotopy-complement-homeomorphism": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$H_{1}:S^{3}\\to S^{3}$是同胚，且$H_{1}(K_{0})=K_{1}$；本条只断言其补空间限制同胚。"
+      ],
+      "obligations": [],
+      "english": "Complement homeomorphism induced by ambient isotopy",
+      "statement": "若 $H_{1}:S^{3}\\to S^{3}$ 把 $K_{0}$ 送到 $K_{1}$，则限制映射 $H_{1}:S^{3}\\setminus K_{0}\\to S^{3}\\setminus K_{1}$ 是同胚。因此基本群、同调以及保留相应外围结构的拓扑信息都是研究结的候选工具。"
+    },
+    "alexander-boundary-kernel-basis": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$\\Lambda =\\mathbb{Z}[t,t^{-1}]$是整环；$n\\ge 1$；$\\partial _{1}:\\Lambda ^{n}\\to \\Lambda$送$(a_{1},\\ldots ,a_{n})$到$(t-1)\\Sigma a_{j}$。"
+      ],
+      "obligations": [],
+      "english": "Difference basis of the Alexander boundary kernel",
+      "statement": "设 $n\\ge 1$。$\\Lambda$ 是整环，$t-1$ 非零，故向量 $(a_{1},\\ldots ,a_{n})$ 属于 $\\operatorname{ker}(t-1,\\ldots ,t-1)$ 当且仅当 $\\sum a_j=0$。固定最后一列后，$e_{1}-e_{n},\\ldots ,e_{n-1}-e_{n}$ 是此核的 $\\Lambda$ 基。"
+    },
+    "laurent-integer-units": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "系数为整数；Laurent多项式支撑有限；单位指存在同环中的乘法逆元。"
+      ],
+      "obligations": [],
+      "english": "Units of the integer Laurent polynomial ring",
+      "name": "整数 Laurent 多项式环的单位",
+      "statement": "整数 Laurent 多项式环 $\\Lambda =\\mathbb{Z}[t,t^{-1}]$ 的乘法单位恰为 $\\pm t^{k}$（$k\\in \\mathbb{Z}$）。",
+      "dependencies": []
+    },
+    "wirtinger-abelianization": {
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.Surgery.conjugation_abelianizes",
+        "KnotLab.Surgery.wirtinger_abelianizes"
+      ],
+      "hypotheses": [
+        "单分支有向图的标准经线Wirtinger表示；零交叉时保留一个生成元。"
+      ],
+      "obligations": [
+        "Lean覆盖每条共轭关系的交换化；一般单分支的弧循环传播和全呈示商同构尚未整体形式化。"
+      ],
+      "english": "Abelianization of a one-component Wirtinger presentation",
+      "name": "单分支 Wirtinger 表示的交换化",
+      "statement": "单分支有向结图的标准 Wirtinger 表示，其交换化为无限循环群 $\\mathbb{Z}$；同构把每个正经线生成元送到1。零交叉时仍保留一个生成元。",
+      "dependencies": [
+        "integer-presentation-abelianization"
+      ],
+      "courseProof": false,
+      "proofSteps": [
+        {
+          "id": "wirtinger-abelian-circle",
+          "title": "完整证明：单分支把所有经线交换化为同一生成元",
+          "text": "每个关系在交换化中成为 $[u]=[v]$，因为 $[o]$ 与 $-[o]$ 抵消。沿唯一结分支依次经过全部下穿事件，这些等式把所有最大弧的类连成一个循环，于是交换化由一个类 $m$ 生成。还要排除有限阶关系：把每个经线送到整数1，每个关系的指数总和 $\\varepsilon +1-\\varepsilon -1=0$，所以得到到 $\\mathbb{Z}$ 的同态。反向把1送到 $m$，两复合均为恒等，故交换化为 $\\mathbb{Z}$。$n=0$ 时本来就是单生成元自由群，结论相同。",
+          "formula": "\\langle x_1,\\ldots,x_n\\mid r_c\\rangle^{\\rm ab}\\cong\\mathbb Z"
+        },
+        {
+          "id": "wirtinger-abelian-positive-meridian-i07",
+          "title": "正经线版本与当前程序字母的字典",
+          "text": "本条陈述中的“正经线”按链接数 $+1$ 解释，上述整数同态就是 $\\operatorname{lk}$。若用几何正经线 $\\mu_j$ 作生成元，交叉共轭指数与当前程序相反，但交换化时共轭仍全部抵消，刚才论证逐字适用。当前Diagram使用 $x_j=\\mu_j^{-1}$；此时把程序正字母 $x_j$ 送到 $1$ 得到的是 $-\\operatorname{lk}$，它也为同构，却须再取整数群的负号同构才恢复本条所述 $\\mu_j\\mapsto1$。不改变本条原陈述。"
+        }
+      ]
+    },
+    "fox-relator-consequence": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "被删关系属于其余关系的正规闭包；经线评价将每条关系映为1。",
+        "只断言正规冗余推出交换化Fox行的$\\Lambda$线性冗余，不断言任意抽象矩阵可以删行。"
+      ],
+      "obligations": [],
+      "english": "Fox row redundancy from a normal relator consequence",
+      "name": "正规冗余关系给出 Fox 行冗余",
+      "statement": "设自由群关系 $r$ 属于其余关系 $r_{1},\\ldots ,r_{m}$ 的正规闭包，且评价 $\\varphi :F\\to \\langle t\\rangle$ 把所有 $r_{i}$ 送到1。则评价后的 Fox 行 $\\varphi (D(r))$ 属于各 $\\varphi (D(r_{i}))$ 生成的 $\\Lambda$ 子模。",
+      "dependencies": [
+        "fox-product-rule",
+        "fox-free-cancellation"
+      ],
+      "proofSteps": [
+        {
+          "title": "从已给定的正规冗余假设出发",
+          "text": "正规闭包按定义由 $w r_i^{\\varepsilon}w^{-1}$（$\\varepsilon=\\pm1$）的有限乘积组成，故可这样写出 $r$。这一代数命题将正规冗余作为显式前提；它不需要先证明任意真实结图的某条关系冗余。"
+        },
+        {
+          "title": "分别处理共轭与逆关系",
+          "text": "记 $\\overline D=\\varphi\\circ D$。对 $w r_iw^{-1}$ 使用Fox乘积与逆元公式，并代入 $\\varphi(r_i)=1$，含 $D(w)$ 的两项为 $\\overline D(w)-\\varphi(w)\\varphi(w)^{-1}\\overline D(w)=0$；只剩 $\\varphi(w)\\overline D(r_i)$。逆关系满足 $\\overline D(r_i^{-1})=-\\overline D(r_i)$，因此把 $r_i$ 换成 $r_i^{-1}$ 时只改该系数的符号。",
+          "formula": "\\overline D(wr_i^{\\varepsilon}w^{-1})=\\varepsilon\\,\\varphi(w)\\overline D(r_i)."
+        },
+        {
+          "title": "有限乘积成为所需线性组合",
+          "text": "每个共轭因子在 $\\varphi$ 下都为 $1$，所以乘积规则中的前缀评价全部为 $1$。因此 $\\overline D(r)$ 是上一步这些行向量的和，属于所列Fox行的 $\\Lambda$ 子模。若把本条应用于Wirtinger删行，仍须另外证明平面图的正规冗余；那一几何步骤已在独立条目wirtinger-redundant-relation中补全；这里仍是其应用条件而非本条证明前提。行和为零只约束列方向，不能替代这个前提。",
+          "basis": "wirtinger-redundant-relation",
+          "basisRole": "application"
+        }
+      ]
+    },
+    "alexander-cover-chain-model": {
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "hypotheses": [
+        "$P$是标准Wirtinger呈示复形，$E$是真实单结外部；二者经线指数同态相容。"
+      ],
+      "obligations": [
+        "完整自然语言论证已给出；覆盖空间、补空间及相容作用的完整 Lean 对象与证明尚未实现。"
+      ],
+      "english": "Alexander module from the covering chain complex",
+      "name": "呈示复形覆盖与结外部的 Alexander 模",
+      "statement": "标准 Wirtinger 呈示复形 $P$ 与结外部 $E$ 的经线无限循环覆盖具有同构的第一同调 $\\Lambda$ 模；在相容基下，Fox 矩阵给出 $P$ 的覆盖胞腔边界 $\\partial _{2}$。",
+      "dependencies": [
+        "wirtinger-presentation",
+        "abelianization-h-one",
+        "fox-product-rule",
+        "fox-fundamental-identity",
+        "covering-space-classification",
+        "regular-cover-deck-group",
+        "van-kampen"
+      ],
+      "strategy": "由Wirtinger建立呈示复形到结外部的基本群同构；用同一个指数核及Hurewicz识别覆盖H1和甲板作用；最后以提升胞腔的前缀层数计算∂2，并分清绝对与相对H1。",
+      "courseProof": false,
+      "motivation": "Fox矩阵不是凭名称就成为真实结外部的边界矩阵。本条先说明两个覆盖为何有同一个带甲板作用的H1，再从每条提升边计算矩阵。",
+      "proofSteps": [
+        {
+          "id": "alexander-cover-chain-model-i07-1",
+          "title": "固定相容的指数、左模和变量方向",
+          "text": "令 $\\Lambda=\\mathbb Z[t,t^{-1}]$，采用左 $\\Lambda$ 模。选择的呈示生成元记 $x_j$，指数同态 $\\varphi$ 将每个 $x_j$ 送到 $1$；对 $P$ 与 $E$ 使用同一同态。当前Diagram约定中 $x_j=\\mu_j^{-1}$，因此这里 $\\varphi=-\\operatorname{lk}$，几何正经线 $\\mu$ 的指数是 $-1$。若采用正经线版本 $\\varphi_{\\rm geom}=\\operatorname{lk}$，两个核相同，底层覆盖相同，但甲板变量必须写 $t_{\\rm geom}=t^{-1}$；所有链矩阵同步代换，不能只改一边。本条陈述的“相容”包含这项必要字典，未改变几何正经线的链接数定义。"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-2",
+          "title": "实际建立呈示复形到外部的映射",
+          "text": "$P$ 有一个顶点、$n$ 个有向生成边及沿全部关系字 $r_c$ 附着的二胞腔。将顶点送到外部基点，生成边送到Wirtinger构造的相容经线环路；每条 $r_c$ 在 $E$ 中由局部几何零伦，选择一个这样的零伦便延拓对应二胞腔，得到 $f:P\\to E$。Wirtinger定理和呈示复形的附着泛性质证明 $f_*$ 是基本群同构，且 $\\varphi_E f_*=\\varphi_P$。本论证只要求基本群同构，并未假定 $P$ 是整个外部的形变收缩。",
+          "basis": "wirtinger-presentation"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-3",
+          "title": "两个无限循环覆盖及其基本群",
+          "text": "$P$ 是有限CW复形，$E$ 是紧三维流形的外部，均道路连通、局部道路连通且半局部单连通。覆盖分类因此给出对应 $N_P=\\ker\\varphi_P$、$N_E=\\ker\\varphi_E$ 的带基点连通覆盖。用路径类模型，$\\widetilde f\\langle\\alpha\\rangle=\\langle f\\alpha\\rangle$ 良定义：差环路在 $N_P$ 中当且仅当其像在 $N_E$ 中。局部片层保证其连续。覆盖基本群经投影分别单射识别为两个核，故 $\\widetilde f_*$ 与 $f_*|_{N_P}$ 对应，是同构。",
+          "basis": "covering-space-classification"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-4",
+          "title": "甲板作用与同调同构真正相容",
+          "text": "两核正规且商为 $\\mathbb Z$。在路径模型中选一个指数 $1$ 的环路 $x$，甲板变换 $T$ 为前接 $x$；正规性保证它良定义，指数为零的前接在覆盖中给同一变换，因此只依赖整数层。两边选相应的 $x,f(x)$，有 $\\widetilde fT_P=T_E\\widetilde f$。第一Hurewicz同构 $H_1(\\widetilde P;\\mathbb Z)\\cong N_P/[N_P,N_P]$ 及外部版本对映射自然，故 $\\widetilde f$ 给H1群同构；上式使它交换 $t\\cdot z=T_*z$，于是它是左 $\\Lambda$ 模同构。若在群核中描述作用，用从基点到 $T$ 基点的提升路径换回基点，作用为 $[n]\\mapsto[xnx^{-1}]$；另选指数 $1$ 的 $x$ 只相差核中内共轭，交换化后不变。",
+          "formula": "H_1(\\widetilde P;\\mathbb Z)\\cong_\\Lambda H_1(\\widetilde E;\\mathbb Z)=A_K.",
+          "basis": "abelianization-h-one"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-5",
+          "title": "逐个列出提升胞腔及第一边界",
+          "text": "覆盖一骨架的顶点是 $v_k$，$k\\in\\mathbb Z$；生成边 $x_j$ 的提升 $e_{j,k}$ 从 $v_k$ 到 $v_{k+1}$。令 $T(v_k)=v_{k+1}$、$T(e_{j,k})=e_{j,k+1}$，以第0层胞腔为左模基，于是 $C_0=\\Lambda v_0$、$C_1=\\bigoplus_{j=1}^n\\Lambda e_{j,0}$。有向边的边界为终点减起点，所以 $\\partial_1(e_{j,0})=(t-1)v_0$。每个关系指数总和为0，故从第0层提升其附着字后闭合，给一个二胞腔 $d_{c,0}$；全部平移组成 $C_2=\\bigoplus_c\\Lambda d_{c,0}$。",
+          "formula": "\\partial_1\\Big(\\sum_j a_j e_{j,0}\\Big)=(t-1)\\sum_j a_j. "
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-6",
+          "title": "从实际提升路径读出正负字母的贡献",
+          "text": "写 $r_c=\\ell_1\\cdots\\ell_s$，令 $h_a$ 为第 $a$ 个字母之前的指数和。若 $\\ell_a=x_j$，它正走从层 $h_a$ 出发的边，贡献 $t^{h_a}e_{j,0}$；若 $\\ell_a=x_j^{-1}$，它反走从层 $h_a-1$ 到层 $h_a$ 的边，贡献 $-t^{h_a-1}e_{j,0}$。这里负号来自边方向反转，指数减少1来自实际起层；二者都不能省。把同一 $j$ 的贡献相加，正是 $\\varphi(\\partial r_c/\\partial x_j)$，因为Fox乘积公式按前缀展开，生成元规则为 $\\partial x_j/\\partial x_j=1$、$\\partial x_j^{-1}/\\partial x_j=-x_j^{-1}$。这一步直接计算附着圈的边界，不把待证矩阵解释当作前提。",
+          "formula": "\\partial_2(d_{c,0})=\\sum_j\\varphi\\!\\left(\\frac{\\partial r_c}{\\partial x_j}\\right)e_{j,0}.",
+          "basis": "fox-product-rule"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-7",
+          "title": "关系作行，所以链映射使用转置",
+          "text": "软件和本课程定义 $J_{cj}=\\varphi(\\partial r_c/\\partial x_j)$，行标关系、列标生成元。链群元素采用列向量，故 $\\partial_2:C_2\\to C_1$ 的矩阵为 $J^{\\mathsf T}$。关系指数为0意味着提升附着圈首尾同顶点，所以 $\\partial_1\\partial_2=0$；代数上Fox基本恒等式同样给 $(t-1)\\sum_jJ_{cj}=0$。由于 $\\Lambda$ 是整环且 $t-1\\ne0$，每一行的系数和为0。此处没有把 $J$ 与 $J^{\\mathsf T}$ 混作同一维数的映射。",
+          "formula": "C_2=\\Lambda^m\\xrightarrow{\\ J^{\\mathsf T}\\ }C_1=\\Lambda^n\\xrightarrow{\\ (t-1)\\sum\\ }C_0=\\Lambda.",
+          "basis": "fox-fundamental-identity"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-8",
+          "title": "在本覆盖上证明低维同调商公式",
+          "text": "可用胞腔同调定理；也可在这里直接验证所需的一维结论：在提升一骨架中选全部第1号边 $e_{1,k}$，它们构成整数直线生成树。每条其他边与这棵树的回路给自由群基，其交换化对应有限支撑循环 $e_{j,k}-e_{1,k}$，$j>1$。一个有限支撑边链若边界为0，记每层向下一层的总系数为 $s_k$；顶点边界为0给 $s_{k-1}=s_k$，有限支撑迫使所有 $s_k=0$。故它唯一分解为这些差边循环，图的H1恰为 $\\ker\\partial_1$。逐个接上提升二胞腔时，van Kampen加入附着字的正规关系；交换化将其变成刚算出的有向边链关系。每个环路、同伦和有限链只涉及有限个胞腔，故同样结论适用于这一个有限复形的局部有限覆盖。于是第一Hurewicz给 $H_1(\\widetilde P)=\\ker\\partial_1/\\operatorname{im}\\partial_2$。",
+          "basis": "van-kampen"
+        },
+        {
+          "id": "alexander-cover-chain-model-i07-9",
+          "title": "合成并区分绝对模与相对模",
+          "text": "合成第四步的 $\\Lambda$ 同构和第八步的商公式，得到原结论 $A_K\\cong\\ker\\partial_1/\\operatorname{im}J^{\\mathsf T}$。若把全部覆盖顶点作为相对空间，$C_0$ 消失，相对第一同调才是 $\\operatorname{coker}J^{\\mathsf T}$；它通常带额外自由部分，不能直接称为绝对Alexander模。无交叉时 $n=1,m=0$，$\\partial_1=t-1$ 在整环上单射，所以绝对模为0，和无结相容。改变提升基会乘Laurent单位，改变正经线/逆经线约定会整体代换 $t\\leftrightarrow t^{-1}$；这些都是显式字典，不会把未完成的Alexander余子式或Seifert公式自动证明。",
+          "formula": "A_K\\cong_\\Lambda\\ker\\partial_1/\\operatorname{im}J^{\\mathsf T}."
+        }
+      ],
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "Chapter 1, §1.3，印刷 pp.64–68；路径类覆盖构造、Proposition 1.36、Theorem 1.38",
+          "supports": "覆盖分类的假设、路径片层及基点/共轭对应；下文为项目独立中文构造与逐步核验。"
+        },
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "Chapter 2, §2.2，印刷 pp.137–141；Theorem 2.35及Cellular Boundary Formula",
+          "supports": "胞腔链的边界方向及奇异同调的相容性；本项目另用提升图的树基逐步证明本条所需的低维商公式。"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Theorem 8.4.4及证明，印刷 pp.125–126",
+          "supports": "补空间自由生成元及交叉附着关系的几何来源。作者对图的镜像说明须单独核对；本项目符号由坐标截面重新推导。"
+        },
+        {
+          "sourceId": "uzh-fox-calculus-2018",
+          "locator": "§9 Fox calculus，2018-04-16作者讲义",
+          "supports": "自由群群环值Fox规则；实际覆盖的边界解释在本页另行推导。"
+        }
+      ],
+      "pitfalls": [
+        "当前Diagram的 $t$ 对应 $x=\\mu^{-1}$；几何正经线变量为 $t_{\\rm geom}=t^{-1}$，两边必须一致。",
+        "原始关系行矩阵是 $J$，链映射矩阵是 $J^{\\mathsf T}$；绝对H1是核除像，不是直接余核。",
+        "基本群同构足以控制相应核的H1，不意味着整个呈示二维复形与真实三维外部同伦等价。"
+      ],
+      "figureIds": [
+        "cyclic-cover",
+        "lifted-cell-boundary",
+        "fox-prefix-lift",
+        "alexander-kernel-basis"
+      ]
+    },
+    "fox-product-rule": {
+      "hypotheses": [
+        "$F$为集合$S$上的自由群；值域是非交换整数群环$\\mathbb{Z}F$。",
+        "$D_{j}$由正生成元$\\delta _{ij}$和有向字前缀规则定义，并通过自由消去相容下降。"
+      ],
+      "dependencies": [
+        "fox-free-cancellation"
+      ],
+      "statement": "对自由群$F$中的$u,v$，群环Fox导数满足$D_{j}(uv)=D_{j}(u)+uD_{j}(v)$及$D_{j}(u^{-1})=-u^{-1}D_{j}(u)$。这里声明的是非交换群环版本。"
+    },
+    "fox-fundamental-identity": {
+      "hypotheses": [
+        "$F=F(x_{1},\\ldots ,x_{n})$有限生成；值域是非交换整数群环$\\mathbb{Z}F$。",
+        "$D_{j}$为自由群上的Fox导数；乘法次序是$D_{j}(w)(x_{j}-1)$，不得任意交换因子。"
+      ],
+      "dependencies": [
+        "fox-product-rule"
+      ],
+      "statement": "对有限生成自由群$F(x_{1},\\ldots ,x_{n})$中的$w$，群环恒等式$w-1=\\sum _{j}D_{j}(w)(x_{j}-1)$成立；共同经线交换化版本另有精确Lean证明。"
+    },
+    "alexander-cofactor-theorem": {
+      "hypotheses": [
+        "$S^{3}$中驯单结的正则平面图；标准经线Wirtinger生成元与关系字、所有经线映到$t$。",
+        "采用真实Wirtinger几何识别、平面冗余关系及无限循环覆盖边界对应；不得用于任意群呈示或多分支链环。"
+      ],
+      "dependencies": [
+        "alexander-cover-chain-model",
+        "alexander-boundary-kernel-basis",
+        "fox-relator-consequence",
+        "wirtinger-redundant-relation"
+      ],
+      "statement": "对驯单结正则平面图的标准经线Wirtinger–Fox方阵，删除任一行与列所得行列式代表Alexander单位类；该命题不适用于任意群表示或未验证的抽象矩阵。",
+      "naturalComplete": false,
+      "courseProof": false,
+      "strategy": "已完成的覆盖链、任一关系冗余与核基给出合法删行列的方阵呈示；剩余任务是证明初等理想的呈示无关性及其与Alexander单位类的识别，不能以一个行列式计算代替。",
+      "proofSteps": [
+        {
+          "id": "alexander-cofactor-current-presentations-i07",
+          "title": "已完成：每个合法删行给出同一个绝对模",
+          "text": "固定真实单结图的生成元、关系方向和相容经线指数。覆盖链模型已证明 $A_K\\cong\\ker\\partial_1/\\operatorname{im}J^{\\mathsf T}$。任一交叉关系已证明属于其余关系的正规闭包；Fox正规后果定理把被删行写成其余行的 $\\Lambda$ 线性组合，故删除该行不改变边界像。这三项拓扑与代数输入本轮均有完整自然证明，不再是本条缺口。",
+          "basis": "alexander-cover-chain-model"
+        },
+        {
+          "id": "alexander-cofactor-current-kernel-basis-i07",
+          "title": "已完成：删列是边界核的坐标选择",
+          "text": "每条Fox行的坐标和为0。选择第 $j$ 个生成边作为参考，已证明的核基为 $e_i-e_j$（$i\\ne j$）；行在此基下的坐标正好是删去第 $j$ 列的坐标。因此对每个允许的删行 $c$、删列 $j$，方阵 $Q_{cj}=J^{\\widehat c,\\widehat j}$ 给 $A_K\\cong\\operatorname{coker}(Q_{cj}^{\\mathsf T})$。换参考列是同一整数核基的可逆基变换。此处得到同一个模的方阵呈示，尚不能仅凭“同一个模”直接跳到行列式单位等价。",
+          "formula": "A_K\\cong_\\Lambda\\operatorname{coker}\\bigl((J^{\\widehat c,\\widehat j})^{\\mathsf T}\\bigr).",
+          "basis": "alexander-boundary-kernel-basis"
+        },
+        {
+          "id": "alexander-cofactor-fitting-gap-i07",
+          "title": "尚缺：零阶Fitting理想对有限呈示不变",
+          "text": "需要完整证明：对有限呈示 $\\Lambda^m\\xrightarrow{M}\\Lambda^r\\to A_K\\to0$，全部 $r$ 阶子式生成的零阶Fitting（初等）理想只依赖模，而不依赖所选生成元、关系及呈示。还需逐步说明在这里的方阵呈示中，该理想由 $\\det Q_{cj}$ 生成。可走添加/删除生成元与关系及可逆行列变换的路线，但这些呈示不变性证明尚未在本项目完整给出。$\\Lambda=\\mathbb Z[t,t^{-1}]$ 不是主理想整环，不能套用对任意矩阵的Smith标准形断言。"
+        },
+        {
+          "id": "alexander-cofactor-unit-class-gap-i07",
+          "title": "尚缺：模阶与全部余子式的Alexander单位类",
+          "text": "在上一段完成后，仍须明确本项目Alexander单位类与这个绝对模的阶/初等理想的定义相容，补出所需非零性；可从 $t=1$ 时单分支弧循环的关联矩阵及其删行列行列式入手，但必须给一般证明。随后才能说明所有 $\\det Q_{cj}$ 生成同一非零主理想，并用 $\\Lambda$ 的单位恰为 $\\pm t^k$ 推出任意两者只差允许单位。上述最终识别尚未完成，所以本条保留完整原结论和D状态；固定三叶/八字实例的已算余子式不替代它。"
+        }
+      ],
+      "obligations": [
+        "覆盖分类、Wirtinger、任一平面关系冗余、Fox覆盖胞腔边界及核基已完整自然证明；本条已据此得到各合法删行列的同模方阵呈示。",
+        "尚缺零阶Fitting/初等理想对有限呈示不变、方阵行列式生成该理想及与Alexander模之阶/单位类的完整识别；还须给出所需非零性的一般单结论证。",
+        "只有补完这些步骤，才能从任意删行列呈示推出行列式相差$\\pm t^k$；当前保持D，不能以Λ上的任意Smith断言或固定实例代替。"
+      ]
+    },
+    "fox-wirtinger-row": {
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.FoxDerivative.wirtinger_positive",
+        "KnotLab.FoxDerivative.wirtinger_negative"
+      ],
+      "hypotheses": [
+        "$R$为交换环，$t,u$互逆；$o,a,b$为任意生成元标签，可以相同。",
+        "关系字严格为 $o^{\\varepsilon}a o^{-\\varepsilon}b^{-1}$；所有选定生成元的正字母映到$t$。当前Diagram中生成元为几何正经线的逆，几何正经线映到$t^{-1}$。"
+      ],
+      "proofSteps": [
+        {
+          "title": "这里的正字母与几何正经线不同",
+          "text": "这两条Lean定理只量化抽象生成元标签及互逆系数，没有“链接数为+1”的几何前提。按当前Diagram的交叉符号、上方基点及路径先左后右约定，程序字母 $x=\\mu^{-1}$，故 $x\\mapsto t$ 而几何正经线 $\\mu\\mapsto t^{-1}$。若选择几何正经线为基，须同时改交叉共轭指数和Laurent变量；不改变下列纯代数公式。",
+          "basis": "wirtinger-presentation",
+          "id": "fox-wirtinger-sign-dictionary-i07"
+        },
+        {
+          "id": "fox-wirtinger-positive-proof",
+          "title": "正交叉的四个前缀贡献",
+          "text": "将 $r_{+}=o a o^{-1} b^{-1}$ 展为四个字母。四个字母之前的经线指数为0、1、2、1，因此贡献依次为 $e_{o}$、$t e_{a}$、$-t e_{o}$、$-e_b$，合并为$(1-t)e_{o}+t e_{a}-e_b$。",
+          "lean": [
+            "KnotLab.FoxDerivative.wirtinger_positive"
+          ]
+        },
+        {
+          "id": "fox-wirtinger-negative-proof",
+          "title": "负交叉使用相反的共轭指数",
+          "text": "将 $r_{-}=o^{-1} a o b^{-1}$ 展开；四个前缀值为1、$t^{-1}$、1、$t$。对应贡献为$-t^{-1}e_{o}$、$t^{-1}e_{a}$、$e_{o}$、$-e_b$，所以得到$(1-t^{-1})e_{o}+t^{-1}e_{a}-e_b$。",
+          "lean": [
+            "KnotLab.FoxDerivative.wirtinger_negative"
+          ]
+        },
+        {
+          "id": "fox-wirtinger-repeated-label-proof",
+          "title": "同名弧的贡献相加",
+          "text": "以上每个$e_{i}$是实际生成元所在列的指示向量。即使$o=a$、$a=b$或三个都相同，四项仍属于同一环中的有限和，只需在同一列合并；两条Lean定理均未假设标签互异。"
+        }
+      ],
+      "obligations": [],
+      "dependencies": [
+        "abelianized-fox-generator-rules",
+        "abelianized-fox-product-rule"
+      ],
+      "statement": "若$r=o^{\\varepsilon}u o^{-\\varepsilon }v^{-1}$，$\\varepsilon =\\pm 1$，每个经线生成元映到$t$，则交换化Fox向量为$(1-t^{\\varepsilon})e_o+t^{\\varepsilon}e_u-e_v$。三个角色允许标签重复，贡献必须相加。"
+    },
+    "regular-cover-deck-group": {
+      "naturalComplete": true,
+      "motivation": "覆盖中的不同层不一定能由保持投影的同胚彼此交换。甲板群由基空间环路怎样作用在纤维上决定。",
+      "strategy": "先把纤维识别为右陪集 $Hg$ 的集合，再证明甲板变换就是与右侧单值作用交换的陪集置换。正规化子正是使这类置换良定义的元素。",
+      "proofSteps": [
+        {
+          "id": "regular-cover-deck-group-i06-1",
+          "title": "说明需要的提升事实",
+          "text": "覆盖的局部定义给出均匀覆盖邻域。把紧区间上的路径分成落在这些邻域的有限段后，每一段在指定起点的片层中唯一提升，段与段由终点接上。这证明路径提升的存在唯一性。对端点固定同伦使用足够细的方形网格，在相邻均匀覆盖邻域中以相同起点拼接提升，得到同伦提升；因此提升终点只依赖环路的基本群类。"
+        },
+        {
+          "id": "regular-cover-deck-group-i06-2",
+          "title": "纤维是一个陪集空间",
+          "text": "写 $G=\\pi_1(X,x_0)$，$H=p_*\\pi_1(Y,y_0)$。以“先走前一个环路”的拼接约定，提升给纤维 $p^{-1}(x_0)$ 一个右 $G$ 作用。$Y$ 道路连通保证该作用传递；$y_0$ 的稳定子恰为能闭合提升的环路，即 $H$。故 $p^{-1}(x_0)\\cong H\\backslash G$，$y_0\\cdot g$ 对应右陪集 $Hg$；记号 $H\\backslash G$ 表示 $H$ 从左作用的轨道。"
+        },
+        {
+          "id": "regular-cover-deck-group-i06-3",
+          "title": "甲板变换由一个纤维点决定",
+          "text": "若甲板变换 $d$ 固定 $y_0$，则对任意从 $y_0$ 出发的路径，$d$ 作用后的路径和原路径是同一基路径、同一起点的提升，所以由唯一性相同。道路连通性推出 $d$ 逐点恒等。一般地，甲板变换与提升得到的右 $G$ 作用交换，因此若 $d(y_0)$ 对应 $Ha$，它在整个纤维上只能为 $Hg\\mapsto Hag$。"
+        },
+        {
+          "id": "regular-cover-deck-group-i06-4",
+          "title": "正规化子条件的充分必要性",
+          "text": "该陪集映射与右作用交换且可逆，当且仅当 $aHa^{-1}=H$。必要性来自稳定子：$y_0$ 的稳定子为 $H$，$Ha$ 的稳定子为 $a^{-1}Ha$，可逆等变映射必须保持稳定子。反之，若 $a$ 正规化 $H$，对任意 $y$ 选从 $y_0$ 到 $y$ 的路径，将其投影从纤维点 $Ha$ 重新提升，并取终点为 $d_a(y)$。两种路径之差投影为 $H$ 中环路，而 $Ha$ 的稳定子也是 $H$，所以终点与选择无关。"
+        },
+        {
+          "id": "regular-cover-deck-group-i06-5",
+          "title": "构造确实是覆盖同胚并计算群律",
+          "text": "在道路连通的均匀覆盖邻域上，$d_a$ 将一个片层用投影的局部逆映到另一片层，所以连续且为局部同胚；局部道路连通性允许使用这样的邻域。用 $a^{-1}$ 构造的映射是其逆。纤维上 $d_a d_b(Hg)=Habg$，再由一点唯一性知 $d_a d_b=d_{ab}$。映射 $a\\mapsto d_a$ 的核恰为 $H$，且第三、四步证明满射，于是甲板群同构于 $N_G(H)/H$。"
+        },
+        {
+          "id": "regular-cover-deck-group-i06-6",
+          "title": "正规覆盖的判据",
+          "text": "以“甲板群在一条纤维上传递作用”定义正规覆盖。上一步说明 $H$ 的轨道是所有 $Ha$，其中 $a\\in N_G(H)$。它等于全纤维当且仅当 $N_G(H)=G$，也就是 $H\\trianglelefteq G$。此时前述商群简化为 $G/H$。给定覆盖的这段证明不额外要求基空间半局部单连通；那个条件用于从任意子群构造覆盖的分类定理。",
+          "formula": "\\operatorname{Deck}(p)\\cong N_G(H)/H,\\qquad H\\trianglelefteq G\\Longrightarrow\\operatorname{Deck}(p)\\cong G/H."
+        }
+      ],
+      "obligations": [],
+      "pitfalls": [
+        "非正规覆盖的甲板群通常不是 $G/H$，因为此时 $G/H$ 连商群都未必有定义。",
+        "纤维的右陪集 $Hg$ 与右作用约定必须一起写清；改变路径乘法约定会改变中间公式的左右次序。"
+      ],
+      "dependencies": [],
+      "leanCoverage": "none",
+      "figureIds": [
+        "cyclic-cover"
+      ],
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "§1.3，Propositions 1.30–1.32，pp.60–61；Proposition 1.39，p.71",
+          "supports": "给定覆盖的提升、纤维陪集与正规化子商；本页直接构造甲板变换，未假定任意子群覆盖分类已经证明。"
+        }
+      ],
+      "statement": "设连通覆盖对应子群$H\\le \\pi _{1}(X,x_{0})$。其甲板群同构于$N(H)/H$；覆盖正规当且仅当$H$正规，此时甲板群为$\\pi _{1}(X,x_{0})/H$。"
+    },
+    "mayer-vietoris-sequence": {
+      "naturalComplete": true,
+      "motivation": "一个奇异单形可能跨越两个开集，因而不能直接说整个空间的链群等于两个链群之和。先细分到“小链”，才能从真正短正合的链复形导出长正合列。",
+      "strategy": "证明小链包含诱导同调同构，建立链群短正合列，显式定义连接同态并分别核对三个位置的正合性。",
+      "proofSteps": [
+        {
+          "id": "mayer-vietoris-sequence-i06-1",
+          "title": "定义小链并构造细分链同伦",
+          "text": "令 $C_*^{\\mathcal U}(X)=C_*(U)+C_*(V)$，即每个单形的像整个落在一个开集内的链。重心细分算子 $S$ 把一个 $n$ 单形替换成按顶点旗标给出的有向仿射小单形之和；内部面成对以相反符号出现，边界面恰为边界的细分，所以 $\\partial S=S\\partial$。存在支撑保持的算子 $D:C_n\\to C_{n+1}$ 满足 $\\partial D+D\\partial=1-S$：维数零取零；归纳时标准单形上的 $c=\\iota-S\\iota-D\\partial\\iota$ 是循环，把它向标准单形的重心作锥即可取为 $D\\iota$，再对任意奇异单形用复合推出。锥边界公式验证所需恒等式，且所有链始终留在原单形的像中。"
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-2",
+          "title": "任意有限链最终成为小链",
+          "text": "对单形 $\\sigma$，开集 $\\sigma^{-1}(U),\\sigma^{-1}(V)$ 覆盖紧标准单形，因而有Lebesgue数。一次重心细分将正维单形的最大直径缩至原来的至多 $n/(n+1)<1$；充分多次后每个小单形落在一个原像开集。有限链取所有项所需次数的最大值，所以某个 $S^N$ 把它送到小链。令 $D_N=\\sum_{j=0}^{N-1}S^jD$，则 $1-S^N=\\partial D_N+D_N\\partial$；$S,D_N$ 都保持小链。"
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-3",
+          "title": "小链包含是同调同构",
+          "text": "若 $z$ 是全链复形中的循环，选择 $N$ 使 $S^Nz$ 为小链；链同伦给出 $z-S^Nz=\\partial D_Nz$，所以小链同调满射到全同调。若小循环 $z$ 在全复形中为 $\\partial b$，取 $N$ 使 $S^Nb$ 为小链。由于 $z$ 原本已小，$D_Nz$ 也小，并且 $z=\\partial(S^Nb+D_Nz)$；故它已经在小复形中为边界，得到单射。"
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-4",
+          "title": "真正的短正合列",
+          "text": "奇异链群是以奇异单形为基的自由阿贝尔群。因而同时属于 $C_n(U)$ 与 $C_n(V)$ 的链，恰是以像落在交集的单形组成的链。由此逐维有短正合列，且各映射与边界交换：第一个映射是 $c\\mapsto(c,-c)$，第二个是 $(a,b)\\mapsto a+b$。",
+          "formula": "0\\longrightarrow C_*(U\\cap V)\\xrightarrow{(i,-j)}C_*(U)\\oplus C_*(V)\\xrightarrow{k+l}C_*^{\\mathcal U}(X)\\longrightarrow0."
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-5",
+          "title": "定义连接同态并证明无歧义",
+          "text": "对小循环 $z=a+b$，其中 $a\\in C_n(U),b\\in C_n(V)$，有 $\\partial a=-\\partial b\\in C_{n-1}(U\\cap V)$，定义 $\\delta[z]=[\\partial a]$。若改用 $a+c,b-c$，则 $c$ 在交集中，连接像只增加边界 $\\partial c$。若改循环代表为 $z+\\partial(u+v)$，可取提升 $a+\\partial u,b+\\partial v$，连接像不变。因此 $\\delta$ 在同调上良定义且为同态。"
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-6",
+          "title": "逐点核对长正合列",
+          "text": "在小链同调处，若 $\\delta[z]=0$，写 $\\partial a=\\partial c$ 且 $c$ 在交集中，则 $a-c,b+c$ 分别为循环，和仍是 $z$。在 $H_n(U)\\oplus H_n(V)$ 处，若循环 $(a,b)$ 的和为 $\\partial(u+v)$，则 $c=a-\\partial u=-(b-\\partial v)$ 是交集循环，且 $(a,b)$ 与 $(c,-c)$ 同调。在 $H_n(U\\cap V)$ 处，若 $c=\\partial u$ 于 $U$ 且 $-c=\\partial v$ 于 $V$，则 $u+v$ 是小循环，连接像为 $[c]$。反向包含都由 $\\partial^2=0$ 直接得到。这三个论证在每个维数重复，产生长正合列。"
+        },
+        {
+          "id": "mayer-vietoris-sequence-i06-7",
+          "title": "换回整体空间并说明自然性",
+          "text": "第三步的小链包含同调同构把 $H_n(C_*^{\\mathcal U}(X))$ 换成 $H_n(X)$。给定将 $U,V$ 分别送入另一开覆盖的连续映射，链映射保持小链、两种包含及边界；连接同态的公式 $[a+b]\\mapsto[\\partial a]$ 也与它交换，故序列自然。零维末端采用通常的非约化同调约定。",
+          "formula": "\\cdots\\to H_n(U\\cap V)\\xrightarrow{(i_*,-j_*)}H_n(U)\\oplus H_n(V)\\xrightarrow{k_*+l_*}H_n(X)\\xrightarrow{\\delta}H_{n-1}(U\\cap V)\\to\\cdots."
+        }
+      ],
+      "obligations": [],
+      "pitfalls": [
+        "直接令 $C_*(X)=C_*(U)+C_*(V)$ 一般是错的；跨越两个开集的单形正是细分步骤不可省略的原因。",
+        "此处证明的是整数奇异同调的长正合列；名字相近的范畴方块或层论结论不是它的现成形式化替身。"
+      ],
+      "dependencies": [],
+      "leanCoverage": "none",
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "§2.1，Proposition 2.21，pp.119–123：小链、锥链同伦与迭代细分；§2.2，pp.149–150：Mayer–Vietoris构造",
+          "supports": "Iteration06核读作者PDF相应段落；本页自行组织小链同调同构、连接映射与三处正合性的完整论证。"
+        }
+      ],
+      "statement": "若$X=U\\cup V$为开覆盖，则整数奇异同调有自然长正合列$\\cdots \\to H_{n}(U\\cap V)\\to H_{n}(U)\\oplus H_{n}(V)\\to H_{n}(X)\\to H_{n-1}(U\\cap V)\\to \\cdots$；前两映射分别为$(i_*,-j_*)$及$k_*+l_*$。"
+    },
+    "bracket-r3-invariance": {
+      "naturalComplete": true,
+      "motivation": "RIII只移动一条弧经过另两弧的交叉，交叉数不变，但两侧八个局部平滑态并非凭外观逐个相同。正确方法是在同一六端口配对空间中比较展开。",
+      "strategy": "用两个相邻回接的平面拼接关系整理三层展开。系数消去给出辫形RIII，互逆交叉处理其余合法上下穿型，再用同一个盘外闭合。",
+      "proofSteps": [
+        {
+          "id": "bracket-r3-invariance-i06-1",
+          "title": "先列出六端口配对与平方关系",
+          "text": "矩形上边界从左到右为 $T_1,T_2,T_3$，下边界同列为 $B_1,B_2,B_3$。记三条贯通弧为 $1$；$e$ 的配对是 $T_1T_2,B_1B_2,T_3B_3$，$f$ 的配对是 $T_1B_1,T_2T_3,B_2B_3$。把无交错配对作为自由Laurent模的基，堆叠时每个内部圆环贡献 $\\delta$。在 $e^2$ 中，中间第1、2点之间有两条配对边，它们恰合成一圈；上端1、2仍配对，下端1、2仍配对，第3列贯通。因此 $e^2=\\delta e$。交换第1与第3列，同理得到 $f^2=\\delta f$。这些关系只用实际接线，未预设RIII。",
+          "lean": [
+            "KnotLab.SixPort.left_square",
+            "KnotLab.SixPort.right_square"
+          ]
+        },
+        {
+          "id": "bracket-r3-invariance-i06-2",
+          "title": "完整追踪三层回接的接线",
+          "text": "对三层 $efe$，记四条水平边界上的点为 $P_{r,j}$，其中 $r=0,1,2,3$ 从上到下，$j=1,2,3$ 从左到右。最上面 $P_{0,1},P_{0,2}$ 自成一对，最下面 $P_{3,1},P_{3,2}$ 自成一对。余下路径依次经过下面列出的点，使用中间两条边界的全部六个点，因此既给第3列贯通，也排除了任何未计内部圈。故 $efe=e$。再次交换第1与第3列得到 $fef=f$。",
+          "formula": "P_{0,3}\\longleftrightarrow P_{1,3}\\longleftrightarrow P_{1,2}\\longleftrightarrow P_{1,1}\\longleftrightarrow P_{2,1}\\longleftrightarrow P_{2,2}\\longleftrightarrow P_{2,3}\\longleftrightarrow P_{3,3}.",
+          "lean": [
+            "KnotLab.SixPort.left_sandwich",
+            "KnotLab.SixPort.right_sandwich"
+          ]
+        },
+        {
+          "id": "bracket-r3-invariance-i06-3",
+          "title": "展开三个交叉的八项",
+          "text": "令 $a=A,b=A^{-1}$，$X=a1+be$，$Y=a1+bf$。按分配律展开 $XYX$，使用 $e^2=\\delta e$ 与 $efe=e$ 后得到下面式子。展开 $YXY$ 只需交换 $e,f$。所有标量处在Laurent环中，非交换的 $ef$ 与 $fe$ 始终分别保留。",
+          "formula": "XYX=a^3 1+(2a^2b+ab^2\\delta+b^3)e+a^2b f+ab^2(ef+fe).",
+          "lean": [
+            "KnotLab.LocalSkein.triple_expansion"
+          ]
+        },
+        {
+          "id": "bracket-r3-invariance-i06-4",
+          "title": "系数消去给出同一局部配对展开",
+          "text": "因为 $ab=1$ 且 $\\delta=-(a^2+b^2)$，回接 $e$ 的系数减去 $a^2b$ 等于 $b(a^2+ab\\delta+b^2)=0$。因此 $XYX=a^3 1+a^2b(e+f)+ab^2(ef+fe)$，它在交换 $e,f$ 后不变，于是等于 $YXY$。交换 $a,b$ 给出全镜像的恒等式。",
+          "formula": "XYX=YXY,\\qquad X^{-1}=b1+ae,\\quad Y^{-1}=b1+af.",
+          "lean": [
+            "KnotLab.SixPort.positive_braid",
+            "KnotLab.SixPort.mirror_braid"
+          ]
+        },
+        {
+          "id": "bracket-r3-invariance-i06-5",
+          "title": "其余合法上下穿型",
+          "text": "RII局部恒等式已证明上式中的逆元公式。对 $XYX=YXY$ 左乘 $Y^{-1}$、右乘 $X^{-1}$，得到第一条混合恒等式；交换 $X,Y$ 得到第二条，再把这两式各自取逆得到后两条。加上全正及全负，共六种情形，恰好对应最高、居中、最低三弧的六种高度次序。“每条弧各压过另一条”的循环上下穿不是合法RIII。三弧的边界端点循环次序为 $a,b,c,a,b,c$；选三个连续端点为上侧，使用保持圆周次序的盘同胚把标准局部盘改画为矩形，盘外用同一边界识别。曲线方向不影响未归一化的局部bracket。",
+          "formula": "\\begin{aligned}XYX^{-1}&=Y^{-1}XY,&X^{-1}YX&=YXY^{-1},\\\\XY^{-1}X^{-1}&=Y^{-1}X^{-1}Y,&X^{-1}Y^{-1}X&=YX^{-1}Y^{-1}.\\end{aligned}",
+          "lean": [
+            "KnotLab.SixPortLayers.heightRank_complete",
+            "KnotLab.SixPortLayers.portExpansion_r3"
+          ]
+        },
+        {
+          "id": "bracket-r3-port-layer-bridge-i07",
+          "title": "实际四端口层到六端口态和的形式接口",
+          "text": "本轮Lean先从原PortDiagram.localState选择真正的A/B匹配层，其四端口伙伴已由localSmoothing_partner证明与端口表一致，A/B指数已由localSmoothing_exponent证明为 $+1,-1$。左右两个相邻槽位的正负交叉逐一识别为 $a1+be$、$b1+ae$ 及 $f$ 版本，因而交叉并非只在新抽象代数中重新命名。这里的符号是标准同向三股辫在固定槽位上的辫生成元符号，不是任意定向Diagram的writhe符号三元组；反转个别股的定向会改变有向交叉符号。六种高度排列决定这一标准层模型的合法符号表：左侧 $+++ ,---,++-,-++,+--,--+$，右侧分别为 $+++ ,---,-++,++-,--+,+--$；循环上下穿的 $+-+,-+-$ 不属于此表。Lean证明实际展开在每一型相等，并经stateTerm的真实内部圈权、全部平滑枚举和整张接缝图的分支语义，得到任意固定三股前后文的闭合态和相等。任意有限六端口外部配对展开也可闭合。这个完整组合接口仍未形式化“任意几何RIII圆盘都可由当前Diagram解析到此对象”的空间桥接，也不是实时RIII证书。",
+          "lean": [
+            "KnotLab.SixPortLayers.portLayer_eq_stateTerms",
+            "KnotLab.SixPortLayers.portExpansion_eq_stateSum",
+            "KnotLab.SixPortLayers.wiredBracket_context_r3"
+          ]
+        },
+        {
+          "id": "bracket-r3-invariance-i06-6",
+          "title": "接回任意相同盘外图",
+          "text": "先固定盘外所有交叉的一个平滑状态。它给六个端点一个固定外部配对以及若干独立圆环。对每个局部配对接入同一个外部并按全部圆环数求值，是对局部配对系数的线性运算，因此相等的局部展开给出相等闭合值。最后再对盘外全部状态按相同权重求和。单圈值为 $1$ 的归一化只使每个最终非空闭合项采用 $\\delta^{k-1}$，不会破坏线性比较。所以两张完整图的 bracket 相同。",
+          "lean": [
+            "KnotLab.SixPortLayers.close_portExpansion_r3",
+            "KnotLab.SixPortLayers.wiredBracket_context_r3"
+          ]
+        }
+      ],
+      "obligations": [
+        "Lean已构造真实六端口配对，从接缝/圈数推出平方和夹心关系；原PortDiagram的A/B层与该对象相连，全部六种合法高度型、任意三股前后文、完整接缝图态和及有限外部配对闭合已证明。",
+        "仍缺任意几何RIII圆盘到此标准六端口对象的完整空间表示，以及与当前Diagram绑定的局部盘合法性和RIII证书可靠性；原完整几何结论保持B。"
+      ],
+      "pitfalls": [
+        "不是任意三个交叉都能执行RIII。必须有隔离的合法局部盘、同一六端口数据和相容的三弧高度次序。"
+      ],
+      "dependencies": [
+        "r2-exterior-closure",
+        "seam-planarity",
+        "state-expansion-order"
+      ],
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.LocalSkein.triple_expansion",
+        "KnotLab.LocalSkein.braid_relation",
+        "KnotLab.LocalSkein.mirror_braid_relation",
+        "KnotLab.LocalSkein.closure_braid_relation",
+        "KnotLab.SixPort.left_square",
+        "KnotLab.SixPort.right_square",
+        "KnotLab.SixPort.left_sandwich",
+        "KnotLab.SixPort.right_sandwich",
+        "KnotLab.SixPort.positive_braid",
+        "KnotLab.SixPort.mirror_braid",
+        "KnotLab.SixPort.close_positive",
+        "KnotLab.SixPort.close_mirror",
+        "KnotLab.SixPortLayers.portLayer_left_positive",
+        "KnotLab.SixPortLayers.portLayer_left_negative",
+        "KnotLab.SixPortLayers.portLayer_right_positive",
+        "KnotLab.SixPortLayers.portLayer_right_negative",
+        "KnotLab.SixPortLayers.portLayer_eq_stateTerms",
+        "KnotLab.SixPortLayers.heightRank_complete",
+        "KnotLab.SixPortLayers.portExpansion_r3",
+        "KnotLab.SixPortLayers.portExpansion_eq_stateSum",
+        "KnotLab.SixPortLayers.wiredBracket_context_r3",
+        "KnotLab.SixPortLayers.close_portExpansion_r3"
+      ],
+      "figureIds": [
+        "reidemeister-moves"
+      ],
+      "statement": "仅在合法RIII局部盘中不同、盘外相同的两张非空平面链环图，bracket相同。"
+    },
+    "jones-topological-invariance": {
+      "naturalComplete": true,
+      "motivation": "bracket本身会因添一个小卷曲而变化，因而不能直接赋给空间纽结。writhe的校正因子恰好补偿这一变化，并保留其他合法变换的相等性。",
+      "strategy": "分别证明平面同痕、RII、RIII和正负RI的保持性，再明确调用Reidemeister定理，把有限图变换结论提升到空间链环的环境同痕不变性。",
+      "proofSteps": [
+        {
+          "id": "jones-topological-invariance-i06-1",
+          "title": "先定义同一约定下的量",
+          "text": "对非空定向链环图 $D$，采用单圈值 $1$、额外圈因子 $\\delta=-A^2-A^{-2}$ 和当前A/B约定定义 $\\langle D\\rangle$。令 $w(D)$ 为所有有向交叉符号之和，定义 $F(D)=(-A^3)^{-w(D)}\\langle D\\rangle$。这个量先属于 $\\mathbb Z[A,A^{-1}]$；变量替换 $A=t^{-1/4}$ 是后续记号变更，不参与局部保持性的证明。"
+        },
+        {
+          "id": "jones-topological-invariance-i06-2",
+          "title": "平面同痕、RII和RIII",
+          "text": "平面同痕给所有交叉和平滑状态一个保持A/B选择与圈数的对应，故 bracket 不变，也不改变交叉符号。RII的两个新增交叉符号相反，所以 writhe 不变；局部二项展开及盘外线性闭合证明 bracket 不变。RIII保持同一三对有向弧的符号，writhe 不变；前条的一般盘外证明给出 bracket 相等。因此三类变化均保持 $F(D)$。",
+          "basis": "bracket-r3-invariance"
+        },
+        {
+          "id": "jones-topological-invariance-i06-3",
+          "title": "正负RI各自抵消",
+          "text": "合法RI添入符号为 $\\varepsilon\\in\\{1,-1\\}$ 的孤立小卷曲时，writhe 增加 $\\varepsilon$，局部两种平滑给 bracket 因子 $-A^{3\\varepsilon}$。故新归一化值为 $(-A^3)^{-(w+\\varepsilon)}(-A^{3\\varepsilon})\\langle D\\rangle=(-A^3)^{-w}\\langle D\\rangle$。对负卷曲利用 $(-A^3)^{-1}=-A^{-3}$，所以两种符号都确实抵消，消去操作则读反向等式。",
+          "formula": "F(D_{\\mathrm{curl}})=(-A^3)^{-(w+\\varepsilon)}(-A^{3\\varepsilon})\\langle D\\rangle=F(D).",
+          "lean": [
+            "KnotLab.ClassicalCourse.positive_curl_normalization",
+            "KnotLab.ClassicalCourse.negative_curl_normalization"
+          ]
+        },
+        {
+          "id": "jones-topological-invariance-i06-4",
+          "title": "准确说明拓扑提升使用的定理",
+          "text": "这里调用的Reidemeister定理为：两张表示定向驯链环的正则图表示环境同痕链环，当且仅当它们由有限个合法RI、RII、RIII及平面同痕连接。沿该有限序列逐步使用前三步，相等性传递得到任意两张图的 $F$ 相同。所以它与正则投影选择无关，定义空间链环的不变量；换元后的Jones多项式同样如此。本页完整给出的是以这条明确经典定理为前提的不变性推导，项目内Reidemeister定理本身仍标记为证明提纲。",
+          "basis": "reidemeister-theorem"
+        }
+      ],
+      "obligations": [
+        "自然证明明确调用Reidemeister定理；该经典定理在本项目仍未完整证明，依赖链未在项目内部闭合。",
+        "Lean只覆盖RI代数补偿、RII相关模块和局部RIII代数恒等式；尚无任意驯链环、所有正则投影与环境同痕的整体形式化定理。"
+      ],
+      "pitfalls": [
+        "两个不同投影恰好算出相同多项式是实验核对，不能替代这里对全部合法变换的证明。",
+        "Jones相同是等价的必要条件，不是一般的充分条件；本结论没有给出完整纽结分类。"
+      ],
+      "dependencies": [
+        "state-expansion-order",
+        "r2-exterior-closure",
+        "bracket-r3-invariance",
+        "curl-normalization",
+        "reidemeister-theorem"
+      ],
+      "leanCoverage": "partial",
+      "leanNames": [
+        "KnotLab.ClassicalCourse.positive_curl_normalization",
+        "KnotLab.ClassicalCourse.negative_curl_normalization",
+        "KnotLab.LocalSkein.braid_relation",
+        "KnotLab.SixPortLayers.wiredBracket_context_r3"
+      ],
+      "figureIds": [
+        "reidemeister-moves"
+      ],
+      "statement": "非空定向链环的writhe归一化bracket在合法RI、RII、RIII与平面同痕下不变，因此给出定向链环的环境同痕不变量。"
+    },
+    "fox-free-cancellation": {
+      "dependencies": [],
+      "statement": "对自由群的有向字，前缀群环公式在任意上下文的相邻逆字母插入/消去下保持，因此给出自由群到$\\mathbb{Z}F$的Fox导数。"
+    },
+    "integer-presentation-abelianization": {
+      "dependencies": [
+        "presentation-universal-property"
+      ],
+      "statement": "有限表示$G=\\langle x_{1},\\ldots ,x_{n}|r_{1},\\ldots ,r_{m}\\rangle$的交换化同构于$\\mathbb{Z}^{n}$对各关系指数向量生成子群取商。"
+    },
+    "unknot-zero-surgery": {
+      "dependencies": [
+        "meridian-filling-sphere"
+      ],
+      "statement": "对标准平凡结$U\\subset S^{3}$，使用首选零链接纬线的0手术流形与$S^{2}\\times S^{1}$同胚。"
+    },
+    "torus-fundamental-group": {
+      "proofSteps": [
+        {
+          "title": "选择满足van Kampen假设的开覆盖",
+          "text": "把环面表示为正方形的对边识别。取 $U$ 为去掉面内一点后的环面，$V$ 为以该点为中心、远离边识别位置的小开圆盘。二者都是开集，覆盖环面且道路连通；交集是穿孔圆盘，道路连通并形变收缩到一个圆。径向将穿孔正方形推到边界，可见 $U$ 形变收缩到两圆楔和。两圆的基本群分别由整数绕数生成，楔点小邻域的开覆盖与van Kampen给出 $\\pi_1(U)=F(\\mu,\\lambda)$。"
+        },
+        {
+          "title": "算清交集的两种像",
+          "text": "在 $V$ 中，交集的圆边界由圆盘填充，故生成元映为单位。在 $U$ 中沿正方形边界追踪，四边依次为 $\\mu,\\lambda,\\mu^{-1},\\lambda^{-1}$；因此同一生成元映为交换子。van Kampen遂给 $\\langle\\mu,\\lambda\\mid\\mu\\lambda\\mu^{-1}\\lambda^{-1}=1\\rangle$，这里没有省略二维胞腔关系的来源。"
+        },
+        {
+          "title": "用双向映射识别整数对",
+          "text": "交换关系允许每个字重排为 $\\mu^m\\lambda^n$。把 $\\mu,\\lambda$ 分别送到 $(1,0),(0,1)$，关系被满足，所以得到到 $\\mathbb Z^2$ 的同态；反向把 $(m,n)$ 送到 $\\mu^m\\lambda^n$，交换性保证它也是同态。两复合在生成元上为恒等，故互逆。",
+          "formula": "\\pi_1(T^2)\\cong\\langle\\mu,\\lambda\\mid[\\mu,\\lambda]\\rangle\\cong\\mathbb Z^2."
+        }
+      ],
+      "statement": "$\\pi _{1}(T^{2})\\cong \\mathbb{Z}^{2}$，正方形边界交换子为唯一二维胞腔关系。"
+    },
+    "reidemeister-theorem": {
+      "naturalComplete": false,
+      "strategy": "证明路线：把环境同痕投影成只有有限个标准奇异时刻的图族，识别三类局部事件；反向逐一构造空间局部同痕。关键一般位置引理尚未在此完整证明。",
+      "proofSteps": [
+        {
+          "title": "先固定对象和相对条件",
+          "text": "对定向驯链环，先选择分段线性或光滑代表和正则投影。给定的环境同痕必须在时间端点保持指定两张图，并持续保留各分支方向。需要证明这些代表和投影选择的改变可由允许的等价吸收；不能把一次普通数值投影直接当作这个存在性证明。"
+        },
+        {
+          "title": "尚缺：相对端点的一般位置与有限事件引理",
+          "text": "所需引理说，可对同痕作任意小的相对端点扰动，使其投影仅在有限个时刻不正则；每个时刻只有一个局部尖点、一对横截投影切触或一个三重点，且没有第四股进入同一小盘。证明须处理紧性、事件局部有限性以及同时发生的高余维退化可被避开。本页尚未给出这一引理的完整横截性或分段线性论证。"
+        },
+        {
+          "title": "尚缺：奇异时刻到局部图变换的完整识别",
+          "text": "在每个标准事件的小盘内，分别应证明前后图是RI、RII或RIII，且盘外数据、边界次序、方向与上下穿均被保留。两个事件之间的图族只给平面同痕。把有限区间拼起来才得到有限图变换序列；不能以“图看起来能移动”代替这个分类。"
+        },
+        {
+          "title": "反向方向及本轮已具备的局部材料",
+          "text": "对每一类合法局部变换，要在小三维球内构造固定边界的嵌入形变，并延拓为固定球外的环境同痕。已有三股显式路径说明一个标准辫形RIII的几何机制；它尚未完成所有局部类型与延拓引理。有限步复合同痕则是最后一步。",
+          "basis": "braid-r3"
+        }
+      ],
+      "dependencies": [
+        "braid-r3"
+      ],
+      "obligations": [
+        "尚缺相对端点的一般位置定理、有限奇异事件分类及全部局部变换的环境同痕延拓；上文是证明路线，不计入完整自然证明。",
+        "Lean尚未建立驯链环、正则投影与一般环境同痕对应的完整对象和定理。"
+      ],
+      "statement": "两幅表示定向驯链环的正则图表示环境同痕的链环，当且仅当它们可由有限个合法RI、RII、RIII及平面同痕连接。"
+    },
+    "burau-alexander-closure": {
+      "naturalComplete": false,
+      "strategy": "证明路线：把辫作用的Fox雅可比识别为本项目未约化Burau矩阵，再从闭包关系推导覆盖链复形与正确的余子式。不能只凭几组多项式相等完成这一识别。",
+      "proofSteps": [
+        {
+          "title": "固定非交换辫作用及矩阵约定",
+          "text": "应先把每个正负辫生成元定义为穿孔盘自由群的实际自同构，核对基点路径、矩阵左右作用和变量 $t$ 的方向。已证明的Burau逆块和三股矩阵辫关系保证相关矩阵代数一致，但不自动证明这些矩阵就是拓扑作用的Fox雅可比。",
+          "basis": "burau-braid-relation"
+        },
+        {
+          "title": "从闭包关系构造真正的覆盖边界",
+          "text": "需要证明闭辫的补空间群及经线无限循环覆盖给出所需关系，再把相应Fox行解释为覆盖的二维胞腔边界。当前只在给定关系字上计算导数；从几何闭包到这些链对象的识别仍须依赖并补齐覆盖链模型。",
+          "basis": "alexander-cover-chain-model"
+        },
+        {
+          "title": "核对固定向量与余子式比例",
+          "text": "未约化矩阵有固定全一列向量，所以整块 $I-B$ 行列式为零。要证明第一主余子式代表Alexander单位类，还必须识别正确的边界核基、可能的左右特征向量及单位因子，并单独处理多分支和零多项式。约化Burau公式带有比例因子，不能不经推导搬到这里。"
+        },
+        {
+          "title": "待完成的闭包独立性",
+          "text": "最后需要证明所得模或单位类与选择的辫表示相容，或通过已识别的拓扑Alexander对象得到独立性。有限预设的Fox/Burau对照仅作回归证据，不填补上述几何与链复形步骤。"
+        }
+      ],
+      "dependencies": [
+        "burau-inverse-block",
+        "burau-braid-relation",
+        "alexander-cover-chain-model"
+      ],
+      "obligations": [
+        "尚缺穿孔盘群作用与当前矩阵约定的严格对应、闭包覆盖链复形识别及第一主余子式比例的完整证明。",
+        "上文为证明路线；现有矩阵关系和有限算例不能升级为完整自然证明或Lean拓扑证明。"
+      ],
+      "statement": "按项目未约化Burau约定，合法闭辫的$I-B$第一主余子式给出相应一元Alexander单位类，须按分支数使用适当归一化。"
+    },
+    "seifert-alexander-formula": {
+      "naturalComplete": false,
+      "strategy": "证明路线：沿真实Seifert曲面切开结外部，按整数层拼出无限循环覆盖；两侧推离的同调映射之差给出 Seifert 矩阵关系。",
+      "proofSteps": [
+        {
+          "title": "必须从真实曲面和推离开始",
+          "text": "取连通定向Seifert曲面 $F$ 及其整数一维同调基，按固定法向方向定义正推离的链接配对 $S$。圈带算法能给出一张具体曲面和循环基，但任意整数矩阵不能在没有几何构造的情况下被称为此结的Seifert矩阵。"
+        },
+        {
+          "title": "尚缺：切开空间与覆盖的链模型",
+          "text": "应严格构造沿 $F$ 的双侧领圈切开的空间，把每层正侧与下一层负侧粘接，并证明所得空间是经线指数核对应的无限循环覆盖。随后需证明相关同调的生成元、正合列及边界映射，不可仅画一列重复曲面便宣告得到了Alexander模。"
+        },
+        {
+          "title": "尚缺：两个推离映射的矩阵",
+          "text": "在相容整数基下，需用代数链接数逐项证明两侧映射分别由 $S$ 与 $S^{\\mathsf T}$ 表示，而甲板平移贡献乘子 $t$。只有这一步完成后，关系矩阵才能识别为 $S-tS^{\\mathsf T}$。符号及转置取决于法向和基的约定，必须与当前公式逐项核对。"
+        },
+        {
+          "title": "从模呈示到多项式单位类",
+          "text": "还需证明该有限方阵呈示确实计算结的Alexander模之阶，并解释改变同调基或稳定化只改变允许的单位类。这一步完成后才有 $\\Delta_K(t)\\doteq\\det(S-tS^{\\mathsf T})$。本页保留这条目标公式，未把上述待证几何识别当作已完成。"
+        }
+      ],
+      "dependencies": [
+        "covering-space-classification",
+        "regular-cover-deck-group",
+        "seifert-circle-band-euler"
+      ],
+      "obligations": [
+        "尚缺切开Seifert曲面的覆盖构造、两侧推离同调映射及Alexander模呈示的完整本地证明。",
+        "Lean的任意矩阵互反恒等式不覆盖Seifert矩阵的几何来源及其Alexander解释。"
+      ],
+      "statement": "若$S$是定向单结的一张属$g$ Seifert曲面在整数同调基下的Seifert矩阵，则$\\operatorname{det}(S-tS^{T})$代表该结的Alexander单位类。"
+    },
+    "alexander-knot-symmetry": {
+      "naturalComplete": false,
+      "strategy": "证明路线：在Seifert公式的拓扑识别完成后，用偶数阶行列式互反与曲面交叉配对的幺模性，最后确定中心和符号。",
+      "proofSteps": [
+        {
+          "title": "先保留未完成的拓扑输入",
+          "text": "设 $F$ 是单结的属 $g$ Seifert曲面。若已证明其实际Seifert矩阵 $S$ 给出 $\\Delta_K(t)\\doteq\\det(S-tS^{\\mathsf T})$，则可以应用下面的代数论证。该Seifert公式在本项目仍为D，不能以一个任意输入矩阵替代它。",
+          "basis": "seifert-alexander-formula"
+        },
+        {
+          "title": "互反的代数部分已有精确证明",
+          "text": "$S$ 的阶数为 $2g$。任意矩阵的互反恒等式给 $\\det(S-tS^{\\mathsf T})=t^{2g}\\det(S-t^{-1}S^{\\mathsf T})$，所以乘 $t^{-g}$ 后成为关于 $t\\leftrightarrow t^{-1}$ 对称的Laurent代表。这一代数步骤已具备完整自然论证与Lean证明。",
+          "basis": "seifert-determinant-reciprocity"
+        },
+        {
+          "title": "尚缺：在1处取值的几何识别",
+          "text": "还须证明真实曲面的 $S-S^{\\mathsf T}$ 是整数交叉配对，并构造一组辛基，使其矩阵由 $\\begin{pmatrix}0&1\\\\-1&0\\end{pmatrix}$ 组成，从而行列式为 $1$。本页尚未完整给出推离差等于交数与辛基存在的几何证明。该步骤补齐后，代入 $t=1$ 便给单位类取值 $\\pm1$，再唯一选择使值为 $1$ 的符号。"
+        }
+      ],
+      "dependencies": [
+        "seifert-alexander-formula",
+        "seifert-determinant-reciprocity",
+        "laurent-integer-units"
+      ],
+      "obligations": [
+        "尚缺Seifert公式，以及真实Seifert配对反对称化等于曲面整数交叉配对、辛基与幺模性的完整本地论证。",
+        "已完成的任意矩阵互反步骤只覆盖证明的一部分；本条仍不计入完整自然证明。"
+      ],
+      "statement": "单结Alexander单位类有互反代表且在$t=1$取值$\\pm 1$；因而存在对称且$\\Delta (1)=1$的代表。"
+    },
+    "wirtinger-redundant-relation": {
+      "naturalComplete": true,
+      "strategy": "在切平面删除每个小交叉盘，用连接树把穿孔盘切开；其边界给每条交叉关系恰出现一次的共轭乘积。外边界在上方补空间收缩，从而可解出任意一条关系。",
+      "proofSteps": [
+        {
+          "id": "wirtinger-redundant-relation-i07-1",
+          "title": "继续使用同一个几何模型和自由基",
+          "text": "采用Wirtinger证明的切平面、上方平凡弧系补空间 $U$ 和自由经线基 $x_1,\\ldots,x_n$，其中 $n>0$。在大切平面盘内部，每个小盘 $D_c$ 围住对应下穿杯的两个切点；各盘互不相交。记 $Q$ 为大盘删除全部 $D_c$ 内部后得到的连通穿孔盘。选择外边界基点 $*$，并选一棵嵌入 $Q$ 的树连接 $*$ 与每条内边界；给树的边作微小平行推开，得到内部不交的须 $\\beta_c$。",
+          "basis": "wirtinger-presentation"
+        },
+        {
+          "id": "wirtinger-redundant-relation-i07-2",
+          "title": "穿孔盘给出一条逐因子身份",
+          "text": "沿这些须切开 $Q$ 后得到一个盘。绕这个盘的定向边界走一周，每条须以两个相反方向出现一次，每条内边界出现一次，外边界出现一次。将每对须写成去程和回程，并按这次边界遍历的实际顺序排列交叉，便得到 $\\prod_c\\beta_c\\gamma_c^{\\sigma_c}\\beta_c^{-1}=\\gamma_\\infty$；这里 $\\gamma_c$ 为内边界的一种固定定向，$\\sigma_c\\in\\{1,-1\\}$ 由边界诱导方向确定。该式在 $\\pi_1(Q,*)$ 中成立，因为切开后的整条盘边界可缩。每条 $\\gamma_c$ 恰出现一次，且没有额外未标出的边界因子。"
+        },
+        {
+          "id": "wirtinger-redundant-relation-i07-3",
+          "title": "外边界在上方补空间中确实零伦",
+          "text": "把 $\\gamma_\\infty$ 选在整个结投影之外。沿这个外圆周竖直上推到高度 $H$，其中 $H$ 高于全部上方弧；上推的圆柱避开结，因为其投影在全部结投影外。在平面 $z=H$ 的圆盘内收缩上推后的圆周，该圆盘也完全避开结。取足够大的外球并沿外领圈完成上述同伦，故 $\\gamma_\\infty=1$ 于 $\\pi_1(U)$。这一步在上方自由群中成立，不能只在已经施加全部交叉关系的结群里验证。"
+        },
+        {
+          "id": "wirtinger-redundant-relation-i07-4",
+          "title": "把身份写成指定交叉字的正规后果",
+          "text": "Wirtinger证明已逐交叉说明，$i(\\gamma_c)$ 是 $r_c$ 或其逆的共轭。把那个局部起点改变的路径接到 $\\beta_c$ 上，再用上方桥圆盘自由基读取其唯一约化字，得到明确构造的 $q_c\\in F(x_1,\\ldots,x_n)$；方向记录为 $\\tau_c=\\pm1$。于是上一身份在施加任何交叉关系之前就是 $\\prod_c q_c r_c^{\\tau_c}q_c^{-1}=1$。这些 $q_c$ 由给定平面连接树和切面穿越得到，存在性不依赖待证冗余，也不需要为所有图预写同一个数值字。",
+          "formula": "\\prod_{c\\ \\text{按切盘边界顺序}}q_c r_c^{\\tau_c}q_c^{-1}=1\\quad\\text{于自由群 }F(x_1,\\ldots,x_n)."
+        },
+        {
+          "id": "wirtinger-redundant-relation-i07-5",
+          "title": "可删去任意指定的一条，而非只某个特例",
+          "text": "固定 $c_0$，记 $N$ 为其余关系的正规闭包。把上述身份投到 $F/N$；除了 $q_{c_0}r_{c_0}^{\\tau_{c_0}}q_{c_0}^{-1}$，其余因子都为单位。因此这一因子也为单位，解共轭并在必要时取逆得 $r_{c_0}\\in N$。故全部关系的正规闭包与其余关系的正规闭包相等；同一个生成元映射诱导两个呈示群互逆的恒等同构。$n=1$ 时“其余”为空，身份说明唯一关系在自由群中已为单位，结论仍成立。",
+          "basis": "presentation-universal-property"
+        },
+        {
+          "id": "wirtinger-redundant-relation-i07-6",
+          "title": "说明用于Alexander计算时保留哪些数据",
+          "text": "删关系时保留同一生成元、同一经线指数同态及所有未删关系的定向字；呈示复形只删去对应二胞腔。对被删关系的上述正规后果身份作Fox微分并交换化，因每个关系交换化为 $1$，共轭导数中的附加项消去，得到被删Fox行是保留行的 $\\Lambda$ 线性组合。因而保留的行给同一个边界像；这一步也可直接应用项目中一般正规后果的Fox线性组合定理。本结论不声称任意矩阵都能任删一行，也不单凭它证明Alexander所有余子式的拓扑识别；后者还需覆盖链模型和阶理想。"
+        }
+      ],
+      "dependencies": [
+        "wirtinger-presentation",
+        "presentation-universal-property",
+        "fox-relator-consequence"
+      ],
+      "obligations": [
+        "完整自然语言论证已给出；覆盖空间、补空间及相容作用的完整 Lean 对象与证明尚未实现。"
+      ],
+      "leanCoverage": "none",
+      "leanNames": [],
+      "courseProof": false,
+      "motivation": "删去一条交叉关系的依据不是Fox矩阵恰好出现线性相关，而是所有几何交叉关系之间的一条真实自由群身份。",
+      "references": [
+        {
+          "sourceId": "cha-knot-theory-ch10-2026",
+          "locator": "Chapter 10: The knot group；Wirtinger presentation定理、证明及任一关系冗余的穿孔盘证明",
+          "supports": "上半空间自由群、交叉关系及穿孔盘边界身份的原始课程论证；本项目补出开覆盖、核和精确符号。"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Theorem 8.4.4及证明，印刷 pp.125–126",
+          "supports": "补空间自由生成元及交叉附着关系的几何来源。作者对图的镜像说明须单独核对；本项目符号由坐标截面重新推导。"
+        }
+      ],
+      "pitfalls": [
+        "“关系在结群中等于1”对每条关系都成立，却不能证明冗余；需要它在其余关系的正规闭包中。",
+        "这里固定真实平面图的交叉胞腔。对别的呈示任删一行、或任意改弧方向而不改指数同态，都不受此定理保证。"
+      ],
+      "figureIds": [
+        "meridian-handle-change"
+      ],
+      "statement": "带交叉的连通单结图的标准Wirtinger表示可删去一条冗余交叉关系而不改变群；Alexander删行列的应用须保持相同胞腔数据。"
+    },
+    "covering-space-classification": {
+      "naturalComplete": true,
+      "strategy": "用起于基点的路径对给定子群取等价类；局部无本质环路邻域提供片层；路径和同伦提升识别基本群像；改变纤维基点给出共轭。",
+      "proofSteps": [
+        {
+          "id": "covering-space-classification-i07-1",
+          "title": "先固定乘法和可用的好邻域",
+          "text": "记 $G=\\pi_1(X,x_0)$，乘积 $\\alpha\\beta$ 表示先走 $\\alpha$ 再走 $\\beta$。称开集 $U$ 为好邻域，是指它道路连通，且其任一基点的环路进入 $X$ 后都零伦。半局部单连通先给出一个在 $X$ 中杀掉环路的邻域；局部道路连通允许在它内部、并在任意指定开邻域内部，选一个道路连通开集。更换 $U$ 内基点只共轭基本群像，故仍然零。于是好邻域组成 $X$ 的基；道路连通则保证从 $x_0$ 可走到每个点。"
+        },
+        {
+          "id": "covering-space-classification-i07-2",
+          "title": "由子群定义实际的点集",
+          "text": "给定 $H\\leq G$，取所有从 $x_0$ 出发的路径，规定 $\\alpha\\sim_H\\beta$ 当且仅当二者终点相同且 $[\\alpha\\beta^{-1}]\\in H$。常值、逆元和乘积封闭分别给自反、对称、传递性，其中传递性用 $[\\alpha\\beta^{-1}][\\beta\\gamma^{-1}]=[\\alpha\\gamma^{-1}]$。端点固定同伦不改变等价类。记所得集合为 $X_H$，点写作 $\\langle\\alpha\\rangle$，投影 $p_H\\langle\\alpha\\rangle=\\alpha(1)$，指定基点是常路径类。"
+        },
+        {
+          "id": "covering-space-classification-i07-3",
+          "title": "为每个路径类造一张片层",
+          "text": "若 $\\alpha(1)\\in U$ 且 $U$ 好，令 $U_\\alpha$ 由全部 $\\langle\\alpha\\eta\\rangle$ 组成，其中 $\\eta$ 从 $\\alpha(1)$ 出发且留在 $U$。$U$ 道路连通给投影满射到 $U$。同端点的两条 $\\eta,\\eta^{\\prime}$ 在 $U$ 内组成环路，故 $\\alpha\\eta(\\eta^{\\prime})^{-1}\\alpha^{-1}$ 在 $X$ 中零伦；所以投影在 $U_\\alpha$ 上单射。若换用等价的 $\\alpha^{\\prime}$，接上同一尾路径后，差环路仍是原来的 $\\alpha(\\alpha^{\\prime})^{-1}$，故片层不变。"
+        },
+        {
+          "id": "covering-space-classification-i07-4",
+          "title": "片层确实组成拓扑基，且给出覆盖",
+          "text": "若 $\\langle\\beta\\rangle\\in U_\\alpha$，用 $U$ 中到达该点的路径及其逆可得 $U_\\beta=U_\\alpha$。两个位于同一 $U$ 上方的片层只要相交便相同。若一个点同时在 $U_\\alpha,V_\\gamma$ 中，在其投影处取好邻域 $W\\subset U\\cap V$；以该点的任一路径代表 $\\beta$ 作 $W_\\beta$，它包含此点且包含于两个片层。因此这些集合为基，定义 $X_H$ 的拓扑。投影在每个片层上已双射；片层内部较小好邻域正好对应 $U$ 的拓扑基，所以此双射及其逆连续。全部 $p_H^{-1}(U)$ 被这些互不相交的片层穷尽；$p_H$ 是覆盖映射。"
+        },
+        {
+          "id": "covering-space-classification-i07-5",
+          "title": "建成的覆盖是道路连通的",
+          "text": "对于路径 $\\alpha$，令 $\\alpha_t$ 为从 $0$ 走到 $t$ 的前段，重参数化到单位区间。映射 $t\\mapsto\\langle\\alpha_t\\rangle$ 从常路径类走到 $\\langle\\alpha\\rangle$。为证明连续，在任一时刻附近取好邻域 $U$ 包含相邻一小段 $\\alpha$；这一小段的像全部留在同一片层，且该片层的投影同胚把候选提升变回原连续路径。对端点用单侧区间同理。于是每点可从基点到达，且这是 $\\alpha$ 的一个提升。"
+        },
+        {
+          "id": "covering-space-classification-i07-6",
+          "title": "说明一般覆盖的路径及同伦提升，不循环引用分类",
+          "text": "对任意覆盖 $q:Y\\to X$，给定起点，把基路径的紧区间分成有限小段，使每段落入一个均匀覆盖开集。在首段取包含起点的片层逆映射，以终点决定下一片层，逐段粘合得到唯一提升。唯一性还可由“两个提升相同的时刻集合既开又闭”得到。对端点固定的路径同伦，用紧正方形的有限网格，使每个小矩形的像落在一个均匀覆盖开集：从已指定的底边/相邻边所在片层延拓整个小矩形；边上两种延拓由路径提升唯一性相同，逐格得到连续提升。常值侧边的提升为常值，故同伦的两条路径提升有相同终点。特别地，覆盖所诱导的 $q_*$ 单射：若投影环路零伦，提升这个零伦就使原环路零伦。"
+        },
+        {
+          "id": "covering-space-classification-i07-7",
+          "title": "精确识别所构造覆盖的子群",
+          "text": "上一段与显式前段提升表明，基环路 $\\alpha$ 从指定覆盖基点提升后闭合，当且仅当 $\\langle\\alpha\\rangle$ 是常路径类，也即 $[\\alpha]\\in H$。任意覆盖环路投影属于这一集合；反之每个这样的基环路有闭提升。因此 $(p_H)_*\\pi_1(X_H)=H$，且诱导映射由上一段为单射。这证明每个子群确实由所需带基点道路连通覆盖实现。"
+        },
+        {
+          "id": "covering-space-classification-i07-8",
+          "title": "任意给定覆盖与路径类模型的双向同构",
+          "text": "给定道路连通带基点覆盖 $(Y,y_0)\\to(X,x_0)$，令 $H=q_*\\pi_1(Y,y_0)$。定义 $\\Phi\\langle\\alpha\\rangle$ 为 $\\alpha$ 从 $y_0$ 出发的提升终点。两条提升终点相同，当且仅当 $\\alpha\\beta^{-1}$ 有从 $y_0$ 出发的闭提升，当且仅当它的类属于 $H$；故 $\\Phi$ 良定义且单射。$Y$ 道路连通，任一点都由某条从 $y_0$ 出发的路径到达，投影该路径证明满射。对同时属于好邻域基且均匀覆盖的开集 $U$，$\\Phi$ 在每张 $U_\\alpha$ 上就是两个投影同胚的复合；故 $\\Phi$ 和逆都连续，且保持投影及基点。两个基点保持覆盖同构若存在，都必须把路径提升送到同一起点的提升，由唯一性确定；因此子群相同当且仅当带基点覆盖同构。"
+        },
+        {
+          "id": "covering-space-classification-i07-9",
+          "title": "忘记基点，恰好产生共轭类",
+          "text": "在同一覆盖的 $x_0$ 纤维中另选 $y_1$，取从 $y_0$ 到 $y_1$ 的路径，其投影代表 $g\\in G$。若新基点子群为 $H_1$，先沿这条路径、再走新基点环路、最后返回，得到 $H=gH_1g^{-1}$，即 $H_1=g^{-1}Hg$。反过来任意 $g$ 都可从 $y_0$ 提升到某个 $y_1$，产生这一共轭。无基点覆盖同构把指定基点送到某个纤维点，因此其子群必共轭；若子群共轭，先在同一覆盖中这样换基点，再应用上一段的带基点分类便得到无基点同构。两个方向都成立。",
+          "formula": "\\{\\text{带基点道路连通覆盖}\\}/\\cong\\ \\longleftrightarrow\\ \\{H\\leq\\pi_1(X,x_0)\\}."
+        }
+      ],
+      "dependencies": [],
+      "obligations": [
+        "完整自然语言论证已给出；覆盖空间、补空间及相容作用的完整 Lean 对象与证明尚未实现。"
+      ],
+      "leanCoverage": "none",
+      "leanNames": [],
+      "courseProof": false,
+      "motivation": "给定一个子群并不等于已经有一个覆盖。本条实际建造覆盖的点、开集和投影，再证明所有已有覆盖都由这个构造得到。",
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "Chapter 1, §1.3，印刷 pp.64–68；路径类覆盖构造、Proposition 1.36、Theorem 1.38",
+          "supports": "覆盖分类的假设、路径片层及基点/共轭对应；下文为项目独立中文构造与逐步核验。"
+        }
+      ],
+      "pitfalls": [
+        "半局部单连通保证本构造的好邻域；给定覆盖的路径提升本身不需要这个额外假设。",
+        "本条不把同构覆盖与任意局部同胚混为一谈；覆盖要求整个开集原像分解为片层。"
+      ],
+      "figureIds": [
+        "cyclic-cover"
+      ],
+      "statement": "若$X$道路连通、局部道路连通且半局部单连通，带基点的道路连通覆盖同构类与$\\pi _{1}(X,x_{0})$的子群一一对应；忘记覆盖基点后对应子群的共轭类。"
+    },
+    "abelianized-fox-generator-rules": {
+      "statement": "单位字的导数为零；$D_{j}(x_{i})=\\delta _{ij}$，$D_{j}(x_{i}^{-1})=-u\\delta _{ij}$。重复生成元仍按相等关系确定同一列。"
+    },
+    "abelianized-fox-product-rule": {
+      "statement": "对任意 $g,h\\in$FreeGroup $\\alpha$，有 $D_{j}(gh)=D_{j}(g)+e(g)D_{j}(h)$，其中 $e$ 是每个经线送到$t$的乘法评价。"
+    },
+    "abelianized-fox-free-cancellation": {
+      "statement": "在任意字的任意位置插入或删除 $aa^{-1}$，同时保持评价$e$与所有$D_{j}$的值；对$x^{-1}x$也成立。"
+    },
+    "fox-free-group-descent": {
+      "statement": "若两个有向字表示同一个自由群元素，它们对每个生成元的交换化Fox导数相同；因此定义了FreeGroup $\\alpha \\to R$上的单值函数$D_{j}$。"
+    },
+    "abelianized-fox-inverse-rule": {
+      "statement": "对任意自由群元素$g$，有 $D_{j}(g^{-1})=-e(g^{-1})D_{j}(g)$。"
+    },
+    "abelianized-fox-fundamental-identity": {
+      "statement": "生成元类型$\\alpha$有限时，任意$g\\in$FreeGroup $\\alpha$满足$\\Sigma _{j}D_{j}(g)(t-1)=e(g)-1$。"
+    },
+    "fox-row-sum-zero": {
+      "statement": "对有限生成元集和任意$o,a,b$（允许重合），行$(1-s)e_{o}+s e_{a}-e_{\\beta }$的所有列相加为0。",
+      "pitfalls": [
+        "旧陈述中的 $\\beta$ 是第三个生成元标签 $b$ 的排版写法，本文明确取 $\\beta=b$；因此该项为 $-e_b$，与公式及Lean实际类型一致。这是符号澄清，没有增加独立标签或改变原命题。"
+      ]
+    },
+    "smoothing-state-count": {
+      "statement": "含$n$个带编号交叉的图，每处独立选$A$或$B$，完整状态集合与Fin $n\\to$Bool双射，故其基数为$2^{n}$。"
+    },
+    "opposite-port-involution": {
+      "statement": "对$p\\in \\mathbb{Z}/4\\mathbb{Z}$，$opp(p)=p+2$不等于$p$，并且$opp(opp(p))=p$。"
+    },
+    "crossing-determinant-identity": {
+      "statement": "$d(v,w)=v_{1}w_{2}-v_{2}w_{1}$满足$d(w,v)=-d(v,w)$、$d(-v,w)=-d(v,w)$、$d(-v,-w)=d(v,w)$。"
+    },
+    "ri-normalization-compensation": {
+      "statement": "设$N(w)=(-A^{3})^{-w}$，$w$为任意整数，$P$为任意整数Laurent多项式。则$N(w+1)(-A^{3}P)=N(w)P$且$N(w-1)(-A^{-3}P)=N(w)P$。"
+    },
+    "burau-braid-relation": {
+      "statement": "在任意交换环中，将正Burau块分别嵌入坐标(1,2)与(2,3)得到$B_{1},B_{2}$，则$B_{1}B_{2}B_{1}=B_{2}B_{1}B_{2}$。"
+    },
+    "seifert-determinant-reciprocity": {
+      "statement": "有限$n$阶矩阵$S$和互逆$t,u$满足 $\\operatorname{det}(S-tS^{T})=(-t)^{n}\\operatorname{det}(S-uS^{T})$。"
+    },
+    "smith-cokernel-decomposition": {
+      "statement": "若$U,V$为整数幺模矩阵且$UAV=\\operatorname{diag}(d_{1},\\ldots ,d_{r},0,\\ldots ,0)$，则$\\operatorname{coker} A\\cong \\mathbb{Z}^{n-r}\\oplus \\oplus _{i}\\mathbb{Z}/d_{i}$。"
+    },
+    "primitive-torus-embedding": {
+      "statement": "对非零整数对$(p,q)$，$s\\mapsto (ps,qs) \\operatorname{mod}\\mathbb{Z}^{2}$从$\\mathbb{R}/\\mathbb{Z}$到$T^{2}$为嵌入当且仅当$\\operatorname{gcd}(|p|,|q|)=1$。"
+    },
+    "solid-torus-fundamental-group": {
+      "statement": "$D^{2}\\times S^{1}$形变收缩到核心圆；其基本群为$\\mathbb{Z}$，边界经线映为单位。"
+    },
+    "invariant-separation": {
+      "statement": "若关系rel保持函数$I$的值，则$I(x)\\ne I(y)$蕴含$\\neg rel(x,y)$。"
+    },
+    "dehn-surgery-homology": {
+      "statement": "若 $K\\subset S^{3}$ 为定向驯结，$p,q$ 互素，则 $H_{1}(M_{p/q}(K);\\mathbb{Z})\\cong \\mathbb{Z}/p\\mathbb{Z}$，$p=0$时为$\\mathbb{Z}$。"
+    },
+    "trefoil-fox-cofactor": {
+      "statement": "对当前三叶图实际弧标签，删末行列的Fox矩阵为$\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，其行列式为$1-t+t^{2}$；乘$t^{-1}$得到$t^{-1}-1+t$。"
+    },
+    "figure-eight-fox-cofactor": {
+      "statement": "对当前八字图的实际弧标签，删末行列矩阵为$\\begin{pmatrix}-1&t&1-t\\\\0&-1&t^{-1}\\\\1-t&0&-1\\end{pmatrix}$；其行列式为$1-3t+t^{2}$，乘$-t^{-1}$得到$3-t-t^{-1}$。"
+    },
+    "meridian-filling-sphere": {
+      "statement": "对$S^{3}$中任意驯结$K$，沿经线斜率(1,0)的Dehn填充得到与原$S^{3}$同胚的流形。"
+    },
+    "trefoil-bracket-instance": {
+      "statement": "三叶结八态 Laurent 合并：只对给定输入断言这条计算结果，不能代替一般算法正确性。"
+    },
+    "trefoil-jones-instance": {
+      "statement": "三叶结 writhe 归一化：只对给定输入断言这条计算结果，不能代替一般算法正确性。"
+    },
+    "trefoil-alexander-instance": {
+      "statement": "三叶结余子式实例：只对给定输入断言这条计算结果，不能代替一般算法正确性。"
+    },
+    "hopf-smith-instance": {
+      "statement": "Hopf 标架(2,2)的 Smith 与余核：只对给定输入断言这条计算结果，不能代替一般算法正确性。"
+    },
+    "seifert-circle-band-euler": {
+      "statement": "设一个有效有向链环图按标准 Seifert 圈盘扭带构造得到可定向曲面 $F$。对一个连通块，若有 $s$ 个盘、$c$ 条带及 $b$ 条边界分支，则 $\\chi(F)=s-c$；其亏格 $g$ 满足 $2g=2-b-s+c$。圈带关联图的循环秩为 $c-s+1=2g+b-1$。此 $g$ 是这一构造曲面的亏格。"
+    },
+    "fox-certificate-soundness": {
+      "statement": "若现行 Lean 检查器接受证书 $c$，则其提交矩阵在 $\\mathbb Z[t,t^{-1}]$ 中的值逐格等于提交关系字的自由群级交换化 Fox 导数；其提交余子式为规范删末行末列所得矩阵；原式等于该矩阵的 Mathlib 行列式；规范式等于原式乘以提交的单位 $st^k$，其中 $s\\in\\{1,-1\\}$。结论以提交字列表为对象，不断言几何纽结或完整 Alexander 拓扑识别。此外，每个实际有向弧地址和交叉端口地址在提交的归属列表中具有唯一的归属标号。"
+    },
+    "trefoil-presentation-equivalence": {
+      "statement": "两个实际呈示群 $G_3=\\langle x,y,z\\mid x=yzy^{-1},\\ z=xyx^{-1},\\ y=zxz^{-1}\\rangle$ 与 $G_2=\\langle X,Y\\mid XYX=YXY\\rangle$ 存在具体群同构 $\\Phi$，满足 $x\\mapsto X$、$y\\mapsto Y$、$z\\mapsto XYX^{-1}$，其逆把 $X,Y$ 分别送到 $x,y$。本条只陈述这两个正规商的代数同构。"
+    }
+  },
+  "supplemental": [
+    {
+      "id": "abelianized-fox-generator-rules",
+      "name": "交换化 Fox 导数的生成元公式",
+      "english": "Abelianized Fox derivatives of letters",
+      "domain": "Fox 与 Alexander",
+      "statement": "单位字的导数为零；$D_{j}(x_{i})=\\delta _{ij}$，$D_{j}(x_{i}^{-1})=-u\\delta _{ij}$。重复生成元仍按相等关系确定同一列。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。",
+        "$D_{j}$ 是按有向字的前缀乘积定义、随后下降到 Mathlib.FreeGroup $\\alpha$ 的交换化 Fox 导数。"
+      ],
+      "proofSteps": [
+        {
+          "id": "abelianized-fox-generator-rules-step-1",
+          "title": "确定空字的导数",
+          "text": "空字没有字母位置，因此前缀贡献的有限和为空和，等于0。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_nil"
+          ]
+        },
+        {
+          "id": "abelianized-fox-generator-rules-step-2",
+          "title": "读一个正字母",
+          "text": "唯一前缀是空字，取值1。仅在 $i=j$ 时贡献1，其余列贡献0。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_positive"
+          ]
+        },
+        {
+          "id": "abelianized-fox-generator-rules-step-3",
+          "title": "读一个负字母",
+          "text": "逆字母规则先将前缀乘上它的像$u$，再取负号，所以唯一非零贡献是$-u$。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_negative"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.derivative_nil",
+        "KnotLab.FoxDerivative.derivative_positive",
+        "KnotLab.FoxDerivative.derivative_negative"
+      ],
+      "dependencies": [],
+      "formula": "D_j(x_i)=\\delta_{ij},\\quad D_j(x_i^{-1})=-t^{-1}\\delta_{ij}",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "对 $xy^{-1}$，$x$列为1，$y$列为$-tu=-1$；负字母处的前缀是$t$。",
+      "references": []
+    },
+    {
+      "id": "abelianized-fox-product-rule",
+      "name": "交换化 Fox 乘积规则（自由群级）",
+      "english": "Abelianized Fox product rule on FreeGroup",
+      "domain": "Fox 与 Alexander",
+      "statement": "对任意 $g,h\\in$FreeGroup $\\alpha$，有 $D_{j}(gh)=D_{j}(g)+e(g)D_{j}(h)$，其中 $e$ 是每个经线送到$t$的乘法评价。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。",
+        "$D_{j}$ 是按有向字的前缀乘积定义、随后下降到 Mathlib.FreeGroup $\\alpha$ 的交换化 Fox 导数。"
+      ],
+      "proofSteps": [
+        {
+          "id": "abelianized-fox-product-rule-step-1",
+          "title": "先证明字的评价相乘",
+          "text": "对左侧字长度归纳。空字给1；首字母提出后，由乘法结合律把剩余评价的归纳式接回，得到 $e(vw)=e(v)e(w)$。",
+          "lean": [
+            "KnotLab.FoxDerivative.value_append"
+          ]
+        },
+        {
+          "id": "abelianized-fox-product-rule-step-2",
+          "title": "按字母位置分成前后两段",
+          "text": "前半段贡献不变；后半段每个前缀都在原前缀前多了$v$，故所有后半段贡献共同左乘$e(v)$。等价地对$v$递归，用分配律组织首字母和尾字。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_append"
+          ]
+        },
+        {
+          "id": "abelianized-fox-product-rule-step-3",
+          "title": "下降到真正的自由群",
+          "text": "导数已对相邻逆字母消去保持，因此可对 Mathlib.FreeGroup 的商代表取值。用商归纳选择$v,w$的字代表，将前一等式送到商，即得任意群元素的公式。",
+          "lean": [
+            "KnotLab.FoxDerivative.groupDerivative_mul"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.value_append",
+        "KnotLab.FoxDerivative.derivative_append",
+        "KnotLab.FoxDerivative.groupDerivative_mul"
+      ],
+      "dependencies": [
+        "abelianized-fox-generator-rules",
+        "fox-free-group-descent"
+      ],
+      "formula": "D_j(gh)=D_j(g)+e(g)D_j(h)",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "$D_x(xyx^{-1})=1-t$；它来自第1位的1与第3位的$-t$，而不是普通交换多项式微分。",
+      "references": []
+    },
+    {
+      "id": "abelianized-fox-free-cancellation",
+      "name": "交换化 Fox 导数在自由消去下不变",
+      "english": "Invariance under free cancellation",
+      "domain": "Fox 与 Alexander",
+      "statement": "在任意字的任意位置插入或删除 $aa^{-1}$，同时保持评价$e$与所有$D_{j}$的值；对$x^{-1}x$也成立。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。",
+        "$D_{j}$ 是按有向字的前缀乘积定义、随后下降到 Mathlib.FreeGroup $\\alpha$ 的交换化 Fox 导数。"
+      ],
+      "proofSteps": [
+        {
+          "id": "abelianized-fox-free-cancellation-step-1",
+          "title": "检查消去对的评价",
+          "text": "正负像相乘是$tu=1$；反序像相乘ut也为1，使用$R$交换。",
+          "lean": [
+            "KnotLab.FoxDerivative.inverse_letter_value"
+          ]
+        },
+        {
+          "id": "abelianized-fox-free-cancellation-step-2",
+          "title": "检查两次贡献抵消",
+          "text": "若$a=x_{i}$，两个贡献为$\\delta _{ij}+t(-u\\delta _{ij})=0$；若$a=x_{i}^{-1}$，贡献为$-u\\delta _{ij}+u\\delta _{ij}=0$。后缀前缀评价多乘1，因此后续项不变。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_cancel"
+          ]
+        },
+        {
+          "id": "abelianized-fox-free-cancellation-step-3",
+          "title": "放回任意上下文",
+          "text": "将整个字写成$v\\cdot aa^{-1}\\cdot w$。用字级乘积规则展开$v$，消去后的尾部导数相同；前部贡献$D(v)$与乘子$e(v)$保持，故任意位置成立。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_cancel_context"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.inverse_letter_value",
+        "KnotLab.FoxDerivative.value_cancel",
+        "KnotLab.FoxDerivative.derivative_cancel",
+        "KnotLab.FoxDerivative.derivative_cancel_context"
+      ],
+      "dependencies": [
+        "abelianized-fox-generator-rules"
+      ],
+      "formula": "D_j(v aa^{-1}w)=D_j(vw)",
+      "lessonIds": [
+        "fox-calculus",
+        "free-groups"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "$x y y^{-1} x^{-1}$ 的导数与空字一样为0；每一对相邻消去都保持前缀规则。",
+      "references": []
+    },
+    {
+      "id": "fox-free-group-descent",
+      "name": "交换化 Fox 导数下降到自由群",
+      "english": "Descent to Mathlib FreeGroup",
+      "domain": "Fox 与 Alexander",
+      "statement": "若两个有向字表示同一个自由群元素，它们对每个生成元的交换化Fox导数相同；因此定义了FreeGroup $\\alpha \\to R$上的单值函数$D_{j}$。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "fox-free-group-descent-step-1",
+          "title": "使用已有自由群定义",
+          "text": "Mathlib 的 FreeGroup $\\alpha$ 定义为有向字对相邻逆对消去关系的商，不另建一套不兼容的自由群。"
+        },
+        {
+          "id": "fox-free-group-descent-step-2",
+          "title": "验证商所需的尊重关系条件",
+          "text": "商提升只需证明一次生成消去不改变函数值；交换化自由消去引理已在任意上下文证明这一点。等价关系的反向与传递闭包因此自动受商机制处理。",
+          "lean": [
+            "KnotLab.FoxDerivative.derivative_cancel_context"
+          ]
+        },
+        {
+          "id": "fox-free-group-descent-step-3",
+          "title": "用商提升构造函数",
+          "text": "groupDerivative 的定义用 Quot.lift，合法性参数恰是上一步证明。于是对任何字$w$，$D_{j}($FreeGroup.mk $w)=D_{j}(w)$，而相同商类必取相同函数值。",
+          "lean": [
+            "KnotLab.FoxDerivative.groupDerivative",
+            "KnotLab.FoxDerivative.groupDerivative_mk"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.groupDerivative",
+        "KnotLab.FoxDerivative.groupDerivative_mk"
+      ],
+      "dependencies": [
+        "abelianized-fox-free-cancellation"
+      ],
+      "formula": "\\overline D_j:\\operatorname{FreeGroup}(\\alpha)\\longrightarrow R",
+      "lessonIds": [
+        "free-groups",
+        "fox-calculus"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "字$xyy^{-1}$与$x$在FreeGroup里相等，故任何列的$D$都一致；此结论不限于算法选出的某一种约化策略。",
+      "references": []
+    },
+    {
+      "id": "abelianized-fox-inverse-rule",
+      "name": "交换化 Fox 逆元规则",
+      "english": "Abelianized Fox inverse rule",
+      "domain": "Fox 与 Alexander",
+      "statement": "对任意自由群元素$g$，有 $D_{j}(g^{-1})=-e(g^{-1})D_{j}(g)$。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。",
+        "$D_{j}$ 是按有向字的前缀乘积定义、随后下降到 Mathlib.FreeGroup $\\alpha$ 的交换化 Fox 导数。"
+      ],
+      "proofSteps": [
+        {
+          "id": "abelianized-fox-inverse-rule-step-1",
+          "title": "选择恒等乘积",
+          "text": "自由群公理给$g^{-1}g=1$，单位元导数为0。",
+          "lean": [
+            "KnotLab.FoxDerivative.groupDerivative_one"
+          ]
+        },
+        {
+          "id": "abelianized-fox-inverse-rule-step-2",
+          "title": "应用乘积规则",
+          "text": "对$g^{-1}g$使用已经证明的乘积规则，得到$0=D_{j}(g^{-1})+e(g^{-1})D_{j}(g)$。",
+          "lean": [
+            "KnotLab.FoxDerivative.groupDerivative_mul"
+          ]
+        },
+        {
+          "id": "abelianized-fox-inverse-rule-step-3",
+          "title": "在加法群中移项",
+          "text": "$R$的加法是阿贝尔群，因此两边减去第二项，恰得所述负号和前缀。",
+          "lean": [
+            "KnotLab.FoxDerivative.groupDerivative_inv"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.groupDerivative_inv"
+      ],
+      "dependencies": [
+        "abelianized-fox-product-rule"
+      ],
+      "formula": "D_j(g^{-1})=-e(g^{-1})D_j(g)",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "$g=xy$，则$D_x(g)=1$且$e(g^{-1})=t^{-2}$，所以$D_x(y^{-1}x^{-1})=-t^{-2}$。",
+      "references": []
+    },
+    {
+      "id": "abelianized-fox-fundamental-identity",
+      "name": "交换化 Fox 基本公式（自由群级）",
+      "english": "Abelianized Fox fundamental identity",
+      "domain": "Fox 与 Alexander",
+      "statement": "生成元类型$\\alpha$有限时，任意$g\\in$FreeGroup $\\alpha$满足$\\Sigma _{j}D_{j}(g)(t-1)=e(g)-1$。",
+      "hypotheses": [
+        "$R$ 为交换环；$t,u\\in R$ 且 $tu=1$（Laurent 环中取 $u=t^{-1}$）。",
+        "$\\alpha$ 是带可判等的生成元类型；每个正生成元都映到 $t$，负生成元映到 $u$。",
+        "$D_{j}$ 是按有向字的前缀乘积定义、随后下降到 Mathlib.FreeGroup $\\alpha$ 的交换化 Fox 导数。",
+        "$\\alpha$ 有限；求和遍历全部生成元，非只遍历某个关系中不重复的文字位置。"
+      ],
+      "proofSteps": [
+        {
+          "id": "abelianized-fox-fundamental-identity-step-1",
+          "title": "验证正负单字母",
+          "text": "正字母只有一列贡献1，左边为$t-1$。负字母只有一列贡献$-u$，左边$-u(t-1)=u-1$，使用$ut=1$。",
+          "lean": [
+            "KnotLab.FoxDerivative.letter_fundamental"
+          ]
+        },
+        {
+          "id": "abelianized-fox-fundamental-identity-step-2",
+          "title": "对字长归纳",
+          "text": "设$w=a\\cdot v$。乘积规则把求和分成$a$的求和加$e(a)$倍$v$的求和。代入归纳式，得到$(e(a)-1)+e(a)(e(v)-1)=e(a)e(v)-1$。空字两边都是0。",
+          "lean": [
+            "KnotLab.FoxDerivative.fundamental_identity"
+          ]
+        },
+        {
+          "id": "abelianized-fox-fundamental-identity-step-3",
+          "title": "商归纳",
+          "text": "评价与导数都已在FreeGroup上定义良好，取任意字代表应用前一步；最终等式不依赖代表。",
+          "lean": [
+            "KnotLab.FoxDerivative.group_fundamental_identity"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.letter_fundamental",
+        "KnotLab.FoxDerivative.fundamental_identity",
+        "KnotLab.FoxDerivative.group_fundamental_identity"
+      ],
+      "dependencies": [
+        "fox-free-group-descent",
+        "abelianized-fox-product-rule"
+      ],
+      "formula": "\\sum_j D_j(g)(t-1)=e(g)-1",
+      "lessonIds": [
+        "fox-calculus",
+        "fox-alexander-matrix"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "关系字的总经线指数为0时，右边为0；在$\\Lambda =\\mathbb{Z}[t,t^{-1}]$中$t-1$非零且无零因子，进一步可推出行和为0。局部行公式另有直接Lean证明。",
+      "references": []
+    },
+    {
+      "id": "fox-row-sum-zero",
+      "name": "Wirtinger–Fox 矩阵行和为零",
+      "english": "Vanishing sum of a Wirtinger Fox row",
+      "domain": "Fox 与 Alexander",
+      "statement": "对有限生成元集和任意$o,a,b$（允许重合），行$(1-s)e_{o}+s e_{a}-e_{\\beta }$的所有列相加为0。",
+      "hypotheses": [
+        "$R$ 为交换环；生成元集$\\alpha$有限且可判等。",
+        "$s\\in R$任意；$e_{i}$在第$i$列为1、其余列为0；相同列的贡献必须相加。"
+      ],
+      "proofSteps": [
+        {
+          "id": "fox-row-sum-zero-step-1",
+          "title": "一个列基向量的总和",
+          "text": "对每个固定$i$，$\\Sigma _{j}\\delta _{ij}=1$，因为有限全集中恰有一个$j=i$。"
+        },
+        {
+          "id": "fox-row-sum-zero-step-2",
+          "title": "把和分配到三项",
+          "text": "有限和的加法与标量分配律把行和写成$(1-s)\\cdot 1+s\\cdot 1-1$；重复$o,a,b$不会改变这个推理，因为各项先在线性和中相加。"
+        },
+        {
+          "id": "fox-row-sum-zero-step-3",
+          "title": "在交换环内消去",
+          "text": "计算$1-s+s-1=0$。这个证明直接给行和，不额外假设各弧互异。",
+          "lean": [
+            "KnotLab.FoxDerivative.wirtinger_row_sum"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.wirtinger_row_sum"
+      ],
+      "dependencies": [
+        "fox-wirtinger-row"
+      ],
+      "formula": "\\sum_j[(1-s)\\delta_{oj}+s\\delta_{aj}-\\delta_{bj}]=0",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "RI图可能$o=a=b$，此时唯一一列的系数正是$(1-s)+s-1=0$。",
+      "references": [],
+      "pitfalls": [
+        "旧陈述中的 $\\beta$ 是第三个生成元标签 $b$ 的排版写法，本文明确取 $\\beta=b$；因此该项为 $-e_b$，与公式及Lean实际类型一致。这是符号澄清，没有增加独立标签或改变原命题。"
+      ]
+    },
+    {
+      "id": "smoothing-state-count",
+      "name": "n 个交叉恰有 2ⁿ 个完整状态",
+      "english": "Counting complete smoothing states",
+      "domain": "图与 Jones",
+      "statement": "含$n$个带编号交叉的图，每处独立选$A$或$B$，完整状态集合与Fin $n\\to$Bool双射，故其基数为$2^{n}$。",
+      "hypotheses": [
+        "$n$ 是任意自然数；每个交叉都有两个不同的局部选择。",
+        "状态保留所有交叉的标签；贡献碰巧相同不合并状态。"
+      ],
+      "proofSteps": [
+        {
+          "id": "smoothing-state-count-step-1",
+          "title": "把状态写成函数",
+          "text": "按编号给每处选择一个Bool，$A$与$B$分别编码为两布尔值；逐项解码给出反向构造。"
+        },
+        {
+          "id": "smoothing-state-count-step-2",
+          "title": "按交叉数归纳计数",
+          "text": "$n=0$时只有空函数，基数1。增加一个交叉把每个旧状态分成$A$和$B$两份，所以基数乘2；由归纳得到$2^{n}$。"
+        },
+        {
+          "id": "smoothing-state-count-step-3",
+          "title": "对接Mathlib有限函数计数",
+          "text": "Lean使用Fintype.card_fun和Bool基数2，精确得到同一函数集合的基数。",
+          "lean": [
+            "KnotLab.FoxDerivative.smoothing_state_count"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.smoothing_state_count"
+      ],
+      "dependencies": [],
+      "formula": "|\\{A,B\\}^{\\{1,\\dots,n\\}}|=2^n",
+      "lessonIds": [
+        "whole-state",
+        "state-sum"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "三叶$n=3$有8态；八字$n=4$有16态；无交叉平凡结仍有一个空态。",
+      "references": []
+    },
+    {
+      "id": "opposite-port-involution",
+      "name": "四端口对径映射是无不动点的对合",
+      "english": "Opposite-port fixed-point-free involution",
+      "domain": "图与 Jones",
+      "statement": "对$p\\in \\mathbb{Z}/4\\mathbb{Z}$，$opp(p)=p+2$不等于$p$，并且$opp(opp(p))=p$。",
+      "hypotheses": [
+        "端口从0到3逆时针编号；沿原股连接对径端口。"
+      ],
+      "proofSteps": [
+        {
+          "id": "opposite-port-involution-step-1",
+          "title": "逐项给出映射",
+          "text": "opp把0↔2、1↔3互换，四个值都不同于原输入。"
+        },
+        {
+          "id": "opposite-port-involution-step-2",
+          "title": "复合两次",
+          "text": "每一对交换两次恢复原值；等价地$p+2+2=p+4=p$模4。Lean在Fin4上穷举四个参数，这个有限量化覆盖所有端口。",
+          "lean": [
+            "KnotLab.LessonExamples.oppositePort"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.LessonExamples.oppositePort"
+      ],
+      "dependencies": [],
+      "formula": "\\operatorname{opp}^2=\\mathrm{id},\\quad\\operatorname{opp}(p)\\ne p",
+      "lessonIds": [
+        "read-diagram",
+        "four-ports",
+        "braid-ports"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "原股从端口1走到3；若改走0或2，那是平滑后的连接，不是原结的走法。",
+      "references": []
+    },
+    {
+      "id": "crossing-determinant-identity",
+      "name": "二维切向行列式的交换与反向恒等式",
+      "english": "Planar determinant swap and reversal",
+      "domain": "图与 Jones",
+      "statement": "$d(v,w)=v_{1}w_{2}-v_{2}w_{1}$满足$d(w,v)=-d(v,w)$、$d(-v,w)=-d(v,w)$、$d(-v,-w)=d(v,w)$。",
+      "hypotheses": [
+        "$R$为任意交换环；$v,w\\in R^{2}$；本条是行列式代数恒等式，不包含浮点交点检测。"
+      ],
+      "proofSteps": [
+        {
+          "id": "crossing-determinant-identity-step-1",
+          "title": "交换两列",
+          "text": "把$d(w,v)$写成$w_{1}v_{2}-w_{2}v_{1}$；利用标量交换律改写为$v_{2}w_{1}-v_{1}w_{2}$。",
+          "lean": [
+            "KnotLab.ClassicalCourse.crossing_swap"
+          ]
+        },
+        {
+          "id": "crossing-determinant-identity-step-2",
+          "title": "仅反向一列",
+          "text": "$-v$的两分量都带负号，展开后共同提出$-1$。",
+          "lean": [
+            "KnotLab.ClassicalCourse.crossing_reverse_one"
+          ]
+        },
+        {
+          "id": "crossing-determinant-identity-step-3",
+          "title": "反向两列",
+          "text": "每个二次乘积都出现两个负号，故恢复原来的两项之差。",
+          "lean": [
+            "KnotLab.ClassicalCourse.crossing_reverse_both"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.ClassicalCourse.crossing_swap",
+        "KnotLab.ClassicalCourse.crossing_reverse_one",
+        "KnotLab.ClassicalCourse.crossing_reverse_both"
+      ],
+      "dependencies": [],
+      "formula": "d(w,v)=-d(v,w),\\quad d(-v,-w)=d(v,w)",
+      "lessonIds": [
+        "crossing-arrows",
+        "oriented-sign"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "$v=(1,0),w=(0,1)$给$d=1$；交换上下穿所对应的两向量后$d=-1$。",
+      "references": []
+    },
+    {
+      "id": "ri-normalization-compensation",
+      "name": "Jones 归一化的任意 writhe 代数补偿",
+      "english": "Algebraic RI compensation at arbitrary writhe",
+      "domain": "图与 Jones",
+      "statement": "设$N(w)=(-A^{3})^{-w}$，$w$为任意整数，$P$为任意整数Laurent多项式。则$N(w+1)(-A^{3}P)=N(w)P$且$N(w-1)(-A^{-3}P)=N(w)P$。",
+      "hypotheses": [
+        "系数环$\\mathbb{Z}[A,A^{-1}]$；$w\\in \\mathbb{Z}$，$P$任意。",
+        "结论只使用给定局部乘子；一般图RI产生该乘子的几何识别另见curl-normalization。"
+      ],
+      "proofSteps": [
+        {
+          "id": "ri-normalization-compensation-step-1",
+          "title": "比较相邻w的校正",
+          "text": "按奇偶符号与指数相加，$N(w+1)=-A^{-3}N(w)$。",
+          "lean": [
+            "KnotLab.ClassicalCourse.normalization_successor"
+          ]
+        },
+        {
+          "id": "ri-normalization-compensation-step-2",
+          "title": "抵消正卷曲因子",
+          "text": "将上式乘$-A^{3}P$，两个负号相消且$A^{-3}A^{3}=1$，结果为$N(w)P$。",
+          "lean": [
+            "KnotLab.ClassicalCourse.positive_curl_normalization"
+          ]
+        },
+        {
+          "id": "ri-normalization-compensation-step-3",
+          "title": "恢复负卷曲等式",
+          "text": "在正卷曲式中把$w$换成$w-1$，把$P$换成$-A^{-3}P$，先消掉互逆单项式，再反向读等式。",
+          "lean": [
+            "KnotLab.ClassicalCourse.negative_curl_normalization"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.ClassicalCourse.normalization_successor",
+        "KnotLab.ClassicalCourse.positive_curl_normalization",
+        "KnotLab.ClassicalCourse.negative_curl_normalization"
+      ],
+      "dependencies": [],
+      "formula": "N(w+1)(-A^3P)=N(w)P",
+      "lessonIds": [
+        "curl-correction",
+        "jones-normalize"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "对无交叉圆$P=1,w=0$，正卷曲的$P'=-A^{3},w'=1$，乘$-A^{-3}$恰得到1。",
+      "references": []
+    },
+    {
+      "id": "burau-braid-relation",
+      "name": "三股 Burau 局部辫关系",
+      "english": "Three-strand Burau braid relation",
+      "domain": "Fox 与 Alexander",
+      "statement": "在任意交换环中，将正Burau块分别嵌入坐标(1,2)与(2,3)得到$B_{1},B_{2}$，则$B_{1}B_{2}B_{1}=B_{2}B_{1}B_{2}$。",
+      "hypotheses": [
+        "$R$为交换环，$t\\in R$任意；$B_{1}=\\begin{pmatrix}1-t&t&0\\\\1&0&0\\\\0&0&1\\end{pmatrix}$，$B_{2}=\\begin{pmatrix}1&0&0\\\\0&1-t&t\\\\0&1&0\\end{pmatrix}$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "burau-braid-relation-step-1",
+          "title": "保留层顺序",
+          "text": "按三股矩阵定义逐行乘列；矩阵本身不可交换，不能调换乘积顺序。"
+        },
+        {
+          "id": "burau-braid-relation-step-2",
+          "title": "计算两侧九个条目",
+          "text": "两侧共同矩阵为$\\begin{pmatrix}1-t&t-t^{2}&t^{2}\\\\1-t&t&0\\\\1&0&0\\end{pmatrix}$。逐格只用分配律及$R$的标量交换律。"
+        },
+        {
+          "id": "burau-braid-relation-step-3",
+          "title": "用矩阵外延性收束",
+          "text": "九格对应相等，故矩阵相等。Lean用Fin3索引枚举与ring核验这些一般$t$的恒等式。",
+          "lean": [
+            "KnotLab.ClassicalCourse.burau_braid_relation"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.ClassicalCourse.burau_braid_relation"
+      ],
+      "dependencies": [],
+      "formula": "B_1(t)B_2(t)B_1(t)=B_2(t)B_1(t)B_2(t)",
+      "lessonIds": [
+        "alex-unit",
+        "generator-block"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "关系只证明Burau赋值尊重局部三股辫关系；它并不证明Markov稳定化或Alexander闭包公式。",
+      "references": []
+    },
+    {
+      "id": "seifert-determinant-reciprocity",
+      "name": "Seifert 型行列式的代数互反",
+      "english": "Reciprocity of a Seifert-type determinant",
+      "domain": "Fox 与 Alexander",
+      "statement": "有限$n$阶矩阵$S$和互逆$t,u$满足 $\\operatorname{det}(S-tS^{T})=(-t)^{n}\\operatorname{det}(S-uS^{T})$。",
+      "hypotheses": [
+        "$R$为交换环；索引集有限且可判等，基数$n$；$S$任意方阵。",
+        "$t,u\\in R$且$tu=1$；$S$不必被假定来自某张曲面的Seifert形式。"
+      ],
+      "proofSteps": [
+        {
+          "id": "seifert-determinant-reciprocity-step-1",
+          "title": "先建立矩阵等式",
+          "text": "逐格验证$S-tS^{T}=(-t)(S-uS^{T})^{T}$。右边为$-tS^{T}+tuS$，使用$tu=1$即得左边。"
+        },
+        {
+          "id": "seifert-determinant-reciprocity-step-2",
+          "title": "对矩阵等式取行列式",
+          "text": "$n$阶矩阵整体数乘$-t$使行列式乘$(-t)^{n}$；转置不改变行列式，故得到所述式。",
+          "lean": [
+            "KnotLab.ClassicalCourse.seifert_reciprocity"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.ClassicalCourse.seifert_reciprocity"
+      ],
+      "dependencies": [],
+      "formula": "\\det(S-tS^T)=(-t)^n\\det(S-t^{-1}S^T)",
+      "lessonIds": [
+        "alex-unit",
+        "alexander-module"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "实际单结的Seifert矩阵有偶数阶2g，故互反因子为$t^{2g}$；将它识别成Alexander仍需要曲面到覆盖模的定理。",
+      "references": []
+    },
+    {
+      "id": "fox-free-cancellation",
+      "name": "群环 Fox 导数在自由消去下不变",
+      "english": "Noncommutative Fox free cancellation",
+      "domain": "Fox 与 Alexander",
+      "statement": "对自由群的有向字，前缀群环公式在任意上下文的相邻逆字母插入/消去下保持，因此给出自由群到$\\mathbb{Z}F$的Fox导数。",
+      "hypotheses": [
+        "值域是非交换群环$\\mathbb{Z}F$；字母按原序乘，负字母贡献$-x_{i}^{-1}\\delta _{ij}$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "fox-free-cancellation-step-1",
+          "title": "正负邻对贡献抵消",
+          "text": "插入处前缀为$p$，两项是$p\\delta _{ij}$与$px_{i}(-x_{i}^{-1}\\delta _{ij})$，和为0；逆序对应$-px_{i}^{-1}\\delta _{ij}$与$px_{i}^{-1}\\delta _{ij}$，也抵消。"
+        },
+        {
+          "id": "fox-free-cancellation-step-2",
+          "title": "后缀前缀不变",
+          "text": "之后每个前缀多出的相邻逆对在自由群中为1，因此所有其他贡献不变。"
+        },
+        {
+          "id": "fox-free-cancellation-step-3",
+          "title": "经过等价闭包",
+          "text": "自由群等价正由这些插入消去生成，每一基本步保持群环值，故函数在等价类上单值。"
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxDerivative.derivative_cancel_context",
+        "KnotLab.FoxDerivative.groupDerivative_mk"
+      ],
+      "dependencies": [
+        "fox-product-rule"
+      ],
+      "formula": null,
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "obligations": [
+        "所列 Lean 是共同经线交换化后的版本；完整非交换群环值的微分与商提升尚未实现。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "reidemeister-theorem",
+      "name": "Reidemeister 定理",
+      "english": "Reidemeister theorem",
+      "domain": "经典拓扑与代数",
+      "statement": "两幅表示定向驯链环的正则图表示环境同痕的链环，当且仅当它们可由有限个合法RI、RII、RIII及平面同痕连接。",
+      "hypotheses": [
+        "驯链环、正则投影；每一步固定盘外数据与边界端点方向。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "local-moves"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "jones-topological-invariance",
+      "name": "Jones 的完整拓扑不变性",
+      "english": "Topological invariance of Jones polynomial",
+      "domain": "经典拓扑与代数",
+      "statement": "非空定向链环的writhe归一化bracket在合法RI、RII、RIII与平面同痕下不变，因此给出定向链环的环境同痕不变量。",
+      "hypotheses": [
+        "$\\delta =-A^{2}-A^{-2}$，单圈值1；A/B与writhe约定一致；使用Reidemeister定理。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "jones-normalize",
+        "regular-isotopy"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "bracket-r3-invariance",
+      "name": "一般图的 bracket RIII 不变性",
+      "english": "Bracket invariance under general RIII",
+      "domain": "经典拓扑与代数",
+      "statement": "仅在合法RIII局部盘中不同、盘外相同的两张非空平面链环图，bracket相同。",
+      "hypotheses": [
+        "局部三股满足RIII的上下穿条件，且没有隐藏第四股。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "regular-isotopy"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "burau-alexander-closure",
+      "name": "Burau 余子式与 Alexander 单位类",
+      "english": "Burau cofactor closure formula",
+      "domain": "经典拓扑与代数",
+      "statement": "按项目未约化Burau约定，合法闭辫的$I-B$第一主余子式给出相应一元Alexander单位类，须按分支数使用适当归一化。",
+      "hypotheses": [
+        "固定Burau方向/变量约定；不得改用约化矩阵而遗漏比例因子。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "alex-minor"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "seifert-alexander-formula",
+      "name": "Seifert 矩阵的 Alexander 公式",
+      "english": "Seifert matrix formula for Alexander polynomial",
+      "domain": "经典拓扑与代数",
+      "statement": "若$S$是定向单结的一张属$g$ Seifert曲面在整数同调基下的Seifert矩阵，则$\\operatorname{det}(S-tS^{T})$代表该结的Alexander单位类。",
+      "hypotheses": [
+        "$S$是由真实推离与链接数得到的2g阶Seifert矩阵；换基与稳定化按几何约定。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "alex-unit",
+        "alexander-module"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "alexander-knot-symmetry",
+      "name": "单结 Alexander 的互反性与在1处取值",
+      "english": "Reciprocity and augmentation for a knot",
+      "domain": "经典拓扑与代数",
+      "statement": "单结Alexander单位类有互反代表且在$t=1$取值$\\pm 1$；因而存在对称且$\\Delta (1)=1$的代表。",
+      "hypotheses": [
+        "$S^{3}$中的定向单分支驯结；系数环为$\\mathbb{Z}[t,t^{-1}]$。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "alex-unit",
+        "alexander-module"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "smith-cokernel-decomposition",
+      "name": "给定 Smith 分解的余核公式",
+      "english": "Cokernel from a given Smith decomposition",
+      "domain": "经典拓扑与代数",
+      "statement": "若$U,V$为整数幺模矩阵且$UAV=\\operatorname{diag}(d_{1},\\ldots ,d_{r},0,\\ldots ,0)$，则$\\operatorname{coker} A\\cong \\mathbb{Z}^{n-r}\\oplus \\oplus _{i}\\mathbb{Z}/d_{i}$。",
+      "hypotheses": [
+        "矩阵有限；$U,V$在整数上可逆；$d_{i}>0$并满足整除序列。"
+      ],
+      "proofSteps": [
+        {
+          "id": "smith-cokernel-decomposition-step-1",
+          "title": "右乘只更换关系坐标",
+          "text": "因为$V:\\mathbb{Z}^{m}\\to \\mathbb{Z}^{m}$双射，$AV\\mathbb{Z}^{m}=A\\mathbb{Z}^{m}$，商群完全相同。"
+        },
+        {
+          "id": "smith-cokernel-decomposition-step-2",
+          "title": "左乘给出商同构",
+          "text": "$U$在目标$\\mathbb{Z}^{n}$上是整数双射，$x+A\\mathbb{Z}^{m}\\mapsto Ux+UA\\mathbb{Z}^{m}$有逆$U^{-1}$，所以余核同构。"
+        },
+        {
+          "id": "smith-cokernel-decomposition-step-3",
+          "title": "对角商逐坐标分解",
+          "text": "对角矩阵的像在前$r$个坐标分别为$d_{i}\\mathbb{Z}$，其他坐标为0。映射到各个模$d_{i}$类与余下整数坐标，核恰为该像且满射，得到所述直和。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "framed-link-homology"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "integer-presentation-abelianization",
+      "name": "有限表示的交换化指数矩阵",
+      "english": "Exponent matrix for abelianization",
+      "domain": "经典拓扑与代数",
+      "statement": "有限表示$G=\\langle x_{1},\\ldots ,x_{n}|r_{1},\\ldots ,r_{m}\\rangle$的交换化同构于$\\mathbb{Z}^{n}$对各关系指数向量生成子群取商。",
+      "hypotheses": [
+        "关系是自由群字，矩阵一列对应一条关系；共轭在交换群中消失。"
+      ],
+      "proofSteps": [
+        {
+          "id": "integer-presentation-abelianization-step-1",
+          "title": "自由生成的交换群",
+          "text": "任何到交换群的映射只由$n$个生成元像决定，因此自由群交换化的泛性质由$\\mathbb{Z}^{n}$实现。"
+        },
+        {
+          "id": "integer-presentation-abelianization-step-2",
+          "title": "关系只剩指数向量",
+          "text": "在交换群中任意共轭$wrw^{-1}$与$r$像相同，逆关系给负向量，关系乘积给向量和。因此正规闭包的像恰为各关系指数向量生成的整数子群。"
+        },
+        {
+          "id": "integer-presentation-abelianization-step-3",
+          "title": "双向泛性质",
+          "text": "从给定群交换化和整数商分别把同名生成元送到对方；各自关系消失。这两个同态在所有生成元上互逆，因而是逆同构。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "abelianization-homology",
+        "group-presentations"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "primitive-torus-embedding",
+      "name": "本原环面参数曲线的嵌入判据",
+      "english": "Primitive torus curve embedding criterion",
+      "domain": "经典拓扑与代数",
+      "statement": "对非零整数对$(p,q)$，$s\\mapsto (ps,qs) \\operatorname{mod}\\mathbb{Z}^{2}$从$\\mathbb{R}/\\mathbb{Z}$到$T^{2}$为嵌入当且仅当$\\operatorname{gcd}(|p|,|q|)=1$。",
+      "hypotheses": [
+        "标准环面$\\mathbb{R}^{2}/\\mathbb{Z}^{2}$；定义域为圆而不是区间；不包含任意简单闭曲线的分类。"
+      ],
+      "proofSteps": [
+        {
+          "id": "primitive-torus-embedding-step-1",
+          "title": "互素推出单射",
+          "text": "若ps、qs与pt、qt分别同余模整数，$B$ézout系数$a,b$满足$ap+bq=1$，所以$s-t=a p(s-t)+b q(s-t)$为整数。"
+        },
+        {
+          "id": "primitive-torus-embedding-step-2",
+          "title": "单射提升为嵌入",
+          "text": "圆紧且环面Hausdorff，因此连续单射是到其像的同胚。"
+        },
+        {
+          "id": "primitive-torus-embedding-step-3",
+          "title": "有公因数则不单射",
+          "text": "若$d>1$同时整除$p,q$，参数0与$1/d$不同但映到同一点。"
+        }
+      ],
+      "leanNames": [
+        "KnotLab.Surgery.bezout_completion"
+      ],
+      "dependencies": [
+        "primitive-slope"
+      ],
+      "formula": null,
+      "lessonIds": [
+        "primitive-slopes"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "obligations": [
+        "Lean只覆盖整数$B$ézout，尚未构造环面商拓扑与紧Hausdorff嵌入链。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "torus-fundamental-group",
+      "name": "环面的基本群",
+      "english": "Fundamental group of the torus",
+      "domain": "经典拓扑与代数",
+      "statement": "$\\pi _{1}(T^{2})\\cong \\mathbb{Z}^{2}$，正方形边界交换子为唯一二维胞腔关系。",
+      "hypotheses": [
+        "基点及两条基本边固定；应用胞腔附加版van Kampen。"
+      ],
+      "proofSteps": [
+        {
+          "id": "torus-fundamental-group-step-1",
+          "title": "一维骨架",
+          "text": "正方形边识别后的一维骨架是两圆楔和，群为$F(\\mu ,\\lambda )$。"
+        },
+        {
+          "id": "torus-fundamental-group-step-2",
+          "title": "加二维胞腔",
+          "text": "边界字$\\mu \\lambda \\mu ^{-1}\\lambda ^{-1}$由附加圆盘杀死，于是群呈示为$\\langle \\mu ,\\lambda |[\\mu ,\\lambda ]\\rangle$。"
+        },
+        {
+          "id": "torus-fundamental-group-step-3",
+          "title": "识别整数对",
+          "text": "交换关系使每字可写为$\\mu ^{m}\\lambda ^{n}$。向两个圆投影的绕数给$(m,n)$，反向送到$\\mu ^{m}\\lambda ^{n}$，两映射互逆。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [
+        "van-kampen"
+      ],
+      "formula": null,
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "solid-torus-fundamental-group",
+      "name": "实心环面的基本群",
+      "english": "Fundamental group of a solid torus",
+      "domain": "经典拓扑与代数",
+      "statement": "$D^{2}\\times S^{1}$形变收缩到核心圆；其基本群为$\\mathbb{Z}$，边界经线映为单位。",
+      "hypotheses": [
+        "实心环面指$D^{2}\\times S^{1}$；经线是$\\partial D^2\\times\\{\\mathrm{pt}\\}$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "solid-torus-fundamental-group-step-1",
+          "title": "写出形变收缩",
+          "text": "$H_s(z,u)=((1-s)z,u)$在$D^{2}\\times S^{1}$内连续，$s=0$为恒等，$s=1$落到$\\{0\\}\\times S^{1}$，且核心始终固定。"
+        },
+        {
+          "id": "solid-torus-fundamental-group-step-2",
+          "title": "应用同伦不变性",
+          "text": "形变收缩诱导基本群同构；核心圆的基本群由绕数识别成$\\mathbb{Z}$。经线界定$D^{2}\\times \\{u\\}$，因此为单位。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "loops-and-gluing",
+        "dehn-filling-group"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "wirtinger-redundant-relation",
+      "name": "连通结图的 Wirtinger 冗余关系",
+      "english": "A redundant Wirtinger relation",
+      "domain": "经典拓扑与代数",
+      "statement": "带交叉的连通单结图的标准Wirtinger表示可删去一条冗余交叉关系而不改变群；Alexander删行列的应用须保持相同胞腔数据。",
+      "hypotheses": [
+        "标准平面图Wirtinger生成弧及定向关系；不是任意有限群表示。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "wirtinger-trefoil",
+        "diagram-wirtinger",
+        "fox-alexander-matrix"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "jones-knot-exponent-integrality",
+      "name": "单结 Jones 的整数 t 指数",
+      "english": "Integral Jones exponents for knots",
+      "domain": "经典拓扑与代数",
+      "statement": "采用项目单圈归一化和$A=t^{-1/4}$时，单分支结的Jones指数为整数；链环可出现半整数。",
+      "hypotheses": [
+        "经典单分支有向结图；已作writhe归一化。"
+      ],
+      "proofSteps": [],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "jones-variable"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "完整的本地证明尚未完成；目前保留精确陈述、原课程入口和待证明范围。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "invariant-separation",
+      "name": "不同不变量值排除等价",
+      "english": "Invariants separate unequal values",
+      "domain": "经典拓扑与代数",
+      "statement": "若关系rel保持函数$I$的值，则$I(x)\\ne I(y)$蕴含$\\neg rel(x,y)$。",
+      "hypotheses": [
+        "任意类型$D,V$，任意关系$rel:D\\to D\\to$Prop和函数$I:D\\to V$；明确假设rel保持$I$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "invariant-separation-step-1",
+          "title": "反证",
+          "text": "若$rel(x,y)$成立，由保持性前提得到$I(x)=I(y)$，与已知不等矛盾。这里保持性是要应用的不变量的独立前提，并非把待证分离结论当假设。",
+          "lean": [
+            "KnotLab.LessonExamples.differentValuesExclude"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.LessonExamples.differentValuesExclude"
+      ],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "invariant-test"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "dehn-surgery-homology",
+      "name": "单结 p/q 手术的完整第一同调公式",
+      "english": "First homology of Dehn surgery",
+      "domain": "经典拓扑与代数",
+      "statement": "若 $K\\subset S^{3}$ 为定向驯结，$p,q$ 互素，则 $H_{1}(M_{p/q}(K);\\mathbb{Z})\\cong \\mathbb{Z}/p\\mathbb{Z}$，$p=0$时为$\\mathbb{Z}$。",
+      "hypotheses": [
+        "使用正经线与首选零链接纬线；$(p,q)$为本原非零整数对。"
+      ],
+      "proofSteps": [
+        {
+          "id": "dehn-surgery-homology-step-1",
+          "title": "识别外部同调",
+          "text": "单结外部$H_{1}$由经线生成且首选纬线映为0；这是meridian-longitude中的拓扑结论。"
+        },
+        {
+          "id": "dehn-surgery-homology-step-2",
+          "title": "交换化填充群",
+          "text": "由surgery-group，填充把$\\mu ^{p}\\lambda ^{q}$的正规闭包杀死。交换化时共轭消失，新关系为$p[\\mu ]+q[\\lambda ]=p[\\mu ]=0$。"
+        },
+        {
+          "id": "dehn-surgery-homology-step-3",
+          "title": "识别循环商",
+          "text": "整数群对$p\\mathbb{Z}$取商为ZMod $|p|$，$p=0$时没有新增关系。此代数步骤有正式Lean证明。",
+          "lean": [
+            "KnotLab.Surgery.fillingQuotientEquiv"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.Surgery.filling_relation",
+        "KnotLab.Surgery.fillingQuotientEquiv"
+      ],
+      "dependencies": [
+        "meridian-longitude",
+        "surgery-group",
+        "abelianization-h-one",
+        "surgery-homology"
+      ],
+      "formula": "H_1(M_{p/q}(K);\\mathbb Z)\\cong\\mathbb Z/p\\mathbb Z",
+      "lessonIds": [
+        "dehn-homology-examples"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "partial",
+      "obligations": [
+        "Lean已证明给定整数关系后的循环商；外部同调、Hurewicz与填充群的拓扑链尚未全部形式化。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "trefoil-fox-cofactor",
+      "name": "三叶结实际 Fox 余子式",
+      "english": "Trefoil Fox cofactor instance",
+      "domain": "固定计算实例",
+      "statement": "对当前三叶图实际弧标签，删末行列的Fox矩阵为$\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，其行列式为$1-t+t^{2}$；乘$t^{-1}$得到$t^{-1}-1+t$。",
+      "hypotheses": [
+        "矩阵对应标准正两股三叶图；本条是固定图的符号计算，不是一般余子式定理。"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-fox-cofactor-step-1",
+          "title": "展开二阶行列式",
+          "text": "按$ad-bc$得$(-1)(-1)-t(1-t)=1-t+t^{2}$。",
+          "lean": [
+            "KnotLab.FoxAlexanderExamples.trefoil_minor"
+          ]
+        },
+        {
+          "id": "trefoil-fox-cofactor-step-2",
+          "title": "乘单位归一化",
+          "text": "乘$t^{-1}$，将最低和最高指数移到$-1$与1；所得$t^{-1}-1+t$在$t=1$为1且关于反演对称。",
+          "lean": [
+            "KnotLab.FoxAlexanderExamples.trefoil_normalized"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxAlexanderExamples.trefoil_minor",
+        "KnotLab.FoxAlexanderExamples.trefoil_normalized"
+      ],
+      "dependencies": [],
+      "formula": "\\det\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}=1-t+t^2",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "形式证明仅覆盖所列矩阵与单位乘法；该矩阵由图提取以及一般Alexander余子式定理未由此形式化。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "figure-eight-fox-cofactor",
+      "name": "八字结实际 Fox 余子式",
+      "english": "Figure-eight Fox cofactor instance",
+      "domain": "固定计算实例",
+      "statement": "对当前八字图的实际弧标签，删末行列矩阵为$\\begin{pmatrix}-1&t&1-t\\\\0&-1&t^{-1}\\\\1-t&0&-1\\end{pmatrix}$；其行列式为$1-3t+t^{2}$，乘$-t^{-1}$得到$3-t-t^{-1}$。",
+      "hypotheses": [
+        "对应三股闭辫$[1,-2,1,-2]$的当前图；$u=t^{-1}$，即$tu=1$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "figure-eight-fox-cofactor-step-1",
+          "title": "使用六项公式",
+          "text": "三阶行列式只有三项非零：$-1+t\\cdot u\\cdot (1-t)+(1-t)^{2}$。使用$tu=1$，展开合并为$1-3t+t^{2}$。",
+          "lean": [
+            "KnotLab.FoxAlexanderExamples.figure_eight_minor"
+          ]
+        },
+        {
+          "id": "figure-eight-fox-cofactor-step-2",
+          "title": "规范单位",
+          "text": "乘$-u$后为$3-t-u$；其指数关于0对称且代入$t=u=1$为1。",
+          "lean": [
+            "KnotLab.FoxAlexanderExamples.figure_eight_normalized"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.FoxAlexanderExamples.figure_eight_minor",
+        "KnotLab.FoxAlexanderExamples.figure_eight_normalized"
+      ],
+      "dependencies": [],
+      "formula": "\\Delta_{4_1}(t)=3-t-t^{-1}",
+      "lessonIds": [
+        "fox-alexander-matrix",
+        "alex-minor"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "不是一般单结的余子式定理，也不是TypeScript实现的精化证书。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "meridian-filling-sphere",
+      "name": "经线填充恢复三维球面",
+      "english": "Meridional filling restores the three-sphere",
+      "domain": "经典拓扑与代数",
+      "statement": "对$S^{3}$中任意驯结$K$，沿经线斜率(1,0)的Dehn填充得到与原$S^{3}$同胚的流形。",
+      "hypotheses": [
+        "$E(K)=S^{3}\\setminus \\operatorname{int} N(K)$，$\\mu$是所取管状邻域的边界经线。",
+        "课程按经纬线整数矩阵的标准边界粘合代表定义斜率填充。"
+      ],
+      "proofSteps": [
+        {
+          "id": "meridian-filling-sphere-step-1",
+          "title": "选回原管状邻域的粘合",
+          "text": "把填充实心环面选作原$N(K)$，边界用原包含映射识别。它的经线正是$\\mu$；于是$E(K)$与$N(K)$的粘合按定义恢复原$S^{3}$。"
+        },
+        {
+          "id": "meridian-filling-sphere-step-2",
+          "title": "证明补充纬线选择不影响结果",
+          "text": "两个同斜率整数粘合矩阵的补充列相差$k$倍经线。差异在$\\partial (D^{2}\\times S^{1})$上为$(\\theta ,\\varphi )\\mapsto (\\theta +k\\varphi ,\\varphi )$，它通过$F(z,e^{i\\varphi })=(e^{ik\\varphi }z,e^{i\\varphi })$延拓到实心环面，逆映射取$-k$。共同方向反号也可由$(z,u)\\mapsto (\\overline{z},\\overline{u})$延拓。因此改变补充列可吸收在填充实体内部，不改变所得同胚型。"
+        },
+        {
+          "id": "meridian-filling-sphere-step-3",
+          "title": "避免用群反推流形",
+          "text": "结论来自明确的粘合与延拓同胚；随后由群填充公式得到经线正规生成是推论，而不是先只算$\\pi _{1}=1$再猜测$S^{3}$。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": "M_{1/0}(K)\\cong S^3",
+      "lessonIds": [
+        "dehn-filling-group"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": [
+        {
+          "sourceId": "martelli-geometric-topology-2025",
+          "locator": "§11.3.3，Proposition11.3.6，p.357（Iteration03已核读）",
+          "supports": "经线填充的几何识别"
+        }
+      ]
+    },
+    {
+      "id": "unknot-zero-surgery",
+      "name": "平凡结零手术得到S²×S¹",
+      "english": "Zero surgery on the unknot",
+      "domain": "经典拓扑与代数",
+      "statement": "对标准平凡结$U\\subset S^{3}$，使用首选零链接纬线的0手术流形与$S^{2}\\times S^{1}$同胚。",
+      "hypotheses": [
+        "$U$为平凡结；$\\lambda$为首选纬线，$(p,q)=(0,1)$。",
+        "采用课程标准边界线性粘合约定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "unknot-zero-surgery-step-1",
+          "title": "辨认外部实心环面的经线",
+          "text": "把$S^{3}$写为两个标准实心环面的Heegaard分解；取其中一个的核心为$U$。另一实体是$E(U)$，其可缩经线在结的外围坐标中恰为$\\lambda$。"
+        },
+        {
+          "id": "unknot-zero-surgery-step-2",
+          "title": "取产品粘合代表",
+          "text": "0填充把新$D^{2}\\times S^{1}$的经线送到$\\lambda$，所以可选沿两圆盘边界的反向识别并保持$S^{1}$因子的粘合。两个$D^{2}$沿边界粘成$S^{2}$；产品的商映射给$(D^{2}\\cup _{S^{1}}D^{2})\\times S^{1}\\cong S^{2}\\times S^{1}$。"
+        },
+        {
+          "id": "unknot-zero-surgery-step-3",
+          "title": "核对斜率而非某个额外选择",
+          "text": "其他补充纬线相差经线扭转；上一经线填充证明给出的$F(z,e^{i\\varphi })=(e^{ik\\varphi }z,e^{i\\varphi })$延拓吸收这个变化。故同斜率代表给同一流形。$H_{1}=\\mathbb{Z}$是之后的核对，未用于从同调猜测同胚型。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": "M_0(U)\\cong S^2\\times S^1",
+      "lessonIds": [
+        "dehn-homology-examples"
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "obligations": [],
+      "entryKind": "theorem",
+      "example": "",
+      "references": [
+        {
+          "sourceId": "calegari-floer-2023",
+          "locator": "§1.1.3，Examples1.2–1.3，p.3（Iteration03已核读）",
+          "supports": "平凡结手术几何与第一同调的区别"
+        }
+      ]
+    },
+    {
+      "id": "mayer-vietoris-sequence",
+      "name": "奇异同调Mayer–Vietoris长正合列",
+      "english": "Mayer–Vietoris sequence in singular homology",
+      "domain": "经典拓扑与代数",
+      "statement": "若$X=U\\cup V$为开覆盖，则整数奇异同调有自然长正合列$\\cdots \\to H_{n}(U\\cap V)\\to H_{n}(U)\\oplus H_{n}(V)\\to H_{n}(X)\\to H_{n-1}(U\\cap V)\\to \\cdots$；前两映射分别为$(i_*,-j_*)$及$k_*+l_*$。",
+      "hypotheses": [
+        "$U,V$为$X$的开子空间；采用整数系数奇异链与同调；$n\\ge 0$的通常长正合列约定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "mayer-vietoris-sequence-step-1",
+          "title": "已明确但未补全的证明路线",
+          "text": "先以足够细分的奇异链得到只落在$U$或$V$中的子链复形，并证明细分不改变同调；再从短正合列$0\\to C_*(U\\cap V)\\to C_*(U)\\oplus C_*(V)\\to C_*^{U,V}(X)\\to 0$构造连接同态，其中末项仅含落于某个覆盖片的细链；细链到全部奇异链的包含须先证明诱导同调同构。完整链同伦、符号、良定义与各处正合尚未在本项目逐步完成。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "knot-exterior",
+        "dehn-homology-examples"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "需要完整奇异链细分/切除论证、连接同态及长正合性；无匹配Lean证明。范畴论Mayer–Vietoris square不等于此定理。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "§2.2，Mayer–Vietoris，pp.149–152（Iteration03已核读）",
+          "supports": "结外部与填充的同调计算所用长正合列"
+        }
+      ]
+    },
+    {
+      "id": "covering-space-classification",
+      "name": "带基点连通覆盖的子群分类",
+      "english": "Classification of connected covering spaces",
+      "domain": "经典拓扑与代数",
+      "statement": "若$X$道路连通、局部道路连通且半局部单连通，带基点的道路连通覆盖同构类与$\\pi _{1}(X,x_{0})$的子群一一对应；忘记覆盖基点后对应子群的共轭类。",
+      "hypotheses": [
+        "全部基点覆盖同构都保持指定纤维基点；三个局部/整体连通假设同时成立。"
+      ],
+      "proofSteps": [
+        {
+          "id": "covering-space-classification-step-1",
+          "title": "当前研究提纲",
+          "text": "对每个子群用起于基点的路径类构造覆盖，并以局部路径邻域赋拓扑；提升判据给同子群覆盖的互逆映射，改变覆盖基点产生子群共轭。路径空间商的覆盖性、所有提升步骤与自然对应尚未完整写出。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [],
+      "formula": null,
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "覆盖构造、局部拓扑及提升唯一性的完整本地论证与Lean证明尚未完成。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "§1.3，Theorem1.38，p.67；本轮补读定理及相邻唯一性证明",
+          "supports": "经线指数核对应的连通覆盖"
+        }
+      ]
+    },
+    {
+      "id": "regular-cover-deck-group",
+      "name": "正规覆盖的甲板群",
+      "english": "Deck group of a regular covering",
+      "domain": "经典拓扑与代数",
+      "statement": "设连通覆盖对应子群$H\\le \\pi _{1}(X,x_{0})$。其甲板群同构于$N(H)/H$；覆盖正规当且仅当$H$正规，此时甲板群为$\\pi _{1}(X,x_{0})/H$。",
+      "hypotheses": [
+        "$X$道路连通且局部道路连通，覆盖空间道路连通；$H$为覆盖诱导基本群的像。",
+        "甲板同胚须在$X$上的投影保持不变；$N(H)$为群内正规化子。"
+      ],
+      "proofSteps": [
+        {
+          "id": "regular-cover-deck-group-step-1",
+          "title": "当前研究提纲",
+          "text": "提升基点环路得到纤维点变化；恰有正规化子元素保持相应覆盖子群，故能诱导甲板同胚。核是闭合提升的环路$H$；要补齐提升判据、乘法方向及满射的完整证明。"
+        }
+      ],
+      "leanNames": [],
+      "dependencies": [
+        "covering-space-classification"
+      ],
+      "formula": null,
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "none",
+      "obligations": [
+        "尚未在本项目完整证明提升与群同态的对应，更没有正式Deck群商同构。"
+      ],
+      "entryKind": "theorem",
+      "example": "",
+      "references": [
+        {
+          "sourceId": "hatcher-algebraic-topology-2002",
+          "locator": "§1.3，Proposition1.39，p.71；本轮补读陈述及证明",
+          "supports": "正规经线无限循环覆盖的甲板群为ℤ"
+        }
+      ]
+    },
+    {
+      "id": "trefoil-bracket-instance",
+      "name": "三叶结八态 Laurent 合并",
+      "english": "Audited worked example",
+      "domain": "固定计算实例",
+      "statement": "三叶结八态 Laurent 合并：只对给定输入断言这条计算结果，不能代替一般算法正确性。",
+      "hypotheses": [
+        "输入与所列课节的固定案例一致；与当前自定义绘图实例无自动证书绑定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-bracket-instance-step-1",
+          "title": "按原课节展开",
+          "text": "完整手算与解释保留在对应课程；下方源码给出实际已编译的有限输入代数等式。",
+          "lean": [
+            "KnotLab.LessonExamples.groupedBracket"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.LessonExamples.groupedBracket"
+      ],
+      "dependencies": [],
+      "formula": "\\langle3_1\\rangle=-A^5-A^{-3}+A^{-7}",
+      "lessonIds": [
+        "state-sum"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "仅实例等式；一般算法的执行正确性和输入几何识别另须证明。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "trefoil-jones-instance",
+      "name": "三叶结 writhe 归一化",
+      "english": "Audited worked example",
+      "domain": "固定计算实例",
+      "statement": "三叶结 writhe 归一化：只对给定输入断言这条计算结果，不能代替一般算法正确性。",
+      "hypotheses": [
+        "输入与所列课节的固定案例一致；与当前自定义绘图实例无自动证书绑定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-jones-instance-step-1",
+          "title": "按原课节展开",
+          "text": "完整手算与解释保留在对应课程；下方源码给出实际已编译的有限输入代数等式。",
+          "lean": [
+            "KnotLab.LessonExamples.trefoilNormalization"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.LessonExamples.trefoilNormalization"
+      ],
+      "dependencies": [],
+      "formula": "V_{3_1}(t)=t+t^3-t^4",
+      "lessonIds": [
+        "jones-normalize"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "仅实例等式；一般算法的执行正确性和输入几何识别另须证明。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "trefoil-alexander-instance",
+      "name": "三叶结余子式实例",
+      "english": "Audited worked example",
+      "domain": "固定计算实例",
+      "statement": "三叶结余子式实例：只对给定输入断言这条计算结果，不能代替一般算法正确性。",
+      "hypotheses": [
+        "输入与所列课节的固定案例一致；与当前自定义绘图实例无自动证书绑定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-alexander-instance-step-1",
+          "title": "按原课节展开",
+          "text": "完整手算与解释保留在对应课程；下方源码给出实际已编译的有限输入代数等式。",
+          "lean": [
+            "KnotLab.LessonExamples.trefoilCofactor",
+            "KnotLab.ClassicalCourse.trefoil_seifert_polynomial"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.LessonExamples.trefoilCofactor",
+        "KnotLab.ClassicalCourse.trefoil_seifert_polynomial"
+      ],
+      "dependencies": [],
+      "formula": "\\Delta_{3_1}(t)=t^{-1}-1+t",
+      "lessonIds": [
+        "alex-minor",
+        "fox-alexander-matrix"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "仅实例等式；一般算法的执行正确性和输入几何识别另须证明。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "hopf-smith-instance",
+      "name": "Hopf 标架(2,2)的 Smith 与余核",
+      "english": "Audited worked example",
+      "domain": "固定计算实例",
+      "statement": "Hopf 标架(2,2)的 Smith 与余核：只对给定输入断言这条计算结果，不能代替一般算法正确性。",
+      "hypotheses": [
+        "输入与所列课节的固定案例一致；与当前自定义绘图实例无自动证书绑定。"
+      ],
+      "proofSteps": [
+        {
+          "id": "hopf-smith-instance-step-1",
+          "title": "按原课节展开",
+          "text": "完整手算与解释保留在对应课程；下方源码给出实际已编译的有限输入代数等式。",
+          "lean": [
+            "KnotLab.Surgery.hopf_smith_factorization",
+            "KnotLab.Surgery.hopfCokernelEquiv"
+          ]
+        }
+      ],
+      "leanNames": [
+        "KnotLab.Surgery.hopf_smith_factorization",
+        "KnotLab.Surgery.hopfCokernelEquiv"
+      ],
+      "dependencies": [],
+      "formula": "\\operatorname{coker}\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\cong\\mathbb Z/3",
+      "lessonIds": [
+        "framed-link-homology"
+      ],
+      "naturalComplete": false,
+      "leanCoverage": "instance",
+      "obligations": [
+        "仅实例等式；一般算法的执行正确性和输入几何识别另须证明。"
+      ],
+      "entryKind": "instance",
+      "example": "",
+      "references": []
+    },
+    {
+      "id": "seifert-circle-band-euler",
+      "name": "Seifert 圈带曲面的 Euler 特征与构造亏格",
+      "english": "Euler characteristic and genus of a Seifert circle-band surface",
+      "domain": "Seifert 构造与组合拓扑",
+      "statement": "设一个有效有向链环图按标准 Seifert 圈盘扭带构造得到可定向曲面 $F$。对一个连通块，若有 $s$ 个盘、$c$ 条带及 $b$ 条边界分支，则 $\\chi(F)=s-c$；其亏格 $g$ 满足 $2g=2-b-s+c$。圈带关联图的循环秩为 $c-s+1=2g+b-1$。此 $g$ 是这一构造曲面的亏格。",
+      "formula": "\\chi=s-c,\\qquad 2g=2-b-s+c,\\qquad \\beta_1=c-s+1",
+      "hypotheses": [
+        "图的方向、端口与交叉数据有效；有向平滑在每一交叉将入射端与相邻出射端配对。",
+        "已按标准 Seifert 方法得到紧致可定向的圈盘扭带曲面；公式逐个连通块使用。",
+        "$s,c,b$ 分别来自同一块的盘、带与原链环边界分支，$b\\ge1$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "seifert-circle-band-disks",
+          "title": "逐个盘开始计 Euler 特征",
+          "text": "每个平滑圈张一张圆盘，圆盘可以取一个顶点、一个边界边和一个二维胞腔的有限胞腔结构，故 Euler 特征为 $1-1+1=1$。$s$ 个不交圆盘的胞腔数逐维相加，所以初始 Euler 特征为 $s$。这里的 $s$ 是实际有向平滑追踪得到的圈数，不能改用 Kauffman 某个随意的 A/B 状态圈数。"
+        },
+        {
+          "id": "seifert-circle-band-handles",
+          "title": "每接一条带恰好减去一",
+          "text": "一条带拓扑上是矩形，Euler 特征为 $1$；它通过两条互不相交的闭区间接到已有边界，两条区间的 Euler 特征合计为 $2$。在与接合区间相容的有限胞腔细分下，粘合后的各维胞腔数等于两部分之和减去公共部分，因此 Euler 特征增加 $1-2=-1$。这个计数与带的正负扭转无关，也适用于两端接到同一盘或同一已连接块的情形。依次接 $c$ 条带，得到 $\\chi(F)=s-c$。",
+          "formula": "\\chi(F)=s+\\sum_{j=1}^{c}(1-2)=s-c"
+        },
+        {
+          "id": "seifert-circle-band-genus",
+          "title": "保留边界数才能从 Euler 特征读亏格",
+          "text": "紧致连通可定向曲面的亏格为 $g$、边界数为 $b$ 时，标准带柄多边形的胞腔计数给 $\\chi=2-2g-b$：闭合 genus-$g$ 标准型有一个顶点、$2g$ 条边和一个面；挖去每个开圆盘使 Euler 特征减少 $1$。代入上一步并移项即得 $2g=2-b-s+c$。对单结的连通曲面 $b=1$，于是 $g=(1-s+c)/2$。对多分支不能把 $b$ 强行设为 $1$，不连通时须逐块分别计算。",
+          "formula": "2-2g-b=s-c\\quad\\Longrightarrow\\quad g=\\frac{2-b-s+c}{2}"
+        },
+        {
+          "id": "seifert-circle-band-cycle-rank",
+          "title": "图循环秩给出另一个组合核对",
+          "text": "把每张盘记为一个顶点、每条带记为一条边，得到可能有自环与重边的连通关联图。取一棵生成树：它有 $s-1$ 条边；剩下 $c-(s-1)=c-s+1$ 条边各自与树中唯一的端点路径组成一个基本循环。它们线性无关，因为每个循环包含自己独有的一条非树边。任一整数循环减去这些基本循环的适当倍数后支撑在树上；从树的叶端开始，零边界条件迫使叶边系数为零，逐叶删除得到全部系数为零。因此它们构成整数循环空间的基，秩为 $c-s+1$。代入亏格公式得 $c-s+1=2g+b-1$。",
+          "formula": "\\operatorname{rank}H_1(\\text{圈带图};\\mathbb Z)=c-s+1=2g+b-1"
+        },
+        {
+          "id": "seifert-circle-band-boundary",
+          "title": "构造曲面的亏格没有自动成为纽结最小亏格",
+          "text": "以上只计当前图产生的曲面。标准两股三叶图给 $s=2,c=3,b=1$，所以 $g=1$；一交叉卷曲平凡结给 $s=2,c=1,b=1$，所以 $g=0$。同样表示平凡结的两股词 $[1,-1,1]$ 可有 $s=2,c=3,b=1$，此构造曲面便有 $g=1$。这些数不矛盾：纽结亏格要在所有 Seifert 曲面中取最小值，当前算法没有执行这个全局最优化。"
+        }
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "none",
+      "leanNames": [],
+      "dependencies": [],
+      "learningPrerequisites": [
+        "smoothing",
+        "seifert-trefoil"
+      ],
+      "references": [
+        {
+          "sourceId": "collins-seifert-2007",
+          "locator": "2013 更正本 §2.1，pp.3–5，Theorem 2.3、Lemma 2.6、Corollary 2.7；Definition 2.10",
+          "supports": "有向 Seifert 平滑、圈盘扭带、构造曲面的 Euler 特征与亏格；矩阵还需要基和正推离链接数。"
+        }
+      ],
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "nodeIds": [],
+      "obligations": [
+        "尚需形式化实际有向平滑与圈带关联、有限胞腔粘合的 Euler 计数及图循环基；现行 UI 计算不构成几何 Lean 证书。"
+      ],
+      "example": "三叶：$s=2,c=3,b=1$，构造亏格 $g=1$；同一个图的 Fox 规范值为 $t^{-1}-1+t$。循环基存在并不提供正推离链接数，因此不能由此直接显示通用 Seifert 矩阵。",
+      "origin": "iteration-05-course-claim"
+    },
+    {
+      "id": "fox-certificate-soundness",
+      "name": "当前 Fox 矩阵与规范余子式证书的可靠性",
+      "english": "Soundness of executable Fox matrix and canonical minor certificates",
+      "domain": "Fox 可执行证明",
+      "statement": "若现行 Lean 检查器接受证书 $c$，则其提交矩阵在 $\\mathbb Z[t,t^{-1}]$ 中的值逐格等于提交关系字的自由群级交换化 Fox 导数；其提交余子式为规范删末行末列所得矩阵；原式等于该矩阵的 Mathlib 行列式；规范式等于原式乘以提交的单位 $st^k$，其中 $s\\in\\{1,-1\\}$。结论以提交字列表为对象，不断言几何纽结或完整 Alexander 拓扑识别。此外，每个实际有向弧地址和交叉端口地址在提交的归属列表中具有唯一的归属标号。",
+      "formula": "\\mathrm{check}(c)=\\mathrm{true}\\;\\Longrightarrow\\;J_{ij}=\\overline D_j(r_i),\\quad Q=\\det J^{\\widehat{n-1}\\widehat{n-1}},\\quad N=st^kQ",
+      "hypotheses": [
+        "输入解码为现行 Claim；检查器实际返回 true。第一版解析与追踪预算最多 6 个交叉，数学计算工作台仍可支持其单独记录的 12 交叉范围。",
+        "共同经线交换化使用 Mathlib 的整数 Laurent 环；所有正生成元映到形式单位 $t$，逆元映到 $t^{-1}$。",
+        "余子式固定删最后一行与最后一列；无交叉单圈采用一个生成元、零关系、空行列式 $1$。"
+      ],
+      "proofSteps": [
+        {
+          "id": "fox-certificate-finite-coverage",
+          "title": "先检查有限弧与端口地址确实被唯一覆盖",
+          "text": "设允许地址集为 $\\{0,\\ldots,N-1\\}$，提交的归属表是有限对列表 $(a,g)$。覆盖检查同时核对列表长度为 $N$、所有第一坐标两两不同、每个第一坐标都小于 $N$。故第一坐标集合是这个大小为 $N$ 的允许集合的子集，且自身也有 $N$ 个元素；有限集合的包含与等基数迫使两者相等。于是每个合法地址至少出现一次；第一坐标无重复又保证它只出现一次，所以对应的归属标号唯一。\n\n接受的 Fox 证书还给出重新追踪函数返回提交呈示的等式。该函数只有通过上述弧地址和端口地址检查才会返回结果。因此分别取 $N$ 为实际弧数及四倍实际交叉数，得到两条唯一归属结论。这是具体有限分配的可靠性，没有证明所有几何结都能由该追踪算法正确呈示其补空间群。",
+          "lean": [
+            "KnotLab.FoxCoverage.check_sound",
+            "KnotLab.FoxCoverage.unique_owner",
+            "KnotLab.FoxCheck.check_presentation",
+            "KnotLab.FoxCheck.check_arc_owner",
+            "KnotLab.FoxCheck.check_port_owner"
+          ]
+        },
+        {
+          "id": "fox-certificate-interpretation",
+          "title": "先解释可执行整数列表的数学值",
+          "text": "令 $\\Lambda=\\mathbb Z[t,t^{-1}]$，把有限项列表 $[(e_1,c_1),\\ldots,(e_m,c_m)]$ 解释为 $\\nu(P)=\\sum_i c_i t^{e_i}$。列表中的指数是整数，故负指数与正指数一样参与此有限和。插入一个项时，若其系数为零则不改变值；若找到同指数项就把系数相加，抵消为零时删除该项；其余情况只改变有限和的排列。因此 $\\nu(\\operatorname{insert}(e,c,P))=ct^e+\\nu(P)$。对列表长度归纳，得到执行加法与数学加法相容。对逐项乘法使用 $t^{a+b}=t^a t^b$ 和分配律，再作归纳，得到 $\\nu(PQ)=\\nu(P)\\nu(Q)$。重复指数、相反系数和空列表都已包含在这些情形中。",
+          "lean": [
+            "KnotLab.FoxAlgebra.value_insert",
+            "KnotLab.FoxAlgebra.value_add",
+            "KnotLab.FoxAlgebra.value_mul",
+            "KnotLab.FoxAlgebra.value_sum"
+          ]
+        },
+        {
+          "id": "fox-certificate-derivative",
+          "title": "逐字递归与自由群 Fox 导数一致",
+          "text": "空字的执行导数解释为 $0$。设首字母为 $a$、余字为 $w$；程序定义 $D_j(aw)=D_j(a)+\\phi(a)D_j(w)$。若 $a=x_i$，首项是 $\\delta_{ij}$，前缀值是 $t$；若 $a=x_i^{-1}$，首项是 $-t^{-1}\\delta_{ij}$，前缀值是 $t^{-1}$。上一步的加乘相容性和归纳假设使解释后的递归恰好成为共同经线交换化 Fox 递归。原有自由消去兼容性定理已经使这个函数下降到 Mathlib 的自由群，所以执行结果的值等于 $\\overline D_j([w])$，而非仅对一个固定字进行数值核对。",
+          "formula": "\\nu(D_j^{\\rm exec}(w))=\\overline D_j(\\operatorname{FreeGroup.mk}(w))",
+          "lean": [
+            "KnotLab.FoxAlgebra.derivative_value",
+            "KnotLab.FoxAlgebra.derivative_freeGroup"
+          ]
+        },
+        {
+          "id": "fox-certificate-determinant",
+          "title": "独立的 Laplace 递归确实计算数学行列式",
+          "text": "对矩阵阶数 $n$ 归纳。$n=0$ 时程序返回单项式 $1$，其解释等于空矩阵的行列式。对 $n+1$ 阶矩阵，程序沿第零行把每列的 $(-1)^j M_{0j}$ 与删去该行、该列的 $n$ 阶递归结果相乘后求和。使用前两步的有限和、加乘解释，以及归纳假设，这一结果等于 $\\sum_{j=0}^{n}(-1)^j\\nu(M_{0j})\\det(\\nu(M)_{\\widehat0\\widehat j})$。Mathlib 的首行 Laplace 展开定理把它识别为 $\\det(\\nu(M))$。整个证明没有除法：零主元不需要特殊逆元，换行或置换引起的符号由行列式本身处理。",
+          "formula": "\\nu(\\det_{\\rm exec}M)=\\det\\bigl((\\nu(M_{ij}))_{ij}\\bigr)",
+          "lean": [
+            "KnotLab.FoxAlgebra.determinant_value"
+          ]
+        },
+        {
+          "id": "fox-certificate-acceptance",
+          "title": "从布尔接受抽取等式并逐项代入",
+          "text": "完整 checker 的最后一个合取项是代数比较。若整个布尔合取为真，这一项必为真。它逐项比较提交的矩阵与重新求出的 Fox 矩阵、提交的余子式与规范末行末列删除、提交的原式与精确行列式、提交的规范式与指定单项式乘原式。可判等比较为真给出这些列表的实际相等。对这些等式施加解释 $\\nu$，代入“自由群 Fox 语义”和“精确行列式语义”两个已证结论，就得到矩阵格是真正的自由群 Fox 值、余子式格与规范子矩阵一致、原式等于 Mathlib 的行列式以及规范式等于所列单项式倍数这四个结论。待证结论没有作为假设给出；假设只有程序实际返回接受。",
+          "lean": [
+            "KnotLab.FoxCheck.algebraCheck_sound",
+            "KnotLab.FoxCheck.check_sound"
+          ]
+        },
+        {
+          "id": "fox-certificate-unit",
+          "title": "证明规范因子真的是一个 Laurent 单位",
+          "text": "规范检查还要求符号 $s=1$ 或 $s=-1$。因子 $u=st^k$ 的逆是 $st^{-k}$，因为两者乘积为 $s^2t^0=1$，反向相乘同样为 $1$。因此规范式与原始行列式在 $\\pm t^k$ 的单位等价类中一致。对称性、在 $1$ 的取值和指数中心另由可执行检查条件约束；本条单位证明不把这些有限条件偷换成一般 Alexander 对称性定理。",
+          "formula": "(st^k)(st^{-k})=1,\\qquad s\\in\\{1,-1\\}",
+          "lean": [
+            "KnotLab.FoxCheck.check_unit"
+          ]
+        },
+        {
+          "id": "fox-certificate-scope",
+          "title": "把结论停在被证明的数学对象上",
+          "text": "因此接受保证本条陈述的自由群、整数 Laurent 与矩阵结论。图重新追踪、序列化和输入键还有各自的执行检查；从鼠标折线到正确平面结图、从呈示到补空间基本群、从余子式到 Alexander 拓扑不变量仍需要单独的几何与拓扑证明。这个范围说明不会改变前面已证明的代数结论，也不能把一次静态模块编译称为当前输入已接受。"
+        }
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.FoxCheck.check_sound",
+        "KnotLab.FoxCheck.check_unit",
+        "KnotLab.FoxCheck.check_arc_owner",
+        "KnotLab.FoxCheck.check_port_owner"
+      ],
+      "dependencies": [
+        "abelianized-fox-free-cancellation",
+        "abelianized-fox-product-rule"
+      ],
+      "learningPrerequisites": [
+        "alexander-matrix",
+        "fox-derivative"
+      ],
+      "references": [
+        {
+          "sourceId": "uzh-fox-calculus-2018",
+          "locator": "课程讲义 9. Fox calculus（2018-04-16）",
+          "supports": "Fox 微分的数学背景；本文检查器可靠性是对项目实际 Lean 源码的原创证明，不宣称教材验证了本实现。"
+        }
+      ],
+      "lessonIds": [
+        "fox-calculus",
+        "fox-alexander-matrix"
+      ],
+      "nodeIds": [],
+      "obligations": [],
+      "example": "一个 RI 平凡结的三个局部标签相同，Fox 唯一行是 $(1-t^\\varepsilon)+t^\\varepsilon-1=0$。删去该行与唯一列后得到空行列式 $1$；修改某个提交系数、删行列或单位的证书会被重新计算的检查器拒绝。",
+      "origin": "iteration-05-formal",
+      "strategy": "证明执行列表到 Laurent 环的解释保持加乘，再以字长与矩阵阶数归纳证明 Fox 与行列式语义，最后从实际接受条件提取等式并代入。"
+    },
+    {
+      "id": "trefoil-presentation-equivalence",
+      "name": "三叶三元与二元呈示群的具体同构",
+      "english": "Explicit equivalence of the three- and two-generator trefoil PresentedGroups",
+      "domain": "自由群与群呈示",
+      "statement": "两个实际呈示群 $G_3=\\langle x,y,z\\mid x=yzy^{-1},\\ z=xyx^{-1},\\ y=zxz^{-1}\\rangle$ 与 $G_2=\\langle X,Y\\mid XYX=YXY\\rangle$ 存在具体群同构 $\\Phi$，满足 $x\\mapsto X$、$y\\mapsto Y$、$z\\mapsto XYX^{-1}$，其逆把 $X,Y$ 分别送到 $x,y$。本条只陈述这两个正规商的代数同构。",
+      "formula": "G_3\\underset{\\Psi}{\\overset{\\Phi}{\\rightleftarrows}}G_2,\\qquad \\Phi(z)=XYX^{-1}",
+      "hypotheses": [
+        "呈示群按 Mathlib PresentedGroup 定义；三元和二元关系集合恰为陈述所列关系字。",
+        "乘法顺序与左共轭约定按本项目；没有把补空间基本群识别作为这条代数同构的结论。"
+      ],
+      "proofSteps": [
+        {
+          "id": "trefoil-equivalence-quotients",
+          "title": "先固定两个实际的呈示群",
+          "text": "记 $G_3=\\langle x,y,z\\mid x=yzy^{-1},\\ z=xyx^{-1},\\ y=zxz^{-1}\\rangle$，$G_2=\\langle X,Y\\mid XYX=YXY\\rangle$。它们按定义是各自自由群对所列关系字正规闭包的商；把等式 $a=b$ 写成关系字 $ab^{-1}=1$。因此这些等式在各自的商群中成立，任一把全部关系字送到单位元的生成元赋值，都唯一诱导一个从呈示群出发的同态。这一泛性质保证下面构造确实下降到商群。",
+          "lean": [
+            "KnotLab.TrefoilPresentation.relation_x",
+            "KnotLab.TrefoilPresentation.relation_z",
+            "KnotLab.TrefoilPresentation.relation_two"
+          ]
+        },
+        {
+          "id": "trefoil-equivalence-forward",
+          "title": "逐条验证三元到二元的赋值",
+          "text": "指定 $\\Phi(x)=X$、$\\Phi(y)=Y$、$\\Phi(z)=XYX^{-1}$。第二关系直接成为定义等式。由 $XYX=YXY$，右乘 $X^{-1}Y^{-1}$ 得 $X=YXYX^{-1}Y^{-1}$，这正是第一关系的像。令 $Z=XYX^{-1}$，则 $ZXZ^{-1}=XYXY^{-1}X^{-1}=(YXY)Y^{-1}X^{-1}=Y$，故第三关系也成立。三个关系字全被送到单位，因此得到实际同态 $\\Phi:G_3\\to G_2$。",
+          "formula": "\\Phi(x)=X,\\quad\\Phi(y)=Y,\\quad\\Phi(z)=XYX^{-1}",
+          "lean": [
+            "KnotLab.TrefoilPresentation.toTwo_relations",
+            "KnotLab.TrefoilPresentation.toTwo"
+          ]
+        },
+        {
+          "id": "trefoil-equivalence-backward",
+          "title": "反向赋值也必须检查关系",
+          "text": "在 $G_3$ 中将 $z=xyx^{-1}$ 代入 $x=yzy^{-1}$，得到 $x=yxyx^{-1}y^{-1}$。两边右乘 $yx$，右边相邻逆元依次抵消，给出 $xyx=yxy$。因此赋值 $X\\mapsto x$、$Y\\mapsto y$ 把 $G_2$ 唯一的关系字送到单位，诱导实际同态 $\\Psi:G_2\\to G_3$。这里的辫关系是由 $G_3$ 的关系推导出来，并非额外加入的假设。",
+          "lean": [
+            "KnotLab.TrefoilPresentation.relation_three",
+            "KnotLab.TrefoilPresentation.toThree_relations",
+            "KnotLab.TrefoilPresentation.toThree"
+          ]
+        },
+        {
+          "id": "trefoil-equivalence-inverses",
+          "title": "在生成元上检查两个复合，再推广到全群",
+          "text": "$\\Psi\\Phi$ 显然固定 $x,y$，而 $\\Psi\\Phi(z)=xyx^{-1}=z$ 正是第二关系；所以它与 $G_3$ 上的恒等同态在全部三个生成元上相同。任何群元素都是这些生成元及其逆的有限字；同态保乘法和逆元，故这两个同态在所有元素上相同。另一方面，$\\Phi\\Psi$ 固定 $X,Y$，同理等于 $G_2$ 的恒等同态。因此 $\\Phi$ 与 $\\Psi$ 互逆，给出 $G_3\\cong G_2$，而且三条生成元的像正是开头指定的值。",
+          "formula": "\\Psi\\circ\\Phi=\\operatorname{id}_{G_3},\\qquad\\Phi\\circ\\Psi=\\operatorname{id}_{G_2}",
+          "lean": [
+            "KnotLab.TrefoilPresentation.toThree_toTwo",
+            "KnotLab.TrefoilPresentation.toTwo_toThree",
+            "KnotLab.TrefoilPresentation.exists_equivalence"
+          ]
+        },
+        {
+          "id": "trefoil-equivalence-geometric-boundary",
+          "title": "同构的对象是呈示群，几何识别仍另列",
+          "text": "这个证明完整处理了两个正规商之间的映射、关系下降和互逆性。若进一步要写 $\\pi_1(E(3_1))\\cong G_2$，还须先用已定方向及基点路径的 Wirtinger 几何定理识别 $\\pi_1(E(3_1))\\cong G_3$。此最后一步没有包含在新的 Lean 同构类型中；旧含补空间结论的教学条目因此继续保留 B 状态。"
+        }
+      ],
+      "naturalComplete": true,
+      "leanCoverage": "complete",
+      "leanNames": [
+        "KnotLab.TrefoilPresentation.exists_equivalence"
+      ],
+      "dependencies": [
+        "presentation-universal-property"
+      ],
+      "learningPrerequisites": [
+        "free-group",
+        "group-presentation"
+      ],
+      "references": [
+        {
+          "sourceId": "calegari-three-manifolds-ch0-2024",
+          "locator": "§2.5，Example 2.11，pp.21–22",
+          "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+          "supports": "从弧与交叉构造群表示，以及交换化练习"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Remark 8.4.14，p.128",
+          "supports": "三叶结表示与有限群像的用途"
+        },
+        {
+          "sourceId": "roberts-knotes-2015",
+          "locator": "§8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读",
+          "supports": "Wirtinger 群的几何识别；局部符号转换遵循本项目约定"
+        }
+      ],
+      "lessonIds": [
+        "group-presentations",
+        "wirtinger-trefoil"
+      ],
+      "nodeIds": [],
+      "obligations": [],
+      "example": "在 $G_3$ 中计算 $\\Psi\\Phi(z)=xyx^{-1}=z$ 是不能省略的一步；仅验证 $x,y$ 被固定并不能自动证明三生成元群上的复合为恒等。",
+      "origin": "iteration-05-formal"
+    },
+    {
+      "id": "kauffman-ri-normalization",
+      "name": "二元 Kauffman：给定卷曲律时的 RI 归一化",
+      "english": "Conditional RI normalization for the sum-convention Kauffman invariant",
+      "domain": "二元 Kauffman · 条件代数命题",
+      "statement": "对任意交换环 $R$、单位 $a\\in R^\\times$、整数 $w$ 及 $L,L_+,L_-\\in R$，若 $L_+=aL$，则 $a^{-(w+1)}L_+=a^{-w}L$；若 $L_-=a^{-1}L$，则 $a^{-(w-1)}L_-=a^{-w}L$。这里的卷曲律是明确前提，本条不构造一般图上的 $\\Lambda$。",
+      "formula": "N_a(w,L)=a^{-w}L,\\quad L_\\pm=a^{\\pm1}L\\Longrightarrow N_a(w\\pm1,L_\\pm)=N_a(w,L)",
+      "hypotheses": [
+        "$R$ 是任意交换环，$a$ 是其单位群中的元素；无需假设 $R$ 是域或整环。",
+        "$w\\in\\mathbb Z$，$L,L_+,L_-\\in R$；正、负等式分别假设相应的局部卷曲律。"
+      ],
+      "strategy": "在单位群中定义整数幂 → 代入给定卷曲律 → 指数相加抵消 → 逐项核对单圆与正负卷曲例。",
+      "proofSteps": [
+        {
+          "id": "kauffman-ri-define",
+          "title": "先在单位群中定义校正",
+          "text": "单位 $a$ 的整数幂总有意义；把 $a^{-w}$ 从单位群映入 $R$ 后乘以 $L$，得到 $N_a(w,L)$。因此即使 $R$ 有零因子也无需作环中的不合法除法。本命题不含 $z$，因为 RI 的这一步只使用卷曲乘子。",
+          "formula": "N_a(w,L)=\\uparrow(a^{-w})L",
+          "lean": [
+            "KnotLab.Kauffman.normalize"
+          ]
+        },
+        {
+          "id": "kauffman-ri-positive",
+          "title": "正卷曲：用前提替换，然后相消",
+          "text": "给定 $L_+=aL$，先代入左边。乘法结合律和单位群整数幂法则给 $a^{-(w+1)}a=a^{-w}$。这里使用的只是假设中的卷曲律，绝未由四图关系单独推导该律。",
+          "formula": "a^{-(w+1)}L_+=a^{-(w+1)}aL=a^{-w}L",
+          "lean": [
+            "KnotLab.Kauffman.positive_curl_normalization"
+          ]
+        },
+        {
+          "id": "kauffman-ri-negative",
+          "title": "负卷曲：抵消逆单位",
+          "text": "给定 $L_-=a^{-1}L$，代入后指数为 $-(w-1)-1=-w$。因此负卷曲也得到同一个规范值；不需要通过镜像偷换所采用的和式约定。",
+          "formula": "a^{-(w-1)}L_-=a^{-(w-1)}a^{-1}L=a^{-w}L",
+          "lean": [
+            "KnotLab.Kauffman.negative_curl_normalization"
+          ]
+        },
+        {
+          "id": "kauffman-ri-circle",
+          "title": "用单圆检查数值和适用边界",
+          "text": "单圆取 $w=0,L=1$。按给定卷曲律，正卷曲圆取 $(w,L)=(1,a)$，负卷曲圆取 $(-1,a^{-1})$；三者的 $N_a$ 都等于 $1$。这些是该条件命题的代数实例；一般 $\\Lambda$ 的存在、唯一性和 RII/RIII 不变性仍依赖文献中的独立定理。",
+          "formula": "N_a(0,1)=N_a(1,a)=N_a(-1,a^{-1})=1",
+          "lean": [
+            "KnotLab.Kauffman.circle_normalization",
+            "KnotLab.Kauffman.positive_curled_circle",
+            "KnotLab.Kauffman.negative_curled_circle"
+          ]
+        }
+      ],
+      "dependencies": [
+        "kauffman-two"
+      ],
+      "learningPrerequisites": [
+        "kauffman-two",
+        "writhe"
+      ],
+      "leanNames": [
+        "KnotLab.Kauffman.positive_curl_normalization",
+        "KnotLab.Kauffman.negative_curl_normalization"
+      ],
+      "leanCoverage": "complete",
+      "naturalComplete": true,
+      "obligations": [],
+      "example": "单圆与正、负卷曲圆分别代入 $(0,1)$、$(1,a)$、$(-1,a^{-1})$，规范值都为1；不把规则级例子称为任意图的二元算法。",
+      "references": [
+        {
+          "sourceId": "kauffman-regular-isotopy-1990",
+          "locator": "印刷 pp.421–422, Definition 2.2、Definition 2.4、Proposition 2.5",
+          "supports": "和式 Λ 的卷曲规则及 F=a^{-w}Λ；本页仅形式化给定卷曲规则后的代数抵消。"
+        }
+      ],
+      "nodeIds": [
+        "kauffman-two"
+      ],
+      "lessonIds": [
+        "invariant-test"
+      ],
+      "entryKind": "theorem",
+      "origin": "iteration-08-conditional-algebra",
+      "pitfalls": [
+        "用于图时还须另证两图盘外相同、$\\Lambda$ 满足卷曲律以及 writhe 变化为 $\\pm1$；这些几何识别不是本系数命题的结论。"
+      ]
+    }
+  ],
+  "iteration06Review": {
+    "baseline": "KnotLab-Iteration-05",
+    "method": "原创逐步数学论证，精确陈述与假设保持；本地证明完成与项目内依赖链闭合分别记录。",
+    "completedNaturalIds": [
+      "seam-component-count",
+      "seam-boundary-partner",
+      "seam-planarity",
+      "seam-associativity",
+      "r2-universal-expansion",
+      "annular-state-sum",
+      "port-circle-count",
+      "port-annular-count",
+      "smoothing-state-check",
+      "van-kampen",
+      "abelianization-h-one",
+      "regular-cover-deck-group",
+      "mayer-vietoris-sequence",
+      "bracket-r3-invariance",
+      "jones-topological-invariance"
+    ],
+    "localSkeinScope": "中央系数的任意非交换代数中相邻回接RIII；没有几何表示的Lean全正确性。",
+    "humanTrials": {
+      "teachers": 0,
+      "students": 0
+    }
+  },
+  "iteration06DependencyCorrections": {
+    "r2-two-strand-bracket": [
+      "r2-bracket"
+    ],
+    "r2-annular": [
+      "certificate-sound",
+      "r2-universal-expansion",
+      "matching-algebra"
+    ],
+    "braid-permutation-count": [],
+    "smoothing-circle-change": [],
+    "crossing-sign-reversal": [
+      "crossing-determinant-identity"
+    ],
+    "curl-normalization": [
+      "extra-loop-normalization",
+      "ri-normalization-compensation",
+      "writhe-regular-isotopy"
+    ],
+    "fox-product-rule": [
+      "fox-free-cancellation"
+    ],
+    "fox-free-cancellation": [],
+    "fox-fundamental-identity": [
+      "fox-product-rule"
+    ],
+    "fox-wirtinger-row": [
+      "abelianized-fox-generator-rules",
+      "abelianized-fox-product-rule"
+    ],
+    "presentation-universal-property": [
+      "free-group-universal-property"
+    ],
+    "integer-presentation-abelianization": [
+      "presentation-universal-property"
+    ],
+    "unknot-zero-surgery": [
+      "meridian-filling-sphere"
+    ],
+    "wirtinger-presentation": [
+      "van-kampen",
+      "presentation-universal-property"
+    ],
+    "trefoil-group": [
+      "presentation-universal-property",
+      "wirtinger-presentation"
+    ]
+  },
+  "iteration06OutlinedIds": [
+    "reidemeister-theorem",
+    "burau-alexander-closure",
+    "seifert-alexander-formula",
+    "alexander-knot-symmetry",
+    "wirtinger-redundant-relation",
+    "covering-space-classification"
+  ],
+  "iteration07Review": {
+    "reviewedAt": "2026-12-05",
+    "humanTeachers": 0,
+    "humanStudents": 0,
+    "completedNaturalIds": [
+      "covering-space-classification",
+      "wirtinger-presentation",
+      "wirtinger-redundant-relation",
+      "alexander-cover-chain-model"
+    ],
+    "formalScope": "Concrete six-port seam/circle model connected to actual PortDiagram A/B layers; all six legitimate height patterns for fixed-slot standard consistently oriented three-strand braid-generator signs, not arbitrary oriented Diagram writhe triples; fixed three-strand word contexts, full wiring state sums and finite exterior closure. General geometric RIII stays B.",
+    "signErratum": "For the current Diagram convention only: x=μ⁻¹, φ(x)=1, φ(μ)=-1; geometric positive-meridian variable is t_geom=t⁻¹. Original theorem statements preserved."
+  }
+}

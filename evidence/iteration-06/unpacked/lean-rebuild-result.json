@@ -1,0 +1,507 @@
+{
+  "status": "passed",
+  "startedAtUtc": "2026-12-04T17:27:20.480045+00:00",
+  "projectRoot": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06",
+  "command": [
+    "npm",
+    "run",
+    "formal:verify"
+  ],
+  "environmentOverrides": {
+    "LEAN_NUM_THREADS": "2"
+  },
+  "projectBuildAbsentBeforeRun": true,
+  "expectedProjectModuleCount": 43,
+  "expectedProjectModules": [
+    "KnotLab",
+    "KnotLab.AnnularBraid",
+    "KnotLab.AnnularStateSum",
+    "KnotLab.Braid",
+    "KnotLab.BraidGluing",
+    "KnotLab.BraidMatching",
+    "KnotLab.BraidState",
+    "KnotLab.Certificates",
+    "KnotLab.ClassicalCourse",
+    "KnotLab.FiniteConnectivity",
+    "KnotLab.FoxAlexanderExamples",
+    "KnotLab.FoxAlgebra",
+    "KnotLab.FoxCheck",
+    "KnotLab.FoxCoverage",
+    "KnotLab.FoxDerivative",
+    "KnotLab.FoxDiagram",
+    "KnotLab.FoxJson",
+    "KnotLab.Gluing",
+    "KnotLab.GluingAssociativity",
+    "KnotLab.GluingClosure",
+    "KnotLab.GluingIdentity",
+    "KnotLab.GluingPaths",
+    "KnotLab.GluingPlanarity",
+    "KnotLab.GroupCourse",
+    "KnotLab.LessonExamples",
+    "KnotLab.LocalSkein",
+    "KnotLab.MatchingAlgebra",
+    "KnotLab.MatchingConnectivity",
+    "KnotLab.MatchingStates",
+    "KnotLab.MatchingSurgery",
+    "KnotLab.PeripheralAlgebra",
+    "KnotLab.PortDiagram",
+    "KnotLab.SmoothingCheck",
+    "KnotLab.SmoothingWeight",
+    "KnotLab.StateWiring",
+    "KnotLab.Surgery",
+    "KnotLab.Tangle",
+    "KnotLab.TemperleyLieb",
+    "KnotLab.TrefoilPresentation",
+    "KnotLab.TwoStrand",
+    "KnotLab.VerticalStack",
+    "KnotLab.VerticalUnit",
+    "Main"
+  ],
+  "sourceHashBefore": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+  "mainSourceHashBefore": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+  "logPath": "<PROJECT_ROOT>/evidence/iteration-06/unpacked/lean-formal-verify.log",
+  "dependencyCacheEvidence": "lean-dependency-cache.json",
+  "initialStateEvidence": "lean-initial-state.json",
+  "completedAtUtc": "2026-12-04T17:29:19.377461+00:00",
+  "durationSeconds": 118.898,
+  "exitCode": 0,
+  "sourceHashAfter": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+  "sourceHashMatchesMain": true,
+  "changedFormalSourceFiles": [],
+  "declarations": 416,
+  "theorems": 251,
+  "auditSourceHash": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+  "auditEqualToMain": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "projectModulesBuiltInLog": [
+    "KnotLab",
+    "KnotLab.AnnularBraid",
+    "KnotLab.AnnularStateSum",
+    "KnotLab.Braid",
+    "KnotLab.BraidGluing",
+    "KnotLab.BraidMatching",
+    "KnotLab.BraidState",
+    "KnotLab.Certificates",
+    "KnotLab.ClassicalCourse",
+    "KnotLab.FiniteConnectivity",
+    "KnotLab.FoxAlexanderExamples",
+    "KnotLab.FoxAlgebra",
+    "KnotLab.FoxCheck",
+    "KnotLab.FoxCoverage",
+    "KnotLab.FoxDerivative",
+    "KnotLab.FoxDiagram",
+    "KnotLab.FoxJson",
+    "KnotLab.Gluing",
+    "KnotLab.GluingAssociativity",
+    "KnotLab.GluingClosure",
+    "KnotLab.GluingIdentity",
+    "KnotLab.GluingPaths",
+    "KnotLab.GluingPlanarity",
+    "KnotLab.GroupCourse",
+    "KnotLab.LessonExamples",
+    "KnotLab.LocalSkein",
+    "KnotLab.MatchingAlgebra",
+    "KnotLab.MatchingConnectivity",
+    "KnotLab.MatchingStates",
+    "KnotLab.MatchingSurgery",
+    "KnotLab.PeripheralAlgebra",
+    "KnotLab.PortDiagram",
+    "KnotLab.SmoothingCheck",
+    "KnotLab.SmoothingWeight",
+    "KnotLab.StateWiring",
+    "KnotLab.Surgery",
+    "KnotLab.Tangle",
+    "KnotLab.TemperleyLieb",
+    "KnotLab.TrefoilPresentation",
+    "KnotLab.TwoStrand",
+    "KnotLab.VerticalStack",
+    "KnotLab.VerticalUnit",
+    "Main"
+  ],
+  "projectModuleBuiltLogCount": 43,
+  "projectOleanArtifactCount": 43,
+  "allProjectArtifactsCreatedDuringRun": true,
+  "projectModuleArtifacts": [
+    {
+      "module": "KnotLab",
+      "path": ".lake/build/lib/lean/KnotLab.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 38432,
+      "sha256": "c3554599f3a4882298745f1e4d9f725ad90c2fe6baf4c92916c9efe6be0445b0"
+    },
+    {
+      "module": "KnotLab.AnnularBraid",
+      "path": ".lake/build/lib/lean/KnotLab/AnnularBraid.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 439096,
+      "sha256": "6e7372ae708d32c43fb7edd189f267de03e893970de9496dd580fd76cafb28c2"
+    },
+    {
+      "module": "KnotLab.AnnularStateSum",
+      "path": ".lake/build/lib/lean/KnotLab/AnnularStateSum.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 287072,
+      "sha256": "aebfa906ad8dabde3394ace03ad35d000464ddc8e8fd4a6d758f99ef40fcb97e"
+    },
+    {
+      "module": "KnotLab.Braid",
+      "path": ".lake/build/lib/lean/KnotLab/Braid.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 118856,
+      "sha256": "c1f4593ae8522bff35f1033dc1ec5ee446b202aa2109460bf8aa35cc933a9457"
+    },
+    {
+      "module": "KnotLab.BraidGluing",
+      "path": ".lake/build/lib/lean/KnotLab/BraidGluing.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 676936,
+      "sha256": "87bd569d81dbb7bad4d7da780d5ad0aa6bb5c529aeef95498fc344a17e481978"
+    },
+    {
+      "module": "KnotLab.BraidMatching",
+      "path": ".lake/build/lib/lean/KnotLab/BraidMatching.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 891928,
+      "sha256": "ceb0bbf9bb161a647e910d024559c8fec3e2f54824e9dd2318b997237c511eb3"
+    },
+    {
+      "module": "KnotLab.BraidState",
+      "path": ".lake/build/lib/lean/KnotLab/BraidState.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 568400,
+      "sha256": "851a2f25438800e850e39738b02db2a3f2380ee9dba9ed7a1c47f521514fd9fd"
+    },
+    {
+      "module": "KnotLab.Certificates",
+      "path": ".lake/build/lib/lean/KnotLab/Certificates.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 209992,
+      "sha256": "ffbbf4adf350512d5e97b08b0fb46eea6f51ef3f0aa606798b14da6728b4447b"
+    },
+    {
+      "module": "KnotLab.ClassicalCourse",
+      "path": ".lake/build/lib/lean/KnotLab/ClassicalCourse.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 1206208,
+      "sha256": "71867edc43226de72816894dfd7e950343494ef901f0225968c42f8e087e9770"
+    },
+    {
+      "module": "KnotLab.FiniteConnectivity",
+      "path": ".lake/build/lib/lean/KnotLab/FiniteConnectivity.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 390640,
+      "sha256": "0d28bf484008245b485c91c98caf52d2f414792d0f3cfdc9a0234a7b842f9a9d"
+    },
+    {
+      "module": "KnotLab.FoxAlexanderExamples",
+      "path": ".lake/build/lib/lean/KnotLab/FoxAlexanderExamples.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 227320,
+      "sha256": "39c591bfb35fd7a97a36dd09ecc20e28353c1ebdf51ef4f6cc8fefec317f5614"
+    },
+    {
+      "module": "KnotLab.FoxAlgebra",
+      "path": ".lake/build/lib/lean/KnotLab/FoxAlgebra.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 425376,
+      "sha256": "d2469b8ceceae16878ba25eb84e7dbcb8df9b2bb6cd75e524614daa4ae2beada"
+    },
+    {
+      "module": "KnotLab.FoxCheck",
+      "path": ".lake/build/lib/lean/KnotLab/FoxCheck.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 1105896,
+      "sha256": "5f8d2ca95bfa8e1639ffe431b4c57ffee75bb4f3b29b3680421bbc16238fb15f"
+    },
+    {
+      "module": "KnotLab.FoxCoverage",
+      "path": ".lake/build/lib/lean/KnotLab/FoxCoverage.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 95816,
+      "sha256": "343933102548bf0c0babaf19ab8853e6153810fe86592675925e9a0db41a2684"
+    },
+    {
+      "module": "KnotLab.FoxDerivative",
+      "path": ".lake/build/lib/lean/KnotLab/FoxDerivative.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 686296,
+      "sha256": "0d13400ab2a037e45399f7a8c10c095f663c47165995d56664b7d57f7b0d6187"
+    },
+    {
+      "module": "KnotLab.FoxDiagram",
+      "path": ".lake/build/lib/lean/KnotLab/FoxDiagram.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 1098024,
+      "sha256": "c1e0cbb05be395089244b5c041da9767b8b6c8ccc96ad3ec6b829e4559dee673"
+    },
+    {
+      "module": "KnotLab.FoxJson",
+      "path": ".lake/build/lib/lean/KnotLab/FoxJson.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 735096,
+      "sha256": "067dfe1c335b590fc5544ac8c1ef1ab71f5045b8fff5c7234793222b84d84e93"
+    },
+    {
+      "module": "KnotLab.Gluing",
+      "path": ".lake/build/lib/lean/KnotLab/Gluing.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 497136,
+      "sha256": "04db7da723dba8773a333b8f1d5aa0e97cbfd0010b434d7fba18332695c2027a"
+    },
+    {
+      "module": "KnotLab.GluingAssociativity",
+      "path": ".lake/build/lib/lean/KnotLab/GluingAssociativity.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 715232,
+      "sha256": "d018075d0cde6b27968d5b02e0011fd11b0a38d80fed68614cecac61769f99eb"
+    },
+    {
+      "module": "KnotLab.GluingClosure",
+      "path": ".lake/build/lib/lean/KnotLab/GluingClosure.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 105840,
+      "sha256": "3b18a24ef6a58c1e198a2fb8caa83dfc983a9fbf5de5f2d38b97e7fc52013034"
+    },
+    {
+      "module": "KnotLab.GluingIdentity",
+      "path": ".lake/build/lib/lean/KnotLab/GluingIdentity.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 193312,
+      "sha256": "a7dd756ee473869d7c64691423bce6870bd5a9c8ca700b062adfc1dc41116e11"
+    },
+    {
+      "module": "KnotLab.GluingPaths",
+      "path": ".lake/build/lib/lean/KnotLab/GluingPaths.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 340560,
+      "sha256": "ec9a9ee4eb232abe58585dabdf8a731feb593a0bbe0c01cc5e61af82810f2c5d"
+    },
+    {
+      "module": "KnotLab.GluingPlanarity",
+      "path": ".lake/build/lib/lean/KnotLab/GluingPlanarity.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 975864,
+      "sha256": "59d26f282e71ed5bc73ce4bce17777fbd0782c687c1ec71e194a882d4c8e3d43"
+    },
+    {
+      "module": "KnotLab.GroupCourse",
+      "path": ".lake/build/lib/lean/KnotLab/GroupCourse.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 122552,
+      "sha256": "6521ffdf2291435980eed36df8a20b001d8c6df134e7c63d66f8a1f95240d7a3"
+    },
+    {
+      "module": "KnotLab.LessonExamples",
+      "path": ".lake/build/lib/lean/KnotLab/LessonExamples.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 298992,
+      "sha256": "f0c49666f4cb2e858c817db4cfdb708569407bd5144caf8bfe7c5f0932e0ad6f"
+    },
+    {
+      "module": "KnotLab.LocalSkein",
+      "path": ".lake/build/lib/lean/KnotLab/LocalSkein.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 309736,
+      "sha256": "537c0b8bae3cef6aba63b73aa89a2ec3bda793384aedaf3e485a58f697c2cf67"
+    },
+    {
+      "module": "KnotLab.MatchingAlgebra",
+      "path": ".lake/build/lib/lean/KnotLab/MatchingAlgebra.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 565416,
+      "sha256": "d47ff9e9febd787025cabbd164a7cab2c0c2d11412c49fff3cef26a37dd0ee81"
+    },
+    {
+      "module": "KnotLab.MatchingConnectivity",
+      "path": ".lake/build/lib/lean/KnotLab/MatchingConnectivity.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 111920,
+      "sha256": "438b6665c27f87a8c8369596d0707ce5c9380e2cff7179d9e54f12d616712072"
+    },
+    {
+      "module": "KnotLab.MatchingStates",
+      "path": ".lake/build/lib/lean/KnotLab/MatchingStates.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 345808,
+      "sha256": "f032feea74a831bb14ed7ad99f9551b2ab0ca9c94db5df406db7a5195a9ba0b9"
+    },
+    {
+      "module": "KnotLab.MatchingSurgery",
+      "path": ".lake/build/lib/lean/KnotLab/MatchingSurgery.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 811976,
+      "sha256": "68caa3e55dad99f37e7c0bd7d08f7c83108d0e11778a25fcd716b75754e0045c"
+    },
+    {
+      "module": "KnotLab.PeripheralAlgebra",
+      "path": ".lake/build/lib/lean/KnotLab/PeripheralAlgebra.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 175120,
+      "sha256": "56440ab485eb77828a5a292fe7bc26a2440caf96ba119dfc5aa9526e2022c228"
+    },
+    {
+      "module": "KnotLab.PortDiagram",
+      "path": ".lake/build/lib/lean/KnotLab/PortDiagram.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 1203392,
+      "sha256": "e86ee4a1415821ae6d2b34067348d16547c37f58ea2a0a27fa7fbe342a081fd1"
+    },
+    {
+      "module": "KnotLab.SmoothingCheck",
+      "path": ".lake/build/lib/lean/KnotLab/SmoothingCheck.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 799184,
+      "sha256": "de09b73986e1faf4cb9271e2d3e05ceb5f2565e4a241944ea053979a9534d572"
+    },
+    {
+      "module": "KnotLab.SmoothingWeight",
+      "path": ".lake/build/lib/lean/KnotLab/SmoothingWeight.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 227944,
+      "sha256": "8d22ebac5c195b1ff6cd3abc77be9fc1e073c785bbe8694efa530a307a9eb39b"
+    },
+    {
+      "module": "KnotLab.StateWiring",
+      "path": ".lake/build/lib/lean/KnotLab/StateWiring.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 190304,
+      "sha256": "1aafad23452793ff3eeaa6b38133049dd3412685d7e9f72376fe09fd1be155bb"
+    },
+    {
+      "module": "KnotLab.Surgery",
+      "path": ".lake/build/lib/lean/KnotLab/Surgery.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 1041272,
+      "sha256": "683a7ed06337af820bae2624c659c8bc6d0be3f252751170b72b223492226421"
+    },
+    {
+      "module": "KnotLab.Tangle",
+      "path": ".lake/build/lib/lean/KnotLab/Tangle.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 571440,
+      "sha256": "0456ee0ea6322f49f2e636e07150da22f2b4b1e17f342a7e559c4642fc2f9a56"
+    },
+    {
+      "module": "KnotLab.TemperleyLieb",
+      "path": ".lake/build/lib/lean/KnotLab/TemperleyLieb.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 230352,
+      "sha256": "fcd09765bd4ee116987f36721d63ef3463cfbd7f34ca8fccb51fac048af82408"
+    },
+    {
+      "module": "KnotLab.TrefoilPresentation",
+      "path": ".lake/build/lib/lean/KnotLab/TrefoilPresentation.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 392000,
+      "sha256": "4cb74abbcd8f76dba94d82934d37bec4ec70fb67e1b2dc0b5e0756b5e0dc130f"
+    },
+    {
+      "module": "KnotLab.TwoStrand",
+      "path": ".lake/build/lib/lean/KnotLab/TwoStrand.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 288688,
+      "sha256": "8c936996da89b85ed1d5d0ce7ebb1e49b1612c21275c5ccf5934fe390a399a39"
+    },
+    {
+      "module": "KnotLab.VerticalStack",
+      "path": ".lake/build/lib/lean/KnotLab/VerticalStack.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 170256,
+      "sha256": "1c3adc0e0ecb0e6ef73825187365f2d7d14d69bf8d25fe7c08bb5b0c73d6db56"
+    },
+    {
+      "module": "KnotLab.VerticalUnit",
+      "path": ".lake/build/lib/lean/KnotLab/VerticalUnit.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 399888,
+      "sha256": "0bb89ee8ff45fe1a69dcb4a9413833eae031ee2c44d39b7ad3b7122003de7c89"
+    },
+    {
+      "module": "Main",
+      "path": ".lake/build/lib/lean/Main.olean",
+      "exists": true,
+      "createdDuringThisRun": true,
+      "bytes": 423168,
+      "sha256": "7ac9af231d5027b385d9ef13ce613cd9ab48b1d5db0ba38ce9d0a22c743afdfc"
+    }
+  ],
+  "lakeTotalJobs": 3023,
+  "taskCountScope": "Lake total jobs include reused dependency cache tasks; only the listed project modules are claimed as freshly compiled. Audit.lean is additionally elaborated with warningAsError=true.",
+  "checkerBinary": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/build/bin/knotcheck",
+  "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+  "mainCheckerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+  "checkerEqualsMain": true,
+  "cliChecks": {
+    "riiCases": true,
+    "smoothingCases": true,
+    "foxCases": true
+  },
+  "logSha256": "d67f2e9ee94fc866388d59dda87eb5f07d30375d10fa28782f26df6af29b51ca",
+  "auditBytesEqualToMain": true,
+  "auditSha256": "0fe032437b99504a218258c37ac4684b3a5b70c808a2d01ca86a6666cd84751c",
+  "mainAuditSha256": "0fe032437b99504a218258c37ac4684b3a5b70c808a2d01ca86a6666cd84751c",
+  "cliCounts": {
+    "rii": {
+      "total": 8,
+      "accepted": 2,
+      "rejected": 6
+    },
+    "smoothing": {
+      "accepted": 9,
+      "rejected": 12
+    },
+    "fox": {
+      "accepted": 9,
+      "rejected": 33
+    }
+  },
+  "foxPerCaseReceipts": "lean-fox-cli-receipts.json",
+  "foxPerCaseReceiptSha256": "a06b20eadbc369a4bbce0730fcfe065160bafbdf85e28095529608ab127ff86c",
+  "reportPath": "lean-rebuild-report.md"
+}

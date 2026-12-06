@@ -1,0 +1,79 @@
+
+Running 4 tests using 1 worker
+
+(node:66) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance (45.2s)
+(node:162) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 tests/e2e/invariant-routes.spec.ts:25:1 › Fox words, negative prefixes and matrix/minor cells locate the same actual crossing and generator arc (3.1s)
+  ✓  3 tests/e2e/invariant-routes.spec.ts:49:1 › the four Kauffman panels preserve exact outside wiring and distinguish rule calculations from a general evaluator (2.6s)
+  ✘  4 tests/e2e/invariant-routes.spec.ts:69:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit (1.4s)
+
+
+  1) tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance 
+
+    Test timeout of 45000ms exceeded.
+
+    Error: locator.click: Test timeout of 45000ms exceeded.
+    Call log:
+      - waiting for getByTestId('invariant-routes').getByRole('button', { name: 'C1 · A 平滑', exact: true })
+
+
+      13 |   await page.screenshot({ path: testInfo.outputPath('jones-states-desktop.png'), fullPage: true });
+      14 |   await app.getByRole('navigation', { name: 'Jones步骤' }).getByRole('button', { name: /A \/ B 平滑/ }).click();
+    > 15 |   await app.getByRole('button', { name: 'C1 · A 平滑', exact: true }).click();
+         |                                                                     ^
+      16 |   await expect(app.locator('.ir-smoothing-result h3')).toContainText('状态 ABB');
+      17 |   await app.getByRole('navigation', { name: 'Jones步骤' }).getByRole('button', { name: /换成 Jones 的 t/ }).click();
+      18 |   await app.getByRole('group', { name: 'Jones 逐项换元' }).getByRole('button').first().click();
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08/tests/e2e/invariant-routes.spec.ts:15:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-08/invariant-dev-browser/results/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-08/invariant-dev-browser/results/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-08/invariant-dev-browser/results/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-08/invariant-dev-browser/results/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/invariant-routes.spec.ts:69:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      79 |   await page.goBack();
+      80 |   await expect(app.getByTestId('ir-selection')).toContainText('C2 与生成弧 x3');
+    > 81 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+         |                                                                                             ^
+      82 |   await page.screenshot({ path: testInfo.outputPath('fox-cell-mobile-390.png'), fullPage: true });
+      83 |   await app.getByRole('navigation', { name: '不变量路线' }).getByRole('button', { name: '二元 Kauffman', exact: true }).click();
+      84 |   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+        at /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08/tests/e2e/invariant-routes.spec.ts:81:93
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/iteration-08/invariant-dev-browser/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/iteration-08/invariant-dev-browser/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    evidence/iteration-08/invariant-dev-browser/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/trace.zip
+    Usage:
+
+        npx playwright show-trace evidence/iteration-08/invariant-dev-browser/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/invariant-routes.spec.ts:3:1 › one original trefoil supplies eight clickable Jones states and exact term provenance 
+    tests/e2e/invariant-routes.spec.ts:69:1 › mobile routes contain their formulas and preserve the selected Fox cell across a proof visit 
+  2 passed (54.0s)

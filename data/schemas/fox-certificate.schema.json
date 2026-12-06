@@ -1,0 +1,87 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/fox-certificate/v1",
+  "title": "Bounded current-drawing Fox certificate; schema validity is not a Lean acceptance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind", "version", "inputKey", "drawing", "diagram", "presentation", "fox", "matrix", "deletedRow", "deletedColumn", "minor", "raw", "unit", "normalized"],
+  "properties": {
+    "kind": { "const": "fox.alexander" }, "version": { "const": 1 },
+    "inputKey": { "type": "string", "maxLength": 131072 },
+    "drawing": { "$ref": "#/definitions/drawing" },
+    "diagram": { "$ref": "#/definitions/diagram" },
+    "presentation": { "$ref": "#/definitions/presentation" },
+    "fox": { "type": "object", "additionalProperties": false, "required": ["derivatives", "rowSums"], "properties": {
+      "derivatives": { "type": "array", "maxItems": 6, "items": { "$ref": "#/definitions/derivative" } },
+      "rowSums": { "$ref": "#/definitions/polynomialRow" }
+    } },
+    "matrix": { "$ref": "#/definitions/matrix" }, "minor": { "$ref": "#/definitions/matrix" },
+    "deletedRow": { "anyOf": [{ "type": "null" }, { "$ref": "#/definitions/generatorIndex" }] },
+    "deletedColumn": { "$ref": "#/definitions/generatorIndex" },
+    "raw": { "$ref": "#/definitions/polynomial" }, "normalized": { "$ref": "#/definitions/polynomial" },
+    "unit": { "type": "object", "additionalProperties": false, "required": ["shift", "sign"], "properties": {
+      "shift": { "$ref": "#/definitions/exponent" }, "sign": { "enum": [-1, 1] }
+    } }
+  },
+  "definitions": {
+    "generatorIndex": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "port": { "type": "integer", "minimum": 0, "maximum": 23 },
+    "exponent": { "type": "integer", "minimum": -64, "maximum": 64 },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{1,64}$" },
+    "polynomial": { "type": "array", "maxItems": 128, "items": { "type": "array", "minItems": 2, "maxItems": 2,
+      "items": [{ "$ref": "#/definitions/exponent" }, { "type": "string", "pattern": "^-?[1-9][0-9]*$", "maxLength": 200 }], "additionalItems": false } },
+    "polynomialRow": { "type": "array", "maxItems": 6, "items": { "$ref": "#/definitions/polynomial" } },
+    "matrix": { "type": "array", "maxItems": 6, "items": { "$ref": "#/definitions/polynomialRow" } },
+    "letter": { "type": "object", "additionalProperties": false, "required": ["generator", "exponent"], "properties": {
+      "generator": { "$ref": "#/definitions/generatorIndex" }, "exponent": { "enum": [-1, 1] }
+    } },
+    "step": { "type": "object", "additionalProperties": false,
+      "required": ["position", "generator", "letterExponent", "prefixExponent", "nextPrefixExponent", "contribution"], "properties": {
+      "position": { "type": "integer", "minimum": 0, "maximum": 3 }, "generator": { "$ref": "#/definitions/generatorIndex" },
+      "letterExponent": { "enum": [-1, 1] }, "prefixExponent": { "$ref": "#/definitions/exponent" },
+      "nextPrefixExponent": { "$ref": "#/definitions/exponent" }, "contribution": { "$ref": "#/definitions/polynomial" }
+    } },
+    "derivative": { "type": "object", "additionalProperties": false, "required": ["derivatives", "steps", "exponentSum"], "properties": {
+      "derivatives": { "$ref": "#/definitions/polynomialRow" },
+      "steps": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/definitions/step" } },
+      "exponentSum": { "const": 0 }
+    } },
+    "generator": { "type": "object", "additionalProperties": false, "required": ["index", "id", "arcIndices", "ports", "startCrossing", "endCrossing"], "properties": {
+      "index": { "$ref": "#/definitions/generatorIndex" }, "id": { "type": "string", "pattern": "^x_\\{[1-6]\\}$" },
+      "arcIndices": { "type": "array", "maxItems": 12, "uniqueItems": true, "items": { "type": "integer", "minimum": 0, "maximum": 11 } },
+      "ports": { "type": "array", "maxItems": 24, "uniqueItems": true, "items": { "$ref": "#/definitions/port" } },
+      "startCrossing": { "anyOf": [{ "type": "null" }, { "$ref": "#/definitions/generatorIndex" }] },
+      "endCrossing": { "anyOf": [{ "type": "null" }, { "$ref": "#/definitions/generatorIndex" }] }
+    } },
+    "relation": { "type": "object", "additionalProperties": false, "required": ["crossing", "over", "underIn", "underOut", "exponent", "word"], "properties": {
+      "crossing": { "$ref": "#/definitions/generatorIndex" }, "over": { "$ref": "#/definitions/generatorIndex" },
+      "underIn": { "$ref": "#/definitions/generatorIndex" }, "underOut": { "$ref": "#/definitions/generatorIndex" }, "exponent": { "enum": [-1, 1] },
+      "word": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "$ref": "#/definitions/letter" } }
+    } },
+    "presentation": { "type": "object", "additionalProperties": false, "required": ["generators", "relations", "generatorOfArc", "generatorOfPort"], "properties": {
+      "generators": { "type": "array", "minItems": 1, "maxItems": 6, "items": { "$ref": "#/definitions/generator" } },
+      "relations": { "type": "array", "maxItems": 6, "items": { "$ref": "#/definitions/relation" } },
+      "generatorOfArc": { "type": "array", "maxItems": 12, "items": { "$ref": "#/definitions/generatorIndex" } },
+      "generatorOfPort": { "type": "array", "maxItems": 24, "items": { "$ref": "#/definitions/generatorIndex" } }
+    } },
+    "drawing": { "type": "object", "additionalProperties": false, "required": ["format", "version", "name", "components", "choices"], "properties": {
+      "format": { "const": "knotlab-drawing" }, "version": { "const": 1 }, "name": { "type": "string", "maxLength": 160 },
+      "choices": { "type": "object", "maxProperties": 6, "propertyNames": { "maxLength": 420 }, "additionalProperties": { "type": "string", "maxLength": 210 } },
+      "components": { "type": "array", "minItems": 1, "maxItems": 1, "items": { "type": "object", "additionalProperties": false,
+        "required": ["id", "closed", "points"], "properties": {
+          "id": { "$ref": "#/definitions/id" }, "closed": { "const": true },
+          "points": { "type": "array", "minItems": 3, "maxItems": 640, "items": { "type": "object", "additionalProperties": false,
+            "required": ["id", "x", "y"], "properties": { "id": { "$ref": "#/definitions/id" },
+              "x": { "type": "number", "minimum": -1000, "maximum": 1000 }, "y": { "type": "number", "minimum": -1000, "maximum": 1000 } } } }
+        } } }
+    } },
+    "diagram": { "type": "object", "additionalProperties": false, "required": ["crossings", "arcs", "isolatedCircles"], "properties": {
+      "crossings": { "type": "array", "maxItems": 6, "items": { "type": "object", "additionalProperties": false,
+        "required": ["over", "incoming"], "properties": { "over": { "enum": [0, 1] },
+          "incoming": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "boolean" } } } } },
+      "arcs": { "type": "array", "maxItems": 12, "items": { "type": "object", "additionalProperties": false,
+        "required": ["from", "to"], "properties": { "from": { "$ref": "#/definitions/port" }, "to": { "$ref": "#/definitions/port" } } } },
+      "isolatedCircles": { "type": "integer", "minimum": 0, "maximum": 1 }
+    } }
+  }
+}

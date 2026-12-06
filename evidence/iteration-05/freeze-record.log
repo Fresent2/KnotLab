@@ -1,0 +1,14 @@
+{
+  "written": true,
+  "manifest": "<PROJECT_ROOT>/evidence/iteration-05/release-freeze.json",
+  "groups": {
+    "runtime": {
+      "files": 322,
+      "bytes": 10262423
+    },
+    "dist": {
+      "files": 115,
+      "bytes": 6197673
+    }
+  }
+}

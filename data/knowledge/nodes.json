@@ -1,0 +1,1933 @@
+[
+  {
+    "id": "projection",
+    "name": "一般位置投影",
+    "english": "Generic projection",
+    "kind": "construction",
+    "topic": "图与编码",
+    "statement": "把定向闭合分段线性曲线投影到有向平面。非相邻边只在各自内部横截相交，没有三重交点，每个交点的两条空间边深度不同。",
+    "intuition": "同一个三维模型可以有多个不同平面图。旋转观察相机只改变渲染视角，改变数学投影才会重新寻找交叉点。",
+    "formula": null,
+    "prerequisites": [],
+    "related": [
+      "pd",
+      "braid",
+      "pd-relabeling",
+      "projection-degeneracy"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/1708.04853"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "pd",
+    "name": "平面图编码",
+    "english": "Planar diagram code",
+    "kind": "definition",
+    "topic": "图与编码",
+    "statement": "从每个交叉点的入射下穿端开始，逆时针读取四条有向弧的编号。另存独立圆环数、交叉信息和分支数据。",
+    "intuition": "表格只记连法。旋转系统保留每个交叉点周围的循环顺序，因此可以区分平面图与具有正亏格的组合连线。",
+    "formula": null,
+    "prerequisites": [
+      "projection"
+    ],
+    "related": [
+      "smoothing",
+      "braid",
+      "pd-relabeling",
+      "crossing-sign-reversal"
+    ],
+    "sources": [
+      "https://snappy.computop.org/spherogram.html"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "braid",
+    "name": "闭辫与定向分支",
+    "english": "Annular braid diagram",
+    "kind": "construction",
+    "topic": "图与编码",
+    "statement": "将辫词的每个生成元解释为相邻两股的交叉，从辫子的末端按股位置连接起点。分支对应辫置换的循环。",
+    "intuition": "绕环带走完一周后，沿新的股位置继续，直到回到起点。三叶结需要绕行两周才闭合；Hopf 链环有两个独立循环。",
+    "formula": "\\widehat{\\sigma_1^3}=3_1",
+    "prerequisites": [],
+    "related": [
+      "projection",
+      "r2-step",
+      "alexander",
+      "braid-permutation-count",
+      "burau-inverse-block",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://web.math.ucsb.edu/~bigelow/books/handbookofknottheory.pdf"
+    ],
+    "lean": "KnotLab.Braid.Diagram",
+    "experiment": "projection"
+  },
+  {
+    "id": "smoothing",
+    "name": "A/B 平滑",
+    "english": "Kauffman smoothing",
+    "kind": "construction",
+    "topic": "多项式",
+    "statement": "每个交叉点可以重连成两组相邻端口。镜像交换 $A$、$B$ 标签。平滑时取无向连通分支。",
+    "intuition": "用两段不相交的短弧替换十字交叉。每处重连会改变沿图行走时的路线，因此会影响闭环数。",
+    "formula": "\\langle D\\rangle=A\\langle D_A\\rangle+A^{-1}\\langle D_B\\rangle",
+    "prerequisites": [
+      "pd"
+    ],
+    "related": [
+      "bracket",
+      "tl",
+      "state-expansion-order",
+      "extra-loop-normalization",
+      "smoothing-circle-change"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "bracket",
+    "name": "Kauffman bracket 态求和",
+    "english": "Kauffman bracket state sum",
+    "kind": "algorithm",
+    "topic": "多项式",
+    "statement": "枚举所有平滑状态。每个状态按 $A$ 与 $B$ 的数量差给一个单项式，并为基准圆环之外的每个圆环乘上 $\\delta$。",
+    "intuition": "把每种重连结果化为若干圆。相同指数的贡献逐项相加，符号相反的项可以完全抵消。",
+    "formula": "\\langle D\\rangle=\\sum_s A^{a(s)-b(s)}(-A^2-A^{-2})^{|s|-1}",
+    "prerequisites": [
+      "smoothing"
+    ],
+    "related": [
+      "jones",
+      "r2-bracket",
+      "curl-normalization",
+      "jones-term-trace"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "writhe",
+    "name": "交叉符号和",
+    "english": "Writhe",
+    "kind": "definition",
+    "topic": "多项式",
+    "statement": "有向图的 writhe 是所有正负交叉符号的代数和。RII 的一对相反交叉对该和的贡献为零。",
+    "intuition": "卷曲可以单独引入一个正号或负号。用符号和补偿卷曲的 bracket 因子，可以恢复 RI 不变性。",
+    "formula": "w(D)=\\sum_c \\operatorname{sgn}(c)",
+    "prerequisites": [
+      "pd"
+    ],
+    "related": [
+      "jones",
+      "r2-step",
+      "crossing-sign-reversal",
+      "curl-normalization",
+      "jones-term-trace"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "jones",
+    "name": "Jones 多项式归一化",
+    "english": "Normalized Jones polynomial",
+    "kind": "definition",
+    "topic": "多项式",
+    "statement": "以 writhe 校正 Kauffman bracket，并令 $A=t^{-1/4}$。平凡纽结取值为 1，链环的 $t$ 指数可以是分数。",
+    "intuition": "bracket 对局部卷曲敏感。writhe 记下卷曲对应的符号变化，给出能抵消局部因子的单项式。",
+    "formula": "V_D(t)=\\left.(-A^3)^{-w(D)}\\langle D\\rangle\\right|_{A=t^{-1/4}}",
+    "prerequisites": [
+      "bracket",
+      "writhe"
+    ],
+    "related": [
+      "mirror",
+      "r2-bracket",
+      "jones-term-trace",
+      "jones-chirality-test"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "mirror",
+    "name": "镜像变量反演",
+    "english": "Jones mirror relation",
+    "kind": "theorem",
+    "topic": "多项式",
+    "statement": "反射空间模型，翻转所有上下穿越。镜像的 Jones 多项式等于原多项式在 $t \\mapsto t^{-1}$ 下的值。",
+    "intuition": "镜面交换 $A$、$B$ 平滑并把 writhe 变号。态求和的圆环数保持，指数方向反转。三叶结及其镜像给出不同 Jones 多项式。",
+    "formula": "V_{\\overline K}(t)=V_K(t^{-1})",
+    "prerequisites": [
+      "jones",
+      "smoothing"
+    ],
+    "related": [
+      "alexander",
+      "jones-chirality-test"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "mirror"
+  },
+  {
+    "id": "r2-step",
+    "name": "有向 RII 局部变换",
+    "english": "Oriented braid Reidemeister II",
+    "kind": "definition",
+    "topic": "局部变换",
+    "statement": "在同一对相邻股的单个环带窗口，将两个有向贯通弧与 $\\sigma _{i}\\sigma _{i}^{-1}$ 或其逆序互换，固定窗口外的辫词。",
+    "intuition": "两股第一次换位，第二次换回来，并由相同一股在两处上穿。交叉对之间的窗口没有其他生成元。",
+    "formula": "u\\,\\sigma_i^{\\varepsilon}\\sigma_i^{-\\varepsilon}\\,v\\;\\longleftrightarrow\\;u v",
+    "prerequisites": [
+      "braid"
+    ],
+    "related": [
+      "r2-bracket",
+      "certificate"
+    ],
+    "sources": [
+      "https://isa-afp.org/entries/Knot_Theory.html"
+    ],
+    "lean": "KnotLab.Braid.ReidemeisterStep",
+    "experiment": "r2"
+  },
+  {
+    "id": "tl",
+    "name": "两股 Temperley–Lieb 拼接",
+    "english": "Two-strand Temperley–Lieb stacking",
+    "kind": "construction",
+    "topic": "局部变换",
+    "statement": "用贯通配对 $I$ 与回接配对 $E$ 作基。将局部配对沿边界拼接；两个 $E$ 拼接产生一个内部圆环，赋值 $\\delta$。",
+    "intuition": "两条贯通弧传递边界连接。两个回接组合时，其中间弧闭合，剩下的外部仍为回接。",
+    "formula": "E^2=\\delta E,\\qquad I E=E I=E",
+    "prerequisites": [
+      "smoothing"
+    ],
+    "related": [
+      "r2-algebra"
+    ],
+    "sources": [
+      "https://isa-afp.org/entries/Knot_Theory.html"
+    ],
+    "lean": "KnotLab.TL.stack",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-algebra",
+    "name": "可逆权重的局部抵消",
+    "english": "Inverse crossing weights",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "在交换环中，若 $ab=1$ 且 $\\delta =-(a^{2}+b^{2})$，局部交叉的两个展开互逆。",
+    "intuition": "乘积的 $I$ 系数固定为 1。$E$ 系数既有两种贯通与回接的混合项，也有闭环项，三部分相消。",
+    "formula": "(aI+bE)(bI+aE)=I",
+    "prerequisites": [
+      "tl"
+    ],
+    "related": [
+      "r2-bracket"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.TL.inverse_crossings",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-bracket",
+    "name": "RII 的局部 Laurent 恒等式",
+    "english": "Local Laurent RII identity",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "将局部两股恒等式特化到整数 Laurent 环的互逆权 $A$ 与 $A^{-1}$，得到一个正交叉和一个负交叉堆叠后等于贯通配对。",
+    "intuition": "四种平滑配对加起来只剩贯通项。回接项出现的闭环正好带来抵消其他回接项的因子。",
+    "formula": "(AI+A^{-1}E)(A^{-1}I+AE)=I",
+    "prerequisites": [
+      "r2-algebra"
+    ],
+    "related": [
+      "r2-step",
+      "certificate-sound"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.TL.r2_laurent",
+    "experiment": "r2"
+  },
+  {
+    "id": "certificate",
+    "name": "RII 证书检查器",
+    "english": "RII certificate checker",
+    "kind": "algorithm",
+    "topic": "形式化",
+    "statement": "从短侧的完整辫词与窗口位置重新构造长侧，核对版本、股边界和整条辫词。",
+    "intuition": "仅需检查有限的符号和连接。窗口外的前缀和后缀也必须一致，防止用合法局部交叉对掩盖别处的修改。",
+    "formula": null,
+    "prerequisites": [
+      "r2-step"
+    ],
+    "related": [
+      "certificate-splice",
+      "certificate-sound"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Certificate.check",
+    "experiment": "r2"
+  },
+  {
+    "id": "certificate-splice",
+    "name": "拼接检查的可靠性",
+    "english": "Splice soundness",
+    "kind": "theorem",
+    "topic": "形式化",
+    "statement": "长侧确实由短侧在给定位置拼入合法逆生成元对，则存在一个 RII 插入构造。",
+    "intuition": "以 take 和 drop 将辫词剖为两个子词。两者无缝拼回短侧，中间置入交叉对即得到长侧。",
+    "formula": null,
+    "prerequisites": [
+      "r2-step",
+      "certificate"
+    ],
+    "related": [
+      "certificate-sound"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Certificate.checkInsert_sound",
+    "experiment": "r2"
+  },
+  {
+    "id": "certificate-sound",
+    "name": "RII 证书可靠性",
+    "english": "RII certificate soundness",
+    "kind": "theorem",
+    "topic": "形式化",
+    "statement": "对已解码的证书，若 Lean 检查器返回 true，其两个完整的闭辫编码由一条定义明确的局部 RII 关系连接。",
+    "intuition": "对插入，检查结果给出原辫词的切分和合法边界。对消去，先验证相反方向的插入，再反转局部关系。",
+    "formula": "\\operatorname{Check}(c)=\\mathrm{true}\\Longrightarrow D\\sim_{\\mathrm{RII}}D'",
+    "prerequisites": [
+      "certificate-splice",
+      "r2-step"
+    ],
+    "related": [
+      "r2-bracket"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Certificate.check_sound",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-two-strand-bracket",
+    "name": "两股闭包的 bracket 保持性",
+    "english": "Bracket invariance on two-strand closures",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "两股辫词中的有向 RII 步骤保持环带闭包的 bracket。",
+    "intuition": "逆交叉对的边界展开等于贯通项。闭包时，贯通配对有两个圆环，回接配对有一个，因此闭包按 $\\delta$ 与 1 对两个系数加权。",
+    "formula": "\\operatorname{cl}(xI+yE)=\\delta x+y",
+    "prerequisites": [
+      "r2-bracket",
+      "braid"
+    ],
+    "related": [
+      "r2-two-strand"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.TwoStrand.bracket_of_step",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-two-strand-jones",
+    "name": "两股闭包的 Jones 保持性",
+    "english": "Jones invariance on two-strand closures",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "两股有向闭辫在一次 RII 步骤下保持其 $A$ 变量中的 writhe 归一化 Jones 多项式。",
+    "intuition": "逆交叉对的符号和为零，归一化单项式保持不变。闭包 bracket 的保持性给出乘积相等。",
+    "formula": null,
+    "prerequisites": [
+      "r2-two-strand-bracket",
+      "jones"
+    ],
+    "related": [
+      "r2-two-strand"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.TwoStrand.jones_of_step",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-two-strand",
+    "name": "两股闭辫的 RII 多项式不变性",
+    "english": "Polynomial invariance for checked two-strand RII certificates",
+    "kind": "theorem",
+    "topic": "形式化",
+    "statement": "对于 Lean 检查器接受的两股 RII 证书，Lean 环带闭包模型中的 bracket 与归一化 Jones 分别相等。",
+    "intuition": "先用证书可靠性得到组合 RII 步骤，再将其输入两股多项式定理。工作台中的整图态求和与配对算法比较是另一项算法核对。",
+    "formula": null,
+    "prerequisites": [
+      "certificate-sound",
+      "r2-two-strand-jones"
+    ],
+    "related": [
+      "r2-two-strand-bracket"
+    ],
+    "sources": [],
+    "lean": "KnotLab.TwoStrand.invariants_of_check",
+    "experiment": "r2"
+  },
+  {
+    "id": "boundary-matching",
+    "name": "平面边界无交错配对",
+    "english": "Planar boundary matching",
+    "kind": "definition",
+    "topic": "局部变换",
+    "statement": "圆盘边界上保留循环次序，用无不动点的对合配对端点，并排除两个弧的端点交替出现。",
+    "intuition": "每个开放的平滑分支连接两个端点。交替次序意味着两条弧必定相交，因此一个无交错配对可以用圆盘内互不相交的弧表示。",
+    "formula": null,
+    "prerequisites": [
+      "smoothing"
+    ],
+    "related": [
+      "tl",
+      "matching-closure",
+      "smoothing-circle-change"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Tangle.BoundaryMatching",
+    "experiment": "r2"
+  },
+  {
+    "id": "matching-closure",
+    "name": "边界配对的闭包",
+    "english": "Closure of boundary matchings",
+    "kind": "construction",
+    "topic": "局部变换",
+    "statement": "将同一编号的边界端点粘合，取内外两侧配对连通关系的传递闭包。所得连通分支数决定配对项的闭包权重。",
+    "intuition": "从一个边界端点开始，交替沿内部和外部的弧前进。一个闭合分支上的端点在同一个等价类中。",
+    "formula": "(I,I)\\mapsto\\delta,\\qquad(I,E)\\mapsto 1",
+    "prerequisites": [
+      "boundary-matching"
+    ],
+    "related": [
+      "r2-exterior-closure",
+      "r2-two-strand-bracket"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Tangle.loopCount",
+    "experiment": "r2"
+  },
+  {
+    "id": "r2-exterior-closure",
+    "name": "RII 在四端外部展开下的保持性",
+    "english": "RII invariance against four-end exterior expansions",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "对四个公共端点上的任一有限外部展开，局部两股逆交叉对和贯通配对给出相同的闭包 bracket。",
+    "intuition": "分别与外部的各个平滑配对粘合，按圆环数加权。逆交叉对的展开系数与贯通配对逐项相等，因此每个外部项的贡献保持不变。",
+    "formula": null,
+    "prerequisites": [
+      "r2-bracket",
+      "matching-closure"
+    ],
+    "related": [
+      "r2-two-strand"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Tangle.close_generator_inverse",
+    "experiment": "r2"
+  },
+  {
+    "id": "seam-component-count",
+    "name": "配对拼接的闭包分支分解",
+    "english": "Component decomposition after seam gluing",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "将上下两层沿接缝对接，再接入外部匹配。闭合后的连通分支数等于原本完全位于内部的分支数加上边界分区闭合后的分支数。",
+    "intuition": "外部弧只能触及有外露端点的分支。先从开放图压缩这些连接，再加入外部弧，得到与直接粘合同样的连通分支。",
+    "formula": "c_{\\mathrm{full}}=c_{\\mathrm{inner}}+c_{\\mathrm{boundary}}",
+    "prerequisites": [
+      "boundary-matching",
+      "matching-closure"
+    ],
+    "related": [
+      "seam-bracket-weight"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.stackClosedComponentCount_eq",
+    "experiment": "r2"
+  },
+  {
+    "id": "seam-boundary-partner",
+    "name": "拼接后外露端点的唯一配对",
+    "english": "Boundary pairing induced by gluing",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "相接边界压缩后，每个外露端点恰与一个其他端点相连。沿诱导的配对往返一次回到起点。",
+    "intuition": "外露端点为一度点，接缝端点为二度点。连通性给出边数下界，握手引理令一度点数为偶数，因此有外露端点的分支恰有两个。",
+    "formula": null,
+    "prerequisites": [
+      "seam-component-count"
+    ],
+    "related": [
+      "seam-bracket-weight"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.exteriorPartner_involutive",
+    "experiment": "r2"
+  },
+  {
+    "id": "seam-planarity",
+    "name": "垂直拼接保持平面配对",
+    "english": "Planarity of vertical matching composition",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "沿等宽接缝粘合任意两张无交错配对时，逐对消去接缝端点所得的无交错配对精确表示外露端点间的连通关系。",
+    "intuition": "每次从接缝的内侧取相邻两端。两端若各有其他伙伴，就把伙伴连在一起。相邻端点位于任何保留弧的同一侧，新弧不会与保留弧交错。",
+    "formula": null,
+    "prerequisites": [
+      "boundary-matching",
+      "seam-boundary-partner"
+    ],
+    "related": [
+      "seam-bracket-weight",
+      "seam-associativity"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.verticalMatching_represents",
+    "experiment": "r2"
+  },
+  {
+    "id": "seam-bracket-weight",
+    "name": "拼接压缩的圆环权重",
+    "english": "Loop weight of a compressed stack",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "给两层配对的非空外露边界接上外部匹配后，归一化闭包权等于内部圆环因子乘上计算所得边界配对的闭包权。",
+    "intuition": "一部分环早在局部拼接时就已闭合。保留它们的 $\\delta$ 因子，再用压缩配对计算剩余闭环，归一化时只减去一次基准圆环。",
+    "formula": "\\delta^{m+k-1}=\\delta^m\\delta^{k-1}",
+    "prerequisites": [
+      "seam-component-count",
+      "seam-planarity"
+    ],
+    "related": [
+      "r2-exterior-closure"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.verticalClosedWeight_eq",
+    "experiment": "r2"
+  },
+  {
+    "id": "seam-associativity",
+    "name": "带圆环计数的拼接结合律",
+    "english": "Associativity of composition with circle counts",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "任意三层边界宽度相容的平面配对，无论先拼接上两层还是下两层，最后配对及累计的内部圆环数均相同，包括空外露边界。",
+    "intuition": "两种拼接顺序在三层原图上加的是同样的两道接缝。已经离开外露边界和剩余接缝的圆环以后不会再参与拼接，只需将它计数一次。",
+    "formula": null,
+    "prerequisites": [
+      "seam-planarity",
+      "seam-component-count"
+    ],
+    "related": [
+      "braid-turnback-square"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.LoopMatching.stack_assoc",
+    "experiment": "r2"
+  },
+  {
+    "id": "braid-layer-loops",
+    "name": "任意股数的回接闭包圈数",
+    "english": "Annular loop count of an adjacent turnback",
+    "kind": "theorem",
+    "topic": "多项式",
+    "statement": "在 $n$ 股贯通配对中把相邻两股换为一个杯帽配对，再作环带闭包，得到 $n-1$ 个圆环。",
+    "intuition": "每条旁路贯通股维持自己的圆环，而回接的两股在闭合后合成一个圆环。",
+    "formula": "c(E_i)=n-1",
+    "prerequisites": [
+      "boundary-matching",
+      "matching-closure"
+    ],
+    "related": [
+      "seam-bracket-weight"
+    ],
+    "sources": [],
+    "lean": "KnotLab.BraidMatching.loopCount_turnback",
+    "experiment": "r2"
+  },
+  {
+    "id": "braid-turnback-square",
+    "name": "回接复合产生一个圆环",
+    "english": "The turnback square creates one circle",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "在任意宽度的两层上，同一对相邻股的回接复合保留原回接配对，且恰好产生一个内部圆环。",
+    "intuition": "上层的杯和下层的帽在接缝上连成一个圆。原来的顶端帽和底端杯留在外露边界，其余各股继续贯通。圆环权为 $\\delta$，因而线性化后对应回接平方关系。",
+    "formula": "E_i^2=\\delta E_i",
+    "prerequisites": [
+      "seam-planarity",
+      "braid-layer-loops"
+    ],
+    "related": [
+      "seam-associativity",
+      "r2-universal-expansion"
+    ],
+    "sources": [],
+    "lean": "KnotLab.Gluing.LoopMatching.stack_turnback",
+    "experiment": "r2"
+  },
+  {
+    "id": "state-product-expansion",
+    "name": "逐层展开与状态枚举",
+    "english": "Expansion of products by smoothing states",
+    "kind": "theorem",
+    "topic": "多项式",
+    "statement": "对任意二项层序列，逐层乘开等于对全部平滑选择的有序乘积求和。结论适用于非交换半环。",
+    "intuition": "每层分配律给出两个分支，后续选择可共用前缀。即使多个选择产生相同的乘积，每个选择仍各贡献一次。",
+    "formula": "\\prod_i (a_i+b_i)=\\sum_s \\prod_i x_{i,s_i}",
+    "prerequisites": [
+      "bracket"
+    ],
+    "related": [
+      "r2-universal-expansion"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.BraidState.sum_stateProducts",
+    "experiment": "states"
+  },
+  {
+    "id": "r2-universal-expansion",
+    "name": "任意股数 RII 的代数展开保持性",
+    "english": "Universal quadratic expansion invariance under RII",
+    "kind": "theorem",
+    "topic": "形式化",
+    "statement": "通过 Lean 检查的任意股数 RII 证书，在仅加入回接平方关系的非交换 Laurent 商代数中保持整段辫词的态展开。",
+    "intuition": "相邻逆交叉对的两项展开相乘，中间回接项用圆环因子抵消。前缀与后缀按原来顺序相乘。平面配对代数给出这个商代数的一个具体实现。",
+    "formula": "E_i^2=\\delta E_i",
+    "prerequisites": [
+      "certificate-sound",
+      "state-product-expansion",
+      "r2-algebra"
+    ],
+    "related": [
+      "r2-annular",
+      "matching-algebra"
+    ],
+    "sources": [],
+    "lean": "KnotLab.BraidState.universal_expansion_of_check",
+    "experiment": "r2"
+  },
+  {
+    "id": "matching-algebra",
+    "name": "平面配对的 Laurent 乘法",
+    "english": "Laurent multiplication of planar matchings",
+    "kind": "theorem",
+    "topic": "多项式",
+    "statement": "两个平面配对基底的乘积是粘合后外露配对的基底向量，乘以 $\\delta$ 的新增圆环数次幂。有限和上的乘法由双线性延拓给出。",
+    "intuition": "先找连到边界的路径，记录端点配对。脱离边界的每个圆环只留下一个 $\\delta$ 因子。随后合并有相同配对的项。",
+    "formula": "[P][Q]=\\delta^{c(P,Q)}[P\\circ Q]",
+    "prerequisites": [
+      "seam-associativity",
+      "braid-turnback-square"
+    ],
+    "related": [
+      "annular-state-sum",
+      "r2-annular"
+    ],
+    "sources": [
+      "https://msp.org/gt/2024/28-3/gt-v28-n3-p11-s.pdf#page=12"
+    ],
+    "lean": "KnotLab.MatchingAlgebra.basis_mul_basis",
+    "experiment": "r2"
+  },
+  {
+    "id": "annular-state-sum",
+    "name": "闭辫线性求值等于平滑态和",
+    "english": "Equality of annular linear evaluation and geometric state sums",
+    "kind": "theorem",
+    "topic": "多项式",
+    "statement": "任意股数的非空环带闭辫中，先在配对代数中逐层展开再闭合，与为每个平滑态保留完整接线图、数出闭合圆环后加权求和相等。",
+    "intuition": "配对压缩保留每一条到达外露端点的路径。已经封闭的圆环只贡献一个 $\\delta$。最后沿同列闭合并只做一次基准圆环归一化。",
+    "formula": "\\langle D\\rangle=\\sum_s A^{a(s)-b(s)}\\delta^{c(s)-1}",
+    "prerequisites": [
+      "matching-algebra",
+      "seam-bracket-weight",
+      "state-product-expansion"
+    ],
+    "related": [
+      "r2-annular",
+      "port-circle-count"
+    ],
+    "sources": [],
+    "lean": "KnotLab.AnnularBraid.bracket_eq_wiredBracket",
+    "experiment": "states"
+  },
+  {
+    "id": "port-local-smoothing",
+    "name": "闭辫四端口与平滑层",
+    "english": "Local smoothing on canonical braid ports",
+    "kind": "theorem",
+    "topic": "图与编码",
+    "statement": "给定合法的有符号闭辫交叉，把四个标准端口嵌入相应的 Lean 配对层。先按 $A$ 或 $B$ 连接端口再映射，与在该层直接寻找配对伙伴相同。",
+    "intuition": "正负交叉交换贯通与回接对应的字母。校对四个端口后，可以用同一对端口描述图中的短弧与 Lean 中的平滑层。",
+    "formula": null,
+    "prerequisites": [
+      "smoothing",
+      "braid"
+    ],
+    "related": [
+      "port-circle-count",
+      "annular-state-sum"
+    ],
+    "sources": [],
+    "lean": "KnotLab.PortDiagram.localSmoothing_partner",
+    "experiment": "states"
+  },
+  {
+    "id": "port-circle-count",
+    "name": "端口压缩保持平滑圈数",
+    "english": "Preservation of smoothing circle count by port compression",
+    "kind": "theorem",
+    "topic": "图与编码",
+    "statement": "在有限接线中，若端口弧诱导的连通关系等于接线在这些端口上的限制，且独立圆环数等于不含端口的连通分支数，则加入相同平滑配对后，压缩图与完整接线的分支数相同。",
+    "intuition": "沿着一段直通接线走到下一个端口，等价于跨过一条压缩弧。经过任何端口的圈可用这些弧数出，没有端口的圈单独累加。",
+    "formula": null,
+    "prerequisites": [
+      "pd",
+      "smoothing"
+    ],
+    "related": [
+      "port-local-smoothing",
+      "port-annular-count",
+      "annular-state-sum"
+    ],
+    "sources": [],
+    "lean": "KnotLab.PortDiagram.smoothedCircleCount_eq",
+    "experiment": "states"
+  },
+  {
+    "id": "port-annular-count",
+    "name": "闭辫端口环与完整接线",
+    "english": "Annular state connectivity from compressed braid ports",
+    "kind": "theorem",
+    "topic": "图与编码",
+    "statement": "在合法闭辫的环带接线骨架中，若端口弧恢复骨架在端口上的连通关系，且独立圈数计及所有无端口分支，加入同一 A/B 状态后，压缩图与完整接线的圈数相等。",
+    "intuition": "每层先保留经过旁路的绳段以及接缝，等选好平滑再在交叉处重新接起四个端口。压缩规则和完整接线因此可描述同一批闭环。",
+    "formula": null,
+    "prerequisites": [
+      "port-local-smoothing",
+      "port-circle-count"
+    ],
+    "related": [
+      "annular-state-sum"
+    ],
+    "sources": [],
+    "lean": "KnotLab.PortDiagram.smoothedCircleCount_eq_annular",
+    "experiment": "states"
+  },
+  {
+    "id": "smoothing-state-check",
+    "name": "当前平滑态的 Lean 核验",
+    "english": "Soundness of the single-state bracket checker",
+    "kind": "theorem",
+    "topic": "证书",
+    "statement": "接受的单态证书满足压缩图与闭辫接线的端口连通和独立圈前提。证书里的圈数等于这一 A/B 状态的完整环带圈数，Laurent 系数等于该态的精确贡献。",
+    "intuition": "从辫词重建骨架，让每点带着所属连通分支的标签。核对每一对端口的标签关系，以及没有端口的分支。加上平滑配对后重新数圈和展开圈权。",
+    "formula": "A^{a-b} \\delta^{k-1},\\quad \\delta=-A^2-A^{-2}",
+    "prerequisites": [
+      "port-annular-count",
+      "bracket"
+    ],
+    "related": [
+      "annular-state-sum"
+    ],
+    "sources": [],
+    "lean": "KnotLab.SmoothingCheck.check_sound",
+    "experiment": "states"
+  },
+  {
+    "id": "r2-annular",
+    "name": "闭辫的 RII 多项式不变性",
+    "english": "Annular bracket and Jones invariance for checked RII certificates",
+    "kind": "theorem",
+    "topic": "形式化",
+    "statement": "对通过 Lean 检查的有向闭辫 RII 证书，两侧在 Lean 环带配对模型中的 bracket 与归一化 Jones 分别相等。定理覆盖检查器支持的全部股数。",
+    "intuition": "逆交叉对在具备具体配对乘法的代数里等于贯通层。闭合剩余端点保持代数等式，逆交叉对的 writhe 增量为零。工作台显示的多项式由 TypeScript 单独计算。",
+    "formula": null,
+    "prerequisites": [
+      "certificate-sound",
+      "matching-algebra",
+      "r2-universal-expansion",
+      "annular-state-sum"
+    ],
+    "related": [
+      "r2-two-strand",
+      "r2-exterior-closure"
+    ],
+    "sources": [],
+    "lean": "KnotLab.AnnularBraid.invariants_of_check",
+    "experiment": "r2"
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander 多项式的 Burau 余子式",
+    "english": "Alexander polynomial by unreduced Burau",
+    "kind": "algorithm",
+    "topic": "多项式",
+    "statement": "将每个辫生成元映成未约化 Burau 矩阵中的相邻 $2\\times 2$ 块。对闭辫取 $I-B$ 的第一主余子式，得到相差单位的单变量 Alexander 多项式。",
+    "intuition": "矩阵沿股记录生成元累积作用。首行首列删去后取行列式；单分支时再调整指数中心和符号，使多项式对称且在 1 处为 1。",
+    "formula": "\\Delta_{\\widehat\\beta}(t)\\doteq\\det\\big((I-B(\\beta))_{\\widehat{1},\\widehat{1}}\\big)",
+    "prerequisites": [
+      "braid"
+    ],
+    "related": [
+      "mirror",
+      "jones",
+      "burau-inverse-block",
+      "alexander-fixed-vector",
+      "alexander-unit-normalization"
+    ],
+    "sources": [
+      "https://arxiv.org/abs/1708.04853",
+      "https://arxiv.org/abs/math/9803138"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "kauffman-two",
+    "name": "二元 Kauffman 多项式",
+    "english": "Two-variable Kauffman polynomial",
+    "kind": "definition",
+    "topic": "多项式",
+    "statement": "先取正则同痕不变量 $\\Lambda (a,z)$，规定圆的值为 1、两个方向卷曲的因子互逆，使用未定向的四图 skein 关系。再乘 writhe 对应的 $a$ 因子得到环境同痕不变量。以下是原始 Kauffman 的和式约定。",
+    "intuition": "旋转局部十字会给出两种交叉与两种平滑。关系在交叉对之间保留第二个参数，形成独立于单变量 bracket 的理论。Dubrovnik 使用差式 skein 与交叉／平滑配对及变量转换约定。",
+    "formula": "\\Lambda_++\\Lambda_-=z(\\Lambda_0+\\Lambda_\\infty),\\quad F_D=a^{-w(D)}\\Lambda_D",
+    "prerequisites": [
+      "smoothing",
+      "writhe"
+    ],
+    "related": [
+      "bracket",
+      "jones"
+    ],
+    "sources": [
+      "https://homepages.math.uic.edu/~kauffman/IRH.pdf#page=5"
+    ],
+    "lean": null,
+    "experiment": null
+  },
+  {
+    "id": "braid-r3",
+    "name": "辫关系与 RIII",
+    "english": "Braid relation and Reidemeister III",
+    "kind": "theorem",
+    "topic": "局部变换",
+    "statement": "三个相邻股的两种三交叉排列 $\\sigma _{i}\\sigma _{i+1}\\sigma _{i}$ 与 $\\sigma _{i+1}\\sigma _{i}\\sigma _{i+1}$ 给出同一辫群元素。",
+    "intuition": "把最上面的一股滑过另外两股的交叉。在线性表示中，这一关系对应相邻张量因子上的 Yang–Baxter 型算子关系。",
+    "formula": "\\sigma_i\\sigma_{i+1}\\sigma_i=\\sigma_{i+1}\\sigma_i\\sigma_{i+1}",
+    "prerequisites": [
+      "braid"
+    ],
+    "related": [
+      "tl"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/artinbraids.pdf#page=16"
+    ],
+    "lean": null,
+    "experiment": null
+  },
+  {
+    "id": "knot-link-components",
+    "name": "纽结、链环与分支数",
+    "english": "Knots, links and component count",
+    "kind": "definition",
+    "topic": "图与编码",
+    "statement": "在分段线性范畴中，本课程链环是$m\\ge 1$个圆的不交并嵌入三维空间所得的像；一分支链环叫纽结。环境同痕下分支数保持不变。平凡纽结仍是纽结，空图不在工作台输入域。",
+    "intuition": "数完整的绳子，而非交叉点、平面区域或辫股数；沿每条绳从起点回到起点只计一次。",
+    "formula": "L:\\bigsqcup_{i=1}^{m}S^1\\hookrightarrow\\mathbb R^3,\\qquad c(L)=m,\\quad m\\ge1",
+    "prerequisites": [],
+    "related": [
+      "braid-permutation-count",
+      "projection",
+      "bracket"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+      "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "braid-permutation-count",
+    "name": "闭辫置换怎样数分支",
+    "english": "Components from the braid permutation",
+    "kind": "proposition",
+    "topic": "图与编码",
+    "statement": "给定$n\\ge 1$股的合法有向辫$\\beta$，并按同列连接末端与起点。若$\\pi _{\\beta }$记录每一股走过整段辫后到达的列，则闭包分支与$\\pi _{\\beta }$的不交循环一一对应，包括固定点。",
+    "intuition": "先走一整段辫，再沿闭合边开始下一段；回到最初列的周期就是一条闭合绳。",
+    "formula": "c(\\widehat\\beta)=\\#\\operatorname{cycles}(\\pi_\\beta)",
+    "prerequisites": [
+      "knot-link-components",
+      "braid"
+    ],
+    "related": [
+      "pd",
+      "extra-loop-normalization"
+    ],
+    "sources": [
+      "https://arxiv.org/pdf/math/0409205v2",
+      "https://www.impan.pl/pl/wydawnictwa/banach-center-publications/all/42/1/110285/3-coloring-and-other-elementary-invariants-of-knots"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "pd-relabeling",
+    "name": "弧号重标不会改动结图",
+    "english": "Relabelling an oriented planar diagram",
+    "kind": "proposition",
+    "topic": "图与编码",
+    "statement": "给定一个合法定向平面端口图。对全部弧标签作同一双射，并保留每个端口的圆周顺序、入出方向、上下穿和独立圆数量，则得到同构的图；对应平滑态的圈数、bracket与Jones计算值相同。",
+    "intuition": "把每条路换一个名字不会改路网；若只改标签的一次出现，就不再是整体改名。",
+    "formula": "\\lambda:E\\overset{\\sim}{\\longrightarrow}E^\\prime",
+    "prerequisites": [
+      "pd",
+      "projection"
+    ],
+    "related": [
+      "state-expansion-order",
+      "braid-permutation-count"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://www.math.utoronto.ca/~drorbn/classes/20-1350-KnotTheory/"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "projection-degeneracy",
+    "name": "退化投影为什么不能继续数交叉",
+    "english": "Why a degenerate projection is rejected",
+    "kind": "example",
+    "topic": "图与编码",
+    "statement": "对分段线性空间链环，只有投影边不塌缩、不重叠、双点位于边内部且横截、没有重合交叉，并能分辨上下深度时，本工作台才形成平面端口图。侧面看一个平圆会失去这些条件，不能继续输出旧交叉表。",
+    "intuition": "退化意味着这次影子不足以给出稳定图式；换一个数学投影可以恢复读图，并不代表原来的结坏了。",
+    "formula": "\\pi_{xz}(\\cos\\theta,\\sin\\theta,0)=(\\cos\\theta,0)",
+    "prerequisites": [
+      "projection"
+    ],
+    "related": [
+      "pd",
+      "knot-link-components"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf"
+    ],
+    "lean": null,
+    "experiment": "projection"
+  },
+  {
+    "id": "state-expansion-order",
+    "name": "态和为什么与展开顺序无关",
+    "english": "Order independence of the bracket expansion",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "对有$n$个交叉的非空平面链环图，固定A/B局部关系、单圈值1和额外圆环的乘子$\\delta$。无论以什么顺序展开交叉，每个完整状态恰好出现一次，得到相同的有限Laurent和；这些规则唯一决定bracket。",
+    "intuition": "不同的展开树只是用不同顺序询问同一组二选一问题；树叶仍是全部完整答案。",
+    "formula": "\\langle D\\rangle=\\sum_{s\\in\\{A,B\\}^{n}}A^{a(s)-b(s)}\\delta^{k(s)-1}",
+    "prerequisites": [
+      "smoothing",
+      "extra-loop-normalization"
+    ],
+    "related": [
+      "trefoil-eight-states",
+      "annular-state-sum"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "extra-loop-normalization",
+    "name": "额外圆环与非空归一化",
+    "english": "Extra circles and the nonempty normalization",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "给定非空平面链环图$D$，采用单圈值1、添一个独立无交叉圆乘$\\delta$的bracket规则。则$k\\ge 1$个无交叉圆的值为$\\delta ^{k-1}$，每个完整状态贡献$A^{a-b}\\delta ^{k-1}$；独立无端口圆也计入$k$。",
+    "intuition": "先留下一个值为1的基准圆，只给额外的$k-1$个圆乘因子；空图不能靠把$k$代0来处理。",
+    "formula": "\\langle O^{\\sqcup k}\\rangle=\\delta^{k-1},\\qquad\\delta=-A^2-A^{-2},\\quad k\\ge1",
+    "prerequisites": [
+      "smoothing"
+    ],
+    "related": [
+      "bracket",
+      "smoothing-circle-change",
+      "kauffman-two"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "https://math.uchicago.edu/~dannyc/notes/knot_theory.pdf",
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "trefoil-eight-states",
+    "name": "正三叶结的八态账本",
+    "english": "The eight states of the positive trefoil",
+    "kind": "example",
+    "topic": "多项式",
+    "statement": "固定两股闭辫$\\beta =\\sigma _{1}^{3}$、XY标准正交叉和本项目A/B约定。八个状态的圈数按AAA到BBB顺序为2,1,1,2,1,2,2,3；精确相加得到bracket$=-A^{5}-A^{-3}+A^{-7}$。",
+    "intuition": "把每项记上出处：同次幂可来自不同状态，只有相加完全部八行才能丢弃抵消项。",
+    "formula": "\\langle\\widehat{\\sigma_1^3}\\rangle=A^3\\delta+3A+3A^{-1}\\delta+A^{-3}\\delta^2=-A^5-A^{-3}+A^{-7}",
+    "prerequisites": [
+      "state-expansion-order",
+      "extra-loop-normalization",
+      "smoothing-circle-change"
+    ],
+    "related": [
+      "jones",
+      "smoothing-state-check"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "smoothing-circle-change",
+    "name": "切换一处平滑，圈数恰差一",
+    "english": "A single smoothing switch changes the circle count by one",
+    "kind": "lemma",
+    "topic": "多项式",
+    "statement": "固定一个经典平面链环图的所有平滑，唯独保留一个交叉的A/B选择未定，并固定盘外连接。两种完整状态的圈数恰好相差1：一次切换合并两圈或把一圈分成两圈。",
+    "intuition": "擦去小圆盘内的两条平滑弧，看看四端在盘外如何接回；盘内改接只会把一条闭路劈开或把两条闭路接通。",
+    "formula": "|k(s_A)-k(s_B)|=1",
+    "prerequisites": [
+      "smoothing",
+      "boundary-matching"
+    ],
+    "related": [
+      "trefoil-eight-states",
+      "extra-loop-normalization"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://arxiv.org/pdf/math/0012089v2"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "crossing-sign-reversal",
+    "name": "交叉符号：镜像与反向",
+    "english": "Crossing sign under mirror and orientation reversal",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "设交叉在有向投影平面中横截，且两股都有方向。交换上下穿或只反向其中一股会使符号变号；同时反向两股则保留符号。",
+    "intuition": "把符号看成两根有序向量的行列式，就能区分镜像和反向。对单结整体反向时，每处自交叉的两股都同时反向。",
+    "formula": "\\epsilon=\\operatorname{sgn}\\det(v_o,v_u),\\quad\\det(v_u,v_o)=-\\det(v_o,v_u),\\quad\\det(-v_o,-v_u)=\\det(v_o,v_u)",
+    "prerequisites": [
+      "pd",
+      "writhe"
+    ],
+    "related": [
+      "mirror",
+      "curl-normalization"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "curl-normalization",
+    "name": "正负卷曲与 Jones 校正",
+    "english": "Reidemeister I curl normalization",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "设有向图$D$与$D_{\\pm}$只在一个固定边界的小盘中相差一个正或负RI卷曲，盘外连接相同。依项目A/B约定，bracket分别多乘$-A^{3}$或$-A^{-3}$；writhe分别增1或减1，故$f_D=(-A^{3})^{-w}\\langle D\\rangle$在这一步保持。",
+    "intuition": "卷曲的两种平滑，一种额外产生圆环，另一种恢复原弧；writhe的变化准确抵消这个局部乘子。",
+    "formula": "\\langle D_\\pm\\rangle=-A^{\\pm3}\\langle D\\rangle,\\qquad f_{D_\\pm}=f_D",
+    "prerequisites": [
+      "bracket",
+      "writhe"
+    ],
+    "related": [
+      "jones",
+      "r2-bracket"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+    ],
+    "lean": null,
+    "experiment": "states"
+  },
+  {
+    "id": "jones-term-trace",
+    "name": "三叶 Jones 的末项从哪里来",
+    "english": "Tracing a trefoil Jones term",
+    "kind": "example",
+    "topic": "多项式",
+    "statement": "对本项目正三叶闭辫$[1,1,1]$，$w=3$、$\\langle D\\rangle =-A^{5}-A^{-3}+A^{-7}$。归一化的指数平移与换元把$+A^{-7}$唯一对应到$-t^{4}$。",
+    "intuition": "单项式乘法只是统一平移所有指数并统一改系数符号；不同的原指数不会在这一步突然合并。",
+    "formula": "A^{-7}\\xrightarrow{\\times(-A^{-9})}-A^{-16}\\xrightarrow{A=t^{-1/4}}-t^4",
+    "prerequisites": [
+      "bracket",
+      "writhe",
+      "jones"
+    ],
+    "related": [
+      "mirror",
+      "jones-chirality-test"
+    ],
+    "sources": [
+      "https://math.berkeley.edu/~vfr/jones.pdf",
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf"
+    ],
+    "lean": "KnotLab.LessonExamples.trefoilNormalization",
+    "experiment": "states"
+  },
+  {
+    "id": "jones-chirality-test",
+    "name": "Jones 判手性的充分条件",
+    "english": "A sufficient Jones test for chirality",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "设$K$是经典纽结，Jones依项目约定定义。若$V_K(t)$与$V_K(t^{-1})$不同，则$K$不同痕于镜像，因而有手性。反向推理不成立。",
+    "intuition": "这是不变量的反证法：若两结同痕，其不变量必须相同。一次无法区分并不提供同痕见证。",
+    "formula": "V_K(t)\\ne V_K(t^{-1})\\Longrightarrow K\\not\\sim\\bar K",
+    "prerequisites": [
+      "jones",
+      "mirror"
+    ],
+    "related": [
+      "alexander",
+      "crossing-sign-reversal"
+    ],
+    "sources": [
+      "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+      "https://arxiv.org/pdf/hep-th/9401095"
+    ],
+    "lean": null,
+    "experiment": "mirror"
+  },
+  {
+    "id": "burau-inverse-block",
+    "name": "Burau 正负块互逆",
+    "english": "Inverse unreduced Burau blocks",
+    "kind": "lemma",
+    "topic": "多项式",
+    "statement": "在整数Laurent环$Z[t,t^{-1}]$中，$G_{+}=\\begin{pmatrix}1-t&t\\\\1&0\\end{pmatrix}$与$G_{-}=\\begin{pmatrix}0&1\\\\t^{-1}&1-t^{-1}\\end{pmatrix}$互为左右逆。把它们嵌入同一对相邻坐标，仍互逆。",
+    "intuition": "负交叉对应逆作用。右乘时只需同时更新两列，就能把一正一负局部对消回原矩阵。",
+    "formula": "G_+G_-=G_-G_+=I_2",
+    "prerequisites": [
+      "braid",
+      "alexander"
+    ],
+    "related": [
+      "alexander-fixed-vector"
+    ],
+    "sources": [
+      "https://arxiv.org/pdf/1708.04853",
+      "https://arxiv.org/pdf/1010.4051"
+    ],
+    "lean": "KnotLab.LessonExamples.generatorRows_cancel",
+    "experiment": "alexander"
+  },
+  {
+    "id": "alexander-fixed-vector",
+    "name": "为什么先删行列：Burau 的固定向量",
+    "english": "The fixed vector and the Alexander cofactor",
+    "kind": "lemma",
+    "topic": "多项式",
+    "statement": "对任意合法$n$股辫的未约化Burau矩阵$B$，$B$固定全1列向量。故$n\\ge 1$时$\\operatorname{det}(I-B)=0$。项目使用另有经典依据的第一主余子式计算Alexander，而不是整块行列式。",
+    "intuition": "每层的行和都是1，乘积仍保持这条共同方向。闭包方程因此有一个冗余方向；指定余子式去掉相应冗余。",
+    "formula": "G_\\pm\\mathbf1=\\mathbf1,\\quad B\\mathbf1=\\mathbf1,\\quad (I-B)\\mathbf1=0",
+    "prerequisites": [
+      "burau-inverse-block",
+      "alexander"
+    ],
+    "related": [
+      "alexander-unit-normalization",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://arxiv.org/pdf/1708.04853",
+      "https://arxiv.org/pdf/math/0409205",
+      "https://arxiv.org/pdf/math/9803138"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "alexander-unit-normalization",
+    "name": "Alexander 单位类与单结标准代表",
+    "english": "Alexander units and knot normalization",
+    "kind": "proposition",
+    "topic": "多项式",
+    "statement": "设非零Laurent多项式$P$代表一个单结Alexander单位类，满足经典对称性及$P(1)=\\pm 1$。把最低最高指数的中心移到0，再唯一选择使值在1处为1的符号，得到唯一的对称代表。多分支和零多项式不得强行使用这套条件。",
+    "intuition": "乘$\\pm t^{k}$只会整体变号或平移指数。先固定中心，再固定符号，就消除了两种歧义；这解释不同软件的多项式为何可看起来不同。",
+    "formula": "\\Delta_K(t)=P(1)\\,t^{-(m+M)/2}P(t),\\quad\\Delta_K(t)=\\Delta_K(t^{-1}),\\quad\\Delta_K(1)=1",
+    "prerequisites": [
+      "alexander",
+      "alexander-fixed-vector"
+    ],
+    "related": [
+      "mirror",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://arxiv.org/pdf/1708.04853",
+      "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+      "https://arxiv.org/pdf/math/0406150"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "seifert-matrix-check",
+    "name": "Seifert 矩阵：独立核对三叶 Alexander",
+    "english": "A Seifert-matrix check of the trefoil",
+    "kind": "construction",
+    "topic": "多项式",
+    "statement": "设$\\Sigma$是嵌入有向$S^{3}$的紧致、连通、有向曲面，边界为有向纽结$K$，$\\alpha _{i}$是$H_{1}(\\Sigma ;Z)$的一组整数基，并按曲面取向选正法向。定义$S_{ij}=\\operatorname{lk}(\\alpha _{i},\\alpha _{j}^{+})$，则$\\operatorname{det}(S-tS^{T})$给$K$的Alexander单位类。本例从三叶两盘三带曲面得到$S=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix}$并算出$1-t+t^{2}$。",
+    "intuition": "Burau沿辫的层累积作用；Seifert矩阵记录曲面上基环与正推离基环的链接。这是同一多项式的两种不同输入来源。",
+    "formula": "S=\\begin{pmatrix}-1&0\\\\1&-1\\end{pmatrix},\\quad\\det(S-tS^T)=1-t+t^2",
+    "prerequisites": [
+      "braid",
+      "alexander-unit-normalization"
+    ],
+    "related": [
+      "alexander",
+      "jones-chirality-test"
+    ],
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+      "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+      "https://snappy.computop.org/spherogram.html"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "based-loops",
+    "name": "基点闭路、同伦与结的同痕",
+    "english": "Based loops, homotopy and isotopy",
+    "kind": "definition",
+    "topic": "代数拓扑预备",
+    "statement": "基本群用固定基点的连续闭路及端点固定同伦；结的同痕则要求每个中间圆仍为嵌入，二者不是同一个等价关系。",
+    "intuition": "先确定闭路允许经过哪些点，才能判断一条经线是否可缩；这也是研究补空间而非只研究绳子本身的起点。",
+    "formula": "\\pi_1(X,x_0)=\\Omega(X,x_0)/\\simeq",
+    "prerequisites": [],
+    "related": [
+      "van-kampen",
+      "knot-exterior"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "van-kampen",
+    "name": "van Kampen 粘合定理",
+    "english": "Seifert–van Kampen theorem",
+    "kind": "theorem",
+    "topic": "代数拓扑预备",
+    "statement": "若 $X=U\\cup V$，$U$、$V$、$U\\cap V$ 道路连通且 $U$、$V$ 为含共同基点的开集，则 $\\pi _{1}(X)$ 是两部分群的自由积对交集两像差异的正规闭包取商。",
+    "intuition": "边界上的同一条闭路从两边看必须相同；这个原则把拓扑粘合转为精确群关系。",
+    "formula": "\\pi_1(U\\cup V)\\cong(\\pi_1(U)*\\pi_1(V))/N",
+    "prerequisites": [
+      "based-loops"
+    ],
+    "related": [
+      "torus-boundary",
+      "wirtinger-presentation",
+      "surgery-group"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "abelianization-h-one",
+    "name": "第一同调与基本群的交换化",
+    "english": "First homology and abelianization",
+    "kind": "theorem",
+    "topic": "代数拓扑预备",
+    "statement": "对道路连通空间 $X$，把闭路看成奇异一维循环得到满射 $\\pi _{1}(X)\\to H_{1}(X;\\mathbb{Z})$，其核为交换子子群；因此 $H_{1}(X;\\mathbb{Z})\\cong \\pi _{1}(X)^{ab}$。",
+    "intuition": "群关系在交换化后变成整数指数关系；这一过程保留环绕次数，却会丢失非交换的路径次序。",
+    "formula": "H_1(X;\\mathbb Z)\\cong\\pi_1(X)^{\\mathrm{ab}}",
+    "prerequisites": [
+      "based-loops"
+    ],
+    "related": [
+      "trefoil-abelianization",
+      "surgery-homology",
+      "linking-matrix"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "torus-boundary",
+    "name": "环面与实心环面的两个方向",
+    "english": "Torus boundary and solid torus",
+    "kind": "definition",
+    "topic": "代数拓扑预备",
+    "statement": "边界环面 $T^{2}=S^{1}\\times S^{1}$ 有基本群与第一同调 $\\mathbb{Z}^{2}$；进入 $D^{2}\\times S^{1}$ 后，经线方向界定圆盘而变为零，纬向方向生成 $\\mathbb{Z}$。",
+    "intuition": "Dehn 填充的全部参数都记录在二维边界上；必须区别边界的两方向和内部只剩的一方向。",
+    "formula": "H_1(T^2)=\\mathbb Z^2\\longrightarrow H_1(D^2\\times S^1)=\\mathbb Z",
+    "prerequisites": [
+      "van-kampen"
+    ],
+    "related": [
+      "meridian-longitude",
+      "primitive-slope",
+      "dehn-filling"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "knot-exterior",
+    "name": "紧纽结外部与补空间",
+    "english": "Knot exterior and complement",
+    "kind": "definition",
+    "topic": "纽结群与外围结构",
+    "statement": "对 $S^{3}$ 中的驯结 $K$，取闭管状邻域 $N(K)\\cong S^{1}\\times D^{2}$，定义 $E(K)=S^{3}\\setminus \\operatorname{int} N(K)$。它是边界为 $T^{2}$ 的紧三维流形，并与 $S^{3}\\setminus K$ 同伦等价。",
+    "intuition": "保留一个真正可粘合的边界环面，才能把研究补空间的群与 Dehn 填充接起来。",
+    "formula": "E(K)=S^3\\setminus\\operatorname{int}N(K),\\quad\\partial E(K)=T^2",
+    "prerequisites": [
+      "based-loops",
+      "torus-boundary"
+    ],
+    "related": [
+      "meridian-longitude",
+      "wirtinger-presentation",
+      "dehn-filling"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "meridian-longitude",
+    "name": "经线、首选纬线与外部同调",
+    "english": "Meridian and preferred longitude",
+    "kind": "proposition",
+    "topic": "纽结群与外围结构",
+    "statement": "$S^{3}$ 中定向单结的外部 $H_{1}=\\mathbb{Z}$，由正经线 $\\mu$ 生成；首选纬线 $\\lambda$ 是零链接的纬线，边界包含映射的核为 $\\mathbb{Z}[\\lambda ]$。",
+    "intuition": "边界的二维整数坐标进入外部后只保留经向坐标，正是单结手术同调只看分子 $p$ 的原因。",
+    "formula": "i_*(a[\\mu]+b[\\lambda])=a[\\mu]",
+    "prerequisites": [
+      "knot-exterior",
+      "abelianization-h-one"
+    ],
+    "related": [
+      "primitive-slope",
+      "surgery-homology",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "wirtinger-presentation",
+    "name": "从弧与交叉构造 Wirtinger 表示",
+    "english": "Wirtinger presentation",
+    "kind": "theorem",
+    "topic": "纽结群与外围结构",
+    "statement": "定向结图的每条最大下穿间弧给出一个经线生成元，每个交叉给出受方向约束的共轭关系；这些关系给出补空间基本群的表示。",
+    "intuition": "点击一条弧就定位一个群生成元，点击交叉就定位相应关系，让结图与代数表示可以双向核对。",
+    "formula": "g_{\\mathrm{out}}=g_{\\mathrm{over}}^{\\varepsilon}g_{\\mathrm{in}}g_{\\mathrm{over}}^{-\\varepsilon}",
+    "prerequisites": [
+      "van-kampen",
+      "knot-exterior",
+      "meridian-longitude"
+    ],
+    "related": [
+      "trefoil-group",
+      "trefoil-abelianization"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "trefoil-group",
+    "name": "三叶群表示的可逆消元",
+    "english": "Trefoil presentation elimination",
+    "kind": "proposition",
+    "topic": "纽结群与外围结构",
+    "statement": "在任意群中，代入 $z=xyx^{-1}$ 后，关系 $x=yzy^{-1}$ 等价于 $xyx=yxy$；该辫关系还推出 $y=zxz^{-1}$。因此指定三叶 Wirtinger 表示可消去 $z$。",
+    "intuition": "这里的 Lean 定理只证明一般群中的可逆代数变换；把原三条关系识别为纽结群仍使用 Wirtinger 的拓扑论证。",
+    "formula": "x=y(xyx^{-1})y^{-1}\\iff xyx=yxy",
+    "prerequisites": [
+      "wirtinger-presentation"
+    ],
+    "related": [
+      "trefoil-abelianization",
+      "surgery-group"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.trefoil_wirtinger_iff",
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "trefoil-abelianization",
+    "name": "三叶交换化的无限循环商",
+    "english": "Trefoil additive presentation quotient",
+    "kind": "theorem",
+    "topic": "纽结群与外围结构",
+    "statement": "整数群 $\\mathbb{Z}^{2}$ 对由 $(1,-1)$ 生成的子群取商，与 $\\mathbb{Z}$ 加法同构；总指数 $(a,b)\\mapsto a+b$ 的核恰是该关系子群。",
+    "intuition": "这一步补足“所有经线都相等”之后仍需排除有限阶关系的证明，是三叶 $H_{1}$ 计算的完整代数核心。",
+    "formula": "\\mathbb Z^2/\\langle(1,-1)\\rangle\\cong\\mathbb Z",
+    "prerequisites": [
+      "abelianization-h-one",
+      "trefoil-group"
+    ],
+    "related": [
+      "surgery-homology"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.trefoilAbelianEquiv",
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "primitive-slope",
+    "name": "本原斜率与 Bézout 补基",
+    "english": "Primitive slopes and integral basis completion",
+    "kind": "proposition",
+    "topic": "Dehn 手术",
+    "statement": "若整数 $p$、$q$ 满足 $\\operatorname{gcd}(|p|,|q|)=1$，则存在整数 $r$、$s$ 使 $ps-qr=1$；因此 $(p,q)$ 可补成 $\\mathbb{Z}^{2}$ 的定向基。共同变号保持本原性。",
+    "intuition": "简单边界经线需要一个本原整数向量；补成整数基说明为什么它能成为环面粘合矩阵的一列。",
+    "formula": "\\gcd(|p|,|q|)=1\\Longrightarrow\\exists r,s\\in\\mathbb Z,\\ ps-qr=1",
+    "prerequisites": [
+      "torus-boundary",
+      "meridian-longitude"
+    ],
+    "related": [
+      "dehn-filling",
+      "surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.bezout_completion",
+    "experiment": "dehn"
+  },
+  {
+    "id": "dehn-filling",
+    "name": "Dehn 填充与有理手术",
+    "english": "Dehn filling and rational surgery",
+    "kind": "construction",
+    "topic": "Dehn 手术",
+    "statement": "向带环面边界的外部 $E$ 粘入 $D^{2}\\times S^{1}$，使新经线的像为本原斜率 $p\\mu +q\\lambda$，得到 $E(p/q)$；用于纽结外部时即 $p/q$ Dehn 手术。",
+    "intuition": "同一个外部配上不同被填平的边界曲线，会产生不同的闭三维流形。",
+    "formula": "M_{p/q}(K)=E(K)\\cup_\\varphi(D^2\\times S^1)",
+    "prerequisites": [
+      "knot-exterior",
+      "primitive-slope"
+    ],
+    "related": [
+      "surgery-group",
+      "surgery-homology",
+      "surgery-trace"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "dehn"
+  },
+  {
+    "id": "surgery-group",
+    "name": "填充群的正规商公式",
+    "english": "Fundamental group of a filling",
+    "kind": "theorem",
+    "topic": "Dehn 手术",
+    "statement": "设 $G=\\pi _{1}(E(K))$，固定边界经纬线的像与基点路径。沿本原斜率 $p\\mu +q\\lambda$ 填充后，基本群为 $G/\\langle\\!\\langle \\mu ^{p}\\lambda ^{q}\\rangle\\!\\rangle$；不要求外围映射单射。",
+    "intuition": "新实心环面的经线界定圆盘；其核心通过另一条边界关系与原群元素识别，因此只剩一条正规关系。",
+    "formula": "\\pi_1(M_{p/q}(K))\\cong G/\\langle\\!\\langle\\mu^p\\lambda^q\\rangle\\!\\rangle",
+    "prerequisites": [
+      "van-kampen",
+      "dehn-filling",
+      "meridian-longitude"
+    ],
+    "related": [
+      "surgery-homology",
+      "trefoil-group"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf"
+    ],
+    "lean": null,
+    "experiment": "dehn"
+  },
+  {
+    "id": "surgery-homology",
+    "name": "单结手术同调的循环商",
+    "english": "Cyclic quotient in surgery homology",
+    "kind": "theorem",
+    "topic": "Dehn 手术",
+    "statement": "在已识别 $H_{1}(E)=\\mathbb{Z}[\\mu ]$ 且 $[\\lambda ]=0$ 的前提下，填充关系为 $p[\\mu ]=0$。其代数商 $\\mathbb{Z}/p\\mathbb{Z}$ 与 ZMod $|p|$ 同构，$p=0$ 时为 $\\mathbb{Z}$。",
+    "intuition": "先确认拓扑前提，再由精确整数商得到自由或有限循环群；$q$ 在这个不变量中消失但仍影响手术斜率。",
+    "formula": "\\mathbb Z/p\\mathbb Z\\cong\\begin{cases}\\mathbb Z/|p|\\mathbb Z,&p\\ne0,\\\\\\mathbb Z,&p=0.\\end{cases}",
+    "prerequisites": [
+      "meridian-longitude",
+      "abelianization-h-one",
+      "surgery-group"
+    ],
+    "related": [
+      "linking-matrix",
+      "primitive-slope"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": "KnotLab.Surgery.fillingQuotientEquiv",
+    "experiment": "dehn"
+  },
+  {
+    "id": "linking-matrix",
+    "name": "整数标架链接矩阵与边界同调",
+    "english": "Integral linking matrix and boundary homology",
+    "kind": "theorem",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 $S^{3}$ 中的整数标架链环 $L$，矩阵的对角为标架、非对角为两两链接数；手术边界的 $H_{1}$ 是该整数矩阵的余核 $\\mathbb{Z}^{n}/A\\mathbb{Z}^{n}$。",
+    "intuition": "每一次填充都贡献一条经线的线性关系；多条分支的纬线相互链接，产生非对角条目。",
+    "formula": "A_{ii}=f_i,\\quad A_{ij}=\\operatorname{lk}(K_i,K_j),\\quad H_1(M_L)=\\operatorname{coker}A",
+    "prerequisites": [
+      "meridian-longitude",
+      "surgery-homology"
+    ],
+    "related": [
+      "smith-normal-form",
+      "hopf-surgery-homology",
+      "surgery-trace"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "smith-normal-form",
+    "name": "Smith 标准形与自由、挠部分",
+    "english": "Smith normal form and cokernel",
+    "kind": "algorithm",
+    "topic": "Kirby 与四维入门",
+    "statement": "整数可逆 $U$、$V$ 若满足 $UAV=D=\\operatorname{diag}(d_{1},\\ldots ,d_{r},0,\\ldots )$，$d_{i}>0$ 且逐项整除，则 $\\operatorname{coker} A\\cong \\mathbb{Z}^{n-r}\\oplus \\oplus \\mathbb{Z}/d_{i}$；不能仅由 $\\operatorname{det} A$ 得到全部结构。",
+    "intuition": "可逆整数行列变换分别更换目标基和关系基，既显示自由部分，也显示有限循环因子。",
+    "formula": "UAV=D,\\qquad\\operatorname{coker}A\\cong\\mathbb Z^{n-r}\\oplus\\bigoplus_i\\mathbb Z/d_i",
+    "prerequisites": [
+      "abelianization-h-one",
+      "linking-matrix"
+    ],
+    "related": [
+      "hopf-surgery-homology",
+      "singular-surgery-homology"
+    ],
+    "sources": [
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "hopf-surgery-homology",
+    "name": "Hopf 标架 (2,2) 的完整余核证明",
+    "english": "Framed Hopf cokernel is Z/3",
+    "kind": "example",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$，存在行列式为 1 的整数 $U$、$V$ 使 $UAV=\\operatorname{diag}(1,3)$；其列像商群 $\\mathbb{Z}^{2}/\\operatorname{im} A$ 与 $\\mathbb{Z}/3$ 同构。",
+    "intuition": "本例既显示整数 Smith 变换，也构造完整加法商群同构，是三维手术第一同调的可核对代数案例。",
+    "formula": "\\mathbb Z^2/\\operatorname{im}\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\cong\\mathbb Z/3",
+    "prerequisites": [
+      "linking-matrix",
+      "smith-normal-form"
+    ],
+    "related": [
+      "singular-surgery-homology",
+      "handle-slide"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": "KnotLab.Surgery.hopfCokernelEquiv",
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "singular-surgery-homology",
+    "name": "奇异 Hopf 矩阵仍留下无限循环群",
+    "english": "Singular Hopf cokernel is Z",
+    "kind": "example",
+    "topic": "Kirby 与四维入门",
+    "statement": "$A=\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}$ 的像为对角子群 $\\{(n,n)\\}$；差坐标 $(a,b)\\mapsto a-b$ 的核正是该像，故 $\\mathbb{Z}^{2}/\\operatorname{im} A\\cong \\mathbb{Z}$。",
+    "intuition": "零行列式不是计算失败；它告诉我们至少有一个自由方向，Smith 形把这个方向准确保留下来。",
+    "formula": "\\operatorname{coker}\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}\\cong\\mathbb Z",
+    "prerequisites": [
+      "linking-matrix",
+      "smith-normal-form"
+    ],
+    "related": [
+      "hopf-surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": "KnotLab.Surgery.singularHopfCokernelEquiv",
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "surgery-trace",
+    "name": "二柄附加与交叉形式",
+    "english": "Two-handle trace and intersection form",
+    "kind": "theorem",
+    "topic": "Kirby 与四维入门",
+    "statement": "从 $B^{4}$ 沿 $n$ 分支整数标架链环附加二柄得到 $W_L$，其边界为手术流形 $M_L$，$H_2(W_L)=\\mathbb{Z}^{n}$，在自然核心曲面基下交叉形式矩阵为链接矩阵 $A$。",
+    "intuition": "同一张带整数的链环图，同时描述一个三维边界与一个四维二柄体；这解释了 Kirby 图的双重角色。",
+    "formula": "\\partial W_L=M_L,\\qquad Q_{W_L}=A",
+    "prerequisites": [
+      "linking-matrix",
+      "dehn-filling"
+    ],
+    "related": [
+      "handle-slide"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "handle-slide",
+    "name": "受限柄滑动的矩阵合同",
+    "english": "Algebraic congruence for a handle slide",
+    "kind": "proposition",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 $A=\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 与 $P=\\begin{pmatrix}1&k\\\\0&1\\end{pmatrix}$，整数矩阵恒等式 $P^{T}AP=\\begin{pmatrix}a&ak+b\\\\ak+b&ak^{2}+2bk+c\\end{pmatrix}$ 成立，且 $P$ 的逆为把 $k$ 改为 $-k$。",
+    "intuition": "这个精确恒等式描述 $e_{2}\\mapsto ke_{1}+e_{2}$ 的基变换；几何柄滑动若合法，会产生相应代数效果。",
+    "formula": "P^TAP=\\begin{pmatrix}a&ak+b\\\\ak+b&ak^2+2bk+c\\end{pmatrix}",
+    "prerequisites": [
+      "linking-matrix",
+      "surgery-trace"
+    ],
+    "related": [
+      "hopf-surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.slide_congruence",
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "free-group",
+    "name": "自由群与约化字",
+    "english": "Free groups and reduced words",
+    "kind": "definition",
+    "topic": "群与Alexander理论",
+    "statement": "自由群$F(S)$由生成元及形式逆的约化字组成；乘法是拼接后自由消去，并满足任意生成元赋值唯一延拓的泛性质。",
+    "intuition": "走路次序保留下来，只有紧邻的折返可以直接消去。",
+    "formula": "F(S),\\quad R(uv)",
+    "prerequisites": [],
+    "related": [
+      "group-presentation",
+      "fox-derivative"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "group-presentation",
+    "name": "群表示与正规闭包",
+    "english": "Group presentations and normal closure",
+    "kind": "definition",
+    "topic": "群与Alexander理论",
+    "statement": "群表示$\\langle S\\mid R\\rangle$定义为自由群$F(S)$对关系字集合$R$的正规闭包取商；其同态由满足全部关系的生成元赋值唯一决定。",
+    "intuition": "一个关系在任意接入路径下的共轭也必须成为单位。",
+    "formula": "\\langle S\\mid R\\rangle=F(S)/\\langle\\!\\langle R\\rangle\\!\\rangle",
+    "prerequisites": [
+      "free-group"
+    ],
+    "related": [
+      "wirtinger-presentation",
+      "group-ring"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "group-ring",
+    "name": "群环与经线交换化",
+    "english": "Group rings and meridional abelianization",
+    "kind": "definition",
+    "topic": "群与Alexander理论",
+    "statement": "群环$\\mathbb{Z}[F]$是以群元素为基的有限整数线性组合；经线同态$x_{i}\\mapsto t$诱导到Laurent环$\\mathbb{Z}[t,t^{-1}]$的环同态。",
+    "intuition": "先保留非交换路径，再把每个前缀送到其覆盖层数。",
+    "formula": "\\mathbb Z[F]\\longrightarrow\\mathbb Z[t,t^{-1}]",
+    "prerequisites": [
+      "free-group"
+    ],
+    "related": [
+      "fox-derivative",
+      "alexander-module"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "fox-derivative",
+    "name": "Fox自由微分",
+    "english": "Fox free differential calculus",
+    "kind": "construction",
+    "topic": "群与Alexander理论",
+    "statement": "Fox导数在自由群元素上满足$D_{j}(uv)=D_{j}(u)+uD_{j}(v)$、$D_{j}(x_{i})=\\delta _{ij}$，并由自由消去兼容性定义在自由群上。",
+    "intuition": "导数记录路径在哪个前缀处使用指定生成边，因而能生成覆盖的边界矩阵。",
+    "formula": "D_j(uv)=D_j(u)+uD_j(v)",
+    "prerequisites": [
+      "free-group",
+      "group-ring"
+    ],
+    "related": [
+      "fox-product-rule",
+      "fox-fundamental-identity",
+      "fox-wirtinger-row"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "fox-product-rule",
+    "name": "Fox乘积与逆元公式",
+    "english": "Fox product and inverse rules",
+    "kind": "proposition",
+    "topic": "群与Alexander理论",
+    "statement": "对自由群$F$中的$u,v$，群环Fox导数满足$D_{j}(uv)=D_{j}(u)+uD_{j}(v)$及$D_{j}(u^{-1})=-u^{-1}D_{j}(u)$。这里声明的是非交换群环版本。",
+    "intuition": "后半段路径的每个贡献都必须先乘上前半段的路径前缀。",
+    "formula": "D_j(u^{-1})=-u^{-1}D_j(u)",
+    "prerequisites": [
+      "fox-derivative"
+    ],
+    "related": [
+      "fox-fundamental-identity",
+      "fox-wirtinger-row"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "fox-fundamental-identity",
+    "name": "Fox基本公式",
+    "english": "Fundamental identity of Fox calculus",
+    "kind": "proposition",
+    "topic": "群与Alexander理论",
+    "statement": "对有限生成自由群$F(x_{1},\\ldots ,x_{n})$中的$w$，群环恒等式$w-1=\\sum _{j}D_{j}(w)(x_{j}-1)$成立；共同经线交换化版本另有精确Lean证明。",
+    "intuition": "沿字的连续前缀相减，所有中间点成对抵消，只剩终点减起点。",
+    "formula": "w-1=\\sum_jD_j(w)(x_j-1)",
+    "prerequisites": [
+      "fox-product-rule"
+    ],
+    "related": [
+      "fox-wirtinger-row",
+      "alexander-module"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "fox-wirtinger-row",
+    "name": "Wirtinger关系的Fox矩阵行",
+    "english": "Fox row of a Wirtinger relator",
+    "kind": "proposition",
+    "topic": "群与Alexander理论",
+    "statement": "若$r=o^{\\varepsilon}u o^{-\\varepsilon }v^{-1}$，$\\varepsilon =\\pm 1$，每个经线生成元映到$t$，则交换化Fox向量为$(1-t^{\\varepsilon})e_o+t^{\\varepsilon}e_u-e_v$。三个角色允许标签重复，贡献必须相加。",
+    "intuition": "一个局部交叉产生四个前缀贡献，合并到真实弧列后得到稀疏关系行。",
+    "formula": "\\overline D(r)=(1-t^\\varepsilon)e_o+t^\\varepsilon e_u-e_v",
+    "prerequisites": [
+      "fox-product-rule",
+      "wirtinger-presentation"
+    ],
+    "related": [
+      "alexander-matrix"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "alexander-module",
+    "name": "无限循环覆盖的Alexander模",
+    "english": "Alexander module of the infinite cyclic cover",
+    "kind": "definition",
+    "topic": "群与Alexander理论",
+    "statement": "对$S^{3}$中定向单结，取经线指数同态核对应的覆盖$\\widetilde{E}$。$A_K=H_{1}(\\widetilde{E};\\mathbb{Z})$，并由甲板生成元$t$给出$\\Lambda =\\mathbb{Z}[t,t^{-1}]$模结构；它不同于直接由Fox矩阵呈示的相对模。",
+    "intuition": "普通$H_{1}$只记总绕数，覆盖先分开各层，再保留循环在层间平移的关系。",
+    "formula": "A_K=H_1(\\widetilde E;\\mathbb Z)",
+    "prerequisites": [
+      "abelianization-h-one",
+      "knot-exterior",
+      "group-ring"
+    ],
+    "related": [
+      "alexander-matrix",
+      "alexander-cofactor-theorem"
+    ],
+    "sources": [
+      "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "alexander-matrix",
+    "name": "Fox–Alexander矩阵",
+    "english": "Fox–Alexander matrix",
+    "kind": "construction",
+    "topic": "群与Alexander理论",
+    "statement": "对实际单结Wirtinger关系$r_c$，以交叉为行、经线生成元为列，$J_{cj}=\\operatorname{ab}(\\partial r_c/\\partial x_j)$；链边界矩阵为其转置$J^{T}$，每行坐标和为零。",
+    "intuition": "每一格都有关系字、字母位置和前缀层数作为可追踪来源。",
+    "formula": "J_{cj}=\\operatorname{ab}(\\partial r_c/\\partial x_j)",
+    "prerequisites": [
+      "fox-wirtinger-row",
+      "alexander-module"
+    ],
+    "related": [
+      "alexander-cofactor-theorem",
+      "alexander-unit-normalization"
+    ],
+    "sources": [
+      "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  },
+  {
+    "id": "alexander-cofactor-theorem",
+    "name": "单结Wirtinger余子式定理",
+    "english": "Wirtinger cofactor theorem for knots",
+    "kind": "theorem",
+    "topic": "群与Alexander理论",
+    "statement": "对驯单结正则平面图的标准经线Wirtinger–Fox方阵，删除任一行与列所得行列式代表Alexander单位类；该命题不适用于任意群表示或未验证的抽象矩阵。",
+    "intuition": "删行来自平面关系冗余，删列来自覆盖边界核的差基，二者理由不同。",
+    "formula": "\\Delta_K(t)\\doteq\\det J^{\\widehat c,\\widehat j}",
+    "prerequisites": [
+      "alexander-matrix",
+      "wirtinger-presentation"
+    ],
+    "related": [
+      "alexander-unit-normalization",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf"
+    ],
+    "lean": null,
+    "experiment": "alexander"
+  }
+]

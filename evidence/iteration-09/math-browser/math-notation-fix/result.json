@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-05T15:37:55.225029+00:00",
+  "command": "PLAYWRIGHT_EXECUTABLE_PATH=/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell KNOTLAB_E2E_PREVIEW=0 node node_modules/@playwright/test/cli.js test --config evidence/iteration-09/math-browser/math-notation-fix/playwright.config.ts tests/e2e/math-reading.spec.ts:56 --reporter=list",
+  "mode": "development server, actual original unchanged browser test",
+  "port": 4195,
+  "result": "passed",
+  "exitCode": 0,
+  "courses": 38,
+  "rawMathFailures": 0,
+  "katexErrors": 0,
+  "productionFailurePreserved": true,
+  "finalProductionRebuild": "owned by root after the current suite finishes"
+}

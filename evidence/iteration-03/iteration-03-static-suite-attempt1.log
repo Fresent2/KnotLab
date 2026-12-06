@@ -1,0 +1,15 @@
+{"iteration":"03","phase":"production static root and subpath with surgery Worker","startedAt":"2026-12-04T05:59:54.647Z","node":"v24.22.3","npm":"11.13.0","chromium":"<BROWSER_EXECUTABLE>","command":"npm run test:static -- --reporter=line,json","distIndexSha256":"2bc116571dc71c0803f2d20d7f1331816cf94ae4b4fa4a1a48d032f1518f5aab"}
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --reporter=line,json
+
+[WebServer] (node:55) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:68) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+TypeError: Module "file://<PROJECT_ROOT>/data/knowledge/sources.json" needs an import attribute of "type: json"
+    at eval (<anonymous>:1:1)
+

@@ -1,0 +1,114 @@
+{
+  "scope": "Synthetic independent release-tool fixtures; actual release not frozen by this check.",
+  "checks": [
+    {
+      "name": "valid ZIP and external SHA-256",
+      "passed": true,
+      "expectedAcceptance": true
+    },
+    {
+      "name": "untouched extracted directory",
+      "passed": true,
+      "expectedAcceptance": true
+    },
+    {
+      "name": "tampered payload",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "missing payload",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "extra payload",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "traversal",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "absolute",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "backslash",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "windows-drive",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "platform-reserved",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "file-symlink",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "directory-symlink",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "special-file",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "duplicate ZIP member",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "duplicate manifest record",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "wrong external SHA-256",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "extracted directory symlink",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "extracted extra file",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "file directory collision",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "case-insensitive ZIP collision",
+      "passed": true,
+      "expectedAcceptance": false
+    },
+    {
+      "name": "freeze includes source/config/data/public/Lean/scripts/tests and dist, excludes caches/documents/evidence/temp",
+      "passed": true
+    },
+    {
+      "name": "generated freeze accepted then changed runtime bytes rejected by companion checker",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

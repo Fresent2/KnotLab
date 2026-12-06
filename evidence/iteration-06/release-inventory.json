@@ -1,0 +1,105 @@
+{
+  "baseline": "KnotLab-Iteration-05.zip",
+  "baselineBytes": 68196523,
+  "baselineSha256": "998a6301ff7d33cd6a0f613abc0fca9cf20cbcc5da061c5576ca5777d8b0a228",
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 143,
+    "lectureSections": 351,
+    "sources": 41,
+    "readSources": 40,
+    "auditedDeclarations": 416,
+    "auditedTheorems": 251,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "originalFigures": 35,
+    "computedFigures": 12,
+    "teachingTheorems": 100,
+    "naturalProofs": 90,
+    "dualProofs": 48
+  },
+  "preservationChecks": [
+    {
+      "kind": "lesson IDs",
+      "originalCount": 38,
+      "currentCount": 38,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "knowledge IDs",
+      "originalCount": 85,
+      "currentCount": 85,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "source IDs",
+      "originalCount": 41,
+      "currentCount": 41,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "theorem IDs",
+      "originalCount": 106,
+      "currentCount": 106,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "audited declaration names",
+      "originalCount": 410,
+      "currentCount": 416,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original graph edges",
+      "originalCount": 229,
+      "currentCount": 229,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original computation targets",
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified mathematical kernel bytes",
+      "originalFiles": 31,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "fixed dependency and formal toolchain bytes",
+      "files": [
+        "package-lock.json",
+        "formalization/lean-toolchain",
+        "formalization/lake-manifest.json"
+      ],
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original theorem statements and hypotheses",
+      "changed": [
+        "port-circle-count"
+      ],
+      "documentedCorrections": [
+        {
+          "id": "port-circle-count",
+          "reason": "Corrects an unnecessary injectivity restriction in the old Chinese wording: the unchanged Lean theorem smoothedCircleCount_eq already quantifies an arbitrary port map. The mathematical scope is broadened, not narrowed.",
+          "review": "evidence/iteration-06/independent-proof-review.md"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

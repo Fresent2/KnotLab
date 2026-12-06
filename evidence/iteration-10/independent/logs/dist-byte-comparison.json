@@ -1,0 +1,13 @@
+{
+  "recordedUtc": "2026-12-06T06:47:34.048661+00:00",
+  "candidateArchiveSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "releaseFreezeSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "comparison": "Fresh independent production rebuild versus frozen candidate01 dist payload",
+  "expectedFiles": 194,
+  "actualFiles": 194,
+  "expectedBytes": 7978023,
+  "missing": [],
+  "extra": [],
+  "differentBytes": [],
+  "passed": true
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/certificate/v1",
+  "title": "KnotLab annular braid RII certificate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "before", "after", "move"],
+  "properties": {
+    "version": { "const": 1 },
+    "before": { "$ref": "https://knotlab.local/schema/braid/v1" },
+    "after": { "$ref": "https://knotlab.local/schema/braid/v1" },
+    "move": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "offset", "generator", "boundary"],
+      "properties": {
+        "kind": { "enum": ["r2.insert", "r2.remove"] },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 12 },
+        "generator": { "type": "integer", "minimum": -5, "maximum": 5, "not": { "const": 0 } },
+        "boundary": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["inner", "outer", "orientation"],
+          "properties": {
+            "inner": { "type": "integer", "minimum": 1, "maximum": 5 },
+            "outer": { "type": "integer", "minimum": 2, "maximum": 6 },
+            "orientation": { "const": "forward" }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "timeUTC": "2026-12-05T04:07:44.713Z",
+  "kind": "independent-development-usability-review",
+  "browser": "159.0.8154.6",
+  "humanParticipants": 0,
+  "observations": [
+    {
+      "check": "actual download",
+      "filename": "KnotLab-projection-evidence.json",
+      "bytes": 27596,
+      "sha256": "a024e2d9d030d5139868dc9d72d89281d33fc3d6d6a0219b0dc1f729c366d3ad"
+    },
+    {
+      "check": "selected crossing data",
+      "firstCrossing": "c0:c0p1>c0p2|c0:c0p22>c0p23",
+      "overEdge": 1,
+      "underEdge": 22,
+      "totalPairs": 630
+    },
+    {
+      "check": "actual file chooser",
+      "inputLabel": "导入投影证据文件"
+    }
+  ],
+  "pageErrors": [],
+  "passed": false,
+  "failure": "expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('[data-lecture-section=\"iteration07-projection-local-hand-calculation\"]').locator('[data-figure-id=\"projection-evidence-ports\"]').locator('details')\nExpected: \"\"\nReceived: serializes to the same string\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('[data-lecture-section=\"iteration07-projection-local-hand-calculation\"]').locator('[data-figure-id=\"projection-evidence-ports\"]').locator('details') with timeout 5000ms\n  - waiting for locator('[data-lecture-section=\"iteration07-projection-local-hand-calculation\"]').locator('[data-figure-id=\"projection-evidence-ports\"]').locator('details')\n    14 × locator resolved to <details class=\"textbook-figure-source\">…</details>\n       - unexpected value \"null\"\n"
+}

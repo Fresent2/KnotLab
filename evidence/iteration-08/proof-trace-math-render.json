@@ -1,0 +1,12 @@
+{
+  "kind": "Independent node rendering of every proof-trace prose field",
+  "records": 5,
+  "contracts": 13,
+  "proseFields": 149,
+  "mathFragments": 62,
+  "codeFragments": 64,
+  "plainTextFragments": 248,
+  "issues": [],
+  "passed": true,
+  "scope": "Actual readingTokens and ReadingText SSR plus strict KaTeX; no browser, no listening port, no semantic-equivalence claim."
+}

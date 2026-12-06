@@ -1,0 +1,180 @@
+{
+  "startedUtc": "2026-12-05T16:24:00.453395+00:00",
+  "commands": [
+    {
+      "label": "data-export",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "data:export"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:24:02.855705+00:00",
+      "endedUtc": "2026-12-05T16:24:22.715140+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "figures-export",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "figures:export"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:24:22.716173+00:00",
+      "endedUtc": "2026-12-05T16:24:36.952866+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "unit",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "test"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:24:36.953672+00:00",
+      "endedUtc": "2026-12-05T16:24:46.415394+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "build",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:24:46.416013+00:00",
+      "endedUtc": "2026-12-05T16:25:49.185767+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "cofactor-independent",
+      "argv": [
+        "python3",
+        "scripts/check-alexander-cofactor-cases.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:49.189048+00:00",
+      "endedUtc": "2026-12-05T16:25:49.258414+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "figures-independent",
+      "argv": [
+        "python3",
+        "scripts/check-cofactor-figures.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:49.258709+00:00",
+      "endedUtc": "2026-12-05T16:25:49.315169+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "preservation",
+      "argv": [
+        "python3",
+        "scripts/release-inventory.py",
+        "--baseline",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08.zip"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:49.315520+00:00",
+      "endedUtc": "2026-12-05T16:25:51.898683+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "freeze",
+      "argv": [
+        "python3",
+        "scripts/freeze-release.py",
+        "--force"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:53.833687+00:00",
+      "endedUtc": "2026-12-05T16:25:54.026009+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-check",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:54.026637+00:00",
+      "endedUtc": "2026-12-05T16:25:54.225304+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "package-candidate",
+      "argv": [
+        "python3",
+        "scripts/package-release.py",
+        "--output",
+        "/workspace/scratch/5b2ca3ecb71a/releases/KnotLab-Iteration-09-candidate-02.zip"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:25:54.225815+00:00",
+      "endedUtc": "2026-12-05T16:26:15.398118+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "verify-candidate",
+      "argv": [
+        "python3",
+        "scripts/verify-archive.py",
+        "/workspace/scratch/5b2ca3ecb71a/releases/KnotLab-Iteration-09-candidate-02.zip",
+        "--expected-sha256",
+        "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:26:15.399582+00:00",
+      "endedUtc": "2026-12-05T16:26:18.633094+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "verify-untouched-extract",
+      "argv": [
+        "python3",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09/scripts/verify-archive.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:26:22.248987+00:00",
+      "endedUtc": "2026-12-05T16:26:23.426412+00:00",
+      "exitCode": 0
+    }
+  ],
+  "candidate": {
+    "archive": "KnotLab-Iteration-09-candidate-02.zip",
+    "bytes": 305160383,
+    "sha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+    "payloadFiles": 5813,
+    "normalizedTextFiles": []
+  },
+  "freshRoot": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent-02/KnotLab-Iteration-09",
+  "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83",
+  "endedUtc": "2026-12-05T16:26:23.427070+00:00"
+}

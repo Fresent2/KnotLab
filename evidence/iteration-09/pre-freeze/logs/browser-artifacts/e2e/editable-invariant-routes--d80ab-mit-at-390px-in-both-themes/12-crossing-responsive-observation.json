@@ -1,0 +1,13 @@
+{
+  "observedAt": "2026-12-05T15:32:09.740Z",
+  "measuredMilliseconds": 982.5999999996275,
+  "scope": "Real browser elapsed time from before the mouse handoff click until both-route workspace exposes the computed Jones value; includes automation wait and rendering, not a kernel-only benchmark.",
+  "points": 376,
+  "crossings": 12,
+  "completeStates": 4096,
+  "pageSize": 32,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  }
+}

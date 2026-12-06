@@ -1,0 +1,145 @@
+KnotLab/FoxDerivative.lean:56:0: error: automatically included section variable(s) unused in theorem `KnotLab.FoxDerivative.value_append`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+KnotLab/FoxDerivative.lean:72:0: error: automatically included section variable(s) unused in theorem `KnotLab.FoxDerivative.inverse_letter_value`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+KnotLab/FoxDerivative.lean:91:6: error: ring failed, ring expressions not equal
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+j : α
+w : List (Letter α)
+i : α
+hij : i = j
+⊢ ((-1 + if false = true then 1 else -u) + if false = true then t else u) +
+        ((if false = true then t else u) * t * derivative t u j w - t * derivative t u j w * u) +
+      t * u =
+    0
+KnotLab/FoxDerivative.lean:91:6: error: ring failed, ring expressions not equal
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+j : α
+w : List (Letter α)
+i : α
+hij : ¬i = j
+⊢ -1 + ((if false = true then t else u) * t * derivative t u j w - t * derivative t u j w * u) + t * u = 0
+KnotLab/FoxDerivative.lean:91:6: error: ring failed, ring expressions not equal
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+j : α
+w : List (Letter α)
+i : α
+hij : i = j
+⊢ (t * if false = true then 1 else -u) +
+        ((t * if false = true then t else u) * derivative t u j w - t * derivative t u j w * u) +
+      t * u =
+    0
+KnotLab/FoxDerivative.lean:91:6: error: ring failed, ring expressions not equal
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+j : α
+w : List (Letter α)
+i : α
+hij : ¬i = j
+⊢ -1 + ((t * if false = true then t else u) * derivative t u j w - t * derivative t u j w * u) + t * u = 0
+KnotLab/FoxDerivative.lean:89:21: error: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [derivative, letterDerivative, inverseLetter, letterValue, Bool.not_false,
+        Bool.not_true, if_t̵r̵u̵e̵,̵ ̵i̵f_̵f̵alse, hij, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+KnotLab/FoxDerivative.lean:89:30: error: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [derivative, letterDerivative, inverseLetter, letterValue, Bool.not_false,
+        Bool.not_true, if_true, i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵hij, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+KnotLab/FoxDerivative.lean:151:94: error: unsolved goals
+case pos
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+o a b j : α
+ho : ¬o = j
+ha : ¬a = j
+hb : b = j
+⊢ t ^ 2 * u ^ 2 = 1
+Try this:
+  ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+KnotLab/FoxDerivative.lean:163:94: error: unsolved goals
+case pos
+α : Type u_1
+R : Type u_2
+inst✝¹ : DecidableEq α
+inst✝ : CommRing R
+t u : R
+htu : t * u = 1
+o a b j : α
+ho : ¬o = j
+ha : ¬a = j
+hb : b = j
+⊢ u ^ 2 * t ^ 2 = 1
+KnotLab/FoxDerivative.lean:176:10: error: Possibly looping simp theorem: `letterDerivative.eq_1`
+
+Note: Possibly caused by: `eq_comm` and `Bool.true_eq`
+
+Hint: You can disable a simp theorem from the default simp set by passing `- theoremName` to `simp`.
+KnotLab/FoxDerivative.lean:176:4: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+KnotLab/FoxDerivative.lean:211:56: error: This simp argument is unused:
+  ← Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  simp [Finset.sum_add_distrib, Finset.sum_sub_distrib, ←̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵ ̵eq_comm]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+KnotLab/FoxDerivative.lean:211:74: error: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [Finset.sum_add_distrib, Finset.sum_sub_distrib, ← Finset.mul_sum,̵ ̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

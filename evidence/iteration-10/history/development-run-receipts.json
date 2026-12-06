@@ -1,0 +1,23 @@
+[
+  {
+    "name": "export-figures-check",
+    "command": [
+      "node",
+      "scripts/export-knot-history-figures.mjs",
+      "--check"
+    ],
+    "startedUtc": "2026-12-06T06:05:26.880338+00:00",
+    "endedUtc": "2026-12-06T06:05:27.265978+00:00",
+    "exitCode": 0
+  },
+  {
+    "name": "independent-figures",
+    "command": [
+      "python3",
+      "scripts/check-knot-history-figures.py"
+    ],
+    "startedUtc": "2026-12-06T06:05:27.266294+00:00",
+    "endedUtc": "2026-12-06T06:05:27.300866+00:00",
+    "exitCode": 0
+  }
+]

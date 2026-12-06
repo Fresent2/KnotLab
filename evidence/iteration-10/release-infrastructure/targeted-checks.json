@@ -1,0 +1,71 @@
+{
+  "recordedUtc": "2026-12-06T06:03:56.385402+00:00",
+  "scope": "Targeted release infrastructure checks; not final application acceptance.",
+  "commands": [
+    {
+      "label": "package",
+      "argv": [
+        "python",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/package-release.py",
+        "--source",
+        "/tmp/knotlab10-release-infra-zz9l351d/source",
+        "--output",
+        "/tmp/knotlab10-release-infra-zz9l351d/release.zip"
+      ],
+      "exitCode": 0
+    },
+    {
+      "label": "verify",
+      "argv": [
+        "python",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/verify-archive.py",
+        "/tmp/knotlab10-release-infra-zz9l351d/release.zip"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "historicalGuard": {
+    "inheritedFiles": 9,
+    "changedOutputs": [
+      {
+        "path": "evidence/iteration-08/original.bin",
+        "inheritedSha256": "ab85d2f3fd0808cef7297517a9b54561c6b8e7159d3496075aa8bad83f860fe9",
+        "currentRunSha256": "dc7251bb78d36caf266454e5b2f8d49fea87396da7817fe29199e0e6cea77e97",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-09/new-output.json",
+        "inheritedSha256": null,
+        "currentRunSha256": "6ea1013c12f4fb4a77e48fefa4d018d3771cfac214f387d97fc85ed65a5bbf2e",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-09/original.bin",
+        "inheritedSha256": "2c2863861bde056a6843ba8adb9f890bc97b983d30de534b0221c0537f85a148",
+        "currentRunSha256": null,
+        "currentOutputSaved": false
+      }
+    ],
+    "protectedIterations": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "currentOutputDirectory": "/tmp/knotlab10-release-infra-zz9l351d/source/evidence/iteration-10/captured",
+    "restorationFailures": [],
+    "originalBytesRestored": true
+  },
+  "tracePackaging": {
+    "inherited09TraceIncluded": true,
+    "current10TraceIncluded": true,
+    "dependencyZipExcluded": true,
+    "verifiedPayloadFiles": 18
+  },
+  "passed": true
+}

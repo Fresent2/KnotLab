@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/history10-independent-negative-gp4xevcw/scripts/check-knot-history-figures.py", line 168, in <module>
+    assert [h['key'] for h in hits] == [h['key'] for h in record['crossings']]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

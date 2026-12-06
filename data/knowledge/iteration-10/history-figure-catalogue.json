@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "iteration": 10,
+  "generator": "scripts/export-knot-history-figures.mjs",
+  "fixture": "data/knowledge/iteration-10/history-figure-fixtures.json",
+  "independentChecker": "scripts/check-knot-history-figures.py",
+  "figures": [
+    {
+      "id": "history-shadow-switch",
+      "number": 50,
+      "title": "同一影子与一次交叉切换",
+      "caption": "两幅图使用逐字节相同的十二点有向PL影子，只有C1上下穿选择不同；交叉和箭头来自当前输入。Jones不同排除同痕，需要经典不变性；右图Jones等于1并不单独构成一般平凡结判定。切换交叉不是无碰撞变形。",
+      "lessonIds": [
+        "read-diagram",
+        "invariant-test"
+      ],
+      "theoremIds": [
+        "invariant-separation"
+      ],
+      "path": "figures/iteration-10/history-shadow-switch.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学x右y上，SVG只在显示时翻转y；箭头沿点序。两幅图坐标完全相同，仅C1的上穿边互换。不是全镜像，也不是认证空间变形。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创程序化SVG；全部坐标与状态账本来自同一十二点输入，未描摹或复制原论文图。独立Python检查器重算有限交点、端口、闭合圈和系数。"
+      },
+      "width": 1000,
+      "height": 605,
+      "sha256": "186f100415bc929e93aa1cba5c92438f2aca19f433f7ef1feda30c402681fc6a"
+    },
+    {
+      "id": "history-bracket-span",
+      "number": 51,
+      "title": "八态系数、抵消与交叉数下界",
+      "caption": "同一十二点三叶的八个状态，每行显示A/B选择、真实闭合圈数和四个次数上的整数系数。合并后A的1次项相消，支撑为负7、负3、5，跨度12。经典一般跨度上界给交叉数至少3；不是新增Lean证明。",
+      "lessonIds": [
+        "state-sum",
+        "read-diagram"
+      ],
+      "theoremIds": [
+        "trefoil-bracket-instance",
+        "jones-topological-invariance"
+      ],
+      "path": "figures/iteration-10/history-bracket-span.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "使用当前固定十二点三叶的A/B和单圈1约定；圈数沿全图闭合。表格列出整数系数，不把非零项个数当跨度。跨度推论另调用明确的经典条件。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创程序化SVG；全部坐标与状态账本来自同一十二点输入，未描摹或复制原论文图。独立Python检查器重算有限交点、端口、闭合圈和系数。"
+      },
+      "width": 1000,
+      "height": 670,
+      "sha256": "549e6ad1192a8cada772bf607506d864ad9a868981bb00f2b232fc58a89e0f10"
+    }
+  ]
+}

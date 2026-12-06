@@ -1,0 +1,41 @@
+{
+  "scope": "Updates to release documentation after final runtime freeze. This does not authorize edits to any frozen path. Three previous Iteration06 entry points are retained verbatim in docs/iteration-06/release-root. Final candidate-to-ZIP comparison separately verifies all differences.",
+  "files": [
+    {
+      "path": "PROGRESS.md",
+      "beforeSha256": "ec41f657de0b50daa5ad0c44ccf485a62d546c448e154cdd00d01482f121bd07",
+      "afterSha256": "553316cc9ed9ab1970a6e5846a3d636388e2239af1a5bb8ec5d5c95c0daa6a4e",
+      "beforeBytes": 2090,
+      "afterBytes": 3406,
+      "changed": true,
+      "classification": "root Markdown release documentation; not part of frozen runtime/dist"
+    },
+    {
+      "path": "ROADMAP.md",
+      "beforeSha256": "f64f51b093e264bd9fa4afa3b5f7dc73de3bbc1142361288ed334a75d7f7ad2e",
+      "afterSha256": "0c97102be2c0a44540b289ac1589f84046b0667baf47e36395066e923973545f",
+      "beforeBytes": 1835,
+      "afterBytes": 2438,
+      "changed": true,
+      "classification": "root Markdown release documentation; not part of frozen runtime/dist"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "beforeSha256": "c050a328a43dcd8d087c51eb6f61857dd309d974d2840f032c2cedd9a6875ccc",
+      "afterSha256": "e04d41181b7621c435f017c6a9c8d91b5c24bcf2e511a924a878be332a604433",
+      "beforeBytes": 2328,
+      "afterBytes": 3059,
+      "changed": true,
+      "classification": "root Markdown release documentation; not part of frozen runtime/dist"
+    },
+    {
+      "path": "HANDOFF.md",
+      "beforeSha256": "d319fbdf667eeed83f6426f541615d54497261a9d7ce5d732869a89a8ad82fbd",
+      "afterSha256": "12a84314cfa9bd8804b19d811d8e601cbb03dfe31bb2820d59f460078fdd32a5",
+      "beforeBytes": 8544,
+      "afterBytes": 8615,
+      "changed": true,
+      "classification": "root Markdown release documentation; not part of frozen runtime/dist"
+    }
+  ]
+}

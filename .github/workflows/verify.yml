@@ -1,0 +1,35 @@
+name: KnotLab verification
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+          cache: npm
+      - run: npm exec --yes --package=npm@11.13.0 -- npm ci --ignore-scripts
+      - run: npm test
+      - name: Install Elan 4.5.0
+        run: |
+          curl -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o "$RUNNER_TEMP/knotlab-elan.tar.gz"
+          tar -xf "$RUNNER_TEMP/knotlab-elan.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/elan-init" -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: npm run formal:prepare
+      - run: npm run formal:verify
+      - run: npm run data:validate
+      - run: git diff --exit-code -- data/knowledge/lean-audit.json formalization/lake-manifest.json
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+        env:
+          KNOTLAB_E2E_PREVIEW: '1'
+      - run: npm run test:static

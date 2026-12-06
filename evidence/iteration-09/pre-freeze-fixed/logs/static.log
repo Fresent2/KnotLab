@@ -1,0 +1,53 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/browser-artifacts/static
+
+[WebServer] (node:5093) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:5106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 34 tests using 1 worker
+
+(node:5118) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [static-root] › tests/static/academy-proofs.spec.ts:4:1 › serves the seven-unit academy and audited proof module from an ordinary static subpath (4.1s)
+  ✓   2 [static-root] › tests/static/drawing.spec.ts:5:1 › refreshes the drawing deep link and computes real Fox/Jones with relative static Worker assets (3.3s)
+  ✓   3 [static-root] › tests/static/drawing.spec.ts:26:1 › keeps the mobile canvas and long Fox matrix inside the viewport with independent panel scrolling (2.2s)
+  ✓   4 [static-root] › tests/static/editable-invariant-routes.spec.ts:3:1 › ordinary static roots and subpaths compute a current drawing and report its native Fox checker unavailable (3.5s)
+  ✓   5 [static-root] › tests/static/fox-certificate.spec.ts:4:1 › ordinary static deployment computes Fox but honestly reports that the local Lean checker is unavailable (1.8s)
+  ✓   6 [static-root] › tests/static/invariant-proof-traces.spec.ts:7:1 › static teaching build computes the common diagram but reports live Fox verification unavailable (2.0s)
+  ✓   7 [static-root] › tests/static/invariant-proof-traces.spec.ts:25:1 › static source chunks provide the actual new Kauffman proof module and return path (1.9s)
+  ✓   8 [static-root] › tests/static/invariant-proof-traces.spec.ts:41:1 › all six exported original SVG files are served byte-for-byte at the configured static base (194ms)
+  ✓   9 [static-root] › tests/static/r3.spec.ts:3:1 › ordinary root/subpath RIII computes the current object, reports native unavailability and scrolls locally at 390px (4.5s)
+  ✓  10 [static-root] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (2.5s)
+  ✓  11 [static-root] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (5.4s)
+  ✓  12 [static-root] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (1.9s)
+  ✓  13 [static-root] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (1.1s)
+  ✓  14 [static-root] › tests/static/spatial-evidence.spec.ts:3:1 › ordinary static root and subpath serve the exact motion/projection Workers without claiming Lean verification (2.6s)
+  ✓  15 [static-root] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (3.2s)
+  ✓  16 [static-root] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (2.0s)
+  ✓  17 [static-root] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (3.3s)
+(node:5508) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  18 [static-subpath] › tests/static/academy-proofs.spec.ts:4:1 › serves the seven-unit academy and audited proof module from an ordinary static subpath (3.6s)
+  ✓  19 [static-subpath] › tests/static/drawing.spec.ts:5:1 › refreshes the drawing deep link and computes real Fox/Jones with relative static Worker assets (3.2s)
+  ✓  20 [static-subpath] › tests/static/drawing.spec.ts:26:1 › keeps the mobile canvas and long Fox matrix inside the viewport with independent panel scrolling (2.2s)
+  ✓  21 [static-subpath] › tests/static/editable-invariant-routes.spec.ts:3:1 › ordinary static roots and subpaths compute a current drawing and report its native Fox checker unavailable (3.6s)
+  ✓  22 [static-subpath] › tests/static/fox-certificate.spec.ts:4:1 › ordinary static deployment computes Fox but honestly reports that the local Lean checker is unavailable (2.0s)
+  ✓  23 [static-subpath] › tests/static/invariant-proof-traces.spec.ts:7:1 › static teaching build computes the common diagram but reports live Fox verification unavailable (1.9s)
+  ✓  24 [static-subpath] › tests/static/invariant-proof-traces.spec.ts:25:1 › static source chunks provide the actual new Kauffman proof module and return path (1.8s)
+  ✓  25 [static-subpath] › tests/static/invariant-proof-traces.spec.ts:41:1 › all six exported original SVG files are served byte-for-byte at the configured static base (172ms)
+  ✓  26 [static-subpath] › tests/static/r3.spec.ts:3:1 › ordinary root/subpath RIII computes the current object, reports native unavailability and scrolls locally at 390px (4.0s)
+  ✓  27 [static-subpath] › tests/static/site.spec.ts:4:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term (2.5s)
+  ✓  28 [static-subpath] › tests/static/site.spec.ts:38:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog (5.7s)
+  ✓  29 [static-subpath] › tests/static/site.spec.ts:73:1 › honestly reports offline Lean and preserves browser calculations (2.2s)
+  ✓  30 [static-subpath] › tests/static/site.spec.ts:87:1 › works without WebGL and keeps the mobile plane and keyboard selection visible (1.6s)
+  ✓  31 [static-subpath] › tests/static/spatial-evidence.spec.ts:3:1 › ordinary static root and subpath serve the exact motion/projection Workers without claiming Lean verification (2.5s)
+  ✓  32 [static-subpath] › tests/static/spatial.spec.ts:5:1 › ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability (2.9s)
+  ✓  33 [static-subpath] › tests/static/spatial.spec.ts:24:1 › static deployment round-trips all xyz components without accepting a saved result (2.0s)
+  ✓  34 [static-subpath] › tests/static/surgery.spec.ts:3:1 › serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path (3.4s)
+
+  34 passed (1.6m)

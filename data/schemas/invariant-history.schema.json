@@ -1,0 +1,816 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/invariant-history/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "iteration",
+    "updatedUtc",
+    "title",
+    "purpose",
+    "existingIds",
+    "history",
+    "relations",
+    "conventions",
+    "fourLocalDiagrams",
+    "substitutions",
+    "workedExamples",
+    "existenceUniqueness",
+    "comparison",
+    "limitations",
+    "evidence"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "iteration": {
+      "enum": ["08", "09"]
+    },
+    "updatedUtc": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "existingIds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceIds",
+        "nodeIds",
+        "lessonIds",
+        "missingRequestedId"
+      ],
+      "properties": {
+        "sourceIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "nodeIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "lessonIds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "missingRequestedId": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "year",
+          "title",
+          "sourceId",
+          "sourceUrl",
+          "locator",
+          "contribution",
+          "problem",
+          "boundary"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceUrl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contribution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "formula": {
+            "type": "string",
+            "minLength": 1
+          },
+          "boundary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1800,
+            "maximum": 2100
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "from",
+          "to",
+          "label",
+          "formula",
+          "sourceId",
+          "locator",
+          "implementation",
+          "kind",
+          "conditions"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "formula": {
+            "type": "string"
+          },
+          "sourceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "implementation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "normalization-and-variable-change",
+              "classical-specialization",
+              "parallel-construction",
+              "not-asserted"
+            ]
+          },
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "not-asserted"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "formula": {
+                  "const": ""
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "formula": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "conventions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "rawSymbol",
+        "paperRawSymbol",
+        "ambientSymbol",
+        "coefficientRing",
+        "domain",
+        "sameOutside",
+        "skein",
+        "unknot",
+        "positiveCurl",
+        "negativeCurl",
+        "normalization",
+        "extraCircle",
+        "unlink",
+        "orientation",
+        "sourceId",
+        "locator"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rawSymbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "paperRawSymbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ambientSymbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coefficientRing": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sameOutside": {
+          "type": "string",
+          "minLength": 1
+        },
+        "skein": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unknot": {
+          "type": "string",
+          "minLength": 1
+        },
+        "positiveCurl": {
+          "type": "string",
+          "minLength": 1
+        },
+        "negativeCurl": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extraCircle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unlink": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orientation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "fourLocalDiagrams": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coordinateSystem",
+        "ports",
+        "sharedOutsidePairs",
+        "models",
+        "optionalCrossingDirections",
+        "positiveDeterminant",
+        "warning"
+      ],
+      "properties": {
+        "coordinateSystem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ports": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "x",
+              "y",
+              "name"
+            ],
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "x": {
+                "type": "integer"
+              },
+              "y": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "sharedOutsidePairs": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "maxItems": 2
+          },
+          "maxItems": 2
+        },
+        "models": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "insidePairs",
+              "componentCountAfterClosure"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "insidePairs": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 3
+                  },
+                  "maxItems": 2
+                },
+                "maxItems": 2
+              },
+              "overPair": {
+                "type": "array",
+                "minItems": 2,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 3
+                },
+                "maxItems": 2
+              },
+              "componentCountAfterClosure": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        "optionalCrossingDirections": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "maxItems": 2
+          },
+          "maxItems": 2
+        },
+        "positiveDeterminant": {
+          "type": "integer"
+        },
+        "warning": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "substitutions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "from",
+          "to",
+          "formula",
+          "sourceId",
+          "locator",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "from": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1
+          },
+          "formula": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalization": {
+            "type": "string",
+            "minLength": 1
+          },
+          "targetRing": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalizedFormula": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unlinkFormula": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assignment": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "a",
+              "z"
+            ],
+            "properties": {
+              "a": {
+                "type": "string",
+                "minLength": 1
+              },
+              "z": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "proofSteps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "workedExamples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "steps",
+          "scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalized": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "theoremId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "writhe": {
+            "type": "integer"
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "lean": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "matrix": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "existenceUniqueness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceId",
+        "statementLocator",
+        "proofLocator",
+        "summary",
+        "projectStatus"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statementLocator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proofLocator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "projectStatus": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry",
+        "canonicalInput",
+        "pointCount",
+        "rule",
+        "currentFixture",
+        "fixtureStatus",
+        "actualResults"
+      ],
+      "properties": {
+        "entry": {
+          "const": "#invariants"
+        },
+        "canonicalInput": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pointCount": {
+          "type": "integer",
+          "minimum": 3
+        },
+        "rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currentFixture": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fixtureStatus": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actualResults": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "writhe",
+            "stateCount",
+            "deletedRow",
+            "deletedColumn",
+            "bracket",
+            "jones",
+            "alexander",
+            "rawFoxDeterminant"
+          ],
+          "properties": {
+            "writhe": {
+              "type": "integer"
+            },
+            "stateCount": {
+              "type": "integer"
+            },
+            "deletedRow": {
+              "type": "integer"
+            },
+            "deletedColumn": {
+              "type": "integer"
+            },
+            "bracket": {
+              "type": "string",
+              "minLength": 1
+            },
+            "jones": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alexander": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rawFoxDeterminant": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "readingLedger",
+        "independentAlgebra",
+        "sourceReview",
+        "independentReference",
+        "curriculumAudit",
+        "ownedSchemaCheck",
+        "independentAlgebraCount",
+        "independentReferenceCount"
+      ],
+      "properties": {
+        "readingLedger": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independentAlgebra": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceReview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independentReference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "curriculumAudit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ownedSchemaCheck": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independentAlgebraCount": {
+          "type": "integer"
+        },
+        "independentReferenceCount": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

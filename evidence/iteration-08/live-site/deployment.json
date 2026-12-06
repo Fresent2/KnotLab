@@ -1,0 +1,33 @@
+{
+  "projectId": "appgprj_6b13b75d08a081919802535197bf4724",
+  "deploymentId": "appgdep_6b13c0ed13548191a6a1a5656bcfbc61",
+  "versionId": "appgprj_6b13b75d08a081919802535197bf4724~appgver_9f7db17152888191907a0f70348de45e",
+  "status": "succeeded",
+  "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site",
+  "updatedAt": "2026-12-05T07:44:53.946359+00:00",
+  "sourceCommit": "85632c1a96e2ee11acb97aca936de70f9379d7cc",
+  "access": {
+    "mode": "custom",
+    "scope": "owner-only",
+    "additionalEditors": 0,
+    "groups": 0,
+    "externalVisitors": 0
+  },
+  "frozenDistFiles": 185,
+  "cloudBrowserObservation": {
+    "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site/#invariants",
+    "title": "Sign in required",
+    "visibleText": [
+      "Log in to access",
+      "Continue with ChatGPT"
+    ],
+    "scope": "Login-gated entry observed; authenticated application UI not verified in the cloud browser.",
+    "authenticationAttempted": false
+  },
+  "localLiveVerification": {
+    "passed": false,
+    "checks": 0,
+    "error": "net::ERR_EMPTY_RESPONSE",
+    "receipt": "live-verification.json"
+  }
+}

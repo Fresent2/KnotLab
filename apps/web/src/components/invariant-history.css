@@ -1,0 +1,17 @@
+.invariant-history{max-width:1050px;margin:0 auto;padding:24px 12px;line-height:1.8;min-width:0}
+.invariant-history h2{margin:32px 0 16px;font-size:23px}
+.invariant-history h3{font-size:18px;margin:0 0 12px}
+.invariant-timeline{list-style:none;padding:0;display:grid;gap:22px}
+.invariant-timeline>li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:20px}
+.invariant-timeline section{border-left:2px solid var(--border-strong);padding:2px 0 20px 24px;min-width:0}
+.invariant-year{font-size:25px;color:var(--violet);font-weight:700}
+.invariant-relation-map{display:grid;gap:16px}
+.invariant-relation-map>article{border:1px solid var(--border);border-radius:10px;padding:20px;min-width:0}
+.invariant-semantic-edge{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:12px;align-items:center}
+.invariant-semantic-edge>a{padding:10px;border:1px solid var(--border-strong);border-radius:6px;text-align:center}
+.invariant-semantic-edge>span{text-align:center;font-size:13px}
+.invariant-relation-map small{color:var(--muted)}
+.invariant-source-example,.invariant-convention-note,.invariant-boundary-note{padding:20px;background:var(--panel);border:1px solid var(--border);border-radius:8px;margin:20px 0;min-width:0}
+.invariant-history .math-block{max-width:100%;overflow-x:auto}
+.invariant-history p,.invariant-history li{overflow-wrap:anywhere}
+@media(max-width:600px){.invariant-history{padding:12px 0}.invariant-timeline>li{grid-template-columns:minmax(0,1fr);gap:5px}.invariant-timeline section{padding-left:15px}.invariant-year{font-size:21px}.invariant-semantic-edge{grid-template-columns:minmax(0,1fr);gap:5px}.invariant-relation-map>article,.invariant-source-example,.invariant-convention-note{padding:14px}.invariant-history h2{font-size:20px}}

@@ -1,0 +1,104 @@
+[
+  {
+    "name": "正向插入",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "反号消去",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "不同交叉符号",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "篡改窗口外的弧连接",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "不相邻的局部窗口",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "错误的边界股",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "越界的窗口位置",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "伪造验证状态字段",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  },
+  {
+    "name": "positive trefoil AAA with rotated projected ports",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "positive trefoil ABA",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "mirror trefoil BBB",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Hopf BB",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "one circle with no ports",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "three circles with no ports",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "mixed signs with two isolated spectator strands",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "three-strand figure-eight with skipped layers and closure",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "six strands and twelve crossings at the input limit",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "format": "KnotLab-independent-cofactor-figure-check",
+  "version": 1,
+  "checkedAt": "2026-12-06T06:47:30.997097+00:00",
+  "figures": [
+    {
+      "id": "alexander-underarc-cycle",
+      "sha256": "b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83",
+      "checks": [
+        "actual crossing/under-arc directions",
+        "unique deleted edge/root",
+        "arrow endpoint attachment",
+        "rendered matrix labels",
+        "independent reduced determinant"
+      ],
+      "result": "passed"
+    },
+    {
+      "id": "fitting-generator-stabilization",
+      "sha256": "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb",
+      "checks": [
+        "every displayed matrix cell",
+        "explicit U and inverse",
+        "actual U multiplication",
+        "equal nonzero determinants"
+      ],
+      "result": "passed"
+    }
+  ],
+  "result": "passed",
+  "scope": "SVG semantics and finite integer/Laurent algebra; visual layout and browser rendering are reviewed separately. No human teaching trial."
+}

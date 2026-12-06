@@ -1,0 +1,10 @@
+{
+  "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site",
+  "checkedAt": "2026-12-05T07:49:48.633Z",
+  "auth": "Service-provided verification header, restricted to exact owned Site origin; token never saved.",
+  "checks": [],
+  "passed": false,
+  "browser": "159.0.8154.6",
+  "error": "Error: page.goto: net::ERR_EMPTY_RESPONSE at https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site/#invariants\nCall log:\n\u001b[2m  - navigating to \"https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site/#invariants\", waiting until \"domcontentloaded\"\u001b[22m\n",
+  "endedAt": "2026-12-05T07:49:48.785Z"
+}

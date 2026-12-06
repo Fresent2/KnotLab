@@ -1,0 +1,9 @@
+{
+  "archive": "<WORKSPACE>/release-candidates/KnotLab-Iteration-02-check.zip",
+  "bytes": 37627118,
+  "sha256": "48ec0df41905b3b3e3f353c7597b35af93609fdca9c1f1120fb882d164bee8d0",
+  "payloadFiles": 699,
+  "zipEntries": 700,
+  "extractedTo": "<WORKSPACE>/verification/KnotLab-Iteration-02",
+  "startedAtUtc": "2026-12-04T01:59:29.134296+00:00"
+}

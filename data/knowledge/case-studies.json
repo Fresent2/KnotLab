@@ -1,0 +1,5503 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "unknot",
+      "preset": "unknot",
+      "title": "平凡结：从空白到第一个完整计算",
+      "drawExample": "unknot",
+      "lesson": "read-diagram",
+      "question": "没有交叉，为什么并不是没有数学数据？",
+      "prediction": "画一个不自交的闭合多边形，预测分支数1、Jones=1、Alexander=1。",
+      "conclusion": "唯一空状态仍有一个圈；一生成元无关系的群是ℤ；空矩阵行列式是1。0手术与∞填充继续展示同一个对象的用途。",
+      "braid": {
+        "strands": 1,
+        "word": []
+      },
+      "reference": {
+        "jonesA": [
+          [
+            0,
+            "1"
+          ]
+        ],
+        "alexanderT": [
+          [
+            0,
+            "1"
+          ]
+        ],
+        "alexanderConvention": "symmetric",
+        "source": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+        "note": "圆环归一化与空矩阵行列式。"
+      },
+      "diagram": {
+        "crossings": [],
+        "arcs": [],
+        "isolatedCircles": 1
+      },
+      "pd": [],
+      "states": [
+        {
+          "choices": [],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        }
+      ],
+      "bracketLatex": "1",
+      "writhe": 0,
+      "normalizationLatex": "1",
+      "jonesLatex": "1",
+      "fox": {
+        "presentationLatex": "\\langle x_{1}\\mid\\ \\rangle\\cong\\mathbb Z",
+        "relations": [],
+        "derivatives": [],
+        "matrix": [],
+        "matrixLatex": "\\begin{pmatrix}\\end{pmatrix}",
+        "deletedRow": null,
+        "deletedColumn": 0,
+        "minor": [],
+        "minorLatex": "\\varnothing",
+        "raw": [
+          [
+            0,
+            "1"
+          ]
+        ],
+        "rawLatex": "1",
+        "normalized": [
+          [
+            0,
+            "1"
+          ]
+        ],
+        "normalizedLatex": "1",
+        "shift": 0,
+        "sign": 1,
+        "determinant": {
+          "algorithm": "subset-dynamic-programming",
+          "dimension": 0,
+          "subsetCount": 1,
+          "transitionCount": 0,
+          "subsets": [
+            {
+              "columns": [],
+              "rows": 0,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "expansion": []
+        }
+      },
+      "burau": {
+        "rawLatex": "1",
+        "normalizedLatex": "1",
+        "minor": []
+      },
+      "verification": "实际通用图态和与Fox计算；Fox/Burau独立实现交叉一致；另与既有文献固定参考数据比较。不是新的实时Lean证书。"
+    },
+    {
+      "id": "trefoil",
+      "preset": "trefoil",
+      "title": "正三叶结：八态与三条经线关系",
+      "drawExample": "trefoil",
+      "lesson": "fox-alexander-matrix",
+      "question": "能否从同一张图解释两个不同多项式的每个系数？",
+      "prediction": "先独立求8个平滑态，再逐字Fox微分；预期V=t+t³−t⁴，Δ=t⁻¹−1+t。",
+      "conclusion": "一般追踪器的x₁,x₂,x₃与旧预设x,y,z通过x=x₁、y=x₃、z=x₂对应。矩阵由真实关系生成，标签变化不改变规范值。",
+      "braid": {
+        "strands": 2,
+        "word": [
+          1,
+          1,
+          1
+        ]
+      },
+      "reference": {
+        "jonesA": [
+          [
+            -16,
+            "-1"
+          ],
+          [
+            -12,
+            "1"
+          ],
+          [
+            -4,
+            "1"
+          ]
+        ],
+        "alexanderT": [
+          [
+            -1,
+            "1"
+          ],
+          [
+            0,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "alexanderConvention": "symmetric",
+        "source": "https://knotinfo.org/results.php?desktopmode=0&mobilemode=0&searchmode=singleknot&singleknot=3_1&submittype=singleknot",
+        "note": "按 t=A⁻⁴ 转换 Jones。"
+      },
+      "diagram": {
+        "crossings": [
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          }
+        ],
+        "arcs": [
+          {
+            "from": 2,
+            "to": 5
+          },
+          {
+            "from": 7,
+            "to": 8
+          },
+          {
+            "from": 10,
+            "to": 1
+          },
+          {
+            "from": 3,
+            "to": 4
+          },
+          {
+            "from": 6,
+            "to": 9
+          },
+          {
+            "from": 11,
+            "to": 0
+          }
+        ],
+        "isolatedCircles": 0
+      },
+      "pd": [
+        [
+          3,
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          6,
+          2
+        ]
+      ],
+      "states": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 2,
+          "contribution": [
+            [
+              1,
+              "-1"
+            ],
+            [
+              5,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{5}-A"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A-A^{-3}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 1,
+          "contribution": [
+            [
+              1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A-A^{-3}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 2,
+          "contribution": [
+            [
+              -3,
+              "-1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A-A^{-3}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 3,
+          "contribution": [
+            [
+              -7,
+              "1"
+            ],
+            [
+              -3,
+              "2"
+            ],
+            [
+              1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A+2A^{-3}+A^{-7}"
+        }
+      ],
+      "bracketLatex": "-A^{5}-A^{-3}+A^{-7}",
+      "writhe": 3,
+      "normalizationLatex": "-A^{-9}",
+      "jonesLatex": "t+t^{3}-t^{4}",
+      "fox": {
+        "presentationLatex": "\\langle x_{1},x_{2},x_{3}\\mid x_{1}=x_{3}x_{2}x_{3}^{-1},\\ x_{2}=x_{1}x_{3}x_{1}^{-1},\\ x_{3}=x_{2}x_{1}x_{2}^{-1}\\rangle",
+        "relations": [
+          {
+            "crossing": 0,
+            "over": 2,
+            "underIn": 1,
+            "underOut": 0,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{3}x_{2}x_{3}^{-1}x_{1}^{-1}",
+            "latex": "x_{1}=x_{3}x_{2}x_{3}^{-1}",
+            "abelianizedLatex": "[x_{1}]=[x_{2}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 1,
+            "over": 0,
+            "underIn": 2,
+            "underOut": 1,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{1}x_{3}x_{1}^{-1}x_{2}^{-1}",
+            "latex": "x_{2}=x_{1}x_{3}x_{1}^{-1}",
+            "abelianizedLatex": "[x_{2}]=[x_{3}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 2,
+            "over": 1,
+            "underIn": 0,
+            "underOut": 2,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{2}x_{1}x_{2}^{-1}x_{3}^{-1}",
+            "latex": "x_{3}=x_{2}x_{1}x_{2}^{-1}",
+            "abelianizedLatex": "[x_{3}]=[x_{1}]",
+            "abelianizedExponent": 0
+          }
+        ],
+        "derivatives": [
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          }
+        ],
+        "matrix": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "matrixLatex": "\\begin{pmatrix}-1&t&1-t\\\\1-t&-1&t\\\\t&1-t&-1\\end{pmatrix}",
+        "deletedRow": 2,
+        "deletedColumn": 2,
+        "minor": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "minorLatex": "\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}",
+        "raw": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        "rawLatex": "1-t+t^{2}",
+        "normalized": [
+          [
+            -1,
+            "1"
+          ],
+          [
+            0,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "normalizedLatex": "t^{-1}-1+t",
+        "shift": -1,
+        "sign": 1,
+        "determinant": {
+          "algorithm": "subset-dynamic-programming",
+          "dimension": 2,
+          "subsetCount": 4,
+          "transitionCount": 4,
+          "subsets": [
+            {
+              "columns": [],
+              "rows": 0,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "expansion": [
+            {
+              "column": 0,
+              "sign": 1,
+              "entry": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "column": 1,
+              "sign": -1,
+              "entry": [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "burau": {
+        "rawLatex": "1-t+t^{2}",
+        "normalizedLatex": "t^{-1}-1+t",
+        "minor": [
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ],
+              [
+                2,
+                "1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "verification": "实际通用图态和与Fox计算；Fox/Burau独立实现交叉一致；另与既有文献固定参考数据比较。不是新的实时Lean证书。"
+    },
+    {
+      "id": "mirror-trefoil",
+      "preset": "trefoil-mirror",
+      "title": "镜像三叶结：一个能分辨、一个不能",
+      "drawExample": "mirror-trefoil",
+      "lesson": "mirror-jones",
+      "question": "翻转所有上下穿，哪些中间数据会改变？",
+      "prediction": "预测writhe变号、A/B配对互换、Jones变量取逆；对称Alexander保持相同。",
+      "conclusion": "Jones不同给出本例的手性反证；Alexander相同只说明这个不变量在此处不能区分，不能推出结等价。",
+      "braid": {
+        "strands": 2,
+        "word": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "reference": {
+        "jonesA": [
+          [
+            4,
+            "1"
+          ],
+          [
+            12,
+            "1"
+          ],
+          [
+            16,
+            "-1"
+          ]
+        ],
+        "alexanderT": [
+          [
+            -1,
+            "1"
+          ],
+          [
+            0,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "alexanderConvention": "symmetric",
+        "source": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+        "note": "由参考三叶结值作变量反演。"
+      },
+      "diagram": {
+        "crossings": [
+          {
+            "over": 1,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 1,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 1,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          }
+        ],
+        "arcs": [
+          {
+            "from": 2,
+            "to": 5
+          },
+          {
+            "from": 7,
+            "to": 8
+          },
+          {
+            "from": 10,
+            "to": 1
+          },
+          {
+            "from": 3,
+            "to": 4
+          },
+          {
+            "from": 6,
+            "to": 9
+          },
+          {
+            "from": 11,
+            "to": 0
+          }
+        ],
+        "isolatedCircles": 0
+      },
+      "pd": [
+        [
+          6,
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          1,
+          5,
+          2
+        ],
+        [
+          2,
+          5,
+          3,
+          6
+        ]
+      ],
+      "states": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 3,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ],
+            [
+              3,
+              "2"
+            ],
+            [
+              7,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{7}+2A^{3}+A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 1,
+          "contribution": [
+            [
+              -1,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 2,
+          "contribution": [
+            [
+              -5,
+              "-1"
+            ],
+            [
+              -1,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{-1}-A^{-5}"
+        }
+      ],
+      "bracketLatex": "A^{7}-A^{3}-A^{-5}",
+      "writhe": -3,
+      "normalizationLatex": "-A^{9}",
+      "jonesLatex": "-t^{-4}+t^{-3}+t^{-1}",
+      "fox": {
+        "presentationLatex": "\\langle x_{1},x_{2},x_{3}\\mid x_{1}=x_{3}^{-1}x_{2}x_{3},\\ x_{2}=x_{1}^{-1}x_{3}x_{1},\\ x_{3}=x_{2}^{-1}x_{1}x_{2}\\rangle",
+        "relations": [
+          {
+            "crossing": 0,
+            "over": 2,
+            "underIn": 1,
+            "underOut": 0,
+            "exponent": -1,
+            "word": [
+              {
+                "generator": 2,
+                "exponent": -1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{3}^{-1}x_{2}x_{3}x_{1}^{-1}",
+            "latex": "x_{1}=x_{3}^{-1}x_{2}x_{3}",
+            "abelianizedLatex": "[x_{1}]=[x_{2}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 1,
+            "over": 0,
+            "underIn": 2,
+            "underOut": 1,
+            "exponent": -1,
+            "word": [
+              {
+                "generator": 0,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{1}^{-1}x_{3}x_{1}x_{2}^{-1}",
+            "latex": "x_{2}=x_{1}^{-1}x_{3}x_{1}",
+            "abelianizedLatex": "[x_{2}]=[x_{3}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 2,
+            "over": 1,
+            "underIn": 0,
+            "underOut": 2,
+            "exponent": -1,
+            "word": [
+              {
+                "generator": 1,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{2}^{-1}x_{1}x_{2}x_{3}^{-1}",
+            "latex": "x_{3}=x_{2}^{-1}x_{1}x_{2}",
+            "abelianizedLatex": "[x_{3}]=[x_{1}]",
+            "abelianizedExponent": 0
+          }
+        ],
+        "derivatives": [
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": -1,
+                "contribution": [
+                  [
+                    -1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": -1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    -1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": -1,
+                "contribution": [
+                  [
+                    -1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": -1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    -1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  -1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": -1,
+                "contribution": [
+                  [
+                    -1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": -1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    -1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          }
+        ],
+        "matrix": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -1,
+                "1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "matrixLatex": "\\begin{pmatrix}-1&t^{-1}&-t^{-1}+1\\\\-t^{-1}+1&-1&t^{-1}\\\\t^{-1}&-t^{-1}+1&-1\\end{pmatrix}",
+        "deletedRow": 2,
+        "deletedColumn": 2,
+        "minor": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "minorLatex": "\\begin{pmatrix}-1&t^{-1}\\\\-t^{-1}+1&-1\\end{pmatrix}",
+        "raw": [
+          [
+            -2,
+            "1"
+          ],
+          [
+            -1,
+            "-1"
+          ],
+          [
+            0,
+            "1"
+          ]
+        ],
+        "rawLatex": "t^{-2}-t^{-1}+1",
+        "normalized": [
+          [
+            -1,
+            "1"
+          ],
+          [
+            0,
+            "-1"
+          ],
+          [
+            1,
+            "1"
+          ]
+        ],
+        "normalizedLatex": "t^{-1}-1+t",
+        "shift": 1,
+        "sign": 1,
+        "determinant": {
+          "algorithm": "subset-dynamic-programming",
+          "dimension": 2,
+          "subsetCount": 4,
+          "transitionCount": 4,
+          "subsets": [
+            {
+              "columns": [],
+              "rows": 0,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  -1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  -2,
+                  "1"
+                ],
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "expansion": [
+            {
+              "column": 0,
+              "sign": 1,
+              "entry": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "column": 1,
+              "sign": -1,
+              "entry": [
+                [
+                  -1,
+                  "1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              "contribution": [
+                [
+                  -2,
+                  "1"
+                ],
+                [
+                  -1,
+                  "-1"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "burau": {
+        "rawLatex": "t^{-3}-t^{-2}+t^{-1}",
+        "normalizedLatex": "t^{-1}-1+t",
+        "minor": [
+          [
+            [
+              [
+                -3,
+                "1"
+              ],
+              [
+                -2,
+                "-1"
+              ],
+              [
+                -1,
+                "1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "verification": "实际通用图态和与Fox计算；Fox/Burau独立实现交叉一致；另与既有文献固定参考数据比较。不是新的实时Lean证书。"
+    },
+    {
+      "id": "figure-eight",
+      "preset": "figure-eight",
+      "title": "八字结：十六态与三条计算路线",
+      "drawExample": "figure-eight",
+      "lesson": "alex-minor",
+      "question": "Fox、Burau的原始余子式不同，为什么不矛盾？",
+      "prediction": "预测V=t²−t+1−t⁻¹+t⁻²，Δ=3−t−t⁻¹。分别核对当前图的4个交叉、16态和Fox矩阵。",
+      "conclusion": "Fox与Burau规范结果一致。另给固定Seifert矩阵的纸笔行列式；从任意图构造Seifert曲面的通用算法仍未实现。",
+      "braid": {
+        "strands": 3,
+        "word": [
+          1,
+          -2,
+          1,
+          -2
+        ]
+      },
+      "reference": {
+        "jonesA": [
+          [
+            -8,
+            "1"
+          ],
+          [
+            -4,
+            "-1"
+          ],
+          [
+            0,
+            "1"
+          ],
+          [
+            4,
+            "-1"
+          ],
+          [
+            8,
+            "1"
+          ]
+        ],
+        "alexanderT": [
+          [
+            -1,
+            "-1"
+          ],
+          [
+            0,
+            "3"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        "alexanderConvention": "symmetric",
+        "source": "https://knotinfo.org/results.php?desktopmode=0&mobilemode=0&searchmode=singleknot&singleknot=4_1&submittype=singleknot",
+        "note": "对称化后调整 Δ(1) 的符号。"
+      },
+      "diagram": {
+        "crossings": [
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 1,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 1,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          }
+        ],
+        "arcs": [
+          {
+            "from": 2,
+            "to": 4
+          },
+          {
+            "from": 6,
+            "to": 13
+          },
+          {
+            "from": 15,
+            "to": 1
+          },
+          {
+            "from": 3,
+            "to": 8
+          },
+          {
+            "from": 10,
+            "to": 12
+          },
+          {
+            "from": 14,
+            "to": 5
+          },
+          {
+            "from": 7,
+            "to": 9
+          },
+          {
+            "from": 11,
+            "to": 0
+          }
+        ],
+        "isolatedCircles": 0
+      },
+      "pd": [
+        [
+          3,
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          6,
+          2,
+          7
+        ],
+        [
+          7,
+          5,
+          8,
+          4
+        ],
+        [
+          5,
+          2,
+          6,
+          3
+        ]
+      ],
+      "states": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 4,
+          "circles": 3,
+          "contribution": [
+            [
+              0,
+              "1"
+            ],
+            [
+              4,
+              "2"
+            ],
+            [
+              8,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{8}+2A^{4}+1"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 2,
+          "circles": 2,
+          "contribution": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{4}-1"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 2,
+          "circles": 2,
+          "contribution": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{4}-1"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 2,
+          "circles": 2,
+          "contribution": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{4}-1"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": 0,
+          "circles": 3,
+          "contribution": [
+            [
+              -4,
+              "1"
+            ],
+            [
+              0,
+              "2"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{4}+2+A^{-4}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -2,
+          "circles": 2,
+          "contribution": [
+            [
+              -4,
+              "-1"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-1-A^{-4}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 2,
+          "circles": 2,
+          "contribution": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{4}-1"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -2,
+          "circles": 2,
+          "contribution": [
+            [
+              -4,
+              "-1"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-1-A^{-4}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 0,
+          "circles": 1,
+          "contribution": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -2,
+          "circles": 2,
+          "contribution": [
+            [
+              -4,
+              "-1"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-1-A^{-4}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -2,
+          "circles": 2,
+          "contribution": [
+            [
+              -4,
+              "-1"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-1-A^{-4}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -4,
+          "circles": 3,
+          "contribution": [
+            [
+              -8,
+              "1"
+            ],
+            [
+              -4,
+              "2"
+            ],
+            [
+              0,
+              "1"
+            ]
+          ],
+          "contributionLatex": "1+2A^{-4}+A^{-8}"
+        }
+      ],
+      "bracketLatex": "A^{8}-A^{4}+1-A^{-4}+A^{-8}",
+      "writhe": 0,
+      "normalizationLatex": "1",
+      "jonesLatex": "t^{-2}-t^{-1}+1-t+t^{2}",
+      "fox": {
+        "presentationLatex": "\\langle x_{1},x_{2},x_{3},x_{4}\\mid x_{1}=x_{3}x_{2}x_{3}^{-1},\\ x_{2}=x_{4}^{-1}x_{3}x_{4},\\ x_{3}=x_{1}x_{4}x_{1}^{-1},\\ x_{4}=x_{2}^{-1}x_{1}x_{2}\\rangle",
+        "relations": [
+          {
+            "crossing": 0,
+            "over": 2,
+            "underIn": 1,
+            "underOut": 0,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{3}x_{2}x_{3}^{-1}x_{1}^{-1}",
+            "latex": "x_{1}=x_{3}x_{2}x_{3}^{-1}",
+            "abelianizedLatex": "[x_{1}]=[x_{2}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 1,
+            "over": 3,
+            "underIn": 2,
+            "underOut": 1,
+            "exponent": -1,
+            "word": [
+              {
+                "generator": 3,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 3,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{4}^{-1}x_{3}x_{4}x_{2}^{-1}",
+            "latex": "x_{2}=x_{4}^{-1}x_{3}x_{4}",
+            "abelianizedLatex": "[x_{2}]=[x_{3}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 2,
+            "over": 0,
+            "underIn": 3,
+            "underOut": 2,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 3,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{1}x_{4}x_{1}^{-1}x_{3}^{-1}",
+            "latex": "x_{3}=x_{1}x_{4}x_{1}^{-1}",
+            "abelianizedLatex": "[x_{3}]=[x_{4}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 3,
+            "over": 1,
+            "underIn": 0,
+            "underOut": 3,
+            "exponent": -1,
+            "word": [
+              {
+                "generator": 1,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 3,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{2}^{-1}x_{1}x_{2}x_{4}^{-1}",
+            "latex": "x_{4}=x_{2}^{-1}x_{1}x_{2}",
+            "abelianizedLatex": "[x_{4}]=[x_{1}]",
+            "abelianizedExponent": 0
+          }
+        ],
+        "derivatives": [
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              []
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 3,
+                "letterExponent": -1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": -1,
+                "contribution": [
+                  [
+                    -1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": -1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    -1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 3,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 3,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  -1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              [],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": -1,
+                "contribution": [
+                  [
+                    -1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": -1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    -1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 3,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          }
+        ],
+        "matrix": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -1,
+                "1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "-1"
+              ],
+              [
+                0,
+                "1"
+              ]
+            ],
+            [],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "matrixLatex": "\\begin{pmatrix}-1&t&1-t&0\\\\0&-1&t^{-1}&-t^{-1}+1\\\\1-t&0&-1&t\\\\t^{-1}&-t^{-1}+1&0&-1\\end{pmatrix}",
+        "deletedRow": 3,
+        "deletedColumn": 3,
+        "minor": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          [
+            [],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "minorLatex": "\\begin{pmatrix}-1&t&1-t\\\\0&-1&t^{-1}\\\\1-t&0&-1\\end{pmatrix}",
+        "raw": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-3"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        "rawLatex": "1-3t+t^{2}",
+        "normalized": [
+          [
+            -1,
+            "-1"
+          ],
+          [
+            0,
+            "3"
+          ],
+          [
+            1,
+            "-1"
+          ]
+        ],
+        "normalizedLatex": "-t^{-1}+3-t",
+        "shift": -1,
+        "sign": -1,
+        "determinant": {
+          "algorithm": "subset-dynamic-programming",
+          "dimension": 3,
+          "subsetCount": 8,
+          "transitionCount": 12,
+          "subsets": [
+            {
+              "columns": [],
+              "rows": 0,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                2
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                2
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  -1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1,
+                2
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  0,
+                  "2"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "rows": 3,
+              "value": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-3"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "expansion": [
+            {
+              "column": 0,
+              "sign": 1,
+              "entry": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "column": 1,
+              "sign": -1,
+              "entry": [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  -1,
+                  "-1"
+                ],
+                [
+                  0,
+                  "1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "column": 2,
+              "sign": 1,
+              "entry": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-2"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "burau": {
+        "rawLatex": "-t^{-2}+3t^{-1}-1",
+        "normalizedLatex": "-t^{-1}+3-t",
+        "minor": [
+          [
+            [
+              [
+                0,
+                "1"
+              ]
+            ],
+            [
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -2,
+                "1"
+              ],
+              [
+                -1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                -2,
+                "-1"
+              ],
+              [
+                -1,
+                "2"
+              ]
+            ]
+          ]
+        ]
+      },
+      "verification": "实际通用图态和与Fox计算；Fox/Burau独立实现交叉一致；另与既有文献固定参考数据比较。不是新的实时Lean证书。"
+    },
+    {
+      "id": "cinquefoil",
+      "preset": "cinquefoil",
+      "title": "T(2,5)：把方法带到五个交叉",
+      "drawExample": "cinquefoil",
+      "lesson": "state-sum",
+      "question": "五个交叉为什么要列32态，而不是按五种情况猜值？",
+      "prediction": "先按已验证的正二股闭辫σ₁⁵复算；这是固定闭辫案例，不声称通用连通和构造已经实现。",
+      "conclusion": "本例有32态，Alexander规范值为t⁻²−t⁻¹+1−t+t²；更多交叉增加的是状态数，数学约定保持不变。",
+      "braid": {
+        "strands": 2,
+        "word": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reference": {
+        "jonesA": [
+          [
+            -28,
+            "-1"
+          ],
+          [
+            -24,
+            "1"
+          ],
+          [
+            -20,
+            "-1"
+          ],
+          [
+            -16,
+            "1"
+          ],
+          [
+            -8,
+            "1"
+          ]
+        ],
+        "alexanderT": [
+          [
+            -2,
+            "1"
+          ],
+          [
+            -1,
+            "-1"
+          ],
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        "alexanderConvention": "symmetric",
+        "source": "https://katlas.org/wiki/5_1",
+        "note": "Jones 在这里采用库中正二股辫的手性，对应参考式中 q=t⁻¹。"
+      },
+      "diagram": {
+        "crossings": [
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          },
+          {
+            "over": 0,
+            "incoming": [
+              true,
+              true,
+              false,
+              false
+            ]
+          }
+        ],
+        "arcs": [
+          {
+            "from": 2,
+            "to": 5
+          },
+          {
+            "from": 7,
+            "to": 8
+          },
+          {
+            "from": 10,
+            "to": 13
+          },
+          {
+            "from": 15,
+            "to": 16
+          },
+          {
+            "from": 18,
+            "to": 1
+          },
+          {
+            "from": 3,
+            "to": 4
+          },
+          {
+            "from": 6,
+            "to": 9
+          },
+          {
+            "from": 11,
+            "to": 12
+          },
+          {
+            "from": 14,
+            "to": 17
+          },
+          {
+            "from": 19,
+            "to": 0
+          }
+        ],
+        "isolatedCircles": 0
+      },
+      "pd": [
+        [
+          5,
+          1,
+          6,
+          10
+        ],
+        [
+          1,
+          7,
+          2,
+          6
+        ],
+        [
+          7,
+          3,
+          8,
+          2
+        ],
+        [
+          3,
+          9,
+          4,
+          8
+        ],
+        [
+          9,
+          5,
+          10,
+          4
+        ]
+      ],
+      "states": [
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 5,
+          "circles": 2,
+          "contribution": [
+            [
+              3,
+              "-1"
+            ],
+            [
+              7,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{7}-A^{3}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "A",
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 4,
+          "contribution": [
+            [
+              -9,
+              "-1"
+            ],
+            [
+              -5,
+              "-3"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-3A^{-1}-3A^{-5}-A^{-9}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 3,
+          "circles": 1,
+          "contribution": [
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 4,
+          "contribution": [
+            [
+              -9,
+              "-1"
+            ],
+            [
+              -5,
+              "-3"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-3A^{-1}-3A^{-5}-A^{-9}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "A",
+            "A"
+          ],
+          "aMinusB": 1,
+          "circles": 2,
+          "contribution": [
+            [
+              -1,
+              "-1"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-A^{-1}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "A",
+            "B"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "B",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "A",
+            "B",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 4,
+          "contribution": [
+            [
+              -9,
+              "-1"
+            ],
+            [
+              -5,
+              "-3"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-3A^{-1}-3A^{-5}-A^{-9}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "A",
+            "A"
+          ],
+          "aMinusB": -1,
+          "circles": 3,
+          "contribution": [
+            [
+              -5,
+              "1"
+            ],
+            [
+              -1,
+              "2"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+2A^{-1}+A^{-5}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "A",
+            "B"
+          ],
+          "aMinusB": -3,
+          "circles": 4,
+          "contribution": [
+            [
+              -9,
+              "-1"
+            ],
+            [
+              -5,
+              "-3"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-3A^{-1}-3A^{-5}-A^{-9}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "A"
+          ],
+          "aMinusB": -3,
+          "circles": 4,
+          "contribution": [
+            [
+              -9,
+              "-1"
+            ],
+            [
+              -5,
+              "-3"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              3,
+              "-1"
+            ]
+          ],
+          "contributionLatex": "-A^{3}-3A^{-1}-3A^{-5}-A^{-9}"
+        },
+        {
+          "choices": [
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "aMinusB": -5,
+          "circles": 5,
+          "contribution": [
+            [
+              -13,
+              "1"
+            ],
+            [
+              -9,
+              "4"
+            ],
+            [
+              -5,
+              "6"
+            ],
+            [
+              -1,
+              "4"
+            ],
+            [
+              3,
+              "1"
+            ]
+          ],
+          "contributionLatex": "A^{3}+4A^{-1}+6A^{-5}+4A^{-9}+A^{-13}"
+        }
+      ],
+      "bracketLatex": "-A^{7}-A^{-1}+A^{-5}-A^{-9}+A^{-13}",
+      "writhe": 5,
+      "normalizationLatex": "-A^{-15}",
+      "jonesLatex": "t^{2}+t^{4}-t^{5}+t^{6}-t^{7}",
+      "fox": {
+        "presentationLatex": "\\langle x_{1},x_{2},x_{3},x_{4},x_{5}\\mid x_{1}=x_{5}x_{4}x_{5}^{-1},\\ x_{2}=x_{1}x_{5}x_{1}^{-1},\\ x_{3}=x_{2}x_{1}x_{2}^{-1},\\ x_{4}=x_{3}x_{2}x_{3}^{-1},\\ x_{5}=x_{4}x_{3}x_{4}^{-1}\\rangle",
+        "relations": [
+          {
+            "crossing": 0,
+            "over": 4,
+            "underIn": 3,
+            "underOut": 0,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 4,
+                "exponent": 1
+              },
+              {
+                "generator": 3,
+                "exponent": 1
+              },
+              {
+                "generator": 4,
+                "exponent": -1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{5}x_{4}x_{5}^{-1}x_{1}^{-1}",
+            "latex": "x_{1}=x_{5}x_{4}x_{5}^{-1}",
+            "abelianizedLatex": "[x_{1}]=[x_{4}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 1,
+            "over": 0,
+            "underIn": 4,
+            "underOut": 1,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 4,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": -1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{1}x_{5}x_{1}^{-1}x_{2}^{-1}",
+            "latex": "x_{2}=x_{1}x_{5}x_{1}^{-1}",
+            "abelianizedLatex": "[x_{2}]=[x_{5}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 2,
+            "over": 1,
+            "underIn": 0,
+            "underOut": 2,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 0,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": -1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{2}x_{1}x_{2}^{-1}x_{3}^{-1}",
+            "latex": "x_{3}=x_{2}x_{1}x_{2}^{-1}",
+            "abelianizedLatex": "[x_{3}]=[x_{1}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 3,
+            "over": 2,
+            "underIn": 1,
+            "underOut": 3,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 1,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": -1
+              },
+              {
+                "generator": 3,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{3}x_{2}x_{3}^{-1}x_{4}^{-1}",
+            "latex": "x_{4}=x_{3}x_{2}x_{3}^{-1}",
+            "abelianizedLatex": "[x_{4}]=[x_{2}]",
+            "abelianizedExponent": 0
+          },
+          {
+            "crossing": 4,
+            "over": 3,
+            "underIn": 2,
+            "underOut": 4,
+            "exponent": 1,
+            "word": [
+              {
+                "generator": 3,
+                "exponent": 1
+              },
+              {
+                "generator": 2,
+                "exponent": 1
+              },
+              {
+                "generator": 3,
+                "exponent": -1
+              },
+              {
+                "generator": 4,
+                "exponent": -1
+              }
+            ],
+            "wordLatex": "x_{4}x_{3}x_{4}^{-1}x_{5}^{-1}",
+            "latex": "x_{5}=x_{4}x_{3}x_{4}^{-1}",
+            "abelianizedLatex": "[x_{5}]=[x_{3}]",
+            "abelianizedExponent": 0
+          }
+        ],
+        "derivatives": [
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [],
+              [],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 4,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 3,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 4,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [],
+              [],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 4,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 0,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              [],
+              []
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 0,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 1,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              []
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 1,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 2,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 3,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          },
+          {
+            "derivatives": [
+              [],
+              [],
+              [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            ],
+            "steps": [
+              {
+                "position": 0,
+                "generator": 3,
+                "letterExponent": 1,
+                "prefixExponent": 0,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 1,
+                "generator": 2,
+                "letterExponent": 1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 2,
+                "contribution": [
+                  [
+                    1,
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "position": 2,
+                "generator": 3,
+                "letterExponent": -1,
+                "prefixExponent": 2,
+                "nextPrefixExponent": 1,
+                "contribution": [
+                  [
+                    1,
+                    "-1"
+                  ]
+                ]
+              },
+              {
+                "position": 3,
+                "generator": 4,
+                "letterExponent": -1,
+                "prefixExponent": 1,
+                "nextPrefixExponent": 0,
+                "contribution": [
+                  [
+                    0,
+                    "-1"
+                  ]
+                ]
+              }
+            ],
+            "exponentSum": 0
+          }
+        ],
+        "matrix": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [],
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [],
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [],
+            []
+          ],
+          [
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            []
+          ],
+          [
+            [],
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "matrixLatex": "\\begin{pmatrix}-1&0&0&t&1-t\\\\1-t&-1&0&0&t\\\\t&1-t&-1&0&0\\\\0&t&1-t&-1&0\\\\0&0&t&1-t&-1\\end{pmatrix}",
+        "deletedRow": 4,
+        "deletedColumn": 4,
+        "minor": [
+          [
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [],
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            [],
+            []
+          ],
+          [
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              [
+                1,
+                "1"
+              ]
+            ],
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          ]
+        ],
+        "minorLatex": "\\begin{pmatrix}-1&0&0&t\\\\1-t&-1&0&0\\\\t&1-t&-1&0\\\\0&t&1-t&-1\\end{pmatrix}",
+        "raw": [
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ],
+          [
+            3,
+            "-1"
+          ],
+          [
+            4,
+            "1"
+          ]
+        ],
+        "rawLatex": "1-t+t^{2}-t^{3}+t^{4}",
+        "normalized": [
+          [
+            -2,
+            "1"
+          ],
+          [
+            -1,
+            "-1"
+          ],
+          [
+            0,
+            "1"
+          ],
+          [
+            1,
+            "-1"
+          ],
+          [
+            2,
+            "1"
+          ]
+        ],
+        "normalizedLatex": "t^{-2}-t^{-1}+1-t+t^{2}",
+        "shift": -2,
+        "sign": 1,
+        "determinant": {
+          "algorithm": "subset-dynamic-programming",
+          "dimension": 4,
+          "subsetCount": 16,
+          "transitionCount": 32,
+          "subsets": [
+            {
+              "columns": [],
+              "rows": 0,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1
+              ],
+              "rows": 1,
+              "value": []
+            },
+            {
+              "columns": [
+                0,
+                1
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                2
+              ],
+              "rows": 1,
+              "value": []
+            },
+            {
+              "columns": [
+                0,
+                2
+              ],
+              "rows": 2,
+              "value": []
+            },
+            {
+              "columns": [
+                1,
+                2
+              ],
+              "rows": 2,
+              "value": []
+            },
+            {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "rows": 3,
+              "value": [
+                [
+                  0,
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                3
+              ],
+              "rows": 1,
+              "value": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                3
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1,
+                3
+              ],
+              "rows": 2,
+              "value": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "rows": 3,
+              "value": [
+                [
+                  1,
+                  "1"
+                ],
+                [
+                  2,
+                  "-1"
+                ],
+                [
+                  3,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                2,
+                3
+              ],
+              "rows": 2,
+              "value": []
+            },
+            {
+              "columns": [
+                0,
+                2,
+                3
+              ],
+              "rows": 3,
+              "value": [
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                1,
+                2,
+                3
+              ],
+              "rows": 3,
+              "value": [
+                [
+                  1,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "columns": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "rows": 4,
+              "value": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ],
+                [
+                  3,
+                  "-1"
+                ],
+                [
+                  4,
+                  "1"
+                ]
+              ]
+            }
+          ],
+          "expansion": [
+            {
+              "column": 0,
+              "sign": 1,
+              "entry": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "column": 1,
+              "sign": -1,
+              "entry": [],
+              "minorDeterminant": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ]
+              ],
+              "contribution": []
+            },
+            {
+              "column": 2,
+              "sign": 1,
+              "entry": [],
+              "minorDeterminant": [
+                [
+                  0,
+                  "-1"
+                ],
+                [
+                  1,
+                  "1"
+                ],
+                [
+                  2,
+                  "-1"
+                ]
+              ],
+              "contribution": []
+            },
+            {
+              "column": 3,
+              "sign": -1,
+              "entry": [
+                [
+                  1,
+                  "1"
+                ]
+              ],
+              "minorDeterminant": [
+                [
+                  0,
+                  "1"
+                ],
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ],
+                [
+                  3,
+                  "-1"
+                ]
+              ],
+              "contribution": [
+                [
+                  1,
+                  "-1"
+                ],
+                [
+                  2,
+                  "1"
+                ],
+                [
+                  3,
+                  "-1"
+                ],
+                [
+                  4,
+                  "1"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "burau": {
+        "rawLatex": "1-t+t^{2}-t^{3}+t^{4}",
+        "normalizedLatex": "t^{-2}-t^{-1}+1-t+t^{2}",
+        "minor": [
+          [
+            [
+              [
+                0,
+                "1"
+              ],
+              [
+                1,
+                "-1"
+              ],
+              [
+                2,
+                "1"
+              ],
+              [
+                3,
+                "-1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ]
+          ]
+        ]
+      },
+      "verification": "实际通用图态和与Fox计算；Fox/Burau独立实现交叉一致；另与既有文献固定参考数据比较。不是新的实时Lean证书。"
+    }
+  ]
+}

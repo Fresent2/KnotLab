@@ -1,0 +1,219 @@
+{
+  "reviewKind": "independent-automated-finite-checks",
+  "humanReviewers": 0,
+  "states": [
+    {
+      "choices": "AAA",
+      "circles": 2,
+      "aMinusB": 3,
+      "contribution": [
+        [
+          1,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ]
+    },
+    {
+      "choices": "AAB",
+      "circles": 1,
+      "aMinusB": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "choices": "ABA",
+      "circles": 1,
+      "aMinusB": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "choices": "ABB",
+      "circles": 2,
+      "aMinusB": -1,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "choices": "BAA",
+      "circles": 1,
+      "aMinusB": 1,
+      "contribution": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "choices": "BAB",
+      "circles": 2,
+      "aMinusB": -1,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "choices": "BBA",
+      "circles": 2,
+      "aMinusB": -1,
+      "contribution": [
+        [
+          -3,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "choices": "BBB",
+      "circles": 3,
+      "aMinusB": -3,
+      "contribution": [
+        [
+          -7,
+          1
+        ],
+        [
+          -3,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "bracket": [
+    [
+      -7,
+      1
+    ],
+    [
+      -3,
+      -1
+    ],
+    [
+      5,
+      -1
+    ]
+  ],
+  "seifertCircles": [
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      1,
+      5,
+      3
+    ]
+  ],
+  "integerCycles": [
+    {
+      "chain": [
+        -1,
+        1,
+        0
+      ],
+      "boundary": [
+        0,
+        0
+      ]
+    },
+    {
+      "chain": [
+        1,
+        0,
+        1
+      ],
+      "boundary": [
+        0,
+        0
+      ]
+    }
+  ],
+  "wirtingerRelations": [
+    "x_{1}=x_{3}x_{2}x_{3}^{-1}",
+    "x_{2}=x_{1}x_{3}x_{1}^{-1}",
+    "x_{3}=x_{2}x_{1}x_{2}^{-1}"
+  ],
+  "torusCuts": [
+    "0",
+    "1/3",
+    "1/2",
+    "2/3",
+    "1"
+  ],
+  "torusSvgSegments": [
+    [
+      "90",
+      "275",
+      "330",
+      "115"
+    ],
+    [
+      "90",
+      "115",
+      "210",
+      "35"
+    ],
+    [
+      "210",
+      "275",
+      "330",
+      "195"
+    ],
+    [
+      "90",
+      "195",
+      "330",
+      "35"
+    ]
+  ],
+  "figureSha256": {
+    "smoothing-states-trefoil": "2c8707013111ebd1f77939c183b27bdab721db44c7b9797c9ece0dd59c2fe63c",
+    "trefoil-generators": "3d30252abd43c980064e8531a1be456b1cef898d7f08bfe998bc372365e1e13f",
+    "seifert-smoothing": "4712c0706cc64988cbb49cb806fe11dd52336f1c16c32196220983cece20ae67",
+    "seifert-bands": "42a413dccabd410673c8520e9ac99507ebed3e66ed48c62118939b754f0c01b8",
+    "seifert-cycle-basis": "be1ad7f3a456effa93efb1ceca37ec6ecfd2abdc15417fd06951e48f0d848bea",
+    "cyclic-cover": "2a3f31d25d5d5fdd3dec6abcc834051bad96da05da94150eed8ec498fe1a8b3c",
+    "deck-action": "1f153d110d2159c8f1308e5de595cae7eeacf308b3fa06fe80bfa149b3fa04f4",
+    "primitive-slope": "f73ce1ddb1983e98224013d1979ac42db7086c01b33d5a46ad93bf2c09db660d",
+    "dehn-filling": "c86b9a2d15155efe8c392b1d2ed542909fd65fed81929598913d7f86b9fcdcf9",
+    "push-off-pairing": "60fd3d8ad8f9708c795379ec5e88dc2aae9cf429567db7cc77842ed15ac118a8"
+  },
+  "scope": "Finite saved fixtures and SVG segment consistency; no general topology or Lean geometry certificate."
+}

@@ -1,0 +1,24 @@
+{
+  "commands": [
+    {
+      "label": "unit",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "seconds": 7.683
+    },
+    {
+      "label": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "seconds": 35.174
+    }
+  ],
+  "passed": true
+}

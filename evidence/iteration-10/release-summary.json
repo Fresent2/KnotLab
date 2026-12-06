@@ -1,0 +1,87 @@
+{
+  "recordedUtc": "2026-12-06T07:01:29.849891+00:00",
+  "iteration": 10,
+  "candidate": {
+    "archive": "KnotLab-Iteration-10-candidate-01.zip",
+    "bytes": 345694592,
+    "sha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+    "payloadFiles": 6311,
+    "normalizedTextFiles": [],
+    "absolutePath": "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-candidate-01.zip"
+  },
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "freezeRecordedUtc": "2026-12-06T06:41:31+00:00",
+  "freezeActualWriteUtc": "2026-12-06T06:41:55.130661+00:00",
+  "buildStartedUtc": "2026-12-06T06:43:00.214367+00:00",
+  "buildEndedUtc": "2026-12-06T06:47:31.654742+00:00",
+  "browserStartedUtc": "2026-12-06T06:47:54.518084+00:00",
+  "browserEndedUtc": "2026-12-06T07:01:21.934308+00:00",
+  "runtimeFiles": 614,
+  "distFiles": 194,
+  "distBytes": 7978023,
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 207,
+    "lectureSections": 434,
+    "sources": 48,
+    "readSources": 47,
+    "auditedDeclarations": 497,
+    "auditedTheorems": 299,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "textbookFigures": 51,
+    "inheritedTextbookFigures": 47,
+    "computedTextbookFigures": 26,
+    "inherited08LocalFigures": 6,
+    "newTextbookFigures": 4,
+    "totalCataloguedSvgFigures": 57,
+    "figureScope": "Counts and additions are derived from the immutable supplied ZIP. Global textbook figures and the separate local Kauffman catalog retain separate counts.",
+    "teachingTheorems": 101,
+    "naturalProofs": 96,
+    "dualProofs": 49
+  },
+  "unitTests": 405,
+  "unitFiles": 33,
+  "browserTests": {
+    "e2e": 202,
+    "static": 36,
+    "firefox": 8
+  },
+  "auditedDeclarations": 497,
+  "auditedTheorems": 299,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "nativeCliSummaries": [
+    "Lean executable: 8 positive and negative certificate cases passed.",
+    "Lean executable: 9 accepted smoothing states and 12 rejected changes.",
+    "Actual Lean Fox CLI: 9 accepted, 33 rejected; executable SHA-256 f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be.",
+    "Actual Lean RIII CLI: 13 accepted, 12 rejected; max 1965.5 ms; executable SHA-256 f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be."
+  ],
+  "rebuiltChecker": {
+    "bytes": 224322200,
+    "sha256": "f1007032d16a518c9da766d11a5db1a094fe7e405e47c0836e3ed672c94678be"
+  },
+  "allFinalGateExitCodesZero": true,
+  "historicalBytesRestored": true,
+  "successfulJsonObservations": 27,
+  "finalScreenshots": 91,
+  "humanParticipants": {
+    "teachers": 0,
+    "students": 0,
+    "reviewers": 0,
+    "sessions": 0
+  },
+  "formalIncrement": {
+    "declarations": 0,
+    "theorems": 0,
+    "teachingUpgrades": 0
+  },
+  "finalArchiveHashPolicy": "Final ZIP identity is external, recorded after packaging; candidate hash here is not the final ZIP hash."
+}

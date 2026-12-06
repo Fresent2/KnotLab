@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-03T16:03:10.557Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": [
+    {
+      "case": "open library after two frames",
+      "focus": {
+        "tag": "BODY",
+        "label": null,
+        "text": "[body]",
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "close library explicitly after two frames",
+      "focus": {
+        "tag": "BUTTON",
+        "label": "展开纽结库",
+        "text": "换一个结",
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "select preset by keyboard and automatically close library",
+      "focus": {
+        "tag": "BODY",
+        "label": null,
+        "text": "[body]",
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "open inspector by keyboard",
+      "focus": {
+        "tag": "BODY",
+        "label": null,
+        "text": "[body]",
+        "scrollY": 0
+      },
+      "box": {
+        "x": 0,
+        "y": 1295.078125,
+        "width": 390,
+        "height": 513.40625
+      },
+      "viewportHeight": 844
+    },
+    {
+      "case": "close inspector explicitly",
+      "focus": {
+        "tag": "BODY",
+        "label": null,
+        "text": "[body]",
+        "scrollY": 502
+      }
+    }
+  ]
+}

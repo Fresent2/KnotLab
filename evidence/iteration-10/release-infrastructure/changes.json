@@ -1,0 +1,65 @@
+{
+  "recordedUtc": "2026-12-06T06:14:34.380410+00:00",
+  "scope": "Iteration10 release infrastructure; no verified mathematical kernel or Lean module edited.",
+  "files": [
+    {
+      "path": "scripts/freeze-release.py",
+      "original09Sha256": "ca361236221cb6a0870e4a3e0db3bc57b1e212fd3e8c2b0e8dd5102e0935d888",
+      "current10Sha256": "98290da13fa9b583037cbb44b220ea119a4dad3d1ca0040641e7fe16f4710b1d",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/check-release-freeze.py",
+      "original09Sha256": "33953b32825f6c554c8829f44d25ba3a412c578b5c2081236a219f9688b2ef56",
+      "current10Sha256": "33885c363b0d1ddfe0ca59d2e5786c820365dc2a2ccf332863b4b6396449c978",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/package-release.py",
+      "original09Sha256": "2c357a33a3a211891d353253b8e4a9661a4e024c70f165e8a29e7df7fe5201d7",
+      "current10Sha256": "bdd4967837fb0cd29ee0eac0a12ecfafd92686640b1510fcf80539e29380acea",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/verify-archive.py",
+      "original09Sha256": "16b92e217815a4b1f4e95ebb9a5fca8b41ea7e5f08e3fb971082580560db1b6a",
+      "current10Sha256": "4b9540a989de485c570db8d473e3b14f1fea35a98d1e6537c15efca11f3a83b1",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/release-inventory.py",
+      "original09Sha256": "1bc02b184bdfecada0d12417cc9a27261b0101a4cd4b40b4f9c94ad33480d0af",
+      "current10Sha256": "034a6c2f28faa835777778aaa2eb26e2e92ce8dbe3b22c3f0b69388b989406f8",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/historical-evidence.py",
+      "original09Sha256": "6af6e49eedf1602bedc51723e24603e3e2897bd3902763e7a1fa5592044088e0",
+      "current10Sha256": "8564eec972eb8e86fcd781f2c030cf423ff0f6ebc07b29c6b524481f44600e10",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/run-release-gates.py",
+      "original09Sha256": "f1a45a538342b089de0e9bee8b94bea6a416af63d7f31c9a6c7bf9e23b8d7115",
+      "current10Sha256": "3c846444bb1e8c3fcfaa3af8cf644c91747c7168f0dffe0c4f35e9b1d9b38f57",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/test-fox-checker.mjs",
+      "original09Sha256": "afcd37fe3dea76b9dcf3dc601185de7c53ca95cc82b6fdaafda30264abdf7d77",
+      "current10Sha256": "405841aa4f68f03ab242355c4d549c42929b680c31875951a53ea00aa6268db1",
+      "syntaxChecked": true
+    },
+    {
+      "path": "scripts/test-r3-checker.mjs",
+      "original09Sha256": "6954402f05bf42ef25af784c0c5049888c26fe5d1cda221a3e3c6a15aecc6c3c",
+      "current10Sha256": "13fbe479fa52ad1c5cd7b39aba458c22383ec76aab2948c3bfe5f7db35391fe5",
+      "syntaxChecked": true
+    }
+  ],
+  "cliScope": "Only the default evidence directory changed in each of test-fox-checker.mjs and test-r3-checker.mjs; protocols and test cases retained.",
+  "protectedHistory": "All actual baseline01–09 docs/evidence; restore guard covers evidence and inventory checks both trees byte for byte.",
+  "baselineSnapshotScope": "Six exact files sourced from immutable09: curriculum, theorem registry, sources, textbook figures, course-study metadata, Lean audit.",
+  "gates": "All old release gates retained plus learning consistency, course independent calculations and figures, history schema/links and figures. Actual browser engines run in their existing separate test projects.",
+  "passed": true
+}

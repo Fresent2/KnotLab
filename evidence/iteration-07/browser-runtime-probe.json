@@ -1,0 +1,12 @@
+[
+  {
+    "name": "chromium-headless-shell",
+    "version": "159.0.8154.6",
+    "webgl2": true
+  },
+  {
+    "name": "firefox",
+    "version": "159.0",
+    "webgl2": false
+  }
+]

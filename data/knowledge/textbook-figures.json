@@ -1,0 +1,1437 @@
+{
+  "version": 1,
+  "figures": [
+    {
+      "id": "geometry-projection",
+      "number": 1,
+      "title": "一条空间三叶结与它的正交投影",
+      "caption": "同一环带三叶PL坐标由斜视图和xy正交图展示。左图只用于观察；右图的上下穿及Diagram由真实空间深度重新提取。",
+      "lessonIds": [
+        "read-diagram",
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/geometry-projection.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 340,
+      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"
+    },
+    {
+      "id": "crossing-versus-collision",
+      "number": 2,
+      "title": "影子交叉不等于空间碰撞",
+      "caption": "左为两段在同一投影点的深度剖面，右为真正相交的空间线段示意。投影允许交叉，嵌入不允许不同参数点重合。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/crossing-versus-collision.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "6b7f8938143427e2a054aa2d09588bdef42bea164e3fd60e90251d4b263cfac6"
+    },
+    {
+      "id": "spatial-workplanes",
+      "number": 3,
+      "title": "工作平面只决定新点的位置",
+      "caption": "工作平面偏移是屏幕到空间的明确映射。切换平面或高度不移动已经保存的控制点；连接到新点的边仍是空间直线。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/spatial-workplanes.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "3460ab5d7d614641e98f6129f401949add122d861ed8de00ea7652eebc5f5413"
+    },
+    {
+      "id": "regular-projection-degeneracies",
+      "number": 4,
+      "title": "合法空间曲线也可能产生不可计算的投影",
+      "caption": "四种应当拒绝的局部投影示意。顶点、切触、重叠与三重交点不能直接当作一般位置的四端口交叉；换观察方向不修改空间曲线。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/regular-projection-degeneracies.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "36ee69ec48715d36f446d83d1007525e02a3379c2c73af804f1026880285ff4b"
+    },
+    {
+      "id": "mirror-trefoil",
+      "number": 5,
+      "title": "真正镜像与观察角度变化不同",
+      "caption": "同一实际三叶影子翻转所有上下穿，全部交叉符号变号。它展示空间镜像的结果，不是简单把相机旋转180度。",
+      "lessonIds": [
+        "jones-normalize",
+        "mirror-jones"
+      ],
+      "theoremIds": [
+        "mirror",
+        "crossing-sign-reversal"
+      ],
+      "path": "figures/iteration-06/mirror-trefoil.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 335,
+      "sha256": "0986c13d00f52cbb1bc36b0e6b731cd463d8d8d9d541bfd250a55dcaed57fa4f"
+    },
+    {
+      "id": "link-comparison",
+      "number": 6,
+      "title": "同样两个分支，空间套接不同",
+      "caption": "实际Hopf图与分裂双环图由固定PL数据重新提取。混合交叉符号和的一半给两分支链接数；没有把图层位置当作空间链接。",
+      "lessonIds": [
+        "follow-components",
+        "alex-unit"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/link-comparison.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "przytycki-elementary-1998"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 355,
+      "sha256": "d16dda629c75883e8d593ffd8b6306ddf89126664a0da03206ce34d46c0fe873"
+    },
+    {
+      "id": "crossing-signs",
+      "number": 7,
+      "title": "由有向切向量决定交叉符号",
+      "caption": "数学坐标y向上，SVG显示纵轴向下。连续的绿色股上穿并向右；下股在左图向上、右图向下，行列式分别为正、负。",
+      "lessonIds": [
+        "crossing-arrows",
+        "oriented-sign",
+        "local-moves"
+      ],
+      "theoremIds": [
+        "crossing-sign-reversal",
+        "crossing-determinant-identity"
+      ],
+      "path": "figures/iteration-06/crossing-signs.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "正号为$\\det(v_{\\rm over},v_{\\rm under})>0$，显示坐标的y反转已显式处理。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "radko-knot-course-2005"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "9ef07b817f2ad527f0f6c014d66f042590302bd3891e1766dc64bd410a2239bb"
+    },
+    {
+      "id": "oriented-ports",
+      "number": 8,
+      "title": "逆时针端口与原绳、平滑的两种走法",
+      "caption": "四端口按数学平面的逆时针排列。原股连接对径端口，平滑连接相邻端口；具体哪组为A取决于上穿对的约定。",
+      "lessonIds": [
+        "crossing-arrows",
+        "four-ports"
+      ],
+      "theoremIds": [
+        "opposite-port-involution"
+      ],
+      "path": "figures/iteration-06/oriented-ports.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "889541c0674d1318cf0fb2957b896d9ce76b3fad51451601b7735a224151be36"
+    },
+    {
+      "id": "pd-encoding",
+      "number": 9,
+      "title": "PD来自当前Diagram的盘外弧",
+      "caption": "左图弧号与右图PD由同一真实Diagram生成。重标弧号会改变编码文本，不会因此改变结；编码须与完整定向约定一起理解。",
+      "lessonIds": [
+        "crossing-arrows",
+        "braid-ports"
+      ],
+      "theoremIds": [
+        "pd-relabeling"
+      ],
+      "path": "figures/iteration-06/pd-encoding.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 345,
+      "sha256": "2b1b9fa9b3923f57b1b10ec150359aa8c709eb5f4978f506e8d7987f5139607e"
+    },
+    {
+      "id": "reidemeister-moves",
+      "number": 10,
+      "title": "三种局部变换：端点与盘外保持一致",
+      "caption": "RI示意、两股逆交叉对和三股辫关系。局部圆盘边界端点与盘外弧固定，RII中同一股必须在两处都上穿。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [
+        "reidemeister-theorem",
+        "bracket-r3-invariance"
+      ],
+      "path": "figures/iteration-06/reidemeister-moves.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015",
+          "polyak-reidemeister-2010"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 590,
+      "sha256": "65db0e8948b6dca98aa4adc78753d05795c4082cf332ea39d7b4d86360aabe20"
+    },
+    {
+      "id": "empty-local-disk",
+      "number": 11,
+      "title": "局部变换需要真正空的操作圆盘",
+      "caption": "RI空圆盘条件的原创示意。窗外曲线靠近但不进入可允许；额外曲线进入时不能按单弧模板操作。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/empty-local-disk.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-diagrammatics-2004"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "a7f7ff40d3504cc79abf11691275ade4f00c06b0a01888a68b5c719f1bef28ea"
+    },
+    {
+      "id": "smoothing-ab",
+      "number": 12,
+      "title": "同一交叉的A/B平滑",
+      "caption": "本图直接调用当前内核的smoothing配对，标准上穿端口为0与2。两种相邻端口配对不能脱离上穿约定孤立记忆。",
+      "lessonIds": [
+        "ab-smoothing",
+        "state-sum"
+      ],
+      "theoremIds": [
+        "port-local-smoothing"
+      ],
+      "path": "figures/iteration-06/smoothing-ab.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "a4f6b8b523a38bd02c7af8fa0eb7dc6f7c6f0fe515b327f4a69e6dde84970719"
+    },
+    {
+      "id": "extra-loop-factor",
+      "number": 13,
+      "title": "单圈归一化与额外圆环",
+      "caption": "非空归一化规定单圆为1，只有额外圆环贡献δ。一般k个圆的值为δ的k−1次幂，空图另需独立约定。",
+      "lessonIds": [
+        "loop-weight",
+        "state-sum"
+      ],
+      "theoremIds": [
+        "extra-loop-normalization"
+      ],
+      "path": "figures/iteration-06/extra-loop-factor.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "116dd68cdf0ca3afd53952242f01b92e5357151bdf5bbc295367452787034ecb"
+    },
+    {
+      "id": "smoothing-states-trefoil",
+      "number": 14,
+      "title": "真实三叶Diagram的全部八个状态",
+      "caption": "八个状态由同一个十二点三叶Diagram逐态平滑生成，圈数由实际闭环追踪与态和内核核对。彩色曲线分别标记平滑后的圈。",
+      "lessonIds": [
+        "state-sum",
+        "whole-state"
+      ],
+      "theoremIds": [
+        "smoothing-state-count",
+        "state-expansion-order"
+      ],
+      "path": "figures/iteration-06/smoothing-states-trefoil.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987",
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 600,
+      "sha256": "2c8707013111ebd1f77939c183b27bdab721db44c7b9797c9ece0dd59c2fe63c"
+    },
+    {
+      "id": "writhe-compensation",
+      "number": 15,
+      "title": "RI的两个因子精确抵消",
+      "caption": "正RI增加一个正交叉，bracket乘$-A^3$，writhe校正多乘$-A^{-3}$。负RI使用逆因子；局部几何合法性仍是前提。",
+      "lessonIds": [
+        "jones-normalize",
+        "curl-correction"
+      ],
+      "theoremIds": [
+        "ri-normalization-compensation"
+      ],
+      "path": "figures/iteration-06/writhe-compensation.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "e96e4fea28a2608f0d3693567c6eeedded0ad64a636b75ac58c0224269bda478"
+    },
+    {
+      "id": "temperley-lieb-composition",
+      "number": 16,
+      "title": "回接平方为何产生一个闭圈",
+      "caption": "把两个回接的中间端点粘合，内部形成一圈，外部仍是回接。因此配对代数中$E^2=\\delta E$；圆环权来自实际连通分量。",
+      "lessonIds": [
+        "state-sum",
+        "jones-normalize"
+      ],
+      "theoremIds": [
+        "braid-turnback-square",
+        "r2-bracket"
+      ],
+      "path": "figures/iteration-06/temperley-lieb-composition.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "1f60b8def0ae9d438813701b3cb762bb1c7e2447e3f60bcbc6d0e5c206444d77"
+    },
+    {
+      "id": "basepoint-loops",
+      "number": 17,
+      "title": "从同一个基点出发，闭路才能直接相乘",
+      "caption": "基点闭路的乘积按时间先后连接；这些路径是补空间里的探针，不要求中间闭路保持嵌入。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/basepoint-loops.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "3e4ee265cc157703a5e82ec59b59505d7565c7e93232fbcfac2fac2823faf2d6"
+    },
+    {
+      "id": "path-homotopy",
+      "number": 18,
+      "title": "端点固定的路径同伦",
+      "caption": "同伦连续地改变整条路径并固定端点；是否能跨越某个障碍取决于指定空间X。图中的无障碍线性形变只是示例。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/path-homotopy.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "2167fff8a4caa7957f3861b7a3e325ce79cc052b2d2e7fc6ad417712b5c6396f"
+    },
+    {
+      "id": "meridian-loop",
+      "number": 19,
+      "title": "经线和接柄共同构成群生成元",
+      "caption": "围绕一小段结的经线通过接柄接到共同基点。曲线与经线处在三维中，示意断口表示前后关系；图不主张已经构造任意输入的外围系统。",
+      "lessonIds": [
+        "loops-and-gluing",
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/meridian-loop.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "417932c0db3ebe8fe8b271a439efef64b460978d9053c91ac540719bc6c6e0ec"
+    },
+    {
+      "id": "wirtinger-conjugation",
+      "number": 20,
+      "title": "下穿经线的接柄绕过上股",
+      "caption": "正交叉的局部共轭规则示意。两条下股标签表示不同接柄选择的经线；上股向右、下股向上，符号为正。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation"
+      ],
+      "path": "figures/iteration-06/wirtinger-conjugation.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "图中$x_i$为程序生成元，即带接柄的几何正经线$\\mu_i$的逆。观察者在正深度侧、基点在图上方、路径从左到右；$\\varepsilon$是$\\det(v_{\\rm over},v_{\\rm under})$的符号。几何正经线的共轭指数相反。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "b22f7482bd8a2878dfc196db98ce7754581786fa73b43b10b96897666ea41e65"
+    },
+    {
+      "id": "van-kampen-cover",
+      "number": 21,
+      "title": "用交集中的路径把局部闭路接回基点",
+      "caption": "二开集van Kampen的几何示意。把闭路细分为落在U或V的小段，并经交集路径返回同一基点；完整核分析需要同伦方形细分。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [
+        "van-kampen"
+      ],
+      "path": "figures/iteration-06/van-kampen-cover.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "b5cb003a38e2441b959a96075cb6c5e94b856c746e2ef02337a1f9a65ebe09b4"
+    },
+    {
+      "id": "trefoil-generators",
+      "number": 22,
+      "title": "真实三叶图的三个最大Wirtinger弧",
+      "caption": "颜色和生成元由当前Diagram的最大下穿弧追踪生成，右侧关系同源。标签可能不同于旧固定闭辫呈示，但每项都有实际端口来源。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation",
+        "trefoil-group"
+      ],
+      "path": "figures/iteration-06/trefoil-generators.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 375,
+      "sha256": "3d30252abd43c980064e8531a1be456b1cef898d7f08bfe998bc372365e1e13f"
+    },
+    {
+      "id": "cyclic-cover",
+      "number": 23,
+      "title": "圆周的无限循环覆盖是层平移的原型",
+      "caption": "直线上0和1的箭头落到同一个圆周标记点1。圆周正向为逆时针，沿圆正走一周的提升从k走到k+1；图中没有另画复平面坐标轴。在当前Diagram课程，圆周正向对应程序生成元$x=\\mu^{-1}$；几何正经线$\\mu$对应反向层平移。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "regular-cover-deck-group"
+      ],
+      "path": "figures/iteration-06/cyclic-cover.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 335,
+      "sha256": "135b55ea5b7b733b07161d42a2382fd13019bd41c7d60566cda5270829daae1e"
+    },
+    {
+      "id": "deck-action",
+      "number": 24,
+      "title": "t是整体平移一层，而不是一个待代入的实数",
+      "caption": "同一个同调循环及它的甲板平移。Laurent多项式作用是平移与整数线性组合，例如$(2t-t^{-1})a$，不是先给t指定数值。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "regular-cover-deck-group"
+      ],
+      "path": "figures/iteration-06/deck-action.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "0ebc1052fb88cc475e8edbef5369624727b99630c0719a78bf78f3a69dc687ec"
+    },
+    {
+      "id": "fox-prefix",
+      "number": 25,
+      "title": "一个真实关系字的前缀层号",
+      "caption": "关系$x_3x_2x_3^{-1}x_1^{-1}$的实际前缀高度为0,1,2,1,0。负字母先退一层再贡献负项，因此导数行是$(-1,t,1-t)$。",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "theoremIds": [
+        "fox-wirtinger-row"
+      ],
+      "path": "figures/iteration-06/fox-prefix.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "f3a1ec65eb13c3a541bdaec59401800edfe1537b9b1dbe0ef12e6be3144293ff"
+    },
+    {
+      "id": "alexander-boundary",
+      "number": 26,
+      "title": "关系行、链边界与差基的角色",
+      "caption": "软件矩阵J以关系为行、经线为列，故链边界为J转置。取∂₁的核后改用差基，才解释删除生成元列。",
+      "lessonIds": [
+        "fox-calculus",
+        "alexander-module",
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model",
+        "alexander-boundary-kernel-basis"
+      ],
+      "path": "figures/iteration-06/alexander-boundary.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "efc84bbdaa19a221b64691c5ef16c5f4ef29ba2726757f564da2c25f1f8a26cd"
+    },
+    {
+      "id": "seifert-smoothing",
+      "number": 27,
+      "title": "当前三叶图的唯一有向平滑",
+      "caption": "每个交叉选择一入一出的相邻配对，沿原方向追踪得到Seifert圈。此处两圈不等于原链环有两个分支。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-smoothing.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "4712c0706cc64988cbb49cb806fe11dd52336f1c16c32196220983cece20ae67"
+    },
+    {
+      "id": "seifert-bands",
+      "number": 28,
+      "title": "把原交叉记回Seifert圈之间的半扭带",
+      "caption": "实际有向平滑曲线和原交叉对应的带来自同一Diagram。带只画有符号局部投影；图不声称已经得到可旋转的三维曲面嵌入。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-bands.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "42a413dccabd410673c8520e9ac99507ebed3e66ed48c62118939b754f0c01b8"
+    },
+    {
+      "id": "seifert-cycle-basis",
+      "number": 29,
+      "title": "从真实圈带图选生成树与循环基",
+      "caption": "生成森林与非树带给出整数循环基。按实际数据，$b_1$、$b_2$从圈2到圈1，$b_3$从圈1到圈2，所以$z_1=b_2-b_1$、$z_2=b_3+b_1$的边界都为零。交叉正负号与链的计算方向分别记录；抽象图位置不代表空间基环。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-cycle-basis.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 370,
+      "sha256": "108b4c52075ef5c9e6d0b965fb1bcb1691516dd975f8f653fa3b701928df2769"
+    },
+    {
+      "id": "push-off-pairing",
+      "number": 30,
+      "title": "正推离需要曲面的法向和空间基环",
+      "caption": "图中只画一个基环$\\alpha_i$的正推离；计算$S_{ij}$还须与另一个基环$\\alpha_j$配对。通用Seifert矩阵需要曲面的真实空间基环、正法向与两两链接数，不能只从抽象圈带图猜出。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-alexander-formula"
+      ],
+      "path": "figures/iteration-06/push-off-pairing.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "gardner-seifert-notes"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "601d583e2dba55281d007fd9bce78ea37466d5984c30ef5b12141cb5c0aeced2"
+    },
+    {
+      "id": "torus-cell",
+      "number": 31,
+      "title": "环面的二维胞腔加入一个交换子关系",
+      "caption": "相向的边按同方向粘合，定向边界字是交换子或其逆；附加二维胞腔强制a与b交换。只是画两个圈还没有这条关系。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [
+        "torus-fundamental-group"
+      ],
+      "path": "figures/iteration-06/torus-cell.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "00a3eff4ee95eaec44958bfba797ff27a099a83986b57a4d3768fcb6f3ae97c0"
+    },
+    {
+      "id": "peripheral-torus",
+      "number": 32,
+      "title": "边界环面上的经线和首选纬线",
+      "caption": "经纬线示意强调两个不同方向。仅凭图上长短不能定义首选纬线；它还依赖定向与零链接条件。",
+      "lessonIds": [
+        "exterior-peripheral",
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "meridian-longitude"
+      ],
+      "path": "figures/iteration-06/peripheral-torus.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "4f3f4017699440f5246a991322c2bcc29ac24864a03231a780b3bc52264bc24f"
+    },
+    {
+      "id": "primitive-slope",
+      "number": 33,
+      "title": "本原斜率在环面基本多边形中的轨迹",
+      "caption": "精确分割直线(3t,2t)经过整数格的时刻，再折回基本多边形；边界配对恢复一条本原环面曲线。",
+      "lessonIds": [
+        "primitive-slopes",
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "primitive-torus-embedding"
+      ],
+      "path": "figures/iteration-06/primitive-slope.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "calegari-three-manifolds-ch0-2024"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 355,
+      "sha256": "f73ce1ddb1983e98224013d1979ac42db7086c01b33d5a46ad93bf2c09db660d"
+    },
+    {
+      "id": "dehn-filling",
+      "number": 34,
+      "title": "把新实心环面的经线粘到选定斜率",
+      "caption": "左侧以(3,2)斜率的精确基本多边形轨迹示意α，配对相对边后它是闭曲线。新实心环面的经线盘边界粘到α，使该类在填充后平凡；一般正规商公式来自van Kampen及核心生成元消去。",
+      "lessonIds": [
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "surgery-group"
+      ],
+      "path": "figures/iteration-06/dehn-filling.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 385,
+      "sha256": "c86b9a2d15155efe8c392b1d2ed542909fd65fed81929598913d7f86b9fcdcf9"
+    },
+    {
+      "id": "framed-link",
+      "number": 35,
+      "title": "带标架Hopf链环和整数手术矩阵",
+      "caption": "实际正HopfDiagram搭配固定整数标架(2,2)。链接矩阵和Smith因子均是已有精确手术实验的可核对例；不将矩阵合同当作任意Kirby等价判定。",
+      "lessonIds": [
+        "framed-link-homology"
+      ],
+      "theoremIds": [
+        "linking-matrix",
+        "hopf-smith-instance"
+      ],
+      "path": "figures/iteration-06/framed-link.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 370,
+      "sha256": "3f6100bf50af0ff61a7faa885f6a8b0e5cee19a6632c9817b1a3df4f4a654cdd"
+    },
+    {
+      "id": "motion-swept-safe",
+      "number": 36,
+      "title": "安全单点直线运动的两片扫掠三角形",
+      "caption": "真实安全案例只把$V_0=(0,2,0)$抬到$V_1=(0,2,1)$。两片三角形由同一完整五边形与实际请求生成，状态由整个路径的有理谓词重算；图中斜视不参与判定。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-swept-safe.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 425,
+      "sha256": "7cd6721ebfcd9ca95cb59c43d0879bfeee0a037c9897225aa2d4ef6da2ab3166"
+    },
+    {
+      "id": "motion-intermediate-collision",
+      "number": 37,
+      "title": "两个合法端点之间的精确碰撞见证",
+      "caption": "两个闭分支的实际运动夹具在起点和终点均为嵌入，但检查器给出$\tau=1/2$、碰撞点$(0,0,0)$与真实阻挡边。三幅图是同一运动的线框斜视，线框遮挡不作为结图数据；结论来自完整扫掠核验，不来自三次采样。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-intermediate-collision.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 425,
+      "sha256": "a730974ed8c1c3ec1744e56faa7afe1bb3a1292d018e1a88f7c4ae1cb56a6d70"
+    },
+    {
+      "id": "motion-boundary-uncertain",
+      "number": 38,
+      "title": "近退化扫掠与保守不确定状态",
+      "caption": "同一真实临界夹具的左扫掠三角在数学上非常薄，保存的输入数按精确有理数解释。左图显示$xy$投影，右图明确把$z$方向放大$10^{12}$倍；实际结果是不确定，没有伪造碰撞见证。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/motion-boundary-uncertain.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "右图仅为标明倍率的形状说明；阈值判定使用原坐标，不使用放大后的几何。精确算术与保守支持范围是两件事。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 465,
+      "sha256": "b9c0e9f4c43d72c1c26ebd64aee02f47d02a62b3f7edda7f7a05de22ce93a7f0"
+    },
+    {
+      "id": "projection-evidence-ports",
+      "number": 39,
+      "title": "投影证据中的参数、深度与有向端口",
+      "caption": "独立的两条局部有理线段给出$s=r=1/2$、深度差2与正号。这里选东端口为0；真实核验器可能选择另一个循环起点，比较时须同时运输入出、上穿和配对。该局部构造不是整条三叶模型。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/projection-evidence-ports.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学y轴向上；端口逆时针排列。输入、参数、方向和局部PD读取顺序保存在夹具中，未把开放线段冒称闭结Diagram。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 410,
+      "sha256": "6130bcfe7ddbd2785f6320a865b576fe2f42b46beda9801c1f8eacbdb80817f1"
+    },
+    {
+      "id": "projection-pair-completeness",
+      "number": 40,
+      "title": "局部记录正确仍不足以证明交叉清单完整",
+      "caption": "三条明确的局部线段产生两个交叉和一对平行不交。删除右侧交叉不会损坏左记录的参数，却破坏清单完整性；独立核验必须重扫每个必要边对。这是局部枚举教材例，不冒充一个闭合结。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-07/projection-pair-completeness.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标取右手定向；图内斜视是明确的线性显示映射。它不改变保存的三维输入或链的方向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 420,
+      "sha256": "e572675a310dd03da0386baae3c66be5e678df7f4a4c502d6540fa1153bf9607"
+    },
+    {
+      "id": "meridian-handle-change",
+      "number": 41,
+      "title": "改变基点接柄会产生共轭",
+      "caption": "示意图固定共同基点与接柄$a$，几何经线给出$g=a\\mu a^{-1}$；先走基点闭路$h$再到经线得到$hgh^{-1}$。图中另画反向程序生成元$x=g^{-1}$，并规定$x\\mapsto t$、$g\\mapsto t^{-1}$；这不是完整外部的胞腔分解。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation"
+      ],
+      "path": "figures/iteration-07/meridian-handle-change.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "路径按从左到右连接；目标弧正向穿出图面，几何正经线逆时针，程序生成元反向。图上方基点、当前交叉符号下的完整局部关系另见正文。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015",
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "原创数学构造示意；不是一般输入的数值计算结果，也不提供未构造的全局空间对象或配对值。"
+      },
+      "width": 900,
+      "height": 410,
+      "sha256": "d30f699c74b48df7f3b48c2eb5f634815cee6ef565339d7633affdf94acbde55"
+    },
+    {
+      "id": "lifted-cell-boundary",
+      "number": 42,
+      "title": "提升关系胞腔与左 Laurent 模作用",
+      "caption": "从真实空间三叶第一关系展开附着路径，再将整份提升向前平移一层。重复出现的同层顶点须识别，图没有画出新的不同顶点。以左模和列向量记链，关系为行的表$J$对应边界$\\partial_2=J^{\\mathsf T}$。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-07/lifted-cell-boundary.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "沿路径从左向右读字；正字母提高一层，负字母降低一层。平移作用对全部提升胞腔一致，不是只改一项系数。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book",
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 450,
+      "sha256": "60052350c36514bfbf92c26d5b83070ae0d081c2b4c5ee7ca17a1d2b19956e42"
+    },
+    {
+      "id": "fox-prefix-lift",
+      "number": 43,
+      "title": "负交叉的 Fox 前缀如何进入负层",
+      "caption": "真实镜像三叶的关系$x_3^{-1}x_2x_3x_1^{-1}$逐字给出高度$0,-1,0,1,0$及行$(-1,t^{-1},1-t^{-1})$。每个负项先退层，所有贡献由同一关系字重算。",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "theoremIds": [
+        "fox-fundamental-identity"
+      ],
+      "path": "figures/iteration-07/fox-prefix-lift.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "列顺序固定为$x_1,x_2,x_3$；颜色只区别正负字母。与正三叶比较时不暗换弧标签。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 445,
+      "sha256": "09d41646fe35c519e8cb1e65e5529f73d0876b5a3bebae8880e8e3acc28a1a7b"
+    },
+    {
+      "id": "alexander-kernel-basis",
+      "number": 44,
+      "title": "删列是边界核的显式坐标同构",
+      "caption": "同一真实三叶第一行$(-1,t,1-t)$在核基$b_1=e_1-e_3,b_2=e_2-e_3$中恰为$-b_1+tb_2$。删列保留两个坐标并能恢复末项；它本身没有证明任意一条关系行都可删除。",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-07/alexander-kernel-basis.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "关系作为行、链坐标作为列。差基的最后分量是负的坐标和，不通过把$t$代为1来求核。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "原创确定性SVG；数学输入与中间结果随本轮figure-fixtures.json保存，生成器重新核对。没有复制第三方图片。"
+      },
+      "width": 900,
+      "height": 405,
+      "sha256": "42cd8a69d0836bce7b341af17f00d4dccb5eaaa94f52f97345ebb58b1bdde917"
+    },
+    {
+      "id": "seifert-normal-push-off",
+      "number": 45,
+      "title": "正法向、局部推离与仍需构造的全局配对",
+      "caption": "局部曲面片只解释沿正法向推离第一条曲线的含义，$S_{ij}=\\operatorname{lk}(\\alpha_i^+,\\alpha_j)$仍需要真正的全局有向闭环和完整链接数账本。这里不提供配对数；Collins的第二指标推离约定与本项目互为转置。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-alexander-formula"
+      ],
+      "path": "figures/iteration-07/seifert-normal-push-off.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "正法向由曲面及环境定向决定，与观察相机无关。局部开弧不用于计算链接数；图形的斜视没有补造未给出的闭环。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration07",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "原创数学构造示意；不是一般输入的数值计算结果，也不提供未构造的全局空间对象或配对值。"
+      },
+      "width": 900,
+      "height": 435,
+      "sha256": "7976010057d38560a3fb9fef6dd20468747c4a0df7ed8d0006b53ed66d7fd3e0"
+    },
+    {
+      "id": "alexander-underarc-cycle",
+      "number": 46,
+      "title": "从欠弧循环到非零余子式",
+      "caption": "当前十二点三叶的真实欠弧标签构成有向循环：$C_1$为$x_2\\to x_1$、$C_2$为$x_3\\to x_2$、$C_3$为$x_1\\to x_3$。删$C_3$并以$x_3$为根，约化关联矩阵行列式为1。这是实际Diagram导出的关联图，不是结本身的几何图。",
+      "lessonIds": [
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem"
+      ],
+      "path": "figures/iteration-09/alexander-underarc-cycle.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "关系$J_i(1)=e_{\\mathrm{underIn}}-e_{\\mathrm{underOut}}$，箭头从入弧到出弧；矩阵为负关联约定。删行号与根列号均为零基2，图上显示$C_3$与$x_3$。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration09",
+        "license": "MIT",
+        "referenceIds": [
+          "fox-free-differential-calculus-ii-1954",
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "原创程序化SVG；精确有限数学输入、标签和检验值保存于iteration-09/figure-fixtures.json，不复制原文图，也不把有限例当一般证明。"
+      },
+      "width": 900,
+      "height": 475,
+      "sha256": "b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83"
+    },
+    {
+      "id": "fitting-generator-stabilization",
+      "number": 47,
+      "title": "新增生成元后，最大子式怎样保持",
+      "caption": "精确有限例取$p=1-t+t^2$、$H=\\Lambda/(p)$，新增$y=tx$。关系矩阵由$(p)$扩大为$\\left(\\begin{smallmatrix}p&-t\\\\0&1\\end{smallmatrix}\\right)$；左乘可逆$U=\\left(\\begin{smallmatrix}1&t\\\\0&1\\end{smallmatrix}\\right)$成为$\\operatorname{diag}(p,1)$，行列式仍为$p$。图中关系作列，和Fox关系作行的约定通过转置明确区别。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem"
+      ],
+      "path": "figures/iteration-09/fitting-generator-stabilization.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "本图模呈示矩阵的列为关系，坐标用列向量；Fox关系作行时需先转置。$U$在目标上作可逆行变换，新增$y$的定义关系不改变余核。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration09",
+        "license": "MIT",
+        "referenceIds": [
+          "stacks-fitting-ideals",
+          "fox-free-differential-calculus-ii-1954"
+        ],
+        "note": "原创程序化SVG；精确有限数学输入、标签和检验值保存于iteration-09/figure-fixtures.json，不复制原文图，也不把有限例当一般证明。"
+      },
+      "width": 900,
+      "height": 445,
+      "sha256": "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb"
+    },
+    {
+      "id": "trefoil-mirror-information",
+      "number": 48,
+      "title": "同一影子的全镜像：哪些信息被保留？",
+      "caption": "同一份十二点折线保留点序与分支取向，只互换所有交叉的上下穿。两次真实计算给出 $V_D(t)=t+t^3-t^4$ 与 $V_{D^*}(t)=t^{-1}+t^{-3}-t^{-4}$；居中归一化的 Alexander 多项式相同。每根线表示一个非零整数系数，横坐标是 $t$ 的指数。本图只比较这一对明确输入，不宣称 Jones 总比 Alexander 更强。",
+      "lessonIds": [
+        "invariant-test"
+      ],
+      "theoremIds": [
+        "jones-chirality-test",
+        "alexander-unit-normalization"
+      ],
+      "path": "figures/iteration-10/trefoil-mirror-information.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "$A=t^{-1/4}$；Jones 用 $(-A^3)^{-w(D)}$ 校正。Alexander 在 $\\pm t^k$ 单位类中取当前程序的居中、在 $1$ 为正的代表。全镜像切换全部上下穿，不反转分支取向。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "jones-original-1985",
+          "kauffman-state-models-1987",
+          "alexander-invariants-1928"
+        ],
+        "note": "原创程序化 SVG。精确有限输入与计算账本来自 course-experiments.json；位置参数及显示数据保存在 course-figure-fixtures.json。生成器和独立检查器均随包提供。"
+      },
+      "width": 1040,
+      "height": 620,
+      "sha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d"
+    },
+    {
+      "id": "cover-prefix-cycle",
+      "number": 49,
+      "title": "负字母为什么使用下降后的层号？",
+      "caption": "图是二生成元玫瑰图的无限循环覆盖的有限窗口，两个正向生成元都将层号加一；它尚未附加任何二胞腔。闭路 $xyx^{-1}y^{-1}$ 的层号依次为 $0,1,2,1,0$，链为 $(1-t)e_x+(t-1)e_y$。负向遍历采用被反向走过的正边的起层号，因此 $x^{-1}$ 给 $-t e_x$，而非 $-t^2 e_x$。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model"
+      ],
+      "path": "figures/iteration-10/cover-prefix-cycle.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "左 $\\mathbb Z[t,t^{-1}]$ 模，正向边 $t^k e_g$ 的边界是 $t^{k+1}v-t^k v$。示意坐标只表达层号与方向，所有字母、层号、贡献及链条件均为精确整数数据；不是结补空间的完整细胞分解。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "fox-free-differential-calculus-ii-1954",
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "原创程序化 SVG。精确有限输入与计算账本来自 course-experiments.json；位置参数及显示数据保存在 course-figure-fixtures.json。生成器和独立检查器均随包提供。"
+      },
+      "width": 1040,
+      "height": 650,
+      "sha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978"
+    },
+    {
+      "id": "history-shadow-switch",
+      "number": 50,
+      "title": "同一影子与一次交叉切换",
+      "caption": "两幅图使用逐字节相同的十二点有向PL影子，只有C1上下穿选择不同；交叉和箭头来自当前输入。Jones不同排除同痕，需要经典不变性；右图Jones等于1并不单独构成一般平凡结判定。切换交叉不是无碰撞变形。",
+      "lessonIds": [
+        "read-diagram",
+        "invariant-test"
+      ],
+      "theoremIds": [
+        "invariant-separation"
+      ],
+      "path": "figures/iteration-10/history-shadow-switch.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学x右y上，SVG只在显示时翻转y；箭头沿点序。两幅图坐标完全相同，仅C1的上穿边互换。不是全镜像，也不是认证空间变形。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创程序化SVG；全部坐标与状态账本来自同一十二点输入，未描摹或复制原论文图。独立Python检查器重算有限交点、端口、闭合圈和系数。"
+      },
+      "width": 1000,
+      "height": 605,
+      "sha256": "186f100415bc929e93aa1cba5c92438f2aca19f433f7ef1feda30c402681fc6a"
+    },
+    {
+      "id": "history-bracket-span",
+      "number": 51,
+      "title": "八态系数、抵消与交叉数下界",
+      "caption": "同一十二点三叶的八个状态，每行显示A/B选择、真实闭合圈数和四个次数上的整数系数。合并后A的1次项相消，支撑为负7、负3、5，跨度12。经典一般跨度上界给交叉数至少3；不是新增Lean证明。",
+      "lessonIds": [
+        "state-sum",
+        "read-diagram"
+      ],
+      "theoremIds": [
+        "trefoil-bracket-instance",
+        "jones-topological-invariance"
+      ],
+      "path": "figures/iteration-10/history-bracket-span.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "使用当前固定十二点三叶的A/B和单圈1约定；圈数沿全图闭合。表格列出整数系数，不把非零项个数当跨度。跨度推论另调用明确的经典条件。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration10",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创程序化SVG；全部坐标与状态账本来自同一十二点输入，未描摹或复制原论文图。独立Python检查器重算有限交点、端口、闭合圈和系数。"
+      },
+      "width": 1000,
+      "height": 670,
+      "sha256": "549e6ad1192a8cada772bf607506d864ad9a868981bb00f2b232fc58a89e0f10"
+    }
+  ]
+}

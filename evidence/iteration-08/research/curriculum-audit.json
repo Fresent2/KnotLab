@@ -1,0 +1,1556 @@
+{
+  "version": 1,
+  "iteration": 8,
+  "baselineIteration": 7,
+  "chapterIds": [
+    "topology-bridge",
+    "basics",
+    "bracket",
+    "jones",
+    "alexander",
+    "knot-exteriors",
+    "dehn-surgery",
+    "framed-surgery"
+  ],
+  "lessonIds": [
+    "free-groups",
+    "group-presentations",
+    "loops-and-gluing",
+    "abelianization-homology",
+    "read-diagram",
+    "follow-components",
+    "crossing-arrows",
+    "local-moves",
+    "braid-ports",
+    "invariant-test",
+    "four-ports",
+    "ab-smoothing",
+    "whole-state",
+    "loop-weight",
+    "state-sum",
+    "regular-isotopy",
+    "oriented-sign",
+    "writhe-sum",
+    "curl-correction",
+    "jones-normalize",
+    "jones-variable",
+    "mirror-jones",
+    "fox-calculus",
+    "alexander-module",
+    "fox-alexander-matrix",
+    "cut-braid",
+    "generator-block",
+    "row-column",
+    "burau-product",
+    "alex-minor",
+    "alex-unit",
+    "exterior-peripheral",
+    "diagram-wirtinger",
+    "wirtinger-trefoil",
+    "primitive-slopes",
+    "dehn-filling-group",
+    "dehn-homology-examples",
+    "framed-link-homology"
+  ],
+  "stageCount": 7,
+  "goalCount": 7,
+  "baselineSectionCount": 386,
+  "sectionCount": 398,
+  "newSectionCount": 12,
+  "baselineExercises": 175,
+  "exercises": 183,
+  "newExercises": 8,
+  "workedExamples": 38,
+  "sourceCount": 42,
+  "sourceIds": [
+    "roberts-knotes-2015",
+    "kauffman-state-models-1987",
+    "calegari-knot-theory-2025",
+    "radko-knot-course-2005",
+    "bar-natan-topics-2020",
+    "kauffman-knots-essay",
+    "kauffman-tl-notes",
+    "kauffman-new-invariants-1988",
+    "kauffman-diagrammatics-2004",
+    "henrich-kauffman-unknotting-2014",
+    "eliahou-kauffman-thistlethwaite-2003",
+    "polyak-reidemeister-2010",
+    "lackenby-elementary-2017",
+    "przytycki-elementary-1998",
+    "kauffman-regular-isotopy-1990",
+    "bae-morton-extreme-2003",
+    "jones-original-1985",
+    "jones-hecke-1987",
+    "jones-survey-2005",
+    "bnv-polynomial-time-2019",
+    "birman-brendle-braids-2005",
+    "morton-alexander-1998",
+    "rolfsen-braids-2010",
+    "collins-seifert-2007",
+    "akveld-eth-2019",
+    "watson-ubc-2023",
+    "gardner-seifert-notes",
+    "sage-knots-reference",
+    "spherogram-reference",
+    "alexander-invariants-1928",
+    "ramadevi-chirality-1994",
+    "cimasoni-seifert-2004",
+    "hatcher-algebraic-topology-2002",
+    "calegari-three-manifolds-ch0-2024",
+    "calegari-floer-2023",
+    "martelli-geometric-topology-2025",
+    "sage-matrices-smith-reference",
+    "uzh-fox-calculus-2018",
+    "ozsvath-stipsicz-szabo-grid-book",
+    "cha-geometric-topology-2026",
+    "bar-natan-van-der-veen-gaussian-2023",
+    "cha-knot-theory-ch10-2026"
+  ],
+  "coreLessons": [
+    "invariant-test",
+    "regular-isotopy",
+    "jones-variable",
+    "fox-alexander-matrix"
+  ],
+  "lessons": [
+    {
+      "id": "invariant-test",
+      "newSectionIds": [
+        "iteration08-invariant-history",
+        "iteration08-invariant-same-diagram",
+        "iteration08-invariant-relation-types"
+      ],
+      "newExerciseQuestions": [
+        "（第八轮）概念题：某页同时显示三叶的Jones和Alexander，是否已经给出从二元F到Alexander的换元定理？",
+        "（第八轮）实验题：先在不变量对照页下载固定十二点三叶账本，再到自由绘图区载入同一个三叶例、点击“镜像”并重新计算。记录两图的writhe、Jones和Alexander；哪一项支持手性判别？"
+      ],
+      "sectionCount": 8,
+      "exerciseCount": 4,
+      "lectureCharacters": 1674
+    },
+    {
+      "id": "regular-isotopy",
+      "newSectionIds": [
+        "iteration08-sum-four-diagrams",
+        "iteration08-sum-existence-scope",
+        "iteration08-sum-ri-algebra",
+        "iteration08-sum-loop-factor"
+      ],
+      "newExerciseQuestions": [
+        "（第八轮）手算题：原图$w=-2$、$\\Lambda=b$，加一个负卷曲后逐项计算F，说明何处用了单位假设。",
+        "（第八轮）推导题：固定本课四图的同一窗外接法，从一圈、两圈与正负卷曲求出额外圈因子；为什么不能写加1？"
+      ],
+      "sectionCount": 10,
+      "exerciseCount": 4,
+      "lectureCharacters": 2460
+    },
+    {
+      "id": "jones-variable",
+      "newSectionIds": [
+        "iteration08-variable-kauffman-specialization",
+        "iteration08-variable-trefoil-source-check",
+        "iteration08-variable-unlink-and-versions"
+      ],
+      "newExerciseQuestions": [
+        "（第八轮）手算题：从$\\delta_F=(a+a^{-1})/z-1$求双平凡链环的Jones，并用$t=1$检查分支数。",
+        "（第八轮）证明题：为什么不能把$z\\mapsto A+A^{-1}$直接称为到$\\mathbb Z[A^{\\pm1}]$的环同态？怎样严谨修补？"
+      ],
+      "sectionCount": 8,
+      "exerciseCount": 3,
+      "lectureCharacters": 2217
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "newSectionIds": [
+        "iteration08-matrix-original-region-calculation",
+        "iteration08-matrix-canonical-twelve-points"
+      ],
+      "newExerciseQuestions": [
+        "（第八轮）手算题：计算本课1928年矩阵的前三列与后三列行列式，并给出二者的单位比和中心化代表。",
+        "（第八轮）实验题：在同图对照中打开第一条关系，独立写出四个前缀贡献，再核对默认Fox余子式；为什么不能拿旧三十六点图的生成元编号直接逐项比较？"
+      ],
+      "sectionCount": 25,
+      "exerciseCount": 15,
+      "lectureCharacters": 6581
+    }
+  ],
+  "baselineLessons": [
+    {
+      "id": "free-groups",
+      "sectionIds": [
+        "free-geometric",
+        "free-word-definition",
+        "free-normal-form",
+        "free-normal-form-proof",
+        "free-group-operation",
+        "free-universal-property",
+        "free-universal-proof",
+        "free-to-geometry"
+      ],
+      "exerciseQuestions": [
+        "基础题：约化 $x y^{-1} y x^{-1} z^{-1} z$。",
+        "证明题：为什么非空约化交换子不能表示单位？",
+        "计算题：求 $(x y^{-1} z)^{-1}$。"
+      ],
+      "exerciseObjectsSha256": "c000b99678e52e296a9a5a2bd0e78ed5e038501e757f38c580e39520a4ada071",
+      "workedExampleSha256": "96a9761f7c79e6b61b5f461803fb0eb58c695da27ad0a8a6aba25662333aa9d9",
+      "sectionProofStatuses": {
+        "free-geometric": null,
+        "free-word-definition": null,
+        "free-normal-form": "complete",
+        "free-normal-form-proof": "complete",
+        "free-group-operation": null,
+        "free-universal-property": "complete",
+        "free-universal-proof": "complete",
+        "free-to-geometry": null
+      }
+    },
+    {
+      "id": "group-presentations",
+      "sectionIds": [
+        "presentation-question",
+        "presentation-definition",
+        "presentation-universal",
+        "presentation-universal-proof",
+        "presentation-word",
+        "presentation-elimination",
+        "presentation-abelianization",
+        "presentation-experiment",
+        "iteration05-trefoil-presented-theorem",
+        "trefoil-equivalence-quotients",
+        "trefoil-equivalence-forward",
+        "trefoil-equivalence-backward",
+        "trefoil-equivalence-inverses"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么 $\\langle x,y\\mid x=1\\rangle$ 中 $yxy^{-1}$ 也为1？",
+        "证明题：仅把一个生成元从屏幕上删掉是否足以证明群不变？",
+        "综合题：$o=u=v$ 时，$r_{+}$ 的 Fox 导数一定为零吗？"
+      ],
+      "exerciseObjectsSha256": "28cd8cb764184194801e52dc3a709f138fc348486ff2b66dfacd578658a8f783",
+      "workedExampleSha256": "ee9aed3bf49b1b9dbdb7a1c13702fe157f1af4fe9a5e80f7b68aacfc15bcc053",
+      "sectionProofStatuses": {
+        "presentation-question": null,
+        "presentation-definition": null,
+        "presentation-universal": "complete",
+        "presentation-universal-proof": "complete",
+        "presentation-word": null,
+        "presentation-elimination": "complete",
+        "presentation-abelianization": null,
+        "presentation-experiment": null,
+        "iteration05-trefoil-presented-theorem": "complete",
+        "trefoil-equivalence-quotients": "complete",
+        "trefoil-equivalence-forward": "complete",
+        "trefoil-equivalence-backward": "complete",
+        "trefoil-equivalence-inverses": "complete"
+      }
+    },
+    {
+      "id": "loops-and-gluing",
+      "sectionIds": [
+        "iteration06-fundamental-question",
+        "iteration06-fundamental-operation",
+        "three-equivalences",
+        "pi-one",
+        "iteration06-vankampen-use",
+        "van-kampen-statement",
+        "van-kampen-proof",
+        "torus-from-square",
+        "solid-torus",
+        "iteration06-fundamental-lab",
+        "iteration06-fundamental-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：在两圆楔和中能否把 $\\mu \\lambda \\mu ^{-1}\\lambda ^{-1}$ 消成空字？",
+        "基础题：一条闭路在 $S^{3}$ 中可缩，为什么它在 $S^{3}\\setminus K$ 中可能不可缩？",
+        "计算题：$\\pi _{1}$ 的同伦是否要求每条中间闭路都是嵌入？",
+        "基础题：结本身是一条圆，为什么我们不直接用它自身的基本群区分结型？",
+        "计算题：自由群与环面群中，字 $a^2ba^{-1}b^3$ 分别能化简到什么？",
+        "证明题：换一条接柄为什么会使经线生成元发生共轭？",
+        "综合题：把一个空间拆成 U、V 时，仅知道两个基本群是否足够应用 van Kampen？"
+      ],
+      "exerciseObjectsSha256": "4baea50d25b64607c6ae2fcd22ebbf6fced09f02d7d6a6c8eb2800d22ef4032c",
+      "workedExampleSha256": "cac13d17de0b6593ad43b1a7bdc93bcd34b8c954e21e7f6db2374a4fa4ff9c00",
+      "sectionProofStatuses": {
+        "iteration06-fundamental-question": null,
+        "iteration06-fundamental-operation": null,
+        "three-equivalences": null,
+        "pi-one": null,
+        "iteration06-vankampen-use": null,
+        "van-kampen-statement": "outline",
+        "van-kampen-proof": "outline",
+        "torus-from-square": null,
+        "solid-torus": "conditional",
+        "iteration06-fundamental-lab": null,
+        "iteration06-fundamental-next": null
+      }
+    },
+    {
+      "id": "abelianization-homology",
+      "sectionIds": [
+        "abelianization-definition",
+        "hurewicz-one",
+        "hurewicz-mechanism",
+        "exponent-matrix",
+        "trefoil-abelian-proof",
+        "information-loss"
+      ],
+      "exerciseQuestions": [
+        "基础题：交换化以后，关系 $z=xyx^{-1}$ 变成什么？",
+        "计算题：求 $\\langle a,b|a^{2}=1,b^{4}=1\\rangle$ 的交换化。",
+        "证明题：三叶结和平凡结 $H_{1}$ 都为 $\\mathbb{Z}$，这能证明它们相同吗？"
+      ],
+      "exerciseObjectsSha256": "799dcc0d884f340e89364c7543f79594365b0f8231c53edf069cdb72d03630e7",
+      "workedExampleSha256": "d938c978ed4ed644b66d2fdc61c1090c0ee79b3976393e19741d9f9117f479fc",
+      "sectionProofStatuses": {
+        "abelianization-definition": null,
+        "hurewicz-one": "outline",
+        "hurewicz-mechanism": "outline",
+        "exponent-matrix": "complete",
+        "trefoil-abelian-proof": "complete",
+        "information-loss": null
+      }
+    },
+    {
+      "id": "read-diagram",
+      "sectionIds": [
+        "iteration06-space-question",
+        "iteration06-space-three-objects",
+        "iteration04-topological-object",
+        "iteration04-ambient-isotopy",
+        "iteration04-projection-definition",
+        "iteration06-space-coordinate-example",
+        "iteration04-reidemeister-statement",
+        "iteration04-reidemeister-proof-scope",
+        "iteration04-first-drawing",
+        "iteration04-exterior-homeomorphism",
+        "iteration04-exterior-proof",
+        "iteration06-space-lab",
+        "iteration07-space-path-question",
+        "iteration07-space-path-definition",
+        "iteration07-space-midpoint-counterexample",
+        "iteration07-space-evidence-ladder",
+        "iteration06-space-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+        "基础题：一条没有交叉的闭圆是否也叫纽结？",
+        "基础题：空的PD交叉列表是否代表空链环？",
+        "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+        "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+        "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+        "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+        "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+        "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？",
+        "概念题（第七轮）：同一折线的两个有效位置具有相同 Jones 值，能否证明指定直线拖动安全？",
+        "手算题（第七轮）：对 $V(\\tau)=(0,0,2\\tau-1)$ 与 $Q+r(R-Q)=(0,2r-1,0)$，求全部相交参数。",
+        "证明题（第七轮）：证明任意预先选定的有限采样时刻，都不能单独认证所有单点直线运动无碰撞。",
+        "实验题（第七轮）：运行中途碰撞案例后，旋转观察相机，再尝试改变另一个固定点。分别说明旧记录是否仍属于同一数学输入。"
+      ],
+      "exerciseObjectsSha256": "b624ae36ef5fa6afa2763e2613f72f5e021228030e7f196ba72a998d82af0b8d",
+      "workedExampleSha256": "c4f234d0ac6316b304ecbce0e4e5522deaf2d65d62034dd9cc284f15ee31e6c2",
+      "sectionProofStatuses": {
+        "iteration06-space-question": null,
+        "iteration06-space-three-objects": null,
+        "iteration04-topological-object": null,
+        "iteration04-ambient-isotopy": null,
+        "iteration04-projection-definition": null,
+        "iteration06-space-coordinate-example": null,
+        "iteration04-reidemeister-statement": "outline",
+        "iteration04-reidemeister-proof-scope": "outline",
+        "iteration04-first-drawing": null,
+        "iteration04-exterior-homeomorphism": "complete",
+        "iteration04-exterior-proof": "complete",
+        "iteration06-space-lab": null,
+        "iteration07-space-path-question": null,
+        "iteration07-space-path-definition": null,
+        "iteration07-space-midpoint-counterexample": null,
+        "iteration07-space-evidence-ladder": null,
+        "iteration06-space-next": null
+      }
+    },
+    {
+      "id": "follow-components",
+      "sectionIds": [
+        "iteration04-components-geometric",
+        "iteration04-components-successor",
+        "iteration04-components-braid-theorem",
+        "iteration04-components-braid-proof",
+        "iteration04-components-signs",
+        "iteration04-components-experiment"
+      ],
+      "exerciseQuestions": [
+        "计算题：两股正辫$[1,1,1,1]$的闭包有几个分支？",
+        "计算题：三股辫$[1]$有几条分支？",
+        "证明题：在三股辫中加入一股完全不参与交叉的新股，分支数如何变化？"
+      ],
+      "exerciseObjectsSha256": "77255f0a1d3ef072341bd9c63ec72371a06659ef61e14b454f841f7f728ba4a6",
+      "workedExampleSha256": "ffd5d479e8205d4917acad08170837ad9748c3d6e6f39dd915d9220ac0eed242",
+      "sectionProofStatuses": {
+        "iteration04-components-geometric": null,
+        "iteration04-components-successor": null,
+        "iteration04-components-braid-theorem": "complete",
+        "iteration04-components-braid-proof": "complete",
+        "iteration04-components-signs": null,
+        "iteration04-components-experiment": null
+      }
+    },
+    {
+      "id": "crossing-arrows",
+      "sectionIds": [
+        "iteration06-projection-basis",
+        "iteration06-projection-four-facts",
+        "iteration04-arrows-local-data",
+        "iteration04-arrows-sign-definition",
+        "iteration04-arrows-reversal",
+        "iteration04-arrows-reversal-proof",
+        "iteration04-arrows-numeric",
+        "iteration06-projection-two-calculations",
+        "iteration04-arrows-pd",
+        "iteration06-projection-lab",
+        "iteration07-projection-evidence-contract",
+        "iteration07-projection-local-hand-calculation",
+        "iteration07-projection-completeness",
+        "iteration07-projection-stability-boundary",
+        "iteration07-projection-evidence-lab",
+        "iteration06-projection-next"
+      ],
+      "exerciseQuestions": [
+        "计算题：取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+        "基础题：同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+        "基础题：为什么一张没有箭头的上下穿图还不足以确定每个交叉的符号？",
+        "计算题：上股切向量 $(2,1)$、下股切向量 $(-1,3)$ 的交叉，分别做镜像和整体反向后是什么符号？",
+        "证明题：定向保持的平面线性坐标变换为什么保留交叉符号？",
+        "综合题：两个图的 PD 都为空，能否判定它们都是平凡单结？",
+        "概念题（第七轮）：为什么一份交叉列表中的每条记录都正确，列表仍可能不是正确投影？",
+        "手算题（第七轮）：在局部有理交叉例中，求 $s,r$、深度差、正负号及从入射下穿端开始的端口顺序。",
+        "证明题（第七轮）：证明把四端口同时循环重标不会改变其数学交叉；为什么不能只改端口数字？",
+        "实验题（第七轮）：导出一个至少两交叉的真实投影，删除一条证据，再改变观察角度。应分别检验什么？"
+      ],
+      "exerciseObjectsSha256": "e416f7c62515d313b4ef3bbe940f630f17c35bb9bf1fa2817470d7137e524624",
+      "workedExampleSha256": "dc2db5d2b116816027891770d8992b3268f9ad9a74cb6b4f0ba8415bccddb79b",
+      "sectionProofStatuses": {
+        "iteration06-projection-basis": null,
+        "iteration06-projection-four-facts": null,
+        "iteration04-arrows-local-data": null,
+        "iteration04-arrows-sign-definition": null,
+        "iteration04-arrows-reversal": "complete",
+        "iteration04-arrows-reversal-proof": "complete",
+        "iteration04-arrows-numeric": null,
+        "iteration06-projection-two-calculations": null,
+        "iteration04-arrows-pd": null,
+        "iteration06-projection-lab": null,
+        "iteration07-projection-evidence-contract": null,
+        "iteration07-projection-local-hand-calculation": null,
+        "iteration07-projection-completeness": null,
+        "iteration07-projection-stability-boundary": null,
+        "iteration07-projection-evidence-lab": null,
+        "iteration06-projection-next": null
+      }
+    },
+    {
+      "id": "local-moves",
+      "sectionIds": [
+        "iteration06-moves-three-layers",
+        "iteration03-move-hypotheses",
+        "iteration06-moves-read-each",
+        "iteration06-moves-implication",
+        "iteration03-sign-algebra",
+        "iteration03-certificate-proof",
+        "iteration03-invariant-logic",
+        "iteration03-group-bridge",
+        "iteration05-ri-empty-disk",
+        "iteration05-ri-object-witness",
+        "iteration05-ri-three-ledgers",
+        "iteration06-moves-lab",
+        "iteration07-motion-swept-triangle",
+        "iteration07-motion-barycentric-proof",
+        "iteration07-motion-safety-contract",
+        "iteration07-motion-local-global-boundary",
+        "iteration07-motion-lab-three-cases",
+        "iteration06-moves-next"
+      ],
+      "exerciseQuestions": [
+        "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+        "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+        "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+        "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+        "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+        "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+        "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+        "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？",
+        "概念题（第七轮）：“不确定”是否等于发现了碰撞？若某三角形对不相交，是否就证明整个运动安全？",
+        "手算题（第七轮）：三角形重心坐标为 $(a,b,c)=(1/2,1/8,3/8)$，恢复运动边参数 $s$ 和时间 $\\tau$；再处理 $(1,0,0)$。",
+        "证明题（第七轮）：证明若一个固定闭线段与 $\\operatorname{conv}\\{A,V_0,V_1\\}$ 不相交，它不会碰到任一运动边 $[A,V(\\tau)]$。",
+        "实验题（第七轮）：对安全案例完成验证、提交、撤销与重做。第二次移动为何要重新构造扫掠三角形？"
+      ],
+      "exerciseObjectsSha256": "9f91e20e72f3657c2ec100d697f21f2b755d931abfc09e996a4dbd24ccc926a2",
+      "workedExampleSha256": "8208e924e61d684c5c5f46f42072d38373f31439391ea88ca02cd7f7593917eb",
+      "sectionProofStatuses": {
+        "iteration06-moves-three-layers": null,
+        "iteration03-move-hypotheses": null,
+        "iteration06-moves-read-each": null,
+        "iteration06-moves-implication": null,
+        "iteration03-sign-algebra": "complete",
+        "iteration03-certificate-proof": "complete",
+        "iteration03-invariant-logic": "complete",
+        "iteration03-group-bridge": null,
+        "iteration05-ri-empty-disk": null,
+        "iteration05-ri-object-witness": null,
+        "iteration05-ri-three-ledgers": null,
+        "iteration06-moves-lab": null,
+        "iteration07-motion-swept-triangle": null,
+        "iteration07-motion-barycentric-proof": null,
+        "iteration07-motion-safety-contract": null,
+        "iteration07-motion-local-global-boundary": "conditional",
+        "iteration07-motion-lab-three-cases": null,
+        "iteration06-moves-next": null
+      }
+    },
+    {
+      "id": "braid-ports",
+      "sectionIds": [
+        "iteration04-braid-definition",
+        "iteration04-braid-disks",
+        "iteration04-braid-pd-definition",
+        "iteration04-braid-relabel",
+        "iteration04-braid-small-example",
+        "iteration04-braid-validator"
+      ],
+      "exerciseQuestions": [
+        "基础题：把标准$C_{2}$的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+        "基础题：两股空辫的PD为空，是否说明没有任何结？"
+      ],
+      "exerciseObjectsSha256": "bf8ca1748d80f20b0bb51df89407256baeae098132498ea84b426989db05e7fd",
+      "workedExampleSha256": "b3c66a27836e9e58206d494dd901a2b362013d7e70ca2f9d3b89b4d049dc4d65",
+      "sectionProofStatuses": {
+        "iteration04-braid-definition": null,
+        "iteration04-braid-disks": null,
+        "iteration04-braid-pd-definition": null,
+        "iteration04-braid-relabel": "complete",
+        "iteration04-braid-small-example": null,
+        "iteration04-braid-validator": null
+      }
+    },
+    {
+      "id": "invariant-test",
+      "sectionIds": [
+        "iteration04-invariant-definition",
+        "iteration04-invariant-separation",
+        "iteration04-invariant-counterexample",
+        "iteration04-invariant-certificates",
+        "iteration04-invariant-worked"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+        "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？"
+      ],
+      "exerciseObjectsSha256": "a794faf5eb28f837bb8fcb8f87fa19c3355aef7a3d73ba4d21b2a87bf57e6021",
+      "workedExampleSha256": "e6009ea465697f13adc484ccb76a90a3cabe78d4166f6b95ee01fefade9a98f5",
+      "sectionProofStatuses": {
+        "iteration04-invariant-definition": null,
+        "iteration04-invariant-separation": "complete",
+        "iteration04-invariant-counterexample": null,
+        "iteration04-invariant-certificates": null,
+        "iteration04-invariant-worked": null
+      }
+    },
+    {
+      "id": "four-ports",
+      "sectionIds": [
+        "iteration04-ports-data",
+        "iteration04-opposite-involution",
+        "iteration04-opposite-proof",
+        "iteration04-ports-smoothing",
+        "iteration04-port-relabeling",
+        "iteration04-port-relabel-proof",
+        "iteration04-pd-start"
+      ],
+      "exerciseQuestions": [
+        "基础题：端口0已与3相连，其余两个端口如何配？",
+        "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+      ],
+      "exerciseObjectsSha256": "c10a7303a32ac8adb82a783f1108e273d1cda96db9aa3ab21136c86281d1bf24",
+      "workedExampleSha256": "b8e8897d2465c1cc12cd5dba75eea19da8a0b64f40b43683c6c1b3ad3ee45567",
+      "sectionProofStatuses": {
+        "iteration04-ports-data": null,
+        "iteration04-opposite-involution": "complete",
+        "iteration04-opposite-proof": "complete",
+        "iteration04-ports-smoothing": null,
+        "iteration04-port-relabeling": "complete",
+        "iteration04-port-relabel-proof": "complete",
+        "iteration04-pd-start": null
+      }
+    },
+    {
+      "id": "ab-smoothing",
+      "sectionIds": [
+        "iteration04-smoothing-two-pairings",
+        "iteration04-smoothing-a-b",
+        "iteration04-smoothing-expansion",
+        "iteration04-smoothing-order",
+        "iteration04-smoothing-two-contexts",
+        "iteration04-smoothing-lab"
+      ],
+      "exerciseQuestions": [
+        "计算题：正三叶结保持$C_{1}$、$C_{3}$为$A$，$C_{2}$由$A$改$B$后，$a-b$是多少？",
+        "基础题：如果把交叉上下穿翻转，$A$按钮还一定是原来的几何配对吗？"
+      ],
+      "exerciseObjectsSha256": "7e2cc9d4fe3999b4208affdb65eefea309e6bf79d2d19dd344c64fd2f71f0133",
+      "workedExampleSha256": "cf4cab1b9b2a73e4b398e71394c6dc2b2c34c09f4f3ae46b2fda9386af6550a7",
+      "sectionProofStatuses": {
+        "iteration04-smoothing-two-pairings": null,
+        "iteration04-smoothing-a-b": null,
+        "iteration04-smoothing-expansion": "complete",
+        "iteration04-smoothing-order": "complete",
+        "iteration04-smoothing-two-contexts": null,
+        "iteration04-smoothing-lab": null
+      }
+    },
+    {
+      "id": "whole-state",
+      "sectionIds": [
+        "iteration04-state-definition",
+        "iteration04-state-count-proof",
+        "iteration04-state-loop-graph",
+        "iteration04-state-switch-proof",
+        "iteration04-state-independent-labels",
+        "iteration04-state-budget"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶结AAB、ABA、BAA各有一圈且各贡献$A$，可以只留一行吗？",
+        "基础题：三股闭辫$[1]$的$A$态有几圈？"
+      ],
+      "exerciseObjectsSha256": "cd920d44b2da384b52a5d00952d567e295cb1d23384b02ce0aa0d56d564f0e14",
+      "workedExampleSha256": "78c1e4a8077bda8d3a0e7d3eff7912f09dafbf54b8a68be80db6487341b5757e",
+      "sectionProofStatuses": {
+        "iteration04-state-definition": null,
+        "iteration04-state-count-proof": "complete",
+        "iteration04-state-loop-graph": null,
+        "iteration04-state-switch-proof": "complete",
+        "iteration04-state-independent-labels": null,
+        "iteration04-state-budget": null
+      }
+    },
+    {
+      "id": "loop-weight",
+      "sectionIds": [
+        "iteration04-loop-ring",
+        "iteration04-loop-normalization",
+        "iteration04-loop-power-proof",
+        "iteration04-loop-disjoint-proof",
+        "iteration04-loop-two-normalizations",
+        "iteration04-loop-compute"
+      ],
+      "exerciseQuestions": [
+        "计算题：三股空辫没有交叉。按本项目约定bracket是多少？",
+        "基础题：某文献把一个圆记为$\\delta$，你能直接把它的三叶态和当成本项目的bracket吗？"
+      ],
+      "exerciseObjectsSha256": "8c5e5309d4e4bafac0a5f0f4483b8e8297bf57a5e76d403f819807a53d99d99c",
+      "workedExampleSha256": "d83367f9e42b5258da7e6c7b0d5f999bf3677ae681a776f56808222a27a5ccc1",
+      "sectionProofStatuses": {
+        "iteration04-loop-ring": null,
+        "iteration04-loop-normalization": null,
+        "iteration04-loop-power-proof": "complete",
+        "iteration04-loop-disjoint-proof": "complete",
+        "iteration04-loop-two-normalizations": null,
+        "iteration04-loop-compute": null
+      }
+    },
+    {
+      "id": "state-sum",
+      "sectionIds": [
+        "iteration06-states-question",
+        "iteration06-states-recursion",
+        "iteration03-state-set",
+        "iteration03-order-proof",
+        "iteration03-r2-proof",
+        "iteration03-curl-factor",
+        "iteration03-trefoil-proof",
+        "iteration04-state-count",
+        "iteration04-state-count-proof",
+        "iteration06-states-eight-diagrams",
+        "iteration04-state-polynomial-expansion",
+        "iteration04-state-term-ledger",
+        "iteration04-state-invariance-scope",
+        "iteration06-states-lab",
+        "iteration06-states-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+        "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+        "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+        "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+        "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+        "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？"
+      ],
+      "exerciseObjectsSha256": "67253987a6ac1b20244203ee667960d81abfdc74e9cd95fc3b5991d68a22cef7",
+      "workedExampleSha256": "f312c12e44a8b9fac618c80af5b7eed14503975a86167596526de076e47036ff",
+      "sectionProofStatuses": {
+        "iteration06-states-question": null,
+        "iteration06-states-recursion": null,
+        "iteration03-state-set": null,
+        "iteration03-order-proof": null,
+        "iteration03-r2-proof": null,
+        "iteration03-curl-factor": null,
+        "iteration03-trefoil-proof": null,
+        "iteration04-state-count": "complete",
+        "iteration04-state-count-proof": "complete",
+        "iteration06-states-eight-diagrams": null,
+        "iteration04-state-polynomial-expansion": null,
+        "iteration04-state-term-ledger": null,
+        "iteration04-state-invariance-scope": null,
+        "iteration06-states-lab": null,
+        "iteration06-states-next": null
+      }
+    },
+    {
+      "id": "regular-isotopy",
+      "sectionIds": [
+        "iteration04-regular-definition",
+        "iteration04-regular-tl",
+        "iteration04-regular-r2",
+        "iteration04-regular-r3-local",
+        "iteration04-regular-r1-failure",
+        "iteration04-regular-proof-boundary"
+      ],
+      "exerciseQuestions": [
+        "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+        "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？"
+      ],
+      "exerciseObjectsSha256": "e0daeceeea71f5b85f8a4fcf921cbe6f878b75846d5508cbbaa06a562ad01375",
+      "workedExampleSha256": "0116c791deb72effeab0c8f3dabf14a71e7113558ee2c6a3d7e068f9861e7e56",
+      "sectionProofStatuses": {
+        "iteration04-regular-definition": null,
+        "iteration04-regular-tl": null,
+        "iteration04-regular-r2": "complete",
+        "iteration04-regular-r3-local": "conditional",
+        "iteration04-regular-r1-failure": null,
+        "iteration04-regular-proof-boundary": null
+      }
+    },
+    {
+      "id": "oriented-sign",
+      "sectionIds": [
+        "iteration04-sign-oriented-geometric",
+        "iteration04-sign-transform-proof",
+        "iteration04-sign-knot-reversal",
+        "iteration04-sign-mirror",
+        "iteration04-sign-checks"
+      ],
+      "exerciseQuestions": [
+        "基础题：如果把整条有向纽结的方向反过来，所有交叉符号怎样变？"
+      ],
+      "exerciseObjectsSha256": "182b08681c7192f2711f3acb4924bcf8ab3436848dc48aa651e2e5b99c409711",
+      "workedExampleSha256": "d80d1378212a162bcf3bbb33f03cb7dda94cddbd7b0290609526e66c35ba51d4",
+      "sectionProofStatuses": {
+        "iteration04-sign-oriented-geometric": null,
+        "iteration04-sign-transform-proof": "complete",
+        "iteration04-sign-knot-reversal": "complete",
+        "iteration04-sign-mirror": null,
+        "iteration04-sign-checks": null
+      }
+    },
+    {
+      "id": "writhe-sum",
+      "sectionIds": [
+        "iteration04-writhe-definition",
+        "iteration04-writhe-r1",
+        "iteration04-writhe-r3",
+        "iteration04-writhe-zeros",
+        "iteration04-writhe-bookkeeping"
+      ],
+      "exerciseQuestions": [
+        "计算题：辫词 $[1,1,1,-1,1]$ 的交叉数和 writhe 各是多少？"
+      ],
+      "exerciseObjectsSha256": "070ddfc953474d2941eeea2729acbc8943a2154acb63563f5c43a83f338ce5c8",
+      "workedExampleSha256": "02bfcd69e35580f94f20be7815cd182e6467f63b112d438c1db29e483ed60816",
+      "sectionProofStatuses": {
+        "iteration04-writhe-definition": null,
+        "iteration04-writhe-r1": "complete",
+        "iteration04-writhe-r3": "complete",
+        "iteration04-writhe-zeros": null,
+        "iteration04-writhe-bookkeeping": null
+      }
+    },
+    {
+      "id": "curl-correction",
+      "sectionIds": [
+        "iteration04-curl-target",
+        "iteration04-curl-positive",
+        "iteration04-curl-negative",
+        "iteration04-curl-cancel",
+        "iteration04-curl-redundant",
+        "iteration05-curl-fox-check"
+      ],
+      "exerciseQuestions": [
+        "基础题：一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？"
+      ],
+      "exerciseObjectsSha256": "9edcf7106f0a0e75a39b533f7162ee14e1564f08eca719d1df06397d0fff0556",
+      "workedExampleSha256": "2a0c0e0805bff7c7bfb882b342380d13c54db1b79521ca61089f2e01d9a44e5a",
+      "sectionProofStatuses": {
+        "iteration04-curl-target": null,
+        "iteration04-curl-positive": "complete",
+        "iteration04-curl-negative": "complete",
+        "iteration04-curl-cancel": "complete",
+        "iteration04-curl-redundant": null,
+        "iteration05-curl-fox-check": null
+      }
+    },
+    {
+      "id": "jones-normalize",
+      "sectionIds": [
+        "iteration06-jones-why",
+        "iteration06-jones-proof-map",
+        "iteration03-jones-definition",
+        "iteration03-ri-proof",
+        "iteration03-trefoil-normalize",
+        "iteration03-mirror-proof",
+        "iteration04-jones-well-defined",
+        "iteration04-jones-ri-detailed",
+        "iteration06-jones-two-projections",
+        "iteration04-jones-r2-r3",
+        "iteration04-jones-mirror-bijection",
+        "iteration04-jones-information",
+        "iteration06-jones-lab",
+        "iteration06-jones-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+        "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+        "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+        "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+        "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+        "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？"
+      ],
+      "exerciseObjectsSha256": "69aa0b03a794d3d6d4c816a0bfc6123168db0929067a784878fd9ab70e749f4a",
+      "workedExampleSha256": "1e44d2e009113617162c41e9c579c2d56afa4b3c46c04114120921e102119765",
+      "sectionProofStatuses": {
+        "iteration06-jones-why": null,
+        "iteration06-jones-proof-map": null,
+        "iteration03-jones-definition": null,
+        "iteration03-ri-proof": null,
+        "iteration03-trefoil-normalize": null,
+        "iteration03-mirror-proof": null,
+        "iteration04-jones-well-defined": "conditional",
+        "iteration04-jones-ri-detailed": "complete",
+        "iteration06-jones-two-projections": null,
+        "iteration04-jones-r2-r3": "conditional",
+        "iteration04-jones-mirror-bijection": "complete",
+        "iteration04-jones-information": null,
+        "iteration06-jones-lab": null,
+        "iteration06-jones-next": null
+      }
+    },
+    {
+      "id": "jones-variable",
+      "sectionIds": [
+        "iteration04-variable-formal",
+        "iteration04-variable-mod-four",
+        "iteration04-variable-oriented-state",
+        "iteration04-variable-exponents",
+        "iteration04-variable-standard"
+      ],
+      "exerciseQuestions": [
+        "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？"
+      ],
+      "exerciseObjectsSha256": "d710e72d9dd9e2c20788f3610cdd6ae5ba6ed8206e3db2a5ad0d886ea9cc4d19",
+      "workedExampleSha256": "635324a11cf118835df5c1a199f6f218b15429ee1311feb6323c7ea251394979",
+      "sectionProofStatuses": {
+        "iteration04-variable-formal": null,
+        "iteration04-variable-mod-four": "complete",
+        "iteration04-variable-oriented-state": "complete",
+        "iteration04-variable-exponents": "complete",
+        "iteration04-variable-standard": null
+      }
+    },
+    {
+      "id": "mirror-jones",
+      "sectionIds": [
+        "iteration04-mirror-definition",
+        "iteration04-mirror-state-proof",
+        "iteration04-mirror-normalized-proof",
+        "iteration04-mirror-chirality",
+        "iteration04-mirror-alexander",
+        "iteration04-mirror-drawing-experiment"
+      ],
+      "exerciseQuestions": [
+        "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+        "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+      ],
+      "exerciseObjectsSha256": "d879b3ae624216d7e207631c0de9b7dabd0a44110c673e8de17d6685dc94bd23",
+      "workedExampleSha256": "b4a60ae0d952183be9f6ffa813c861eefa75d834bbe7da8d4d7ca982b8f48b57",
+      "sectionProofStatuses": {
+        "iteration04-mirror-definition": null,
+        "iteration04-mirror-state-proof": "complete",
+        "iteration04-mirror-normalized-proof": "complete",
+        "iteration04-mirror-chirality": "complete",
+        "iteration04-mirror-alexander": null,
+        "iteration04-mirror-drawing-experiment": null
+      }
+    },
+    {
+      "id": "fox-calculus",
+      "sectionIds": [
+        "iteration06-fox-need-prefix",
+        "fox-geometric",
+        "fox-group-ring",
+        "fox-rules",
+        "fox-inverse",
+        "fox-cancellation",
+        "fox-fundamental",
+        "fox-fundamental-proof",
+        "fox-prefix",
+        "iteration06-fox-prefix-worked",
+        "iteration06-fox-cancellation-intuition",
+        "fox-abelianized-product",
+        "fox-abelianized-fundamental",
+        "fox-positive-row",
+        "fox-negative-row",
+        "fox-row-sum",
+        "fox-live-experiment",
+        "iteration05-fox-word-certificate",
+        "iteration05-fox-counterfeit",
+        "iteration06-fox-lab",
+        "iteration07-fox-negative-lift",
+        "iteration07-fox-translated-lifts",
+        "iteration07-fox-telescope-again",
+        "iteration07-fox-prefix-experiment",
+        "iteration06-fox-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+        "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+        "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+        "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+        "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+        "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+        "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+        "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？",
+        "概念题（第七轮）：负字母在高度 $h$ 出发，为何贡献 $-t^{h-1}e_j$ 而不是 $-t^he_j$？",
+        "手算题（第七轮）：逐字求 $x_3^{-1}x_2x_3x_1^{-1}$ 的高度与三列 Fox 行，再把起点平移到第2层。",
+        "证明题（第七轮）：对总指数为0的 $r$，用Fox规则证明 $\\operatorname{ab}D(wrw^{-1})=t^{h(w)}\\operatorname{ab}Dr$。",
+        "实验题（第七轮）：把真实镜像关系的首项误记为负的第0层边，先不算行列式，找出最早的不一致。"
+      ],
+      "exerciseObjectsSha256": "29696a7cc8113b93d9740f233abfe9895dbcab05ccf2354e8985377dfe5f4866",
+      "workedExampleSha256": "cc2eeec9191618f3faac5e4ed550f8ee0ab6e3331a4bc87798c7c00fdb4d0408",
+      "sectionProofStatuses": {
+        "iteration06-fox-need-prefix": null,
+        "fox-geometric": null,
+        "fox-group-ring": null,
+        "fox-rules": "complete",
+        "fox-inverse": "complete",
+        "fox-cancellation": "complete",
+        "fox-fundamental": "complete",
+        "fox-fundamental-proof": "complete",
+        "fox-prefix": null,
+        "iteration06-fox-prefix-worked": null,
+        "iteration06-fox-cancellation-intuition": null,
+        "fox-abelianized-product": "complete",
+        "fox-abelianized-fundamental": "complete",
+        "fox-positive-row": "complete",
+        "fox-negative-row": "complete",
+        "fox-row-sum": "complete",
+        "fox-live-experiment": null,
+        "iteration05-fox-word-certificate": null,
+        "iteration05-fox-counterfeit": null,
+        "iteration06-fox-lab": null,
+        "iteration07-fox-negative-lift": null,
+        "iteration07-fox-translated-lifts": null,
+        "iteration07-fox-telescope-again": null,
+        "iteration07-fox-prefix-experiment": null,
+        "iteration06-fox-next": null
+      }
+    },
+    {
+      "id": "alexander-module",
+      "sectionIds": [
+        "iteration06-cover-why",
+        "iteration06-cover-t-action",
+        "module-geometric",
+        "module-definition",
+        "module-chain-complex",
+        "iteration06-cover-chain-reading",
+        "iteration06-cover-why-delete",
+        "module-homology",
+        "module-kernel",
+        "module-kernel-proof",
+        "module-relative",
+        "module-order",
+        "module-unknot",
+        "module-live",
+        "iteration04-module-seifert-gluing",
+        "iteration06-cover-lab",
+        "iteration07-cover-choose-lifts",
+        "iteration07-cover-matrix-orientation",
+        "iteration07-cover-chain-zero",
+        "iteration07-cover-relative-to-absolute",
+        "iteration07-cover-identification-experiment",
+        "iteration06-cover-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么所有生成边的边界都是 $t-1$？",
+        "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+        "综合题：若 $n=1$，差基公式给出什么？",
+        "基础题：覆盖空间中的 t 究竟在做什么？",
+        "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+        "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+        "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？",
+        "概念题（第七轮）：三个生成边、两个关系胞腔时，若关系作行，$J$ 和 $\\partial_2$ 的矩阵尺寸各是什么？",
+        "手算题（第七轮）：已知 $\\partial_2(f)=-e_1+te_2+(1-t)e_3$，求 $\\partial_2(tf)$ 与二者的一阶边界。",
+        "证明题（第七轮）：证明 $M\\to(t-1)\\Lambda$ 的分裂可由 $(t-1)q\\mapsto[qe_n]$ 给出。",
+        "实验题（第七轮）：在实际三叶账本中检查链条件后，列出把结果称作结的 Alexander 模还需哪三种识别。"
+      ],
+      "exerciseObjectsSha256": "0f2cff255bfc4485b88656f41d0a6169fda08248c2c454035aa136a98f37b677",
+      "workedExampleSha256": "c4d6bc1601b0369309091c9206fb6b49ce2fd2ee83c00ddad812afc946b7f1e7",
+      "sectionProofStatuses": {
+        "iteration06-cover-why": null,
+        "iteration06-cover-t-action": null,
+        "module-geometric": null,
+        "module-definition": null,
+        "module-chain-complex": null,
+        "iteration06-cover-chain-reading": null,
+        "iteration06-cover-why-delete": null,
+        "module-homology": "conditional",
+        "module-kernel": "complete",
+        "module-kernel-proof": "complete",
+        "module-relative": null,
+        "module-order": null,
+        "module-unknot": null,
+        "module-live": null,
+        "iteration04-module-seifert-gluing": "outline",
+        "iteration06-cover-lab": null,
+        "iteration07-cover-choose-lifts": null,
+        "iteration07-cover-matrix-orientation": null,
+        "iteration07-cover-chain-zero": null,
+        "iteration07-cover-relative-to-absolute": null,
+        "iteration07-cover-identification-experiment": "conditional",
+        "iteration06-cover-next": null
+      }
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "sectionIds": [
+        "iteration06-matrix-roadmap",
+        "matrix-data",
+        "matrix-cofactor-theorem",
+        "matrix-delete-row-proof",
+        "matrix-delete-column-proof",
+        "iteration06-matrix-row-column-distinction",
+        "iteration06-matrix-determinant-work",
+        "matrix-determinant",
+        "matrix-trefoil",
+        "matrix-trefoil-determinant",
+        "matrix-unit-normalization",
+        "matrix-three-methods",
+        "matrix-live",
+        "general-tracer-labels",
+        "iteration05-fox-certificate-boundary",
+        "iteration05-fox-empty-minor",
+        "iteration05-fox-checker-theorem",
+        "iteration06-matrix-unit-why",
+        "iteration06-matrix-lab",
+        "iteration07-matrix-kernel-coordinates",
+        "iteration07-matrix-relator-change",
+        "iteration07-matrix-small-counterexample",
+        "iteration07-matrix-comparison-experiment"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么空矩阵的行列式为1而不是0？",
+        "计算题：归一化 $-t^{2}+t-1$。",
+        "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+        "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+        "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+        "基础题：删除一列和删除一行在数学上分别依赖什么？",
+        "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+        "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+        "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？",
+        "概念题（第七轮）：删一列与删一行分别依赖什么，能否只凭每行和为零一起执行？",
+        "手算题（第七轮）：在 $b_1=e_1-e_3,b_2=e_2-e_3$ 中表示 $(-1,t,1-t)$，再求三叶的删末行末列余子式。",
+        "证明题（第七轮）：证明正文两个余子式 $-2$ 与 $-1$ 在 Laurent 整数环中不单位等价。",
+        "实验题（第七轮）：对正三叶和镜像记录原始余子式、删除索引及单位规范步骤，不只记录最终多项式。"
+      ],
+      "exerciseObjectsSha256": "cac93162323d9ef18585426b9ebd2add2a1990a4215c19de76c5ac1b1c694802",
+      "workedExampleSha256": "9bb462484d352b5e6ac5cb8905275f469795020e77d59610863ebd21ac2cf352",
+      "sectionProofStatuses": {
+        "iteration06-matrix-roadmap": null,
+        "matrix-data": null,
+        "matrix-cofactor-theorem": "conditional",
+        "matrix-delete-row-proof": "complete",
+        "matrix-delete-column-proof": "conditional",
+        "iteration06-matrix-row-column-distinction": null,
+        "iteration06-matrix-determinant-work": null,
+        "matrix-determinant": null,
+        "matrix-trefoil": null,
+        "matrix-trefoil-determinant": "complete",
+        "matrix-unit-normalization": null,
+        "matrix-three-methods": null,
+        "matrix-live": null,
+        "general-tracer-labels": null,
+        "iteration05-fox-certificate-boundary": null,
+        "iteration05-fox-empty-minor": null,
+        "iteration05-fox-checker-theorem": "complete",
+        "iteration06-matrix-unit-why": null,
+        "iteration06-matrix-lab": null,
+        "iteration07-matrix-kernel-coordinates": null,
+        "iteration07-matrix-relator-change": null,
+        "iteration07-matrix-small-counterexample": null,
+        "iteration07-matrix-comparison-experiment": "conditional"
+      }
+    },
+    {
+      "id": "cut-braid",
+      "sectionIds": [
+        "iteration04-cut-disk",
+        "iteration04-cut-data",
+        "iteration04-cut-free-action",
+        "iteration04-cut-cover",
+        "iteration04-cut-closure",
+        "iteration04-cut-fixed-vector-preview",
+        "iteration04-cut-component-proof"
+      ],
+      "exerciseQuestions": [
+        "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+      ],
+      "exerciseObjectsSha256": "ac62cc4a156890c5449818ab97f343ea11424667340a8c754f3ff73b54363f52",
+      "workedExampleSha256": "e2614af4dad2f2ec7bcac869d78159a7a054472c0543d9bdd12e4bdb1ecee376",
+      "sectionProofStatuses": {
+        "iteration04-cut-disk": null,
+        "iteration04-cut-data": null,
+        "iteration04-cut-free-action": null,
+        "iteration04-cut-cover": null,
+        "iteration04-cut-closure": null,
+        "iteration04-cut-fixed-vector-preview": null,
+        "iteration04-cut-component-proof": "complete"
+      }
+    },
+    {
+      "id": "generator-block",
+      "sectionIds": [
+        "iteration04-block-definition",
+        "iteration04-block-positive-negative",
+        "iteration04-block-negative-positive",
+        "iteration04-block-fox-negative",
+        "iteration04-block-determinant"
+      ],
+      "exerciseQuestions": [
+        "基础题：把$t$暂取2，只做有理数检查，$G_{+}$与$G_{-}$分别是什么？"
+      ],
+      "exerciseObjectsSha256": "e9527c9855875eb678ad268e15d4b9b4d6349802efdad4837f8d3607d1f490fe",
+      "workedExampleSha256": "c481c3c6581925c9e62922d5bf32820dccd316c9cbfe50e7401edf3e1c361921",
+      "sectionProofStatuses": {
+        "iteration04-block-definition": null,
+        "iteration04-block-positive-negative": "complete",
+        "iteration04-block-negative-positive": "complete",
+        "iteration04-block-fox-negative": null,
+        "iteration04-block-determinant": null
+      }
+    },
+    {
+      "id": "row-column",
+      "sectionIds": [
+        "iteration04-cell-matrix-definition",
+        "iteration04-cell-positive-update",
+        "iteration04-cell-negative-update",
+        "iteration04-cell-inverse-trace",
+        "iteration04-cell-eight-context"
+      ],
+      "exerciseQuestions": [
+        "基础题：同一负层中，若乘前相邻两格是$(t,1)$，乘后是什么？"
+      ],
+      "exerciseObjectsSha256": "f7faa58846a96af490b558817b46fb87861a9d5656111b9da2eec89929ec11d3",
+      "workedExampleSha256": "a2057597783b9e7af61abcb6d4539fe2fd2b09283c7d69d89f22a2b8a04e27a9",
+      "sectionProofStatuses": {
+        "iteration04-cell-matrix-definition": null,
+        "iteration04-cell-positive-update": null,
+        "iteration04-cell-negative-update": null,
+        "iteration04-cell-inverse-trace": "complete",
+        "iteration04-cell-eight-context": null
+      }
+    },
+    {
+      "id": "burau-product",
+      "sectionIds": [
+        "iteration04-product-definition",
+        "iteration04-product-fixed-theorem",
+        "iteration04-product-fixed-proof",
+        "iteration04-product-no-reordering",
+        "iteration04-product-trefoil-row",
+        "iteration04-product-comparison-boundary"
+      ],
+      "exerciseQuestions": [
+        "证明题：为何不能将八字的$G_{1}G_{2}^{-1}G_{1}G_{2}^{-1}$改成$G_{1}^{2}G_{2}^{-2}$？"
+      ],
+      "exerciseObjectsSha256": "b32c374309260019e1d2e885250a4dfac8d82cfd825d772a4da0e6b6aabd56a4",
+      "workedExampleSha256": "484919c580a679042bb2051628f290d0b50d923588786737fb9d624cc959a443",
+      "sectionProofStatuses": {
+        "iteration04-product-definition": null,
+        "iteration04-product-fixed-theorem": "complete",
+        "iteration04-product-fixed-proof": "complete",
+        "iteration04-product-no-reordering": null,
+        "iteration04-product-trefoil-row": null,
+        "iteration04-product-comparison-boundary": null
+      }
+    },
+    {
+      "id": "alex-minor",
+      "sectionIds": [
+        "iteration04-burau-fixed",
+        "iteration04-burau-closure-theorem",
+        "iteration04-burau-cofactor-scope",
+        "iteration04-burau-division",
+        "iteration04-burau-figure-eight-compare",
+        "iteration04-burau-empty",
+        "iteration04-seifert-eight",
+        "iteration04-burau-zero-proof"
+      ],
+      "exerciseQuestions": [
+        "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+        "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？"
+      ],
+      "exerciseObjectsSha256": "96b54f27f5ded4db1f1d9ca5ce97731646a348cd423921381d007ea046ebbfce",
+      "workedExampleSha256": "0e476243ae72078fecf258544bfa5d1b083e4204cb70dd24943b07f06721883c",
+      "sectionProofStatuses": {
+        "iteration04-burau-fixed": null,
+        "iteration04-burau-closure-theorem": "outline",
+        "iteration04-burau-cofactor-scope": null,
+        "iteration04-burau-division": null,
+        "iteration04-burau-figure-eight-compare": null,
+        "iteration04-burau-empty": null,
+        "iteration04-seifert-eight": null,
+        "iteration04-burau-zero-proof": "complete"
+      }
+    },
+    {
+      "id": "alex-unit",
+      "sectionIds": [
+        "iteration06-seifert-question",
+        "iteration06-seifert-chi-example",
+        "iteration06-seifert-cycles",
+        "iteration03-unit-definition",
+        "iteration03-unique-proof",
+        "iteration03-seifert-reciprocity",
+        "iteration03-seifert-proof",
+        "iteration03-burau-comparison",
+        "iteration03-burau-braid",
+        "iteration03-longitude-bridge",
+        "iteration04-unit-support",
+        "iteration04-unit-unique-detailed",
+        "iteration04-unit-invalid",
+        "iteration04-unit-seifert-burau-link",
+        "iteration05-seifert-oriented",
+        "iteration05-seifert-circle-band-theorem",
+        "seifert-circle-band-disks",
+        "seifert-circle-band-handles",
+        "seifert-circle-band-genus",
+        "seifert-circle-band-cycle-rank",
+        "iteration05-seifert-current-experiment",
+        "iteration05-seifert-genus-warning",
+        "iteration06-seifert-lab",
+        "iteration07-seifert-positive-normal",
+        "iteration07-seifert-pairing-provenance",
+        "iteration07-seifert-basis-change",
+        "iteration07-seifert-provenance-experiment",
+        "iteration06-seifert-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+        "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+        "基础题：空的两股辫的Alexander余子式是什么？",
+        "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+        "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+        "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+        "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+        "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+        "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？",
+        "概念题（第七轮）：圈带图已有整数循环基，为什么还不能填写所有 Seifert 矩阵条目？",
+        "手算题（第七轮）：对给定固定矩阵 $S=\\left(\\begin{smallmatrix}-1&0\\\\1&-1\\end{smallmatrix}\\right)$ 与 $P=\\left(\\begin{smallmatrix}1&1\\\\0&1\\end{smallmatrix}\\right)$，求 $P^{\\mathsf T}SP$。",
+        "证明题（第七轮）：在 $\\det P=\\pm1$ 的假设下，证明换基不改变 $\\det(S-tS^{\\mathsf T})$。",
+        "实验题（第七轮）：在三叶 Seifert 面板与固定教材矩阵之间，制作一份来源对照记录。哪些数据可以标为当前输入实算？"
+      ],
+      "exerciseObjectsSha256": "0b09b4fcedb61bbfe6ff6ea6bbabce122a98bbc283bd89e924b724af36f76218",
+      "workedExampleSha256": "d957fcde03d808d3c5ae0a933089a300c8f178b6f61cea39c8e2b5d74af6ca0a",
+      "sectionProofStatuses": {
+        "iteration06-seifert-question": null,
+        "iteration06-seifert-chi-example": null,
+        "iteration06-seifert-cycles": null,
+        "iteration03-unit-definition": null,
+        "iteration03-unique-proof": null,
+        "iteration03-seifert-reciprocity": null,
+        "iteration03-seifert-proof": null,
+        "iteration03-burau-comparison": null,
+        "iteration03-burau-braid": null,
+        "iteration03-longitude-bridge": null,
+        "iteration04-unit-support": "complete",
+        "iteration04-unit-unique-detailed": "complete",
+        "iteration04-unit-invalid": null,
+        "iteration04-unit-seifert-burau-link": null,
+        "iteration05-seifert-oriented": null,
+        "iteration05-seifert-circle-band-theorem": "complete",
+        "seifert-circle-band-disks": "complete",
+        "seifert-circle-band-handles": "complete",
+        "seifert-circle-band-genus": "complete",
+        "seifert-circle-band-cycle-rank": "complete",
+        "iteration05-seifert-current-experiment": null,
+        "iteration05-seifert-genus-warning": null,
+        "iteration06-seifert-lab": null,
+        "iteration07-seifert-positive-normal": null,
+        "iteration07-seifert-pairing-provenance": null,
+        "iteration07-seifert-basis-change": null,
+        "iteration07-seifert-provenance-experiment": null,
+        "iteration06-seifert-next": null
+      }
+    },
+    {
+      "id": "exterior-peripheral",
+      "sectionIds": [
+        "exterior-definition",
+        "peripheral-definition",
+        "exterior-h-one",
+        "mv-proof",
+        "integer-peripheral-proof",
+        "surface-proof",
+        "unknot-exterior"
+      ],
+      "exerciseQuestions": [
+        "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+        "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+        "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+      ],
+      "exerciseObjectsSha256": "f493e8d1b742023bff4a2339c0585f387e0d3e8c79cccb092a37c0a5298a6ea2",
+      "workedExampleSha256": "95ce8bd4b6e4c1ba91309ffe424175dd6e7c0dbd4f0d5ce0ccc524e6bbcd0c19",
+      "sectionProofStatuses": {
+        "exterior-definition": null,
+        "peripheral-definition": null,
+        "exterior-h-one": "conditional",
+        "mv-proof": "conditional",
+        "integer-peripheral-proof": "complete",
+        "surface-proof": "complete",
+        "unknot-exterior": null
+      }
+    },
+    {
+      "id": "diagram-wirtinger",
+      "sectionIds": [
+        "iteration06-wirtinger-meridians",
+        "iteration06-wirtinger-why-conjugation",
+        "wirtinger-arc-definition",
+        "wirtinger-tracing",
+        "wirtinger-local",
+        "iteration06-wirtinger-global-bridge",
+        "iteration06-wirtinger-trace-example",
+        "wirtinger-theorem",
+        "wirtinger-proof-route",
+        "wirtinger-trefoil-labelled",
+        "wirtinger-abelian-circle",
+        "wirtinger-boundaries",
+        "general-tracer-labels",
+        "iteration06-wirtinger-lab",
+        "iteration07-wirtinger-handles",
+        "iteration07-wirtinger-actual-label-ledger",
+        "iteration07-wirtinger-completeness-checklist",
+        "iteration07-wirtinger-handle-experiment",
+        "iteration06-wirtinger-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+        "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+        "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+        "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+        "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+        "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+        "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？",
+        "概念题（第七轮）：几何正经线的基点环路为何是 $g=a\\mu a^{-1}$，程序标签为何另取 $x=g^{-1}$，而不能把彩色弧当成群元素？",
+        "手算题（第七轮）：已知 $g=a\\mu a^{-1}$、$x=g^{-1}$，新接柄为 $ha$，分别求 $g^{\\prime}$ 和 $x^{\\prime}$；再令 $h=o^{-1}$ 写程序标签公式。",
+        "证明题（第七轮）：设所有生成元同时改为 $y_i=h x_i h^{-1}$。证明每个关系字的值变为原值的同一共轭。",
+        "实验题（第七轮）：比较正三叶与镜像样例第一关系及其 Fox 行，说明发生的是镜像还是单纯改名。"
+      ],
+      "exerciseObjectsSha256": "f1bf1744c57e3c1be186b6b7cb48e09398c6d8a2cedaefca5c3f7beff1fb2fc7",
+      "workedExampleSha256": "973a91011b1b9f076da87103cb0824060d41d7b9e675de0d7270eec41e822822",
+      "sectionProofStatuses": {
+        "iteration06-wirtinger-meridians": null,
+        "iteration06-wirtinger-why-conjugation": null,
+        "wirtinger-arc-definition": null,
+        "wirtinger-tracing": null,
+        "wirtinger-local": null,
+        "iteration06-wirtinger-global-bridge": null,
+        "iteration06-wirtinger-trace-example": null,
+        "wirtinger-theorem": "outline",
+        "wirtinger-proof-route": "outline",
+        "wirtinger-trefoil-labelled": null,
+        "wirtinger-abelian-circle": "complete",
+        "wirtinger-boundaries": null,
+        "general-tracer-labels": null,
+        "iteration06-wirtinger-lab": null,
+        "iteration07-wirtinger-handles": null,
+        "iteration07-wirtinger-actual-label-ledger": null,
+        "iteration07-wirtinger-completeness-checklist": "conditional",
+        "iteration07-wirtinger-handle-experiment": null,
+        "iteration06-wirtinger-next": null
+      }
+    },
+    {
+      "id": "wirtinger-trefoil",
+      "sectionIds": [
+        "wirtinger-arcs",
+        "wirtinger-theorem",
+        "geometric-proof",
+        "trefoil-elimination",
+        "trefoil-abelianization",
+        "noncommuting-example",
+        "iteration05-trefoil-presented-theorem"
+      ],
+      "exerciseQuestions": [
+        "基础题：在 $C_{1}$，哪条弧承担共轭生成元？",
+        "基础题：为什么原来的六个 PD 短弧只对应三个 Wirtinger 生成元？",
+        "基础题：不使用交换律，验证第三条关系如何由前两条得到。"
+      ],
+      "exerciseObjectsSha256": "63aa3fdff045309e61a8cd56090eee6ce0596cdd4ec1d3d4db5536f61de0290a",
+      "workedExampleSha256": "a9a71b8e8806ece9a2d81434c1fd86200e010612cda893eeff9361d611a5c762",
+      "sectionProofStatuses": {
+        "wirtinger-arcs": null,
+        "wirtinger-theorem": "outline",
+        "geometric-proof": "outline",
+        "trefoil-elimination": "complete",
+        "trefoil-abelianization": "complete",
+        "noncommuting-example": null,
+        "iteration05-trefoil-presented-theorem": "complete"
+      }
+    },
+    {
+      "id": "primitive-slopes",
+      "sectionIds": [
+        "slope-definition",
+        "primitive-theorem",
+        "bezout-proof",
+        "completion",
+        "parameter-cases"
+      ],
+      "exerciseQuestions": [
+        "基础题：给 (3,2) 找一组 $r$、$s$，使 $ps-qr=1$。",
+        "基础题：在 (2,4) 曲线中首次返回起点是什么时刻？",
+        "基础题：为什么 (0,0) 不是零手术？"
+      ],
+      "exerciseObjectsSha256": "6725c69aa008b7efc8d20427923818c89369eb9c4f42176eba72dbc018e0a082",
+      "workedExampleSha256": "d5265a4199deeb57f261396d287bd9bceac866b2ddfc429203a5f13a8edf3078",
+      "sectionProofStatuses": {
+        "slope-definition": null,
+        "primitive-theorem": "complete",
+        "bezout-proof": "complete",
+        "completion": "complete",
+        "parameter-cases": null
+      }
+    },
+    {
+      "id": "dehn-filling-group",
+      "sectionIds": [
+        "iteration06-filling-why-boundary",
+        "iteration06-filling-vankampen",
+        "filling-definition",
+        "iteration06-filling-unknot-example",
+        "surgery-group-theorem",
+        "group-proof",
+        "slope-orientation",
+        "infinity-proof",
+        "zero-versus-general",
+        "iteration06-filling-lab",
+        "iteration06-filling-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：整数 $-2$ 手术杀死哪个群元素？",
+        "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+        "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+        "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+        "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+        "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+        "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+      ],
+      "exerciseObjectsSha256": "d6bea3dbb79dd3d8fb90f83475b4ccf0f9f7c296ea3c75064623bdb687e97f8c",
+      "workedExampleSha256": "1dde2f032f4d360c98f04465dd87f637432ae6d0194856aae90b32c14865d5b2",
+      "sectionProofStatuses": {
+        "iteration06-filling-why-boundary": null,
+        "iteration06-filling-vankampen": null,
+        "filling-definition": null,
+        "iteration06-filling-unknot-example": null,
+        "surgery-group-theorem": "conditional",
+        "group-proof": "conditional",
+        "slope-orientation": "complete",
+        "infinity-proof": "complete",
+        "zero-versus-general": null,
+        "iteration06-filling-lab": null,
+        "iteration06-filling-next": null
+      }
+    },
+    {
+      "id": "dehn-homology-examples",
+      "sectionIds": [
+        "hypotheses",
+        "homology-theorem",
+        "homology-proof",
+        "unknot-zero",
+        "unknot-unit-lens",
+        "same-homology"
+      ],
+      "exerciseQuestions": [
+        "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+        "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+        "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+      ],
+      "exerciseObjectsSha256": "1cef01861c2d63b729c0442b6c99bd678047053b57c172096f214dfa208e17f5",
+      "workedExampleSha256": "deeded265549aa885ce1ff135c5ebffd818d4f58ac3d72d96ef54c28096f89f5",
+      "sectionProofStatuses": {
+        "hypotheses": null,
+        "homology-theorem": "conditional",
+        "homology-proof": "conditional",
+        "unknot-zero": "complete",
+        "unknot-unit-lens": null,
+        "same-homology": null
+      }
+    },
+    {
+      "id": "framed-link-homology",
+      "sectionIds": [
+        "framing-definition",
+        "linking-matrix-theorem",
+        "cokernel-proof",
+        "smith-theorem",
+        "hopf-proof",
+        "trace-intersection",
+        "intersection-proof",
+        "handle-slide",
+        "kirby-perspective"
+      ],
+      "exerciseQuestions": [
+        "计算题：整数标架为0的单个平凡结，其矩阵与 $H_{1}$ 是什么？",
+        "基础题：$A=\\operatorname{diag}(2,2)$ 与 $\\operatorname{diag}(1,4)$ 的余核是否同构？",
+        "基础题：对 $\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 做 $e_{2}\\mapsto e_{1}+e_{2}$，为什么第二个新自交数是 $a+2b+c$？",
+        "基础题：两个 Kirby 图有相同 Smith 因子，能否直接判它们表示同一三维流形？"
+      ],
+      "exerciseObjectsSha256": "54fd9b58497d22e2177b9ce51c5ec32cec0353e87026ecadc4b84a6788de5677",
+      "workedExampleSha256": "e8ed45665a1764c2279f937828bfa333192c693fa8339b4748357abb6c21c48d",
+      "sectionProofStatuses": {
+        "framing-definition": null,
+        "linking-matrix-theorem": "conditional",
+        "cokernel-proof": "conditional",
+        "smith-theorem": "complete",
+        "hopf-proof": "complete",
+        "trace-intersection": "outline",
+        "intersection-proof": "outline",
+        "handle-slide": null,
+        "kirby-perspective": null
+      }
+    }
+  ],
+  "preservation": {
+    "oldLessonIdsAndOrder": true,
+    "oldSectionIdsAndOrder": true,
+    "oldFullExerciseObjectsAndOrder": true,
+    "oldWorkedExamples": true,
+    "oldProofStatuses": true,
+    "studyPrerequisitesTargetsAndNextStep": true,
+    "learningPathsByteIndependentValueEquality": true,
+    "sourceIdsNoDuplicatesOrAdditions": true
+  },
+  "scope": "Data preservation and finite authoring review; no claim of human teaching effectiveness, general theorem completion or full release gates.",
+  "humanParticipants": 0
+}

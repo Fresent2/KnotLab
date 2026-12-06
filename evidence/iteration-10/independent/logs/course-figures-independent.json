@@ -1,0 +1,117 @@
+{
+  "recordedUtc": "2026-12-06T06:47:31.177856+00:00",
+  "passed": true,
+  "sourceSha256": "81e64ddcafa37cf427578fcb19645387bb9e37a6a5bfdcf95ffc227b407bc85a",
+  "checks": [
+    {
+      "check": "exact crossings, all states, Fox prefixes and determinant reference-trefoil",
+      "passed": true
+    },
+    {
+      "check": "exact crossings, all states, Fox prefixes and determinant full-mirror-trefoil",
+      "passed": true
+    },
+    {
+      "check": "same geometric points and component directions",
+      "passed": true
+    },
+    {
+      "check": "every and only crossing switched",
+      "passed": true
+    },
+    {
+      "check": "observed mirror relation and information contrast",
+      "passed": true
+    },
+    {
+      "check": "course numerical claims match actual cases",
+      "passed": true
+    },
+    {
+      "check": "negative letters use descending edge layer and chain boundary vanishes",
+      "passed": true
+    },
+    {
+      "check": "reject altered Fox matrix coefficient",
+      "passed": true
+    },
+    {
+      "check": "reject wrong negative-prefix contribution",
+      "passed": true
+    },
+    {
+      "check": "reject omitted complete state",
+      "passed": true
+    },
+    {
+      "check": "reject negative-letter edge at wrong layer",
+      "passed": true
+    },
+    {
+      "check": "SVG hash, namespace, dimensions and source trefoil-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "actual source and theorem IDs trefoil-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "SVG records exact ledger identity trefoil-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "all and only computed coefficients plotted reference-trefoil",
+      "passed": true
+    },
+    {
+      "check": "all and only computed coefficients plotted full-mirror-trefoil",
+      "passed": true
+    },
+    {
+      "check": "all and only computed coefficients plotted both",
+      "passed": true
+    },
+    {
+      "check": "one common exponent and coefficient scale",
+      "passed": true
+    },
+    {
+      "check": "SVG hash, namespace, dimensions and source cover-prefix-cycle",
+      "passed": true
+    },
+    {
+      "check": "actual source and theorem IDs cover-prefix-cycle",
+      "passed": true
+    },
+    {
+      "check": "SVG records exact ledger identity cover-prefix-cycle",
+      "passed": true
+    },
+    {
+      "check": "exact positive edge orientations",
+      "passed": true
+    },
+    {
+      "check": "all four displayed walk arrows",
+      "passed": true
+    },
+    {
+      "check": "negative traversals visibly point toward lower layer",
+      "passed": true
+    },
+    {
+      "check": "cover figure explicitly excludes attached relations",
+      "passed": true
+    }
+  ],
+  "counts": {
+    "figures": 2,
+    "actualDrawingCases": 2,
+    "independentlyEnumeratedStates": 16,
+    "actualFoxMatrices": 2,
+    "explicitCoverSteps": 4,
+    "rejectedCorruptions": 4
+  },
+  "scope": "Exact rational crossings, standalone matching state sums, Fox prefixes, Leibniz determinants, mirror transformation, covering-edge directions, and SVG data. No theorem of general knot classification or Chinese semantic equivalence is claimed.",
+  "humanParticipants": 0
+}

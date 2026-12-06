@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-03T16:25:06.872056+00:00",
+  "originalMeasurementPreserved": true,
+  "measurementTimestamp": "2026-12-03T15:34:15.603Z",
+  "measurementRerunDuringThisAudit": false,
+  "identicalInput": {
+    "strands": 6,
+    "word": [
+      1,
+      -2,
+      3,
+      -4,
+      5,
+      -1,
+      2,
+      -3,
+      4,
+      -5,
+      3,
+      -2
+    ]
+  },
+  "stateCount": 4096,
+  "warmupRounds": 5,
+  "measuredRounds": 21,
+  "reportedStatisticsRecomputedFromSamples": true,
+  "medianReductionPercent": 42.3455,
+  "timingBoundary": "One full bracketAndJones call, including validation and output construction; excludes diagram construction, Worker startup/message cloning, UI rendering, and Alexander computation. Includes runtime/GC variation.",
+  "fixedArcCountBoundary": "Source-derived exact repeated fixed-arc union calls inside per-state countCircles, not a profiler measurement; excludes the common one-time assertPlanarDiagram validation and variable smoothing unions.",
+  "sameBraidCountBoundary": "Five structured-cloned copies of the same braid and diagram through the computation engine; baseline calls Alexander unconditionally as the original worker did. This count is not a browser-duration measurement.",
+  "nonwritingReproduction": "npx vitest run tests/benchmarks/kernel.benchmark.test.ts --reporter=verbose",
+  "reportReplacingReproduction": "KNOTLAB_BENCHMARK_WRITE=1 npx vitest run tests/benchmarks/kernel.benchmark.test.ts --reporter=verbose",
+  "sharedDependenciesUnchangedFromInput": [
+    {
+      "path": "packages/diagram-engine/diagram.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/diagram-engine/tangle.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/knot-model/braid.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/knot-model/diagram.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/math-core/disjoint-set.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/math-core/laurent.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/polynomial-engine/alexander.ts",
+      "unchanged": true
+    },
+    {
+      "path": "packages/polynomial-engine/tangle-bracket.ts",
+      "unchanged": true
+    }
+  ],
+  "currentArtifactSha256": {
+    "tests/benchmarks/legacy-bracket.ts": "f1df90d4f2fffe6e9a564ca7f0a165492d842e831e19b1a8ff6958da26e8da69",
+    "tests/benchmarks/kernel.benchmark.test.ts": "b2a927aff4c141732b6f538da4a8cf0c618063fbc9c5d03ef4d2728fd53ca0f0",
+    "packages/polynomial-engine/bracket.ts": "48e3bce575d17a0deeb8e93dbd4cdb49b24226a8e0e52218360b238831b2203d",
+    "packages/polynomial-engine/calculation.ts": "ec8120e8c4684f3a48d06f10728bd977a9db3e6781788ffa2974fbc99110a1d8",
+    "docs/iteration-01/kernel-benchmark.json": "fd9efdef99729a80d53b7e6a02417e7526aa07c2637b2543e5c42e3770b1359f"
+  }
+}

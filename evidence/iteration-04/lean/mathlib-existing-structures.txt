@@ -1,0 +1,1124 @@
+
+## GroupTheory/FreeGroup/Basic.lean
+/-
+Copyright (c) 2018 Kenny Lau. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kenny Lau
+-/
+import Mathlib.Algebra.BigOperators.Group.List.Basic
+import Mathlib.Algebra.Group.Pi.Basic
+import Mathlib.Algebra.Group.Subgroup.Ker
+import Mathlib.Data.List.Chain
+
+/-!
+# Free groups
+
+This file defines free groups over a type. Furthermore, it is shown that the free group construction
+is an instance of a monad. For the result that `FreeGroup` is the left adjoint to the forgetful
+functor from groups to types, see `Mathlib/Algebra/Category/GrpCat/Adjunctions.lean`.
+
+## Main definitions
+
+* `FreeGroup`/`FreeAddGroup`: the free group (resp. free additive group) associated to a type
+  `α` defined as the words over `a : α × Bool` modulo the relation `a * x * x⁻¹ * b = a * b`.
+* `FreeGroup.mk`/`FreeAddGroup.mk`: the canonical quotient map `List (α × Bool) → FreeGroup α`.
+* `FreeGroup.of`/`FreeAddGroup.of`: the canonical injection `α → FreeGroup α`.
+* `FreeGroup.lift f`/`FreeAddGroup.lift`: the canonical group homomorphism `FreeGroup α →* G`
+  given a group `G` and a function `f : α → G`.
+
+## Main statements
+
+* `FreeGroup.Red.church_rosser`/`FreeAddGroup.Red.church_rosser`: The Church-Rosser theorem for word
+  reduction (also known as Newman's diamond lemma).
+* `FreeGroup.freeGroupUnitEquivInt`: The free group over the one-point type
+  is isomorphic to the integers.
+* The free group construction is an instance of a monad.
+
+## Implementation details
+
+First we introduce the one step reduction relation `FreeGroup.Red.Step`:
+`w * x * x⁻¹ * v   ~>   w * v`, its reflexive transitive closure `FreeGroup.Red.trans`
+and prove that its join is an equivalence relation. Then we introduce `FreeGroup α` as a quotient
+over `FreeGroup.Red.Step`.
+
+For the additive version we introduce the same relation under a different name so that we can
+distinguish the quotient types more easily.
+
+
+## Tags
+
+free group, Newman's diamond lemma, Church-Rosser theorem
+-/
+
+open Relation
+open scoped List
+
+universe u v w
+
+variable {α : Type u}
+
+attribute [local simp] List.append_eq_has_append
+
+-- See https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/.E2.9C.94.20to_additive.2Emap_namespace
+run_cmd Lean.Elab.Command.liftCoreM <| ToAdditive.insertTranslation `FreeGroup `FreeAddGroup
+
+/-- Reduction step for the additive free group relation: `w + x + (-x) + v ~> w + v` -/
+inductive FreeAddGroup.Red.Step : List (α × Bool) → List (α × Bool) → Prop
+  | not {L₁ L₂ x b} : FreeAddGroup.Red.Step (L₁ ++ (x, b) :: (x, not b) :: L₂) (L₁ ++ L₂)
+
+attribute [simp] FreeAddGroup.Red.Step.not
+
+/-- Reduction step for the multiplicative free group relation: `w * x * x⁻¹ * v ~> w * v` -/
+@[to_additive]
+inductive FreeGroup.Red.Step : List (α × Bool) → List (α × Bool) → Prop
+  | not {L₁ L₂ x b} : FreeGroup.Red.Step (L₁ ++ (x, b) :: (x, not b) :: L₂) (L₁ ++ L₂)
+
+attribute [simp] FreeGroup.Red.Step.not
+
+namespace FreeGroup
+
+variable {L L₁ L₂ L₃ L₄ : List (α × Bool)}
+
+/-- Reflexive-transitive closure of `Red.Step` -/
+@[to_additive /-- Reflexive-transitive closure of `Red.Step` -/]
+def Red : List (α × Bool) → List (α × Bool) → Prop :=
+  ReflTransGen Red.Step
+
+@[to_additive (attr := refl)]
+theorem Red.refl : Red L L :=
+  ReflTransGen.refl
+
+@[to_additive (attr := trans)]
+theorem Red.trans : Red L₁ L₂ → Red L₂ L₃ → Red L₁ L₃ :=
+  ReflTransGen.trans
+
+namespace Red
+
+/-- Predicate asserting that the word `w₁` can be reduced to `w₂` in one step, i.e. there are words
+`w₃ w₄` and letter `x` such that `w₁ = w₃xx⁻¹w₄` and `w₂ = w₃w₄` -/
+@[to_additive /-- Predicate asserting that the word `w₁` can be reduced to `w₂` in one step, i.e.
+there are words `w₃ w₄` and letter `x` such that `w₁ = w₃ + x + (-x) + w₄` and `w₂ = w₃w₄` -/]
+theorem Step.length : ∀ {L₁ L₂ : List (α × Bool)}, Step L₁ L₂ → L₂.length + 2 = L₁.length
+  | _, _, @Red.Step.not _ L1 L2 x b => by rw [List.length_append, List.length_append]; rfl
+
+@[to_additive (attr := simp)]
+theorem Step.not_rev {x b} : Step (L₁ ++ (x, !b) :: (x, b) :: L₂) (L₁ ++ L₂) := by
+  cases b <;> exact Step.not
+
+@[to_additive (attr := simp)]
+theorem Step.cons_not {x b} : Red.Step ((x, b) :: (x, !b) :: L) L :=
+  @Step.not _ [] _ _ _
+
+@[to_additive (attr := simp)]
+theorem Step.cons_not_rev {x b} : Red.Step ((x, !b) :: (x, b) :: L) L :=
+  @Red.Step.not_rev _ [] _ _ _
+
+@[to_additive]
+theorem Step.append_left : ∀ {L₁ L₂ L₃ : List (α × Bool)}, Step L₂ L₃ → Step (L₁ ++ L₂) (L₁ ++ L₃)
+  | _, _, _, Red.Step.not => by rw [← List.append_assoc, ← List.append_assoc]; constructor
+
+@[to_additive]
+theorem Step.cons {x} (H : Red.Step L₁ L₂) : Red.Step (x :: L₁) (x :: L₂) :=
+  @Step.append_left _ [x] _ _ H
+
+@[to_additive]
+theorem Step.append_right : ∀ {L₁ L₂ L₃ : List (α × Bool)}, Step L₁ L₂ → Step (L₁ ++ L₃) (L₂ ++ L₃)
+  | _, _, _, Red.Step.not => by simp
+
+@[to_additive]
+theorem not_step_nil : ¬Step [] L := by
+  generalize h' : [] = L'
+  intro h
+  rcases h with - | ⟨L₁, L₂⟩
+  simp at h'
+
+@[to_additive]
+theorem Step.con
+
+## GroupTheory/FreeGroup/Reduce.lean
+/-
+Copyright (c) 2018 Kenny Lau. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kenny Lau
+-/
+import Mathlib.Data.Finset.Dedup
+import Mathlib.Data.Fintype.Defs
+import Mathlib.Data.List.Sublists
+import Mathlib.GroupTheory.FreeGroup.Basic
+
+/-!
+# The maximal reduction of a word in a free group
+
+## Main declarations
+
+* `FreeGroup.reduce`: the maximal reduction of a word in a free group
+* `FreeGroup.norm`: the length of the maximal reduction of a word in a free group
+
+-/
+
+
+namespace FreeGroup
+
+variable {α : Type*}
+variable {L L₁ L₂ L₃ L₄ : List (α × Bool)}
+
+section Reduce
+
+variable [DecidableEq α]
+
+/-- The maximal reduction of a word. It is computable
+iff `α` has decidable equality. -/
+@[to_additive
+/-- The maximal reduction of a word. It is computable iff `α` has decidable equality. -/]
+def reduce : (L : List (α × Bool)) -> List (α × Bool) :=
+  List.rec [] fun hd1 _tl1 ih =>
+    List.casesOn ih [hd1] fun hd2 tl2 =>
+      if hd1.1 = hd2.1 ∧ hd1.2 = not hd2.2 then tl2 else hd1 :: hd2 :: tl2
+
+@[to_additive (attr := simp)] lemma reduce_nil : reduce ([] : List (α × Bool)) = [] := rfl
+@[to_additive] lemma reduce_singleton (s : α × Bool) : reduce [s] = [s] := rfl
+
+@[to_additive (attr := simp)]
+theorem reduce.cons (x) :
+    reduce (x :: L) =
+      List.casesOn (reduce L) [x] fun hd tl =>
+        if x.1 = hd.1 ∧ x.2 = not hd.2 then tl else x :: hd :: tl :=
+  rfl
+
+@[to_additive (attr := simp)]
+theorem reduce_replicate (n : ℕ) (x : α × Bool) :
+    reduce (.replicate n x) = .replicate n x := by
+  induction n with
+  | zero => simp [reduce]
+  | succ n ih =>
+    rw [List.replicate_succ, reduce.cons, ih]
+    cases n with
+    | zero => simp
+    | succ n => simp [List.replicate_succ]
+
+/-- The first theorem that characterises the function `reduce`: a word reduces to its maximal
+  reduction. -/
+@[to_additive /-- The first theorem that characterises the function `reduce`: a word reduces to its
+  maximal reduction. -/]
+theorem reduce.red : Red L (reduce L) := by
+  induction L with
+  | nil => constructor
+  | cons hd1 tl1 ih =>
+    dsimp
+    revert ih
+    generalize htl : reduce tl1 = TL
+    intro ih
+    cases TL with
+    | nil => exact Red.cons_cons ih
+    | cons hd2 tl2 =>
+      dsimp only
+      split_ifs with h
+      · cases hd1
+        cases hd2
+        cases h
+        dsimp at *
+        subst_vars
+        apply Red.trans (Red.cons_cons ih)
+        exact Red.Step.cons_not_rev.to_red
+      · exact Red.cons_cons ih
+
+@[to_additive]
+theorem reduce.not {p : Prop} :
+    ∀ {L₁ L₂ L₃ : List (α × Bool)} {x b}, reduce L₁ = L₂ ++ (x, b) :: (x, !b) :: L₃ → p
+  | [], L2, L3, _, _ => fun h => by cases L2 <;> injections
+  | (x, b) :: L1, L2, L3, x', b' => by
+    dsimp
+    cases r : reduce L1 with
+    | nil =>
+      dsimp; intro h
+      exfalso
+      have := congr_arg List.length h
+      grind
+    | cons hd tail =>
+      obtain ⟨y, c⟩ := hd
+      dsimp only
+      split_ifs with h <;> intro H
+      · rw [H] at r
+        exact @reduce.not _ L1 ((y, c) :: L2) L3 x' b' r
+      rcases L2 with (_ | ⟨a, L2⟩)
+      · injections; subst_vars
+        simp at h
+      · refine @reduce.not _ L1 L2 L3 x' b' ?_
+        rw [List.cons_append] at H
+        injection H with _ H
+        rw [r, H]
+
+/-- The second theorem that characterises the function `reduce`: the maximal reduction of a word
+only reduces to itself. -/
+@[to_additive /-- The second theorem that characterises the function `reduce`: the maximal
+  reduction of a word only reduces to itself. -/]
+theorem reduce.min (H : Red (reduce L₁) L₂) : reduce L₁ = L₂ := by
+  induction H with
+  | refl => rfl
+  | tail _ H1 H2 =>
+    obtain ⟨L4, L5, x, b⟩ := H1
+    exact reduce.not H2
+
+/-- `reduce` is idempotent, i.e. the maximal reduction of the maximal reduction of a word is the
+  maximal reduction of the word. -/
+@[to_additive (attr := simp) /-- `reduce` is idempotent, i.e. the maximal reduction of the maximal
+  reduction of a word is the maximal reduction of the word. -/]
+theorem reduce.idem : reduce (reduce L) = reduce L :=
+  Eq.symm <| reduce.min reduce.red
+
+@[to_additive]
+theorem reduce.Step.eq (H : Red.Step L₁ L₂) : reduce L₁ = reduce L₂ :=
+  let ⟨_L₃, HR13, HR23⟩ := Red.church_rosser reduce.red (reduce.red.head H)
+  (reduce.min HR13).trans (reduce.min HR23).symm
+
+/-- If a word reduces to another word, then they have a common maximal reduction. -/
+@[to_additive /-- If a word reduces to another word, then they have a common maximal reduction. -/]
+theorem reduce.eq_of_red (H : Red L₁ L₂) : reduce L₁ = reduce L₂ :=
+  let ⟨_L₃, HR13, HR23⟩ := Red.church_rosser reduce.red (Red.trans H reduce.red)
+  (reduce.min HR13).trans (reduce.min HR23).symm
+
+alias red.reduce_eq := reduce.eq_of_red
+
+alias freeAddGroup.red.reduce_eq := FreeAddGroup.reduce.eq_of_red
+
+@[to_additive]
+theorem Red.reduce_right (h : Red L₁ L₂) : Red L₁ (reduce L₂) :=
+  reduce.eq_of_red h ▸ reduce.red
+
+@[to_additive]
+theorem Red.reduce_left (h : Red L₁ L₂) : Red L₂ (reduce L₁) :=
+  (reduce.eq_of_red h).sym
+
+## GroupTheory/PresentedGroup.lean
+/-
+Copyright (c) 2019 Michael Howes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Michael Howes, Newell Jensen
+-/
+import Mathlib.Algebra.Group.Subgroup.Basic
+import Mathlib.GroupTheory.FreeGroup.Basic
+import Mathlib.GroupTheory.QuotientGroup.Defs
+
+/-!
+# Defining a group given by generators and relations
+
+Given a subset `rels` of relations of the free group on a type `α`, this file constructs the group
+given by generators `x : α` and relations `r ∈ rels`.
+
+## Main definitions
+
+* `PresentedGroup rels`: the quotient group of the free group on a type `α` by a subset `rels` of
+  relations of the free group on `α`.
+* `of`: The canonical map from `α` to a presented group with generators `α`.
+* `toGroup f`: the canonical group homomorphism `PresentedGroup rels → G`, given a function
+  `f : α → G` from a type `α` to a group `G` which satisfies the relations `rels`.
+
+## Tags
+
+generators, relations, group presentations
+-/
+
+
+variable {α : Type*}
+
+/-- Given a set of relations, `rels`, over a type `α`, `PresentedGroup` constructs the group with
+generators `x : α` and relations `rels` as a quotient of `FreeGroup α`. -/
+def PresentedGroup (rels : Set (FreeGroup α)) :=
+  FreeGroup α ⧸ Subgroup.normalClosure rels
+
+namespace PresentedGroup
+
+instance (rels : Set (FreeGroup α)) : Group (PresentedGroup rels) :=
+  QuotientGroup.Quotient.group _
+
+/-- The canonical map from the free group on `α` to a presented group with generators `x : α`,
+where `x` is mapped to its equivalence class under the given set of relations `rels` -/
+def mk (rels : Set (FreeGroup α)) : FreeGroup α →* PresentedGroup rels :=
+  ⟨⟨QuotientGroup.mk, rfl⟩, fun _ _ => rfl⟩
+
+theorem mk_surjective (rels : Set (FreeGroup α)) : Function.Surjective <| mk rels :=
+  QuotientGroup.mk_surjective
+
+/-- `of` is the canonical map from `α` to a presented group with generators `x : α`. The term `x` is
+mapped to the equivalence class of the image of `x` in `FreeGroup α`. -/
+def of {rels : Set (FreeGroup α)} (x : α) : PresentedGroup rels :=
+  mk rels (FreeGroup.of x)
+
+lemma mk_eq_one_iff {rels : Set (FreeGroup α)} {x : FreeGroup α} :
+    mk rels x = 1 ↔ x ∈ Subgroup.normalClosure rels :=
+  QuotientGroup.eq_one_iff _
+
+lemma one_of_mem {rels : Set (FreeGroup α)} {x : FreeGroup α} (hx : x ∈ rels) :
+    mk rels x = 1 :=
+  mk_eq_one_iff.mpr <| Subgroup.subset_normalClosure hx
+
+lemma mk_eq_mk_of_mul_inv_mem {rels : Set (FreeGroup α)} {x y : FreeGroup α}
+    (hx : x * y⁻¹ ∈ rels) : mk rels x = mk rels y :=
+  eq_of_mul_inv_eq_one <| one_of_mem hx
+
+lemma mk_eq_mk_of_inv_mul_mem {rels : Set (FreeGroup α)} {x y : FreeGroup α}
+    (hx : x⁻¹ * y ∈ rels) : mk rels x = mk rels y :=
+  eq_of_inv_mul_eq_one <| one_of_mem hx
+
+/-- The generators of a presented group generate the presented group. That is, the subgroup closure
+of the set of generators equals `⊤`. -/
+@[simp]
+theorem closure_range_of (rels : Set (FreeGroup α)) :
+    Subgroup.closure (Set.range (PresentedGroup.of : α → PresentedGroup rels)) = ⊤ := by
+  have : (PresentedGroup.of : α → PresentedGroup rels) = QuotientGroup.mk' _ ∘ FreeGroup.of := rfl
+  rw [this, Set.range_comp, ← MonoidHom.map_closure (QuotientGroup.mk' _),
+    FreeGroup.closure_range_of, ← MonoidHom.range_eq_map]
+  exact MonoidHom.range_eq_top.2 (QuotientGroup.mk'_surjective _)
+
+@[induction_eliminator]
+theorem induction_on {rels : Set (FreeGroup α)} {C : PresentedGroup rels → Prop}
+    (x : PresentedGroup rels) (H : ∀ z, C (mk rels z)) : C x :=
+  Quotient.inductionOn' x H
+
+theorem generated_by (rels : Set (FreeGroup α)) (H : Subgroup (PresentedGroup rels))
+    (h : ∀ j : α, PresentedGroup.of j ∈ H) (x : PresentedGroup rels) : x ∈ H := by
+  obtain ⟨z⟩ := x
+  induction z
+  · exact one_mem H
+  · exact h _
+  · exact (Subgroup.inv_mem_iff H).mpr (by assumption)
+  rename_i h1 h2
+  change QuotientGroup.mk _ ∈ H.carrier
+  rw [QuotientGroup.mk_mul]
+  exact Subgroup.mul_mem _ h1 h2
+
+section ToGroup
+
+/-
+Presented groups satisfy a universal property. If `G` is a group and `f : α → G` is a map such that
+the images of `f` satisfy all the given relations, then `f` extends uniquely to a group homomorphism
+from `PresentedGroup rels` to `G`.
+-/
+variable {G : Type*} [Group G] {f : α → G} {rels : Set (FreeGroup α)}
+
+local notation "F" => FreeGroup.lift f
+
+theorem closure_rels_subset_ker (h : ∀ r ∈ rels, FreeGroup.lift f r = 1) :
+    Subgroup.normalClosure rels ≤ MonoidHom.ker F :=
+  Subgroup.normalClosure_le_normal fun x w ↦ MonoidHom.mem_ker.2 (h x w)
+
+theorem to_group_eq_one_of_mem_closure (h : ∀ r ∈ rels, FreeGroup.lift f r = 1) :
+    ∀ x ∈ Subgroup.normalClosure rels, F x = 1 :=
+  fun _ w ↦ MonoidHom.mem_ker.1 <| closure_rels_subset_ker h w
+
+/-- The extension of a map `f : α → G` that satisfies the given relations to a group homomorphism
+from `PresentedGroup rels → G`. -/
+def toGroup (h : ∀ r ∈ rels, FreeGroup.lift f r = 1) : PresentedGroup rels →* G :=
+  QuotientGroup.lift (Subgroup.normalClosure rels) F (to_group_eq_one_of_mem_closur
+
+## GroupTheory/Abelianization/Defs.lean
+/-
+Copyright (c) 2018 Kenny Lau. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Kenny Lau, Michael Howes, Antoine Chambert-Loir
+-/
+import Mathlib.GroupTheory.Commutator.Basic
+
+/-!
+# The abelianization of a group
+
+This file defines the commutator and the abelianization of a group. It furthermore prepares for the
+result that the abelianization is left adjoint to the forgetful functor from abelian groups to
+groups, which can be found in `Mathlib/Algebra/Category/GrpCat/Adjunctions.lean`.
+
+## Main definitions
+
+* `Abelianization`: defines the abelianization of a group `G` as the quotient of a group by its
+  commutator subgroup.
+* `Abelianization.map`: lifts a group homomorphism to a homomorphism between the abelianizations
+* `MulEquiv.abelianizationCongr`: Equivalent groups have equivalent abelianizations
+
+-/
+
+assert_not_exists Cardinal Field
+
+universe u v w
+
+-- Let G be a group.
+variable (G : Type u) [Group G]
+
+open Subgroup (centralizer)
+
+/-- The abelianization of G is the quotient of G by its commutator subgroup. -/
+def Abelianization : Type u :=
+  G ⧸ commutator G
+
+namespace Abelianization
+
+attribute [local instance] QuotientGroup.leftRel
+
+instance commGroup : CommGroup (Abelianization G) where
+  __ := QuotientGroup.Quotient.group _
+  mul_comm x y := Quotient.inductionOn₂ x y fun a b ↦ Quotient.sound' <|
+    QuotientGroup.leftRel_apply.mpr <| Subgroup.subset_closure
+      -- We avoid `group` here to minimize imports while low in the hierarchy;
+      -- typically it would be better to invoke the tactic.
+      ⟨b⁻¹, Subgroup.mem_top _, a⁻¹, Subgroup.mem_top _, by simp [commutatorElement_def, mul_assoc]⟩
+
+instance : Inhabited (Abelianization G) :=
+  ⟨1⟩
+
+variable {G}
+
+/-- `of` is the canonical projection from G to its abelianization. -/
+def of : G →* Abelianization G where
+  toFun := QuotientGroup.mk
+  map_one' := rfl
+  map_mul' _ _ := rfl
+
+@[simp]
+theorem mk_eq_of (a : G) : Quot.mk _ a = of a :=
+  rfl
+
+variable (G) in
+@[simp]
+theorem ker_of : of.ker = commutator G :=
+  QuotientGroup.ker_mk' (commutator G)
+
+section lift
+
+-- So far we have built Gᵃᵇ and proved it's an abelian group.
+-- Furthermore we defined the canonical projection `of : G → Gᵃᵇ`
+-- Let `A` be an abelian group and let `f` be a group homomorphism from `G` to `A`.
+variable {A : Type v} [CommGroup A] (f : G →* A)
+
+theorem commutator_subset_ker : commutator G ≤ f.ker := by
+  rw [commutator_eq_closure, Subgroup.closure_le]
+  rintro x ⟨p, q, rfl⟩
+  simp [MonoidHom.mem_ker, mul_right_comm (f p) (f q), commutatorElement_def]
+
+/-- If `f : G → A` is a group homomorphism to an abelian group, then `lift f` is the unique map
+  from the abelianization of a `G` to `A` that factors through `f`. -/
+def lift : (G →* A) ≃ (Abelianization G →* A) where
+  toFun f := QuotientGroup.lift _ f fun _ h => MonoidHom.mem_ker.2 <| commutator_subset_ker _ h
+  invFun F := F.comp of
+  right_inv _ := MonoidHom.ext fun x => QuotientGroup.induction_on x fun _ => rfl
+
+@[simp]
+theorem lift_apply_of (x : G) : lift f (of x) = f x :=
+  rfl
+
+@[deprecated (since := "2025-07-23")]
+alias lift.of := lift_apply_of
+
+theorem coe_lift_symm : (lift.symm : (Abelianization G →* A) → (G →* A)) = (·.comp of) := rfl
+
+@[simp]
+theorem lift_symm_apply (f : Abelianization G →* A) : lift.symm f = f.comp of := rfl
+
+theorem lift_unique (φ : Abelianization G →* A)
+    -- hφ : φ agrees with f on the image of G in Gᵃᵇ
+    (hφ : ∀ x : G, φ (Abelianization.of x) = f x)
+    {x : Abelianization G} : φ x = lift f x :=
+  QuotientGroup.induction_on x hφ
+
+@[deprecated (since := "2025-07-23")] alias lift.unique := lift_unique
+
+@[simp]
+theorem lift_of : lift of = MonoidHom.id (Abelianization G) :=
+  lift.apply_symm_apply <| MonoidHom.id _
+
+end lift
+
+variable {A : Type v} [Monoid A]
+
+/-- See note [partially-applied ext lemmas]. -/
+@[ext]
+theorem hom_ext (φ ψ : Abelianization G →* A) (h : φ.comp of = ψ.comp of) : φ = ψ :=
+  MonoidHom.ext fun x => QuotientGroup.induction_on x <| DFunLike.congr_fun h
+
+section Map
+
+variable {H : Type v} [Group H] (f : G →* H)
+
+/-- The map operation of the `Abelianization` functor -/
+def map : Abelianization G →* Abelianization H :=
+  lift (of.comp f)
+
+/-- Use `map` as the preferred simp normal form. -/
+@[simp] theorem lift_of_comp :
+    Abelianization.lift (Abelianization.of.comp f) = Abelianization.map f := rfl
+
+@[simp]
+theorem map_of (x : G) : map f (of x) = of (f x) :=
+  rfl
+
+@[simp]
+theorem map_id : map (MonoidHom.id G) = MonoidHom.id (Abelianization G) :=
+  hom_ext _ _ rfl
+
+@[simp]
+theorem map_comp {I : Type w} [Group I] (g : H →* I) : (map g).comp (map f) = map (g.comp f) :=
+  hom_ext _ _ rfl
+
+@[simp]
+theorem map_map_apply {I : Type w} [Group I] {g : H →* I} {x : Abelianization G} :
+    map g (map f x) = map (g.comp f) x :=
+  DFunLike.congr_fun (map_comp _ _) x
+
+end Map
+
+end Abelianization
+
+section AbelianizationCongr
+
+variable {G} {H : Type v} [Group H]
+
+/-- Equivalent groups have equivalent abelianizations -/
+def MulEquiv.abelianiza
+
+## Algebra/Polynomial/Laurent.lean
+/-
+Copyright (c) 2022 Damiano Testa. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Damiano Testa
+-/
+import Mathlib.Algebra.Polynomial.AlgebraMap
+import Mathlib.Algebra.Polynomial.Reverse
+import Mathlib.Algebra.Polynomial.Inductions
+import Mathlib.RingTheory.Localization.Away.Basic
+
+/-!  # Laurent polynomials
+
+We introduce Laurent polynomials over a semiring `R`.  Mathematically, they are expressions of the
+form
+$$
+\sum_{i \in \mathbb{Z}} a_i T ^ i
+$$
+where the sum extends over a finite subset of `ℤ`.  Thus, negative exponents are allowed.  The
+coefficients come from the semiring `R` and the variable `T` commutes with everything.
+
+Since we are going to convert back and forth between polynomials and Laurent polynomials, we
+decided to maintain some distinction by using the symbol `T`, rather than `X`, as the variable for
+Laurent polynomials.
+
+## Notation
+The symbol `R[T;T⁻¹]` stands for `LaurentPolynomial R`.  We also define
+
+* `C : R →+* R[T;T⁻¹]` the inclusion of constant polynomials, analogous to the one for `R[X]`;
+* `T : ℤ → R[T;T⁻¹]` the sequence of powers of the variable `T`.
+
+## Implementation notes
+
+We define Laurent polynomials as `AddMonoidAlgebra R ℤ`.
+Thus, they are essentially `Finsupp`s `ℤ →₀ R`.
+This choice differs from the current irreducible design of `Polynomial`, that instead shields away
+the implementation via `Finsupp`s.  It is closer to the original definition of polynomials.
+
+As a consequence, `LaurentPolynomial` plays well with polynomials, but there is a little roughness
+in establishing the API, since the `Finsupp` implementation of `R[X]` is well-shielded.
+
+Unlike the case of polynomials, I felt that the exponent notation was not too easy to use, as only
+natural exponents would be allowed.  Moreover, in the end, it seems likely that we should aim to
+perform computations on exponents in `ℤ` anyway and separating this via the symbol `T` seems
+convenient.
+
+I made a *heavy* use of `simp` lemmas, aiming to bring Laurent polynomials to the form `C a * T n`.
+Any comments or suggestions for improvements is greatly appreciated!
+
+##  Future work
+Lots is missing!
+-- (Riccardo) add inclusion into Laurent series.
+-- A "better" definition of `trunc` would be as an `R`-linear map.  This works:
+--  ```
+--  def trunc : R[T;T⁻¹] →[R] R[X] :=
+--    refine (?_ : R[ℕ] →[R] R[X]).comp ?_
+--    · exact ⟨(toFinsuppIso R).symm, by simp⟩
+--    · refine ⟨fun r ↦ comapDomain _ r
+--        (Set.injOn_of_injective (fun _ _ ↦ Int.ofNat.inj) _), ?_⟩
+--      exact fun r f ↦ comapDomain_smul ..
+--  ```
+--  but it would make sense to bundle the maps better, for a smoother user experience.
+--  I (DT) did not have the strength to embark on this (possibly short!) journey, after getting to
+--  this stage of the Laurent process!
+--  This would likely involve adding a `comapDomain` analogue of
+--  `AddMonoidAlgebra.mapDomainAlgHom` and an `R`-linear version of
+--  `Polynomial.toFinsuppIso`.
+-- Add `degree, intDegree, intTrailingDegree, leadingCoeff, trailingCoeff,...`.
+-/
+
+
+open Polynomial Function AddMonoidAlgebra Finsupp
+
+noncomputable section
+
+variable {R S : Type*}
+
+/-- The semiring of Laurent polynomials with coefficients in the semiring `R`.
+We denote it by `R[T;T⁻¹]`.
+The ring homomorphism `C : R →+* R[T;T⁻¹]` includes `R` as the constant polynomials. -/
+abbrev LaurentPolynomial (R : Type*) [Semiring R] :=
+  AddMonoidAlgebra R ℤ
+
+@[nolint docBlame]
+scoped[LaurentPolynomial] notation:9000 R "[T;T⁻¹]" => LaurentPolynomial R
+
+open LaurentPolynomial
+
+@[ext]
+theorem LaurentPolynomial.ext [Semiring R] {p q : R[T;T⁻¹]} (h : ∀ a, p a = q a) : p = q :=
+  Finsupp.ext h
+
+/-- The ring homomorphism, taking a polynomial with coefficients in `R` to a Laurent polynomial
+with coefficients in `R`. -/
+def Polynomial.toLaurent [Semiring R] : R[X] →+* R[T;T⁻¹] :=
+  (mapDomainRingHom R Int.ofNatHom).comp (toFinsuppIso R)
+
+/-- This is not a simp lemma, as it is usually preferable to use the lemmas about `C` and `X`
+instead. -/
+theorem Polynomial.toLaurent_apply [Semiring R] (p : R[X]) :
+    toLaurent p = p.toFinsupp.mapDomain (↑) :=
+  rfl
+
+/-- The `R`-algebra map, taking a polynomial with coefficients in `R` to a Laurent polynomial
+with coefficients in `R`. -/
+def Polynomial.toLaurentAlg [CommSemiring R] : R[X] →ₐ[R] R[T;T⁻¹] :=
+  (mapDomainAlgHom R R Int.ofNatHom).comp (toFinsuppIsoAlg R).toAlgHom
+
+@[simp] lemma Polynomial.coe_toLaurentAlg [CommSemiring R] :
+    (toLaurentAlg : R[X] → R[T;T⁻¹]) = toLaurent :=
+  rfl
+
+theorem Polynomial.toLaurentAlg_apply [CommSemiring R] (f : R[X]) : toLaurentAlg f = toLaurent f :=
+  rfl
+
+namespace LaurentPolynomial
+
+section Semiring
+
+variable [Semiring R]
+
+theorem single_zero_one_eq_one : (Finsupp.single 0 1 : R[T;T⁻¹]) = (1 : R[T;T⁻¹]) :=
+  rfl
+
+/-!  ### The functions `C` and `T`. -/
+
+/-- The ring homomorphism `C`, including `R` into the ring of Laurent polynomials over `R` as
+the constant Laurent polynomials. -/
+def C : R →+* R[T;T⁻¹] :=
+  singleZeroRi
+
+## Algebra/MonoidAlgebra/Basic.lean
+/-
+Copyright (c) 2017 Johannes Hölzl. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Johannes Hölzl, Yury Kudryashov, Kim Morrison
+-/
+import Mathlib.Algebra.Algebra.Equiv
+import Mathlib.Algebra.Algebra.NonUnitalHom
+import Mathlib.Algebra.Module.BigOperators
+import Mathlib.Algebra.MonoidAlgebra.MapDomain
+import Mathlib.Algebra.MonoidAlgebra.Module
+import Mathlib.Data.Finsupp.SMul
+import Mathlib.LinearAlgebra.Finsupp.SumProd
+
+/-!
+# Monoid algebras
+
+-/
+
+noncomputable section
+
+open Finset
+
+open Finsupp hiding single mapDomain
+
+variable {k G H R S T A B M N : Type*}
+
+/-! ### Multiplicative monoids -/
+
+namespace MonoidAlgebra
+
+/-! #### Non-unital, non-associative algebra structure -/
+
+
+section NonUnitalNonAssocAlgebra
+
+variable (k) [Semiring k] [DistribSMul R k] [Mul G] [NonUnitalNonAssocSemiring A]
+
+/-- A non_unital `k`-algebra homomorphism from `MonoidAlgebra k G` is uniquely defined by its
+values on the functions `single a 1`. -/
+@[to_additive (dont_translate := k) /--
+A non_unital `k`-algebra homomorphism from `k[G]` is uniquely defined by its
+values on the functions `single a 1`. -/]
+theorem nonUnitalAlgHom_ext [DistribMulAction k A] {φ₁ φ₂ : MonoidAlgebra k G →ₙₐ[k] A}
+    (h : ∀ x, φ₁ (single x 1) = φ₂ (single x 1)) : φ₁ = φ₂ :=
+  NonUnitalAlgHom.to_distribMulActionHom_injective <|
+    Finsupp.distribMulActionHom_ext' fun a => DistribMulActionHom.ext_ring (h a)
+
+/-- See note [partially-applied ext lemmas]. -/
+@[ext high]
+theorem nonUnitalAlgHom_ext' [DistribMulAction k A] {φ₁ φ₂ : MonoidAlgebra k G →ₙₐ[k] A}
+    (h : φ₁.toMulHom.comp (ofMagma k G) = φ₂.toMulHom.comp (ofMagma k G)) : φ₁ = φ₂ :=
+  nonUnitalAlgHom_ext k <| DFunLike.congr_fun h
+
+/-- The functor `G ↦ MonoidAlgebra k G`, from the category of magmas to the category of non-unital,
+non-associative algebras over `k` is adjoint to the forgetful functor in the other direction. -/
+@[simps apply_apply symm_apply]
+def liftMagma [Module k A] [IsScalarTower k A A] [SMulCommClass k A A] :
+    (G →ₙ* A) ≃ (MonoidAlgebra k G →ₙₐ[k] A) where
+  toFun f :=
+    { liftAddHom fun x => (smulAddHom k A).flip (f x) with
+      toFun := fun a => a.sum fun m t => t • f m
+      map_smul' := fun t' a => by
+        rw [Finsupp.smul_sum, sum_smul_index']
+        · simp_rw [smul_assoc, MonoidHom.id_apply]
+        · intro m
+          exact zero_smul k (f m)
+      map_mul' := fun a₁ a₂ => by
+        let g : G → k → A := fun m t => t • f m
+        have h₁ : ∀ m, g m 0 = 0 := by
+          intro m
+          exact zero_smul k (f m)
+        have h₂ : ∀ (m) (t₁ t₂ : k), g m (t₁ + t₂) = g m t₁ + g m t₂ := by
+          intros
+          rw [← add_smul]
+        -- Porting note: `reducible` cannot be `local` so proof gets long.
+        simp_rw [Finsupp.mul_sum, Finsupp.sum_mul, smul_mul_smul_comm, ← f.map_mul, mul_def,
+          sum_comm a₂ a₁]
+        rw [sum_sum_index h₁ h₂]; congr; ext
+        rw [sum_sum_index h₁ h₂]; congr; ext
+        rw [sum_single_index (h₁ _)] }
+  invFun F := F.toMulHom.comp (ofMagma k G)
+  left_inv f := by
+    ext m
+    simp only [NonUnitalAlgHom.coe_mk, ofMagma_apply, NonUnitalAlgHom.toMulHom_eq_coe,
+      sum_single_index, Function.comp_apply, one_smul, zero_smul, MulHom.coe_comp,
+      NonUnitalAlgHom.coe_to_mulHom]
+  right_inv F := by
+    ext m
+    simp only [NonUnitalAlgHom.coe_mk, ofMagma_apply, NonUnitalAlgHom.toMulHom_eq_coe,
+      sum_single_index, Function.comp_apply, one_smul, zero_smul, MulHom.coe_comp,
+      NonUnitalAlgHom.coe_to_mulHom]
+
+end NonUnitalNonAssocAlgebra
+
+/-! #### Algebra structure -/
+
+section Algebra
+
+/-- The instance `Algebra k (MonoidAlgebra A G)` whenever we have `Algebra k A`.
+
+In particular this provides the instance `Algebra k (MonoidAlgebra k G)`.
+-/
+@[to_additive (dont_translate := k A) /--
+The instance `Algebra R k[G]` whenever we have `Algebra R k`.
+
+In particular this provides the instance `Algebra k k[G]`. -/]
+instance algebra {A : Type*} [CommSemiring k] [Semiring A] [Algebra k A] [Monoid G] :
+    Algebra k (MonoidAlgebra A G) where
+  algebraMap := singleOneRingHom.comp (algebraMap k A)
+  smul_def' := fun r a => by
+    ext
+    dsimp
+    rw [single_one_mul_apply, Algebra.smul_def]
+  commutes' := fun r f => by
+    ext
+    dsimp
+    rw [single_one_mul_apply, mul_single_one_apply, Algebra.commutes]
+
+/-- `Finsupp.single 1` as an `AlgHom` -/
+@[to_additive (dont_translate := k A) (attr := simps! apply) /--
+`Finsupp.single 0` as an `AlgHom` -/]
+def singleOneAlgHom {A : Type*} [CommSemiring k] [Semiring A] [Algebra k A] [Monoid G] :
+    A →ₐ[k] MonoidAlgebra A G :=
+  { singleOneRingHom with
+    commutes' := fun r => by
+      ext
+      simp
+      rfl }
+
+@[to_additive (attr := simp)]
+theorem coe_algebraMap {A : Type*} [CommSemiring k] [Semiring A] [Algebra k A] [Monoid G] :
+    ⇑(algebraMap k (MonoidAlgebra A G)) = single 1 ∘ algebraMap k A :=
+  rfl
+
+theorem single_eq_algebraMap_mul_of [CommSemiring k] [Monoid G] (a : G) (b : k) :
+    single a b = algebraMap k (MonoidAlgebra k G) b 
+
+## AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
+/-
+Copyright (c) 2021 Mark Lavrentyev. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Mark Lavrentyev
+-/
+import Mathlib.CategoryTheory.Groupoid
+import Mathlib.Topology.Category.TopCat.Basic
+import Mathlib.Topology.Connected.PathConnected
+import Mathlib.Topology.Homotopy.Path
+import Mathlib.AlgebraicTopology.FundamentalGroupoid.Basic
+
+/-!
+# Fundamental group of a space
+
+Given a topological space `X` and a basepoint `x`, the fundamental group is the automorphism group
+of `x` i.e. the group with elements being loops based at `x` (quotiented by homotopy equivalence).
+-/
+
+
+universe u
+
+variable {X : Type u} [TopologicalSpace X]
+variable {x₀ x₁ : X}
+
+noncomputable section
+
+open CategoryTheory
+
+/-- The fundamental group is the automorphism group (vertex group) of the basepoint
+in the fundamental groupoid. -/
+def FundamentalGroup (X : Type u) [TopologicalSpace X] (x : X) :=
+  @Aut (FundamentalGroupoid X) _ ⟨x⟩
+
+instance (X : Type u) [TopologicalSpace X] (x : X) : Group (FundamentalGroup X x) := by
+  dsimp only [FundamentalGroup]
+  infer_instance
+
+instance (X : Type u) [TopologicalSpace X] (x : X) : Inhabited (FundamentalGroup X x) := by
+  dsimp only [FundamentalGroup]
+  infer_instance
+
+namespace FundamentalGroup
+
+attribute [local instance] Path.Homotopic.setoid
+
+/-- Get an isomorphism between the fundamental groups at two points given a path -/
+def fundamentalGroupMulEquivOfPath (p : Path x₀ x₁) :
+    FundamentalGroup X x₀ ≃* FundamentalGroup X x₁ :=
+  Aut.autMulEquivOfIso (asIso ⟦p⟧)
+
+variable (x₀ x₁)
+
+/-- The fundamental group of a path connected space is independent of the choice of basepoint. -/
+def fundamentalGroupMulEquivOfPathConnected [PathConnectedSpace X] :
+    FundamentalGroup X x₀ ≃* FundamentalGroup X x₁ :=
+  fundamentalGroupMulEquivOfPath (PathConnectedSpace.somePath x₀ x₁)
+
+/-- An element of the fundamental group as an arrow in the fundamental groupoid. -/
+abbrev toArrow {X : TopCat} {x : X} (p : FundamentalGroup X x) :
+    FundamentalGroupoid.mk x ⟶ FundamentalGroupoid.mk x :=
+  p.hom
+
+/-- An element of the fundamental group as a quotient of homotopic paths. -/
+abbrev toPath {X : TopCat} {x : X} (p : FundamentalGroup X x) : Path.Homotopic.Quotient x x :=
+  toArrow p
+
+/-- An element of the fundamental group, constructed from an arrow in the fundamental groupoid. -/
+abbrev fromArrow {X : TopCat} {x : X}
+    (p : FundamentalGroupoid.mk x ⟶ FundamentalGroupoid.mk x) :
+    FundamentalGroup X x where
+  hom := p
+  inv := CategoryTheory.Groupoid.inv p
+
+/-- An element of the fundamental group, constructed from a quotient of homotopic paths. -/
+abbrev fromPath {X : TopCat} {x : X} (p : Path.Homotopic.Quotient x x) : FundamentalGroup X x :=
+  fromArrow p
+
+end FundamentalGroup
+
+
+## AlgebraicTopology/SingularHomology/Basic.lean
+/-
+Copyright (c) 2025 Andrew Yang. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Andrew Yang
+-/
+import Mathlib.Algebra.Homology.AlternatingConst
+import Mathlib.AlgebraicTopology.SingularSet
+
+/-!
+# Singular homology
+
+In this file, we define the singular chain complex and singular homology of a topological space.
+We also calculate the homology of a totally disconnected space as an example.
+
+-/
+
+noncomputable section
+
+namespace AlgebraicTopology
+
+open CategoryTheory Limits
+
+universe w v u
+
+variable (C : Type u) [Category.{v} C] [HasCoproducts.{w} C]
+variable [Preadditive C] [CategoryWithHomology C] (n : ℕ)
+
+/--
+The singular chain complex associated to a simplicial set, with coefficients in `X : C`.
+One can recover the ordinary singular chain complex when `C := Ab` and `X := ℤ`.
+-/
+def SSet.singularChainComplexFunctor :
+    C ⥤ SSet.{w} ⥤ ChainComplex C ℕ :=
+  (Functor.postcompose₂.obj (AlgebraicTopology.alternatingFaceMapComplex _)).obj
+    (sigmaConst ⋙ SimplicialObject.whiskering _ _)
+
+/-- The singular chain complex functor with coefficients in `C`. -/
+def singularChainComplexFunctor :
+    C ⥤ TopCat.{w} ⥤ ChainComplex C ℕ :=
+  SSet.singularChainComplexFunctor.{w} C ⋙ (Functor.whiskeringLeft _ _ _).obj TopCat.toSSet.{w}
+
+/-- The `n`-th singular homology functor with coefficients in `C`. -/
+def singularHomologyFunctor : C ⥤ TopCat.{w} ⥤ C :=
+  singularChainComplexFunctor C ⋙
+    (Functor.whiskeringRight _ _ _).obj (HomologicalComplex.homologyFunctor _ _ n)
+
+section TotallyDisconnectedSpace
+
+variable (R : C) (X : TopCat.{w}) [TotallyDisconnectedSpace X]
+
+/-- If `X` is totally disconnected,
+its singular chain complex is given by `R[X] ←0- R[X] ←𝟙- R[X] ←0- R[X] ⋯`,
+where `R[X]` is the coproduct of copies of `R` indexed by elements of `X`. -/
+noncomputable
+def singularChainComplexFunctorIsoOfTotallyDisconnectedSpace :
+    ((singularChainComplexFunctor C).obj R).obj X ≅
+      (ChainComplex.alternatingConst.obj (∐ fun _ : X ↦ R)) :=
+  (AlgebraicTopology.alternatingFaceMapComplex _).mapIso
+    (((SimplicialObject.whiskering _ _).obj _).mapIso
+    (TopCat.toSSetIsoConst X) ≪≫ Functor.constComp _ _ _) ≪≫
+    AlgebraicTopology.alternatingFaceMapComplexConst.app _
+
+omit [CategoryWithHomology C] in
+lemma singularChainComplexFunctor_exactAt_of_totallyDisconnectedSpace
+    (hn : n ≠ 0) :
+    (((singularChainComplexFunctor C).obj R).obj X).ExactAt n :=
+  have := hasCoproducts_shrink.{0, w} (C := C)
+  have : HasZeroObject C := ⟨_, initialIsInitial.isZero⟩
+  .of_iso (ChainComplex.alternatingConst_exactAt _ _ hn)
+    (singularChainComplexFunctorIsoOfTotallyDisconnectedSpace C R X).symm
+
+lemma isZero_singularHomologyFunctor_of_totallyDisconnectedSpace (hn : n ≠ 0) :
+    IsZero (((singularHomologyFunctor C n).obj R).obj X) :=
+  have := hasCoproducts_shrink.{0, w} (C := C)
+  have : HasZeroObject C := ⟨_, initialIsInitial.isZero⟩
+  (singularChainComplexFunctor_exactAt_of_totallyDisconnectedSpace C n R X hn).isZero_homology
+
+/-- The zeroth singular homology of a totally disconnected space is the
+free `R`-module generated by elements of `X`. -/
+noncomputable
+def singularHomologyFunctorZeroOfTotallyDisconnectedSpace :
+    ((singularHomologyFunctor C 0).obj R).obj X ≅ ∐ fun _ : X ↦ R :=
+  have := hasCoproducts_shrink.{0, w} (C := C)
+  have : HasZeroObject C := ⟨_, initialIsInitial.isZero⟩
+  (HomologicalComplex.homologyFunctor _ _ 0).mapIso
+      (singularChainComplexFunctorIsoOfTotallyDisconnectedSpace C R X) ≪≫
+    ChainComplex.alternatingConstHomologyZero _
+
+end TotallyDisconnectedSpace
+
+end AlgebraicTopology
+
+
+## Topology/Covering.lean
+/-
+Copyright (c) 2022 Thomas Browning. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Thomas Browning
+-/
+import Mathlib.Topology.IsLocalHomeomorph
+import Mathlib.Topology.FiberBundle.Basic
+
+/-!
+# Covering Maps
+
+This file defines covering maps.
+
+## Main definitions
+
+* `IsEvenlyCovered f x I`: A point `x` is evenly covered by `f : E → X` with fiber `I` if `I` is
+  discrete and there is a homeomorphism `f ⁻¹' U ≃ₜ U × I` for some open set `U` containing `x`
+  with `f ⁻¹' U` open, such that the induced map `f ⁻¹' U → U` coincides with `f`.
+* `IsCoveringMap f`: A function `f : E → X` is a covering map if every point `x` is evenly
+  covered by `f` with fiber `f ⁻¹' {x}`. The fibers `f ⁻¹' {x}` must be discrete, but if `X` is
+  not connected, then the fibers `f ⁻¹' {x}` are not necessarily isomorphic. Also, `f` is not
+  assumed to be surjective, so the fibers are even allowed to be empty.
+-/
+
+open Bundle Topology
+
+variable {E X : Type*} [TopologicalSpace E] [TopologicalSpace X] (f : E → X) (s : Set X)
+
+/-- A point `x : X` is evenly covered by `f : E → X` if `x` has an evenly covered neighborhood.
+
+**Remark**: `DiscreteTopology I ∧ ∃ Trivialization I f, x ∈ t.baseSet` would be a simpler
+definition, but unfortunately it does not work if `E` is nonempty but nonetheless `f` has empty
+fibers over `s`. If `OpenPartialHomeomorph` could be refactored to work with an empty space and a
+nonempty space while preserving the APIs, we could switch back to the definition. -/
+def IsEvenlyCovered (x : X) (I : Type*) [TopologicalSpace I] :=
+  DiscreteTopology I ∧ ∃ U : Set X, x ∈ U ∧ IsOpen U ∧ IsOpen (f ⁻¹' U) ∧
+    ∃ H : f ⁻¹' U ≃ₜ U × I, ∀ x, (H x).1.1 = f x
+
+namespace IsEvenlyCovered
+
+variable {f} {I : Type*} [TopologicalSpace I]
+
+/-- If `x : X` is evenly covered by `f` with fiber `I`, then `I` is homeomorphic to `f ⁻¹' {x}`. -/
+noncomputable def fiberHomeomorph {x : X} (h : IsEvenlyCovered f x I) : I ≃ₜ f ⁻¹' {x} := by
+  choose _ U hxU hU hfU H hH using h
+  exact
+  { toFun i := ⟨H.symm (⟨x, hxU⟩, i), by simp [← hH]⟩
+    invFun e := (H ⟨e, by rwa [Set.mem_preimage, (e.2 : f e = x)]⟩).2
+    left_inv _ := by simp
+    right_inv e := Set.inclusion_injective (Set.preimage_mono (Set.singleton_subset_iff.mpr hxU)) <|
+      H.injective <| Prod.ext (Subtype.ext <| by simpa [hH] using e.2.symm) (by simp)
+    continuous_toFun := by fun_prop
+    continuous_invFun := by fun_prop }
+
+theorem discreteTopology_fiber {x : X} (h : IsEvenlyCovered f x I) : DiscreteTopology (f ⁻¹' {x}) :=
+  have := h.1; h.fiberHomeomorph.discreteTopology
+
+/-- If `x` is evenly covered by `f` with nonempty fiber `I`, then we can construct a
+trivialization of `f` at `x` with fiber `I`. -/
+noncomputable def toTrivialization' {x : X} [Nonempty I] (h : IsEvenlyCovered f x I) :
+    Trivialization I f := by
+  choose _ U hxU hU hfU H hH using h
+  classical exact
+  { toFun e := if he : f e ∈ U then ⟨(H ⟨e, he⟩).1, (H ⟨e, he⟩).2⟩ else ⟨x, Classical.arbitrary I⟩
+    invFun xi := H.symm (if hx : xi.1 ∈ U then ⟨xi.1, hx⟩ else ⟨x, hxU⟩, xi.2)
+    source := f ⁻¹' U
+    target := U ×ˢ Set.univ
+    map_source' e (he : f e ∈ U) := by simp [he]
+    map_target' _ _ := Subtype.coe_prop _
+    left_inv' e (he : f e ∈ U) := by simp [he]
+    right_inv' xi := by rintro ⟨hx, -⟩; simpa [hx] using fun h ↦ (h (H.symm _).2).elim
+    open_source := hfU
+    open_target := hU.prod isOpen_univ
+    continuousOn_toFun := continuousOn_iff_continuous_restrict.mpr <|
+      ((continuous_subtype_val.prodMap continuous_id).comp H.continuous).congr
+      fun ⟨e, (he : f e ∈ U)⟩ ↦ by simp [Prod.map, he]
+    continuousOn_invFun := continuousOn_iff_continuous_restrict.mpr <|
+      ((continuous_subtype_val.comp H.symm.continuous).comp (by fun_prop :
+        Continuous fun ui ↦ ⟨⟨_, ui.2.1⟩, ui.1.2⟩)).congr fun ⟨⟨x, i⟩, ⟨hx, _⟩⟩ ↦ by simp [hx]
+    baseSet := U
+    open_baseSet := hU
+    source_eq := rfl
+    target_eq := rfl
+    proj_toFun e (he : f e ∈ U) := by simp [he, hH] }
+
+/-- If `x` is evenly covered by `f`, then we can construct a trivialization of `f` at `x`. -/
+noncomputable def toTrivialization {x : X} [Nonempty I] (h : IsEvenlyCovered f x I) :
+    Trivialization (f ⁻¹' {x}) f :=
+  h.toTrivialization'.transFiberHomeomorph h.fiberHomeomorph
+
+theorem mem_toTrivialization_baseSet {x : X} [Nonempty I] (h : IsEvenlyCovered f x I) :
+    x ∈ h.toTrivialization.baseSet := h.2.choose_spec.1
+
+theorem toTrivialization_apply {x : E} [Nonempty I] (h : IsEvenlyCovered f (f x) I) :
+    (h.toTrivialization x).2 = ⟨x, rfl⟩ :=
+  h.fiberHomeomorph.symm.injective <| by
+    simp [toTrivialization, toTrivialization', dif_pos h.2.choose_spec.1, fiberHomeomorph]
+
+protected theorem continuousAt {x : E} (h : IsEvenlyCovered f (f x) I) : ContinuousAt f x :=
+  have ⟨_, _, hxU, _, _, H, _⟩ := h
+  have : Nonempty I := ⟨(H ⟨x, hxU⟩).2⟩
+  let e := h.toTrivialization
+  e.continuousAt_proj (e.mem_source.mpr (mem_toTrivialization_baseSet h))
+
+theorem of_fiber_homeomorph {J} [TopologicalSpa

@@ -1,0 +1,51 @@
+{
+  "recordedUtc": "2026-12-06T05:55:52.857902+00:00",
+  "sourceIsImmutable09": true,
+  "inputArchiveSha256": "6a9f5af7c24582493a12a2d01aed029a445a190fa52ff3a88ec85b8a5b1f8b27",
+  "files": [
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/curriculum.json",
+      "destination": "evidence/iteration-10/curriculum/baseline-curriculum.json",
+      "bytes": 746432,
+      "sha256": "90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80",
+      "action": "created"
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/theorems.json",
+      "destination": "evidence/iteration-10/curriculum/baseline-theorems.json",
+      "bytes": 997549,
+      "sha256": "ad19756a1bb7def34bd700f8e525f6284fa4f917e87305e9aef662decae71759",
+      "action": "created"
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/sources.json",
+      "destination": "evidence/iteration-10/curriculum/baseline-sources.json",
+      "bytes": 59893,
+      "sha256": "aeb2874c8a5241617432d651ba118da9bbca16c5631e33a6fbd1159c812f0edb",
+      "action": "created"
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/textbook-figures.json",
+      "destination": "evidence/iteration-10/curriculum/baseline-textbook-figures.json",
+      "bytes": 56132,
+      "sha256": "ad3b0a056f3111499ccf476a4433333207be3601995aa9e1b44fb14728ed5439",
+      "action": "created"
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/lean-audit.json",
+      "destination": "evidence/iteration-10/lean/baseline-audit.json",
+      "bytes": 3111359,
+      "sha256": "31a826391fdf8cd3cb3ff4ec2e889c4b26cd664bbc47f1c0e76fb4b83f3a7a6f",
+      "action": "created"
+    },
+    {
+      "source": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/data/knowledge/course-study.json",
+      "destination": "evidence/iteration-10/curriculum/baseline-course-study.json",
+      "bytes": 106758,
+      "sha256": "74676d35994ca3d67e90475bb59d35ea5e08292d09fc185a61a05e2fe73e5736",
+      "action": "created",
+      "recordedUtc": "2026-12-06T06:06:38.199134+00:00"
+    }
+  ],
+  "updatedUtc": "2026-12-06T06:06:38.199134+00:00"
+}

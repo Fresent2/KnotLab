@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/reading-release.spec.ts --reporter=line
+
+[WebServer] (node:155) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 7 tests using 1 worker
+
+(node:206) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/7] tests/e2e/reading-release.spec.ts:10:25 › reads the complete read-diagram example, checks an exercise, loads its input and returns from practice
+[2/7] tests/e2e/reading-release.spec.ts:10:25 › reads the complete state-sum example, checks an exercise, loads its input and returns from practice
+[3/7] tests/e2e/reading-release.spec.ts:10:25 › reads the complete jones-normalize example, checks an exercise, loads its input and returns from practice
+[4/7] tests/e2e/reading-release.spec.ts:10:25 › reads the complete alex-minor example, checks an exercise, loads its input and returns from practice
+[5/7] tests/e2e/reading-release.spec.ts:38:1 › preserves source filters through page history and returns to the real geometry home
+[6/7] tests/e2e/reading-release.spec.ts:64:1 › resets another lesson’s exercise disclosures and scrolls its title into view
+[7/7] tests/e2e/reading-release.spec.ts:77:1 › moves keyboard focus with the mobile library and inspector instead of losing it to the page body
+  7 passed (13.8s)

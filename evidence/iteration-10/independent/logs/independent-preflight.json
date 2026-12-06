@@ -1,0 +1,110 @@
+{
+  "candidate": "01",
+  "startedUtc": "2026-12-06T06:42:53.051184+00:00",
+  "archive": "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-candidate-01.zip",
+  "independentRoot": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+  "commands": [
+    {
+      "label": "verify-candidate-zip",
+      "argv": [
+        "python3",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/verify-archive.py",
+        "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-candidate-01.zip",
+        "--expected-sha256",
+        "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:42:53.325455+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/verify-candidate-zip.log",
+      "exitCode": 0,
+      "seconds": 2.317,
+      "endedUtc": "2026-12-06T06:42:55.643042+00:00"
+    },
+    {
+      "label": "verify-untouched-extract",
+      "argv": [
+        "python3",
+        "scripts/verify-archive.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:42:58.861762+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/verify-untouched-extract.log",
+      "exitCode": 0,
+      "seconds": 1.115,
+      "endedUtc": "2026-12-06T06:42:59.977515+00:00"
+    },
+    {
+      "label": "freeze-before-build",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:42:59.977877+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/freeze-before-build.log",
+      "exitCode": 0,
+      "seconds": 0.208,
+      "endedUtc": "2026-12-06T06:43:00.186767+00:00"
+    },
+    {
+      "label": "full-independent-build",
+      "argv": [
+        "python3",
+        "scripts/run-release-gates.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+        "--logs",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs",
+        "--mode",
+        "build",
+        "--dependency-cache",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/formalization/.lake/packages",
+        "--cache-copy",
+        "hardlink",
+        "--chromium",
+        "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:43:00.188116+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/full-independent-build.log",
+      "exitCode": 0,
+      "seconds": 273.843,
+      "endedUtc": "2026-12-06T06:47:34.031425+00:00"
+    },
+    {
+      "label": "freeze-after-all-build-checks",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration10-independent-candidate01/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:47:34.048990+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/independent/logs/freeze-after-all-build-checks.log",
+      "exitCode": 0,
+      "seconds": 0.169,
+      "endedUtc": "2026-12-06T06:47:34.218229+00:00"
+    }
+  ],
+  "passed": true,
+  "measuredArchive": {
+    "bytes": 345694592,
+    "sha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084"
+  },
+  "extraction": {
+    "startedWithAbsentParent": true,
+    "seconds": 3.216,
+    "payloadFiles": 6311,
+    "endedUtc": "2026-12-06T06:42:58.861349+00:00"
+  },
+  "freezeSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "artifactAbsence": {
+    "node_modules": true,
+    "formalization/.lake/build": true,
+    "formalization/.lake/packages": true
+  },
+  "preflightPassed": true,
+  "preflightEndedUtc": "2026-12-06T06:43:00.187622+00:00",
+  "endedUtc": "2026-12-06T06:47:34.218675+00:00"
+}

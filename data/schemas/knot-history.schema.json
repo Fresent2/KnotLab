@@ -1,0 +1,377 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://knotlab.local/schema/knot-history/v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "iteration",
+    "title",
+    "introduction",
+    "readingGuide",
+    "kindLabels",
+    "eras",
+    "milestones",
+    "relations",
+    "comparisonQuestions"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "iteration": {
+      "const": "10"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "introduction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "readingGuide": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "kindLabels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "historical-motivation",
+        "representation",
+        "computation",
+        "normalization",
+        "theorem-application",
+        "limitation"
+      ],
+      "properties": {
+        "historical-motivation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "computation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "theorem-application": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitation": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "eras": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "question"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "origins",
+              "topological-language",
+              "polynomial-routes",
+              "comparison-limits"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "milestones": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "year",
+          "yearLabel",
+          "eraId",
+          "title",
+          "question",
+          "contribution",
+          "explanation",
+          "boundary",
+          "citations",
+          "lessonIds",
+          "nodeIds",
+          "theoremIds",
+          "activity",
+          "figureIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][-a-z0-9]*$"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1600,
+            "maximum": 2200
+          },
+          "yearLabel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eraId": {
+            "enum": [
+              "origins",
+              "topological-language",
+              "polynomial-routes",
+              "comparison-limits"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contribution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "explanation": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "boundary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "citations": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sourceId",
+                "locator",
+                "url",
+                "readScope"
+              ],
+              "properties": {
+                "sourceId": {
+                  "type": "string",
+                  "pattern": "^[a-z][-a-z0-9]*$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://"
+                },
+                "readScope": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "supports": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "lessonIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][-a-z0-9]*$"
+            }
+          },
+          "nodeIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][-a-z0-9]*$"
+            }
+          },
+          "theoremIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][-a-z0-9]*$"
+            }
+          },
+          "activity": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "question",
+              "hint",
+              "answer",
+              "experimentEntry",
+              "experimentLabel"
+            ],
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hint": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "experimentEntry": {
+                "type": "string",
+                "minLength": 1
+              },
+              "experimentLabel": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "figureIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][-a-z0-9]*$"
+            }
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "from",
+          "to",
+          "kind",
+          "label",
+          "meaning",
+          "boundary",
+          "sourceIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][-a-z0-9]*$"
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^[a-z][-a-z0-9]*$"
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^[a-z][-a-z0-9]*$"
+          },
+          "kind": {
+            "enum": [
+              "historical-motivation",
+              "representation",
+              "computation",
+              "normalization",
+              "theorem-application",
+              "limitation"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "boundary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][-a-z0-9]*$"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "comparisonQuestions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "question",
+          "hint",
+          "answer"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][-a-z0-9]*$"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1
+          },
+          "answer": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

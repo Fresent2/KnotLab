@@ -1,0 +1,7 @@
+{
+  "files": 185,
+  "differences": 0,
+  "passed": true,
+  "sourceCommit": "85632c1a96e2ee11acb97aca936de70f9379d7cc",
+  "scope": "Exact comparison of frozen production dist and private-site static mirror"
+}

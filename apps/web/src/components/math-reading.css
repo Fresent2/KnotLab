@@ -1,0 +1,16 @@
+/* Long formulae have their own horizontal scroll; the document keeps its native
+   vertical scroll. No fixed-height equation cards or nested vertical panes. */
+.math { max-width: 100%; }
+.math-inline { display: inline-block; line-height: 1.2; vertical-align: middle; overflow-x: auto; overflow-y: hidden; padding-block: .08em; }
+.math-block { min-width: 0; max-width: 100%; padding-block: .18rem; overflow-x: auto; overflow-y: hidden; }
+.math-block .katex-display { width: max-content; min-width: 100%; margin-block: .7rem; }
+.reader-document .math-inline > .katex, .proof-article .math-inline > .katex,
+.proof-record .math-inline > .katex { font-size: 1.05em; }
+.reader-document p, .proof-article p, .proof-article li { overflow-wrap: break-word; }
+.reader-document code, .proof-article p code, .proof-article li code { font-size: .86em; }
+.proof-article .proof-strategy { line-height: 1.9; }
+.proof-article .proof-step > div { min-width: 0; }
+@media (max-width: 600px) {
+  .reader-document .math-block > .katex-display, .proof-article .math-block > .katex-display { font-size: .96em; }
+  .reader-document .math-inline, .proof-article .math-inline { max-width: 100%; }
+}

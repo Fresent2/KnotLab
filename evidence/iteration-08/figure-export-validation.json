@@ -1,0 +1,82 @@
+{
+  "commands": [
+    {
+      "command": "node scripts/export-invariant-figures.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node scripts/export-invariant-figures.mjs --check",
+      "exitCode": 0
+    },
+    {
+      "command": "python3 evidence/iteration-08/lean/check-route-math.py",
+      "exitCode": 0,
+      "finiteChecks": 13
+    }
+  ],
+  "exportedComponent": "apps/web/src/components/InvariantRoutes.tsx#KauffmanLocalFigure",
+  "noComponentChanges": true,
+  "separateGeometryImplementation": false,
+  "httpListener": false,
+  "hmr": false,
+  "catalog": "data/knowledge/iteration-08/figure-catalog.json",
+  "catalogSha256": "05865c3a355d51aba9ee1159655abb4aab7041949b5fc68ff51317975bd35009",
+  "figures": [
+    {
+      "id": "kauffman-local-over02",
+      "path": "apps/web/public/figures/iteration-08/kauffman-local-over02.svg",
+      "sha256": "4237ca0825493271476eff5432970e123afd46ac34463d0b368981c729773708",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": false,
+      "closedComponents": 1
+    },
+    {
+      "id": "kauffman-local-over13",
+      "path": "apps/web/public/figures/iteration-08/kauffman-local-over13.svg",
+      "sha256": "9085e481ec45af9f7893c8c54bf2b978bec6db71c2efc2137bdaa43f1a9bf2c9",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": false,
+      "closedComponents": 1
+    },
+    {
+      "id": "kauffman-local-zero",
+      "path": "apps/web/public/figures/iteration-08/kauffman-local-zero.svg",
+      "sha256": "18f673f43d3c9231933916adf065915a21d0d8dbbb05e319dd9ede28fa89e41e",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": false,
+      "closedComponents": 1
+    },
+    {
+      "id": "kauffman-local-infinity",
+      "path": "apps/web/public/figures/iteration-08/kauffman-local-infinity.svg",
+      "sha256": "c4ef403c7bcf2856841e064e119e231efe06bbe750788a7300824c0859ba3428",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": false,
+      "closedComponents": 2
+    },
+    {
+      "id": "kauffman-curl-positive",
+      "path": "apps/web/public/figures/iteration-08/kauffman-curl-positive.svg",
+      "sha256": "be45cd9a15b29681fc0ee4ca55bc741128eee65c961c26d3f5d1b432cd4ebb84",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": true,
+      "closedComponents": 1
+    },
+    {
+      "id": "kauffman-curl-negative",
+      "path": "apps/web/public/figures/iteration-08/kauffman-curl-negative.svg",
+      "sha256": "ed91528f32d57c8181fe3413314e6de864bb71b4acdce37542b4abd76bac0c41",
+      "xmlValid": true,
+      "markerReferencesResolved": true,
+      "oriented": true,
+      "closedComponents": 1
+    }
+  ],
+  "browserResourceValidation": "Not performed by the proof agent; root agent owns final browser validation.",
+  "humanReviewers": 0
+}

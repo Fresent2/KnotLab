@@ -1,0 +1,11 @@
+{
+  "recordedUtc": "2026-12-06T07:02:52.740465+00:00",
+  "documents": [
+    "docs/iteration-10/VALIDATION.md",
+    "docs/iteration-10/INDEPENDENT-UNPACK.md",
+    "docs/iteration-10/HOSTING.md"
+  ],
+  "localTargetsChecked": 45,
+  "missing": [],
+  "passed": true
+}

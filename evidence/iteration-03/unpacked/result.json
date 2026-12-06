@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "root": "<WORKSPACE>/verification/KnotLab-Iteration-03",
+  "candidateSha256": "28e17bbf23eb9413aa13313a6584ca467dcf4192b71ef24cc6ee34d1c252959e",
+  "candidateBytes": 49274634,
+  "manifestFiles": 979,
+  "freshNodeModules": true,
+  "leanCacheProvided": false,
+  "freshLeanBuild": false,
+  "startedAt": "2026-12-04T06:35:02.593882+00:00",
+  "steps": [
+    {
+      "name": "freeze-before",
+      "command": [
+        "python",
+        "scripts/check-release-freeze.py"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.14,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/freeze-before.log"
+    },
+    {
+      "name": "node-version",
+      "command": [
+        "node",
+        "--version"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.021,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/node-version.log"
+    },
+    {
+      "name": "npm-version",
+      "command": [
+        "npm",
+        "--version"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.266,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/npm-version.log"
+    },
+    {
+      "name": "npm-ci",
+      "command": [
+        "npm",
+        "ci"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 6.804,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/npm-ci.log"
+    },
+    {
+      "name": "unit",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 3.664,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/unit.log"
+    },
+    {
+      "name": "data-export",
+      "command": [
+        "npm",
+        "run",
+        "data:export"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.71,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/data-export.log"
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 13.049,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/build.log"
+    },
+    {
+      "name": "freeze-after-build",
+      "command": [
+        "python",
+        "scripts/check-release-freeze.py"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.071,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/freeze-after-build.log"
+    },
+    {
+      "name": "static",
+      "command": [
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--reporter=line,json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 30.269,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/static.log"
+    },
+    {
+      "name": "representative-e2e",
+      "command": [
+        "npm",
+        "exec",
+        "--",
+        "playwright",
+        "test",
+        "tests/e2e/academy.spec.ts",
+        "tests/e2e/surgery.spec.ts",
+        "tests/e2e/reader-scroll.spec.ts",
+        "tests/e2e/surgery-worker.spec.ts",
+        "tests/e2e/wirtinger.spec.ts",
+        "--reporter=line,json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 79.461,
+      "log": "<PROJECT_ROOT>/evidence/iteration-03/unpacked/representative.log"
+    }
+  ],
+  "nodeVersion": "v24.22.3",
+  "npmVersion": "11.13.0",
+  "unitTests": {
+    "passed": 102,
+    "total": 102
+  },
+  "freezeAfterBuild": {
+    "checkedAt": "2026-12-04T06:35:27.290953+00:00",
+    "groups": {
+      "runtime": {
+        "checkedFiles": 163
+      },
+      "dist": {
+        "checkedFiles": 99
+      }
+    },
+    "failures": [],
+    "passed": true
+  },
+  "staticStats": {
+    "startTime": "2026-12-04T06:35:28.558Z",
+    "duration": 29004.314000000002,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "completedAt": "2026-12-04T06:37:56.598214+00:00",
+  "representativeStartedAt": "2026-12-04T06:36:37.041013+00:00",
+  "representativeStats": {
+    "startTime": "2026-12-04T06:36:38.847Z",
+    "duration": 77611.44799999999,
+    "expected": 38,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "representativeCountsByFile": {
+    "academy.spec.ts": 12,
+    "reader-scroll.spec.ts": 11,
+    "surgery-worker.spec.ts": 3,
+    "surgery.spec.ts": 9,
+    "wirtinger.spec.ts": 3
+  },
+  "sourceAndBuildScope": "Fresh extraction and npm ci, 102 unit tests, data export, production build, 163 runtime and 99 dist freeze identities, 10 ordinary-static and 38 representative production-preview browser tests. Lean toolchain/cache/checker not copied, installed or rebuilt in the extraction.",
+  "formalLakeAbsentAfterTests": true,
+  "finalDistIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033",
+  "candidateSha256AfterTests": "28e17bbf23eb9413aa13313a6584ca467dcf4192b71ef24cc6ee34d1c252959e"
+}

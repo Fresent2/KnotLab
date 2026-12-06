@@ -1,0 +1,120 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ❯ tests/unit/knowledge.test.ts (6 tests | 4 failed) 272ms
+   ❯ published course and evidence contracts (6)
+     × keeps the original 24 lesson links stable and safely rejects malformed links 12ms
+     × every cited work is actually read and catalog page links match rendered citations 23ms
+     × every rendered formula and math panel parses, including inline formulas in the new prose 220ms
+     × worked-example art uses the same supported vocabulary as knowledge figures 4ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > keeps the original 24 lesson links stable and safely rejects malformed links
+AssertionError: expected [ 'read-diagram', …(26) ] to deeply equal [ 'read-diagram', …(23) ]
+
+- Expected
++ Received
+
+@@ -15,10 +15,13 @@
+    "writhe-sum",
+    "curl-correction",
+    "jones-normalize",
+    "jones-variable",
+    "mirror-jones",
++   "fox-calculus",
++   "alexander-module",
++   "fox-alexander-matrix",
+    "cut-braid",
+    "generator-block",
+    "row-column",
+    "burau-product",
+    "alex-minor",
+
+ ❯ tests/unit/knowledge.test.ts:37:166
+     35|
+     36|   test('keeps the original 24 lesson links stable and safely rejects m…
+     37|     expect(curriculum.filter(chapter => ['basics','bracket','jones','a…
+       |                                                                                                                                                                      ^
+     38|       'read-diagram', 'follow-components', 'crossing-arrows', 'local-m…
+     39|       'four-ports', 'ab-smoothing', 'whole-state', 'loop-weight', 'sta…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every cited work is actually read and catalog page links match rendered citations
+AssertionError: roberts-knotes-2015: expected [ 'abelianization-h-one', …(13) ] to deeply equal [ 'abelianization-h-one', …(11) ]
+
+- Expected
++ Received
+
+@@ -1,9 +1,11 @@
+  [
+    "abelianization-h-one",
++   "alexander-cofactor-theorem",
+    "crossing-sign-reversal",
+    "curl-normalization",
++   "group-presentation",
+    "knot-link-components",
+    "pd-relabeling",
+    "projection-degeneracy",
+    "smoothing-circle-change",
+    "state-expansion-order",
+
+ ❯ tests/unit/knowledge.test.ts:73:69
+     71|     for (const source of sources) {
+     72|       expect([...expected.get(source.id)!.lessons].sort(), source.id).…
+     73|       expect([...expected.get(source.id)!.nodes].sort(), source.id).to…
+       |                                                                     ^
+     74|     }
+     75|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > every rendered formula and math panel parses, including inline formulas in the new prose
+AssertionError: expected [ { …(3) } ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   {
++     "error": "ParseError: KaTeX parse error: LaTeX-incompatible input and strict mode is set to 'error': Unicode text character \"约\" used in math mode [unicodeTextInMathMode] at position 8: F(S)=\\{约̲化字\\},\\quad u\\cd…",
++     "path": "published.curriculum[0].lessons[0].formula",
++     "tex": "F(S)=\\{约化字\\},\\quad u\\cdot v=R(uv)",
++   },
++ ]
+
+ ❯ tests/unit/knowledge.test.ts:112:22
+    110|       catch (error) { return [{ path, tex, error: String(error) }]; }
+    111|     });
+    112|     expect(failures).toEqual([]);
+       |                      ^
+    113|   });
+    114|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  tests/unit/knowledge.test.ts > published course and evidence contracts > worked-example art uses the same supported vocabulary as knowledge figures
+TypeError: Cannot read properties of undefined (reading 'panels')
+ ❯ tests/unit/knowledge.test.ts:121:110
+    119|     }
+    120|     const invalid = structuredClone(curriculum);
+    121|     invalid.flatMap(chapter => chapter.lessons).find(lesson => lesson.…
+       |                                                                                                              ^
+    122|     expect(validateCourse(invalid)).toBe(false);
+    123|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  1 failed | 12 passed (13)
+      Tests  4 failed | 172 passed (176)
+   Start at  19:40:44
+   Duration  3.22s (tests 75%, import 13%, transform 11%, worker 1%)
+

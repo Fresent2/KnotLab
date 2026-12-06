@@ -1,0 +1,1517 @@
+{
+  "based-loops": {
+    "aliases": [
+      "基点",
+      "闭路",
+      "路径同伦",
+      "环境同痕",
+      "homotopy",
+      "isotopy"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "固定端点",
+          "math",
+          "\\alpha(0)=\\alpha(1)=x_0"
+        ],
+        [
+          "同伦参数",
+          "math",
+          "F(s,0)=\\alpha(s),\\ F(s,1)=\\beta(s)"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "先分清三种“变形”",
+        "text": "基点闭路是连续映射 α:[0,1]→X，满足 α(0)=α(1)=x₀。路径同伦要求变形全过程固定两个端点，却允许闭路穿过自身；它始终不能穿过被排除的纽结 K。结的同痕要求每一时刻仍是嵌入圆；环境同痕进一步由整个环境空间的一族同胚推动。单个同胚只描述两空间的对应，不自动给出连接它与恒等映射的变形。因此，把三叶结当作 S³ 中的普通闭路缩成一点，不能证明它作为嵌入圆是平凡结。",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          }
+        ]
+      },
+      {
+        "title": "基本群把可拼接的闭路变成代数",
+        "text": "π₁(X,x₀) 的元素是固定基点的闭路同伦类；乘法先走第一条路再走第二条路，逆元倒着走，单位是常值路。改变走路速度给出结合律所需的重参数同伦。基点沿一条路径移动时会产生同构；不同选择可能相差内自同构，所以写具体经纬线字时仍须固定通往基点的路径。",
+        "formula": "\\pi_1(X,x_0)=\\{\\text{based loops}\\}/\\simeq",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "先确定闭路允许经过哪些点，才能判断一条经线是否可缩；这也是研究补空间而非只研究绳子本身的起点。",
+      "example": "三叶结作为 S³ 中的普通闭路可缩，但经线在 S³∖K 中具有非零链接数，不能跨过 K 缩成一点。",
+      "entry": "van-kampen"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+        "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+      }
+    ],
+    "proofScope": "定义与基本群公理的几何说明；完整群公理构造与拓扑同伦理论采用 Hatcher，未声称已由本轮 Lean 建模。"
+  },
+  "van-kampen": {
+    "aliases": [
+      "van Kampen",
+      "范坎彭",
+      "自由积",
+      "正规闭包"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "先有两部分",
+          "math",
+          "\\pi_1(U)*\\pi_1(V)"
+        ],
+        [
+          "再识别交集",
+          "math",
+          "i_U(w)=i_V(w)"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "van Kampen：粘合带来哪些关系",
+        "text": "设 X=U∪V，U、V 是道路连通开集，U∩V 也道路连通，且基点 x₀ 位于交集中。令 $i_U$、$i_V$ 是从交集到两部分的包含诱导映射，则 π₁(X,x₀) 是 π₁(U)*π₁(V) 对所有 $i_U(w)i_V(w)^{-1}$ 的正规闭包取商。用带边界的流形粘合时先加领圈，使闭块可替换成满足这些假设的开邻域。",
+        "formula": "\\pi_1(X)\\cong\\frac{\\pi_1(U)*\\pi_1(V)}{\\langle\\!\\langle i_U(w)i_V(w)^{-1}:w\\in\\pi_1(U\\cap V)\\rangle\\!\\rangle}",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          }
+        ]
+      },
+      {
+        "title": "证明机制：为什么是正规闭包",
+        "text": "证明思路分两步。把任意闭路的参数区间细分到每段落在 U 或 V 中，再用交集内的路径把分段端点接回基点，便得到来自两部分的群元素之积，说明满射。若该积在 X 中零同伦，把同伦方形细分成小格，使每格落入 U 或 V。相邻格共享的边相消；改变所属部分时，只增加交集在两侧的像相等这一关系。通往基点的连接路径让这些关系以共轭形式出现，故核恰是正规闭包。这里解释了完整证明的机制；细分存在性与各次消去的严格组织采用 Hatcher 的原证明，不把这一段标成 Lean 中的拓扑定理。",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          }
+        ]
+      },
+      {
+        "title": "环面：一个交换子关系足够",
+        "text": "正方形先粘起四个顶点和两对边，得到含 μ、λ 两圈的楔和，其基本群是自由群 F(μ,λ)。再贴上正方形内部这个二维胞腔；沿边界走一周读到 μλμ⁻¹λ⁻¹，于是添加 μλ=λμ。任意字可整理为 μᵐλⁿ。分别投影到两个圆，绕数给出 (m,n)，所以这种整理不会把不同整数对误认；这给出与 ℤ² 的互逆映射。 下方 Lean 只验证“交换子为单位”等价于“两个给定元素交换”的群论步骤；正方形的拓扑粘合与绕数识别仍在正文另行论证。",
+        "formula": "\\pi_1(T^2)=\\langle\\mu,\\lambda\\mid\\mu\\lambda\\mu^{-1}\\lambda^{-1}=1\\rangle\\cong\\mathbb Z^2",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+            "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "边界上的同一条闭路从两边看必须相同；这个原则把拓扑粘合转为精确群关系。",
+      "example": "正方形内部沿交换子附加后，两个自由生成元变成可交换生成元，得到环面群 ℤ²。",
+      "entry": "surgery-group"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+        "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+      },
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+        "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+      }
+    ],
+    "proofScope": "本条给出精确假设与细分证明机制，完整拓扑证明按 Hatcher Theorem 1.20；没有把后续 Lean 群恒等式标成 van Kampen 的形式化。"
+  },
+  "abelianization-h-one": {
+    "aliases": [
+      "交换化",
+      "Hurewicz",
+      "第一同调",
+      "H1",
+      "commutator"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "非交换闭路",
+          "math",
+          "G=\\pi_1(X)"
+        ],
+        [
+          "消去交换子",
+          "math",
+          "G^{\\mathrm{ab}}=G/[G,G]"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "交换化是带有泛性质的商群",
+        "text": "对群 G，交换子子群 [G,G] 由所有 aba⁻¹b⁻¹ 生成，且在共轭下保持不变，因此是正规子群。定义 Gᵃᵇ=G/[G,G]。若 f:G→A 是到交换群的同态，每个交换子的像都为单位，于是 f 唯一经由商映射分解。这说明交换化是强制交换后保留尽量多信息的构造。",
+        "formula": "G^{\\mathrm{ab}}=G/[G,G],\\qquad \\mathrm{Hom}(G,A)\\cong\\mathrm{Hom}(G^{\\mathrm{ab}},A)",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+            "supports": "路径连通空间的一阶同调是基本群的交换化"
+          }
+        ]
+      },
+      {
+        "title": "第一维 Hurewicz 定理",
+        "text": "若 X 道路连通，把基点闭路看成奇异一维循环，得到自然同态 h:π₁(X,x₀)→H₁(X;ℤ)。它满射，核恰为交换子子群，所以 H₁(X;ℤ)≅π₁(X,x₀)ᵃᵇ。道路连通条件用于把分散在不同位置的循环接到同一个基点；本课始终用整数系数。",
+        "formula": "H_1(X;\\mathbb Z)\\cong\\pi_1(X,x_0)^{\\mathrm{ab}}",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+            "supports": "路径连通空间的一阶同调是基本群的交换化"
+          }
+        ]
+      },
+      {
+        "title": "证明机制：闭路怎样变成链",
+        "text": "路径同伦的方形可剖成两个三角形，说明同伦闭路相差一个二维边界；一个三角形又说明拼接 fg 与链和 f+g 同调，所以 h 定义良好且是同态。任意一维循环可把首尾相接的边接成闭路，再选通往基点的路径，得到满射。交换子在交换的同调群里显然为零。反向包含需要把一个边界二维链的三角形边配对，并把各顶点接到基点；每个三角形的边界关系在交换化中为零，从而原闭路在 Gᵃᵇ 中也为零。最后这一链级构造的严密版本见 Hatcher pp.166–167；本项目不宣称它已经整体形式化。",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+            "supports": "路径连通空间的一阶同调是基本群的交换化"
+          }
+        ]
+      },
+      {
+        "title": "从关系字到整数矩阵",
+        "text": "设 G=⟨g₁,…,gₙ|r₁,…,rₘ⟩。交换化后，rᵢ 只留下每个生成元的总指数；若把这 n 个整数作为矩阵的一列，则 Gᵃᵇ≅ℤⁿ/im A。理由是自由群的交换化为 ℤⁿ，而正规闭包中的共轭在交换群中不改变关系向量。只看矩阵的实数秩会漏掉有限挠群；需要整数初等变换或 Smith 标准形。",
+        "formula": "G^{\\mathrm{ab}}\\cong\\mathbb Z^n/A\\mathbb Z^m",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+            "supports": "路径连通空间的一阶同调是基本群的交换化"
+          },
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.3，Exercises 8.3.15–8.3.16，p.124",
+            "supports": "表示的交换化和到交换群的同态"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "群关系在交换化后变成整数指数关系；这一过程保留环绕次数，却会丢失非交换的路径次序。",
+      "example": "环面 H₁=ℤ²；三叶结外部与平凡结外部的 H₁ 都为 ℤ，但基本群不同。",
+      "entry": "trefoil-abelianization"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      }
+    ],
+    "proofScope": "第一维 Hurewicz 的拓扑证明使用有定位的链级证明思路；本轮 Lean 验证的是由它引出的具体代数表示商，不是本定理本身。"
+  },
+  "torus-boundary": {
+    "aliases": [
+      "环面",
+      "实心环面",
+      "torus",
+      "solid torus"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "边界两方向",
+          "math",
+          "\\pi_1(T^2)=\\langle\\mu,\\lambda\\mid[\\mu,\\lambda]=1\\rangle"
+        ],
+        [
+          "进入内部",
+          "math",
+          "\\mu\\mapsto0,\\quad\\lambda\\mapsto1"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "环面：一个交换子关系足够",
+        "text": "正方形先粘起四个顶点和两对边，得到含 μ、λ 两圈的楔和，其基本群是自由群 F(μ,λ)。再贴上正方形内部这个二维胞腔；沿边界走一周读到 μλμ⁻¹λ⁻¹，于是添加 μλ=λμ。任意字可整理为 μᵐλⁿ。分别投影到两个圆，绕数给出 (m,n)，所以这种整理不会把不同整数对误认；这给出与 ℤ² 的互逆映射。 下方 Lean 只验证“交换子为单位”等价于“两个给定元素交换”的群论步骤；正方形的拓扑粘合与绕数识别仍在正文另行论证。",
+        "formula": "\\pi_1(T^2)=\\langle\\mu,\\lambda\\mid\\mu\\lambda\\mu^{-1}\\lambda^{-1}=1\\rangle\\cong\\mathbb Z^2",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+            "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+          }
+        ]
+      },
+      {
+        "title": "实心环面：把一个方向填成圆盘",
+        "text": "D²×S¹ 可由 (z,u)↦((1−t)z,u) 形变收缩到 {0}×S¹。边界上的 ∂D²×{u₀} 是经线，它在实心环面内界定一个圆盘，因此基本群中为单位；{z₀}×S¹ 的纬向曲线保留为生成元。这不是说一条经线在所有“外部”里都可缩：本课说的是它所包围的这个实心环面，纽结外部是另一块空间。",
+        "formula": "\\pi_1(D^2\\times S^1)\\cong\\mathbb Z,\\qquad [\\mu]\\mapsto0,\\quad[\\lambda]\\mapsto1",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+            "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "Dehn 填充的全部参数都记录在二维边界上；必须区别边界的两方向和内部只剩的一方向。",
+      "example": "在普通实心环面中 μ 被杀死；若这个实心环面是平凡结外部，其自身经线对应原结的首选 λ。",
+      "entry": "meridian-longitude"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，Example 1.13，p.34；§1.2，Proposition 1.26，p.50",
+        "supports": "环面基本群与附加二维胞腔所杀死的正规闭包"
+      },
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.4，pp.17–18",
+        "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+      }
+    ],
+    "proofScope": "从平方胞腔的群表示与显式形变收缩推导；拓扑事实依 Hatcher，未由整数坐标代码代替。"
+  },
+  "knot-exterior": {
+    "aliases": [
+      "外部",
+      "补空间",
+      "管状邻域",
+      "exterior",
+      "complement"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "取掉邻域内部",
+          "math",
+          "S^3=E(K)\\cup N(K)"
+        ],
+        [
+          "保留公共边界",
+          "math",
+          "E(K)\\cap N(K)=\\partial N(K)\\cong T^2"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "对象：一条结、一个邻域和一个外部",
+        "text": "本课假设 K 是 S³ 中的定向光滑结，或等价地采用有管状邻域的驯结。取闭管状邻域 N(K)≅S¹×D²，其核心为 S¹×{0}。定义紧外部 E(K)=S³∖int N(K)，它的边界是 S¹×S¹。补空间 S³∖K 非紧，但可把穿孔的法向圆盘径向推出到其边界，从而形变收缩到 E(K)；两者有同样的基本群与同调。示意实验显示抽象法向坐标，不计算任意结的零标架曲线。",
+        "formula": "E(K)=S^3\\setminus\\operatorname{int}N(K),\\qquad\\partial E(K)\\cong T^2",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          }
+        ]
+      },
+      {
+        "title": "平凡结的外部：两个实心环面互换角色",
+        "text": "平凡结的 E(U) 本身是实心环面。K 的首选纬线 λ 在外部界定圆盘，K 的经线 μ 却沿外部的核心方向走一周。所以“经线界定圆盘”必须注明是 N(K) 的经线还是 E(U) 自身的经线。后面的零手术把新实心环面的经线接到 λ，正是把两个实心环面的经线对接。",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          },
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，Examples 2.5–2.6，pp.18–19",
+            "supports": "本课程透镜空间命名和 ±1 平凡结手术"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "保留一个真正可粘合的边界环面，才能把研究补空间的群与 Dehn 填充接起来。",
+      "example": "平凡结的外部仍为实心环面；三叶结的外部虽然同样边界为 T²，却有不同的基本群。",
+      "entry": "meridian-longitude"
+    },
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+        "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+      },
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.1–1.1.3，pp.1–3",
+        "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+      }
+    ],
+    "proofScope": "管状邻域存在与径向收缩是经典拓扑输入；实验是准确的抽象边界示意，不构造任意多面体补空间的三角剖分。"
+  },
+  "meridian-longitude": {
+    "aliases": [
+      "经线",
+      "纬线",
+      "零标架",
+      "meridian",
+      "longitude",
+      "preferred longitude"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "经线可检测",
+          "math",
+          "\\operatorname{lk}(\\mu,K)=1"
+        ],
+        [
+          "首选纬线消失",
+          "math",
+          "\\operatorname{lk}(\\lambda,K)=0,\\quad i_*[\\lambda]=0"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "经线与首选纬线的精确定义",
+        "text": "经线 μ 是 ∂N(K) 上在 N(K) 中界定法向圆盘的曲线，定向使 lk(μ,K)=+1。先取任意沿核心方向一周的纬线 λ₀；另一个这样的纬线可写为 λ₀+kμ。首选纬线 λ 额外要求 lk(λ,K)=0，等价于它在 E(K) 的第一同调中为零。可以将一张 Seifert 曲面与小邻域相交，得到这条边界曲线。为避免边界诱导定向反号混淆，本课程用 ∂N(K) 的固定经纬坐标记录 pμ+qλ。",
+        "formula": "\\operatorname{lk}(\\mu,K)=1,\\qquad\\operatorname{lk}(\\lambda,K)=0",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          },
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          }
+        ]
+      },
+      {
+        "title": "定理：外部一阶同调及边界映射",
+        "text": "对于上述单分支结，H₁(E(K);ℤ) 为无限循环群，由经线像生成。边界同调映射在首选基下为 (a,b)↦a；核恰为 ℤ[λ]。这里 λ 在同调中为零，绝不意味着它在基本群中必为单位。",
+        "formula": "H_1(E(K))\\cong\\mathbb Z\\langle[\\mu]\\rangle,\\qquad i_*(a[\\mu]+b[\\lambda])=a[\\mu]",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          },
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          }
+        ]
+      },
+      {
+        "title": "完整推导：从 Mayer–Vietoris 到经线生成元",
+        "text": "给 E 与 N 加领圈后应用 Mayer–Vietoris。因为 H₂(S³)=H₁(S³)=0，得到 H₁(T²)→H₁(E)⊕H₁(N) 是同构。H₁(N)=ℤ；μ 进入 N 的像为零，任意 λ₀ 进入 N 的像是生成元。于是该同构把第二分量的核 ℤμ 同构到 H₁(E)⊕0，故 μ 生成 H₁(E) 且无限阶。写 $i_E(\\lambda_0)=k i_E(\\mu)$，则 λ=λ₀−kμ 的像为零。任何其他与 μ 配成同样定向基的纬线都形如 λ+nμ；要继续映到零只能 n=0。这同时证明首选纬线的存在和唯一性（固定定向后）。",
+        "formula": "0\\longrightarrow H_1(T^2)\\xrightarrow{(i_E,-i_N)}H_1(E)\\oplus\\mathbb Z\\longrightarrow0",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.2，Mayer–Vietoris 序列，pp.149–152",
+            "supports": "把粘合的拓扑问题转成同调正合序列"
+          },
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          }
+        ]
+      },
+      {
+        "title": "为什么 Seifert 曲面给出零同调的纬线",
+        "text": "设 F⊂S³ 是以 K 为边界的定向 Seifert 曲面。取足够小的 N(K)，删去 F 在邻域内的领圈，得到 E(K) 内的定向曲面，其边界是 ∂N(K) 上的一条纬向曲线。因此这条曲线是 E 中二维链的边界，第一同调类为零；由刚才的唯一性，它就是首选纬线。曲面有正亏格时，这并没有给出边界曲线的填充圆盘，所以不能推出基本群中为单位。",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.2，Definition 11.3.3、Proposition 11.3.4，pp.355–356",
+            "supports": "Seifert 曲面与首选纬线"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "边界的二维整数坐标进入外部后只保留经向坐标，正是单结手术同调只看分子 p 的原因。",
+      "example": "若候选纬线 λ₀ 的链接数为 3，则 λ=λ₀−3μ 是首选纬线。λ 同调为零不意味着其基本群元素为单位。",
+      "entry": "surgery-homology"
+    },
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+        "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+      },
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.1–1.1.3，pp.1–3",
+        "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+      },
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.2，Mayer–Vietoris 序列，pp.149–152",
+        "supports": "把粘合的拓扑问题转成同调正合序列"
+      }
+    ],
+    "proofScope": "Mayer–Vietoris 前提下的整数映射和唯一性推导完整；拓扑序列、Seifert 曲面存在未在本轮形式化。"
+  },
+  "wirtinger-presentation": {
+    "aliases": [
+      "Wirtinger",
+      "维尔廷格",
+      "knot group",
+      "共轭关系"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "一个局部交叉",
+          "math",
+          "z=xyx^{-1}"
+        ],
+        [
+          "交换化后",
+          "math",
+          "[z]=[y]"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "弧生成元：每次下穿之间的一整段",
+        "text": "Wirtinger 弧是沿结从一次下穿到下一次下穿之间的最大连续段，中途可以经过上穿。每条弧取一个正向小经线，并选通向同一基点的路径，得到一个群生成元。本实验固定 σ₁³ 的三个正交叉：x 从 C₁ 下穿后经过 C₂ 上穿，直到 C₃ 下穿前；z 从 C₂ 下穿后经 C₃ 上穿到 C₁ 下穿前；y 从 C₃ 下穿后经 C₁ 上穿到 C₂ 下穿前。",
+        "references": [
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+            "supports": "从弧与交叉构造群表示，以及交换化练习"
+          },
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.5，Example 2.11，pp.21–22",
+            "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+          }
+        ]
+      },
+      {
+        "title": "Wirtinger 表示定理与本例的关系",
+        "text": "给定定向结图，取每条上述弧的经线为生成元，每个交叉给出下穿入、下穿出经线由上穿经线共轭的关系；符号取决于共同的方向和基点路径约定。所有关系给出纽结群的一个表示。对于一个连通结图，一条适当交叉关系可由其余关系推出。本实验具体读为 C₁:x=yzy⁻¹，C₂:z=xyx⁻¹，C₃:y=zxz⁻¹；不能把这一组符号不加判断套到镜像或任意图。",
+        "formula": "G=\\langle x,y,z\\mid x=yzy^{-1},\\ z=xyx^{-1},\\ y=zxz^{-1}\\rangle",
+        "references": [
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+            "supports": "从弧与交叉构造群表示，以及交换化练习"
+          },
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.5，Example 2.11，pp.21–22",
+            "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+          }
+        ]
+      },
+      {
+        "title": "为什么交叉处出现共轭",
+        "text": "将图的每条下穿处短段略向下压，先看上方桥弧的补空间：绕各桥的小经线给出自由群生成元。把每条下穿通道接回时相当于附加一个二维关系；追踪该通道边界，先沿基点路径绕过上穿弧，再绕入射下穿弧，最后沿相反路径退回，正产生共轭。以 van Kampen 组织这些附加得到上面的表示。这是几何证明的路线，局部交叉图和开集构造的完整论证见 Roberts Theorem 8.4.4；本实验有限预设与代数消元另作精确核对。",
+        "references": [
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+            "supports": "从弧与交叉构造群表示，以及交换化练习"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "点击一条弧就定位一个群生成元，点击交叉就定位相应关系，让结图与代数表示可以双向核对。",
+      "example": "本项目 σ₁³ 的 C₂ 读为 z=xyx⁻¹；C₁ 读为 x=yzy⁻¹；C₃ 读为 y=zxz⁻¹。",
+      "entry": "trefoil-group"
+    },
+    "references": [
+      {
+        "sourceId": "roberts-knotes-2015",
+        "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+        "supports": "从弧与交叉构造群表示，以及交换化练习"
+      },
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.5，Example 2.11，pp.21–22",
+        "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+      }
+    ],
+    "proofScope": "一般 Wirtinger 定理采用文献几何证明路线；本轮交互只支持平凡结与指定三叶预设，不宣称实现任意图提取器。"
+  },
+  "trefoil-group": {
+    "aliases": [
+      "三叶结群",
+      "trefoil group",
+      "xyx=yxy",
+      "Tietze消元"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "三元表示",
+          "math",
+          "\\langle x,y,z\\mid x=yzy^{-1},z=xyx^{-1},y=zxz^{-1}\\rangle"
+        ],
+        [
+          "二元表示",
+          "math",
+          "\\langle x,y\\mid xyx=yxy\\rangle"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "完整消元证明：从三元到二元",
+        "text": "用 C₂ 定义 z=xyx⁻¹，代入 C₁ 得 x=yxyx⁻¹y⁻¹；两边右乘 yx，得到 xyx=yxy。反过来，若 x、y 满足辫关系，令 z=xyx⁻¹，便恢复 C₂；把辫关系两边右乘 x⁻¹y⁻¹ 恢复 C₁。第三条也自动成立，因为 zxz⁻¹=xyxy⁻¹x⁻¹=(yxy)y⁻¹x⁻¹=y。因此添加或删除 z 只是一个可逆的生成元消去，群表示没有丢失关系。",
+        "formula": "\\pi_1(E(3_1))\\cong\\langle x,y\\mid xyx=yxy\\rangle",
+        "references": [
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.5，Example 2.11，pp.21–22",
+            "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+          },
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+            "supports": "从弧与交叉构造群表示，以及交换化练习"
+          }
+        ],
+        "basis": "KnotLab.Surgery.trefoil_wirtinger_iff"
+      },
+      {
+        "title": "单独核验第三关系",
+        "text": "在 xyx=yxy 的假设下，取 z=xyx⁻¹，可用相邻逆元消去算得 zxz⁻¹=y。这证明第三关系冗余，与后面的非交换置换像是两件事。",
+        "formula": "(xyx^{-1})x(xyx^{-1})^{-1}=y",
+        "basis": "KnotLab.Surgery.trefoil_third_relation"
+      },
+      {
+        "title": "同调不够：一个真正非交换的像",
+        "text": "令 x=(12)、y=(23) 是 S₃ 中的相邻换位，按同一个置换乘法约定，两侧 xyx 与 yxy 都是 (13)，故得到三叶群到 S₃ 的满同态。两个换位不交换，所以三叶群不交换。平凡结群为 ℤ，任何像都交换，故两群不同。这一证明不需要声称某个多项式能完整分类所有纽结。下方 Lean 精确核验 xyx=yxy、xyx=(13) 和 xy≠yx；代码用 Fin 3 的标签 0、1、2 对应课文的 1、2、3。它不自动构造呈示群到 S₃ 的满同态，也不替代从结图识别基本群的拓扑论证。",
+        "formula": "xyx=yxy=(13),\\qquad xy\\ne yx",
+        "references": [
+          {
+            "sourceId": "roberts-knotes-2015",
+            "locator": "§8.4，Remark 8.4.14，p.128",
+            "supports": "三叶结表示与有限群像的用途"
+          }
+        ],
+        "basis": "KnotLab.Surgery.trefoil_noncommuting_permutations"
+      }
+    ],
+    "uses": {
+      "summary": "这里的 Lean 定理只证明一般群中的可逆代数变换；把原三条关系识别为纽结群仍使用 Wirtinger 的拓扑论证。",
+      "example": "取 x=(12)、y=(23)、z=(13) 满足三条关系，却给出非交换的 S₃ 像，说明三叶群不是 ℤ。",
+      "entry": "trefoil-abelianization"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.5，Example 2.11，pp.21–22",
+        "supports": "三叶结的 Wirtinger 表示与外围曲线；本项目重新标记生成元"
+      },
+      {
+        "sourceId": "roberts-knotes-2015",
+        "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+        "supports": "从弧与交叉构造群表示，以及交换化练习"
+      }
+    ],
+    "proofScope": "代数等价、第三关系冗余及具体 S₃ 换位关系与不交换性有实际 Lean 声明；从图识别群以及呈示群到 S₃ 的满同态构造按正文和文献论证。"
+  },
+  "trefoil-abelianization": {
+    "aliases": [
+      "三叶交换化",
+      "指数和",
+      "无限循环",
+      "trefoilAbelianEquiv"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "关系子群",
+          "math",
+          "\\langle(1,-1)\\rangle"
+        ],
+        [
+          "商映射",
+          "math",
+          "[(a,b)]\\longmapsto a+b"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "识别关系向量",
+        "text": "将 xyx=yxy 交换化得到 x−y=0，所以唯一整数关系由向量 (1,−1) 生成。",
+        "formula": "2x+y-x-2y=x-y"
+      },
+      {
+        "title": "完整计算核",
+        "text": "总指数映射把 (a,b) 送到 a+b。若 a+b=0，则 (a,b)=a(1,−1)；反过来这种向量的总指数显然为零。",
+        "formula": "\\ker[(a,b)\\mapsto a+b]=\\mathbb Z(1,-1)",
+        "basis": "KnotLab.Surgery.trefoil_relation_kernel"
+      },
+      {
+        "title": "给出互逆映射",
+        "text": "总指数满射，因为 n 是 (n,0) 的像。映射 n↦[(n,0)] 与商上总指数双向互逆，因此商为无限循环群。",
+        "formula": "[(a,b)]\\mapsto a+b,\\quad n\\mapsto[(n,0)]",
+        "basis": "KnotLab.Surgery.trefoilAbelianEquiv"
+      }
+    ],
+    "uses": {
+      "summary": "这一步补足“所有经线都相等”之后仍需排除有限阶关系的证明，是三叶 H₁ 计算的完整代数核心。",
+      "example": "[(3,2)] 与 [(5,0)] 相同，因为两者差 (−2,2) 是 −2(1,−1)；两者都映到 5。",
+      "entry": "surgery-homology"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      },
+      {
+        "sourceId": "roberts-knotes-2015",
+        "locator": "§8.4，Theorem 8.4.4 及证明，pp.125–126；Exercise 8.4.25，p.129",
+        "supports": "从弧与交叉构造群表示，以及交换化练习"
+      }
+    ],
+    "proofScope": "Lean 直接构造这个加法商群的同构。它不自行证明 Hurewicz 或“几何三叶群等于该表示”两个拓扑桥接。"
+  },
+  "primitive-slope": {
+    "aliases": [
+      "本原",
+      "斜率",
+      "Bézout",
+      "Bezout",
+      "gcd",
+      "primitive"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "可补基",
+          "math",
+          "\\begin{pmatrix}5&2\\\\2&1\\end{pmatrix}\\in SL(2,\\mathbb Z)"
+        ],
+        [
+          "不能补基",
+          "math",
+          "2s-4r\\ne1"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "斜率是无向本质简单闭曲线",
+        "text": "在固定基 (μ,λ) 下，将边界环面认作 ℝ²/ℤ²。整数对 (p,q) 给出 t↦(pt,qt) mod ℤ²。它沿 μ 方向走 p 圈、λ 方向走 q 圈；两方向的正负分别控制行走方向。本原非零向量满足 gcd(|p|,|q|)=1，对应一条本质简单闭曲线。无向斜率忘掉行走方向，所以 (p,q) 与 (−p,−q) 代表同一斜率。",
+        "formula": "\\gamma_{p,q}(t)=(pt,qt)\\bmod\\mathbb Z^2,\\qquad\\gcd(|p|,|q|)=1",
+        "references": [
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，pp.17–18",
+            "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+          },
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          }
+        ]
+      },
+      {
+        "title": "本原性与嵌入的等价",
+        "text": "对非零整数对 (p,q)，上述映射从 ℝ/ℤ 到 T² 是嵌入，当且仅当 gcd(|p|,|q|)=1。若公因数 d>1，它在 t=1/d 就返回起点，是本原曲线的 d 重覆盖。实验拒绝 (2,4) 作为填充输入，尽管其像与 (1,2) 的像相同，因为前者给出的参数化不是一个边界经线的嵌入。",
+        "formula": "\\gamma_{p,q}(t)=\\gamma_{p,q}(s)\\Longrightarrow t-s\\in\\mathbb Z\\quad(\\gcd(p,q)=1)",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          }
+        ]
+      },
+      {
+        "title": "完整证明：用 Bézout 排除提前返回",
+        "text": "若 gcd(|p|,|q|)=1，取整数 a、b 满足 ap+bq=1。若两参数给出同一点，则 p(t−s) 和 q(t−s) 均为整数，从而 t−s=a·p(t−s)+b·q(t−s) 也是整数。于是 S¹ 上映射单射；由定义域紧而环面 Hausdorff，它是嵌入。反之，若 d>1 同时整除 p、q，取 t−s=1/d 得到同一点，而这个差不为整数，故不单射。零向量是常值曲线，同样不合格。",
+        "formula": "ap+bq=1\\ \\Longrightarrow\\ t-s=a\\,p(t-s)+b\\,q(t-s)\\in\\mathbb Z",
+        "references": [
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，pp.17–18",
+            "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+          }
+        ]
+      },
+      {
+        "title": "为什么一条本原经线可以补成粘合矩阵",
+        "text": "Bézout 也可写成 ps−qr=1。因此向量 (p,q) 可以补上第二列 (r,s)，形成整数行列式为 1 的矩阵；它的逆仍是整数矩阵，给出抽象坐标环面的同胚。若第一列的两个数有共同因子 d>1，任意这种行列式都被 d 整除，不可能等于 ±1。实际定向三维粘合的入、出边界具有相反的诱导定向；这里的 +1 是固定经纬坐标下的矩阵约定，不能和边界反向粘合的符号混为一谈。",
+        "formula": "B=\\begin{pmatrix}p&r\\\\q&s\\end{pmatrix},\\qquad\\det B=ps-qr=1",
+        "references": [
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，pp.17–18",
+            "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+          }
+        ],
+        "basis": "KnotLab.Surgery.bezout_completion"
+      },
+      {
+        "title": "共同变号的整数核对",
+        "text": "Int.gcd 忽略两个整数的共同符号，因此 (−p,−q) 本原当且仅当 (p,q) 本原。它只说明整数本原性，嵌入曲线的识别仍需正文几何论证。",
+        "formula": "\\gcd(-p,-q)=\\gcd(p,q)",
+        "basis": "KnotLab.Surgery.primitive_neg_iff"
+      }
+    ],
+    "uses": {
+      "summary": "简单边界经线需要一个本原整数向量；补成整数基说明为什么它能成为环面粘合矩阵的一列。",
+      "example": "对 (5,2)，第二列取 (2,1)；对 (2,4)，任意 2s−4r 都为偶数，不可能等于 1。",
+      "entry": "dehn-filling"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.4，pp.17–18",
+        "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+      },
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.1–1.1.3，pp.1–3",
+        "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+      }
+    ],
+    "proofScope": "Lean 覆盖本原性、共同变号及 Bézout 整数补基；曲线嵌入的参数证明在正文完成，未把整数定理扩大为所有环面曲线分类。"
+  },
+  "dehn-filling": {
+    "aliases": [
+      "Dehn filling",
+      "Dehn surgery",
+      "德恩手术",
+      "填充",
+      "粘合"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "切除",
+          "math",
+          "E(K)=S^3\\setminus\\operatorname{int}N(K)"
+        ],
+        [
+          "重新填入",
+          "math",
+          "\\varphi(m_V)=p\\mu+q\\lambda"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "填充与手术的定义",
+        "text": "设 E 有一个环面边界，V=D²×S¹。选边界同胚 φ:∂V→∂E，使新经线 $m_V$ 的像是本原斜率 γ=pμ+qλ。定义填充 E(γ)=E∪φV；当 E=E(K) 时，这就是先钻掉 K 的邻域再填入的 p/q Dehn 手术 $M_{p/q}(K)$。本课始终固定 S³ 中单结的首选经纬线。",
+        "formula": "M_{p/q}(K)=E(K)\\cup_\\varphi(D^2\\times S^1),\\qquad\\varphi(m_V)=p\\mu+q\\lambda",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+            "supports": "Dehn 填充由被杀死的本原斜率确定"
+          },
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，pp.17–18",
+            "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+          }
+        ]
+      },
+      {
+        "title": "无穷斜率：为什么会回到 S³",
+        "text": "对 (p,q)=(1,0)，新经线接到原经线 μ，可以使用原来 N(K) 与 E(K) 的粘合映射，因此得到原 S³。不同补充纬线的选择相差一个能延拓到实心环面的边界变换，不改变填充结果。群公式相应给出 π₁(E(K))/⟪μ⟫=1；这也是经线正规生成纽结群的几何理由。这里用几何粘合识别 S³，不从“群是平凡群”倒推一个未经论证的识别。",
+        "formula": "M_{1/0}(K)\\cong S^3",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.3，Proposition 11.3.6，p.357",
+            "supports": "无穷斜率手术的几何识别"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "同一个外部配上不同被填平的边界曲线，会产生不同的闭三维流形。",
+      "example": "无穷斜率 μ 允许按原映射把邻域放回，因此恢复 S³；零斜率则填平首选 λ。",
+      "entry": "surgery-group"
+    },
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+        "supports": "Dehn 填充由被杀死的本原斜率确定"
+      },
+      {
+        "sourceId": "calegari-three-manifolds-ch0-2024",
+        "locator": "§2.4，pp.17–18",
+        "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+      }
+    ],
+    "proofScope": "构造和无穷填充的几何论证按文献；实验显示边界参数和关系，没有任意填充三维流形的精确重建。"
+  },
+  "surgery-group": {
+    "aliases": [
+      "正规闭包",
+      "filling group",
+      "μᵖλᑫ",
+      "手术群"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "粘合前",
+          "math",
+          "G*\\langle c\\rangle"
+        ],
+        [
+          "粘合关系",
+          "math",
+          "\\gamma=1,\\quad c=\\delta"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "群论结论：对斜率取正规商",
+        "text": "固定基点及从边界通往它的路径，令 μ、λ 也表示它们进入 G=π₁(E(K)) 后的像。它们互相交换，因为来自同一个边界环面。则填充后的基本群为 G 对 μᵖλᑫ 的正规闭包取商。外围映射不必单射，结论仍成立。需要正规闭包，而不是通常的循环子群，因为所有共轭的基点版本都被同一个填充圆盘杀死。",
+        "formula": "\\pi_1(M_{p/q}(K))\\cong G/\\langle\\!\\langle\\mu^p\\lambda^q\\rangle\\!\\rangle",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          },
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+            "supports": "Dehn 填充由被杀死的本原斜率确定"
+          }
+        ]
+      },
+      {
+        "title": "完整代数推导：新核心生成元如何被消去",
+        "text": "把 γ 补成边界基 (γ,δ)，其中 δ=rμ+sλ 且 ps−qr=1。新实心环面的群由核心 c 生成；其经线在群中为单位，纬线映到 c。应用 van Kampen 后，群表示可写成 (G*⟨c⟩)/⟪γ,δc⁻¹⟫。第二条关系强制 c=δ，允许消去新生成元 c；第一条留下 γ=1。因此商群是 G/⟪γ⟫。这一步可逆：从该商群把 c 定义为 δ，就满足两条粘合关系。整个推导以 van Kampen 与边界同胚存在为前提，代码中验证的代数关系不能扩大成完整三维拓扑证明。 这里行列式 +1 只表示抽象整数基的补全。定向三维粘合需要反转两块的诱导边界定向；依所用边界坐标，可将第二列改成 −δ 并把核心写成 c⁻¹，消元后同一个正规商结论不变。",
+        "formula": "\\frac{G*\\langle c\\rangle}{\\langle\\!\\langle\\gamma,\\delta c^{-1}\\rangle\\!\\rangle}\\cong\\frac{G}{\\langle\\!\\langle\\gamma\\rangle\\!\\rangle}",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+            "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+          },
+          {
+            "sourceId": "calegari-three-manifolds-ch0-2024",
+            "locator": "§2.4，pp.17–18",
+            "supports": "环面整数坐标、可延拓映射和 p/q 手术约定"
+          }
+        ]
+      },
+      {
+        "title": "零手术与一般手术的关系不能混淆",
+        "text": "零手术添加 λ=1；整数 n 手术添加 μⁿλ=1；5/2 手术添加 μ⁵λ²=1。虽然 λ 在 H₁(E) 中为零，一般却不在 π₁(E) 中为单位。因此只有交换化以后才能把一般关系化成 p[μ]=0。当前三叶群实验没有自动推导任意外围 longitude 字，故不会把其群商伪装成已经计算完的任意手术群。",
+        "formula": "0:\\lambda=1;\\qquad n:\\mu^n\\lambda=1;\\qquad5/2:\\mu^5\\lambda^2=1",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          },
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+            "supports": "单结 p/q 手术后第一同调的推导"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "新实心环面的经线界定圆盘；其核心通过另一条边界关系与原群元素识别，因此只剩一条正规关系。",
+      "example": "平凡结 5/2 填充给 ⟨μ,c|μ⁵=1,c=μ²⟩，消去 c 得 ℤ/5；一般结的 λ 不能先在群中删去。",
+      "entry": "surgery-homology"
+    },
+    "references": [
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§1.1，印刷 pp.25–28；§1.2，Theorem 1.20，pp.43–46",
+        "supports": "基点闭路、同伦和 van Kampen 的假设及证明机制"
+      },
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§10.1.1，pp.305–306；§11.3.3，pp.356–358",
+        "supports": "Dehn 填充由被杀死的本原斜率确定"
+      }
+    ],
+    "proofScope": "完整给出 van Kampen 前提下的代数消元；整个拓扑基本群公式尚未在本项目 Lean 中建模。外围共同变号引理单独可以形式核验。"
+  },
+  "surgery-homology": {
+    "aliases": [
+      "手术同调",
+      "H1 surgery",
+      "ZMod",
+      "fillingQuotientEquiv"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "首选纬线条件",
+          "math",
+          "[\\lambda]=0"
+        ],
+        [
+          "整数商",
+          "math",
+          "p[\\mu]+q[\\lambda]=0\\iff p[\\mu]=0"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "先核对适用条件",
+        "text": "K 必须是 S³ 中的一个单分支定向驯结；μ、λ 是本课程的正经线与首选零链接纬线；p、q 是互素整数且不同时为零。记 $M_{p/q}(K)$ 为上一课的填充。这些条件保证 H₁(E(K))=ℤ⟨[μ]⟩、[λ]=0，并保证斜率真是一条嵌入经线。多分支手术要改用下一章的关系矩阵。",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+            "supports": "单结 p/q 手术后第一同调的推导"
+          },
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.1–1.1.3，pp.1–3",
+            "supports": "Alexander 对偶、边界同调、经纬线和手术斜率"
+          }
+        ]
+      },
+      {
+        "title": "定理：只有分子控制第一同调",
+        "text": "在上述条件下，$H_1(M_{p/q}(K);\\mathbb Z)$≅ℤ/pℤ；若 p=0，约定 ℤ/0ℤ=ℤ；若 p≠0，群的阶为 |p|。当 p=±1 时群为零群。结论不依赖 q 或具体纽结 K，但这仅是第一同调这一不变量的结论。",
+        "formula": "H_1(M_{p/q}(K);\\mathbb Z)\\cong\\begin{cases}\\mathbb Z/|p|\\mathbb Z,&p\\ne0,\\\\\\mathbb Z,&p=0.\\end{cases}",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+            "supports": "单结 p/q 手术后第一同调的推导"
+          }
+        ]
+      },
+      {
+        "title": "完整推导：先商群，再交换化",
+        "text": "上一课给 π₁(M)=G/⟪μᵖλᑫ⟫。对正规商取交换化，等于先把 G 交换化，再把该关系的像设为零：因为任何到交换群的同态都恰好在它杀死这个关系时经由该商分解。由 Gᵃᵇ=H₁(E)=ℤ[μ] 且 [λ]=0，新增关系成为 p[μ]+q[λ]=p[μ]=0。故结果是 ℤ/pℤ。若 p=0 没添加非零关系，仍为 ℤ；若 p≠0，用除法算法把每个整数归到模 |p| 的唯一余数，得恰有 |p| 个元素。",
+        "formula": "\\frac{G}{\\langle\\!\\langle\\mu^p\\lambda^q\\rangle\\!\\rangle}^{\\!\\mathrm{ab}}\\cong\\frac{G^{\\mathrm{ab}}}{\\langle p[\\mu]+q[\\lambda]\\rangle}=\\frac{\\mathbb Z}{p\\mathbb Z}",
+        "references": [
+          {
+            "sourceId": "hatcher-algebraic-topology-2002",
+            "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+            "supports": "路径连通空间的一阶同调是基本群的交换化"
+          },
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+            "supports": "单结 p/q 手术后第一同调的推导"
+          }
+        ]
+      },
+      {
+        "title": "代数简化：首选纬线的像已为零",
+        "text": "在任意加法交换群中，假设 longitude=0，整数倍分配给出 p•μ+q•longitude=p•μ；因此杀死该关系等价于 p•μ=0。此处把零像作为显式前提。",
+        "formula": "p[\\mu]+q[\\lambda]=p[\\mu]\\quad([\\lambda]=0)",
+        "basis": "KnotLab.Surgery.filling_relation"
+      },
+      {
+        "title": "精确循环商：零和负数也包括在内",
+        "text": "对整数群除以 p 的所有整数倍构成的子群，Mathlib 给出到 ZMod |p| 的加法同构；当 p=0 时 ZMod0 就是 ℤ。这里的等价只涉及整数商，不识别三维流形。",
+        "formula": "\\mathbb Z/(p\\mathbb Z)\\simeq_+\\operatorname{ZMod}|p|",
+        "basis": "KnotLab.Surgery.fillingQuotientEquiv"
+      },
+      {
+        "title": "为什么相同 p 不保证同胚",
+        "text": "第一同调只见到交换化。一个明确的对照是：平凡结的 +1 手术给 S³，而正三叶结的 +1 手术给 Poincaré 同调球；两者 H₁ 都为零，后者基本群却是阶为 120 的二元二十面体群。这一经典三叶手术识别引用 Calegari 的算例，本项目没有独立实现它的完整群化简或几何构造。因而实验只把“同调相同”作为可验证输出，绝不把它显示成“流形相同”。",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.3，Examples 1.2–1.3，p.3",
+            "supports": "平凡结手术与三叶结同调球的对照"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "先确认拓扑前提，再由精确整数商得到自由或有限循环群；q 在这个不变量中消失但仍影响手术斜率。",
+      "example": "p=0 给 ℤ；p=±1 给零群；p=5 给 ℤ/5。Poincaré 同调球与 S³ 都有 H₁=0，却不同胚。",
+      "entry": "linking-matrix"
+    },
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.3.3，Proposition 11.3.9 及证明，pp.357–358",
+        "supports": "单结 p/q 手术后第一同调的推导"
+      },
+      {
+        "sourceId": "hatcher-algebraic-topology-2002",
+        "locator": "§2.A，Theorem 2A.1 及证明，pp.166–168",
+        "supports": "路径连通空间的一阶同调是基本群的交换化"
+      }
+    ],
+    "proofScope": "Lean 构造 ℤ 对 p 的整数倍子群取商与 ZMod |p| 的真实同构，包含零和负数；外部同调识别、填充和 Hurewicz 的拓扑桥接仍依文献。"
+  },
+  "linking-matrix": {
+    "aliases": [
+      "linking matrix",
+      "framing",
+      "标架",
+      "链接矩阵",
+      "coker"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "两分支输入",
+          "math",
+          "A=\\begin{pmatrix}f_1&\\ell\\\\\\ell&f_2\\end{pmatrix}"
+        ],
+        [
+          "关系",
+          "math",
+          "f_1\\mu_1+\\ell\\mu_2=0,\\quad\\ell\\mu_1+f_2\\mu_2=0"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "标架与整数手术系数",
+        "text": "对定向分支 Kᵢ，标架是法向二维圆盘束的平凡化；相对于 Kᵢ 作为 S³ 中单结的首选纬线，整数 fᵢ 表示推离曲线 λᵢ+fᵢμᵢ。相应整数手术杀死 fᵢμᵢ+λᵢ。黑板标架由图面的推离给出，其整数通常是自交叉的 writhe，不能自动当作零标架。实验中的整数框表示相对于首选零标架的手术系数。",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+            "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+          }
+        ]
+      },
+      {
+        "title": "定理：边界第一同调是链接矩阵的余核",
+        "text": "设 L⊂S³ 有 n 个定向分支，按整数标架 fᵢ 手术，结果为 $M_L$。定义对称整数矩阵 A，Aᵢᵢ=fᵢ，Aᵢⱼ=lk(Kᵢ,Kⱼ)（i≠j）。则 $H_1(M_L;\\mathbb Z)$≅coker(A)=ℤⁿ/Aℤⁿ。此结论适用于整数标架；一般有理系数不能直接抄进一个整数链接矩阵后使用同一算法。",
+        "formula": "A_{ii}=f_i,\\quad A_{ij}=\\operatorname{lk}(K_i,K_j),\\qquad H_1(M_L)\\cong\\operatorname{coker}A",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          },
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+            "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+          }
+        ]
+      },
+      {
+        "title": "完整推导：纬线为什么带来非对角项",
+        "text": "Mayer–Vietoris 对 n 个管状邻域给 H₁(E(L))=ℤⁿ，以各正经线为基。一个闭曲线的第 j 个坐标就是与 Kⱼ 的链接数。首选 λᵢ 与 Kᵢ 的链接数为零，但对 j≠i，它作为 Kᵢ 的推离与 Kⱼ 的链接数仍为 lk(Kᵢ,Kⱼ)。因此 [λᵢ]=Σⱼ≠ᵢlk(Kᵢ,Kⱼ)[μⱼ]。第 i 次填充添加 fᵢ[μᵢ]+[λᵢ]=0，所有关系恰是 A 的各列（对称性使行列记法一致）。逐次做正规商并交换化，得到 ℤⁿ/Aℤⁿ。",
+        "formula": "[\\lambda_i]=\\sum_{j\\ne i}\\operatorname{lk}(K_i,K_j)[\\mu_j]",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+            "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+          },
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+            "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "每一次填充都贡献一条经线的线性关系；多条分支的纬线相互链接，产生非对角条目。",
+      "example": "正 Hopf 的链接数为 +1，标架 (2,2) 给 [[2,1],[1,2]]；无链接环没有非对角项。",
+      "entry": "smith-normal-form"
+    },
+    "references": [
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.2.3，pp.348–349；§11.3.1，Proposition 11.3.1、Corollary 11.3.2，p.355",
+        "supports": "紧纽结外部、经线生成同调、首选纬线的唯一性"
+      },
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      }
+    ],
+    "proofScope": "拓扑关系矩阵的推导以经线同调基和粘合定理为前提；精确 Smith 算法与固定余核 Lean 同构不能替代这个几何识别。"
+  },
+  "smith-normal-form": {
+    "aliases": [
+      "Smith",
+      "SNF",
+      "史密斯",
+      "整数矩阵",
+      "挠群",
+      "自由部分"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "有限与自由",
+          "math",
+          "\\operatorname{diag}(4,0)\\rightsquigarrow\\mathbb Z/4\\oplus\\mathbb Z"
+        ],
+        [
+          "同阶而不同构",
+          "math",
+          "\\mathbb Z/2\\oplus\\mathbb Z/4\\not\\cong\\mathbb Z/8"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "为什么保留余核",
+        "text": "V 在整数上可逆，所以 AV 的像与 A 的像相同；U 将目标群及该像同时同构过去，因而余核同构类型不变。"
+      },
+      {
+        "title": "读取对角商群",
+        "text": "每个非零对角数 dᵢ 只约束自己的坐标模 dᵢ；零对角不增加关系，留下一个无限循环坐标。",
+        "formula": "\\operatorname{coker}D=\\bigoplus_i\\mathbb Z/d_i\\oplus\\mathbb Z^{n-r}"
+      },
+      {
+        "title": "检验是否真正标准",
+        "text": "将非零对角取正，并确认每项整除下一项；对角化本身并不足够。例如 diag(2,3) 的 Smith 形是 diag(1,6)，而不是原矩阵。"
+      },
+      {
+        "title": "检查计算凭据",
+        "text": "实验保存整数矩阵 U、V 和变换步骤，直接核验 UAV=D；奇异例的零项必须保留在自由秩中。"
+      }
+    ],
+    "uses": {
+      "summary": "可逆整数行列变换分别更换目标基和关系基，既显示自由部分，也显示有限循环因子。",
+      "example": "diag(2,4) 与 diag(1,8) 行列式同为8，但分别给 ℤ/2⊕ℤ/4 与 ℤ/8。",
+      "entry": "hopf-surgery-homology"
+    },
+    "references": [
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ],
+    "proofScope": "给出标准形已求得时的完整商群解释。浏览器通用整数算法通过独立算例与变换证据校验；一般算法的正确性/终止性未整体形式化。"
+  },
+  "hopf-surgery-homology": {
+    "aliases": [
+      "Hopf",
+      "Z/3",
+      "hopfCokernelEquiv",
+      "三阶循环"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "可核对因子",
+          "math",
+          "U=\\begin{pmatrix}0&1\\\\-1&2\\end{pmatrix},\\ V=\\begin{pmatrix}1&-2\\\\0&1\\end{pmatrix}"
+        ],
+        [
+          "标准形",
+          "math",
+          "UAV=\\operatorname{diag}(1,3)"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "完整算例：标架 (2,2) 的正 Hopf 链环",
+        "text": "两分支链接数为 +1，故 A=[[2,1],[1,2]]。先交换两行得 [[1,2],[2,1]]；第二行减去第一行的两倍得 [[1,2],[0,−3]]；第二列减去第一列的两倍得 [[1,0],[0,−3]]；最后反转第二行符号得 diag(1,3)。每步都有整数逆，故 H₁=ℤ/3。合成矩阵为 U=[[0,1],[−1,2]]、V=[[1,−2],[0,1]]，可直接核对 det U=det V=1 且 UAV=diag(1,3)。",
+        "formula": "\\begin{pmatrix}0&1\\\\-1&2\\end{pmatrix}\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\begin{pmatrix}1&-2\\\\0&1\\end{pmatrix}=\\begin{pmatrix}1&0\\\\0&3\\end{pmatrix}",
+        "basis": "KnotLab.Surgery.hopf_smith_factorization"
+      },
+      {
+        "title": "构造模三不变量",
+        "text": "把 (a,b) 送到 a+b mod3；A 的两列和均为3，所以该映射在列像上为零，诱导商上的映射。",
+        "formula": "(a,b)\\longmapsto a+b\\pmod3",
+        "basis": "KnotLab.Surgery.hopfResidue"
+      },
+      {
+        "title": "核的精确刻画",
+        "text": "若 a+b=3k，可取整数解 u=a−k、v=2k−a，使 (2u+v,u+2v)=(a,b)。所以核恰为 A 的列像；该模三映射又是满射，故得到商同构。",
+        "formula": "u=a-k,\\quad v=2k-a",
+        "basis": "KnotLab.Surgery.hopf_kernel"
+      },
+      {
+        "title": "完整商同构",
+        "text": "模三总指数映射满射，因为任一余数可由第一坐标给出。其核已经证明恰是完整两列关系的像，所以诱导 ℤ²/im A 到 ZMod3 的加法同构。",
+        "formula": "[(a,b)]\\longmapsto a+b\\pmod3",
+        "basis": "KnotLab.Surgery.hopfCokernelEquiv"
+      }
+    ],
+    "uses": {
+      "summary": "本例既显示整数 Smith 变换，也构造完整加法商群同构，是三维手术第一同调的可核对代数案例。",
+      "example": "A(1,0)=(2,1) 与 A(0,1)=(1,2) 都映到0；(1,0) 的商类映到1并生成三个元素。",
+      "entry": "handle-slide"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      },
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ],
+    "proofScope": "Lean 同时核验具体矩阵分解、U/V 的整数可逆性，以及这个列像商群到 ZMod3 的同构。几何边界同调等于该余核仍依前一条拓扑定理。"
+  },
+  "singular-surgery-homology": {
+    "aliases": [
+      "奇异矩阵",
+      "free rank",
+      "singularHopfCokernelEquiv",
+      "自由秩"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "关系方向",
+          "math",
+          "(1,1)"
+        ],
+        [
+          "留下的坐标",
+          "math",
+          "[(a,b)]\\longmapsto a-b"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "直接读像",
+        "text": "矩阵将 (u,v) 送到 (u+v,u+v)，因此像包含于对角子群；任意 (n,n) 由 (n,0) 映得，故两者相等。",
+        "basis": "KnotLab.Surgery.singularHopfRelations"
+      },
+      {
+        "title": "找到商坐标",
+        "text": "差坐标 a−b 在对角子群上消失；若 a−b=0，则 (a,b) 位于对角子群，因此它的核没有多余元素。",
+        "formula": "\\ker[(a,b)\\mapsto a-b]=\\{(n,n):n\\in\\mathbb Z\\}",
+        "basis": "KnotLab.Surgery.singular_hopf_kernel"
+      },
+      {
+        "title": "构造互逆",
+        "text": "差坐标满射，n 由 (n,0) 给出；商映射与 n↦[(n,0)] 互逆，得到无限循环群。",
+        "formula": "\\mathbb Z^2/\\operatorname{im}A\\cong\\mathbb Z",
+        "basis": "KnotLab.Surgery.singularHopfCokernelEquiv"
+      },
+      {
+        "title": "与标准形对照",
+        "text": "第二行减第一行、第二列减第一列，得到 diag(1,0)。1 对应零因子，0 对应自由 ℤ。",
+        "formula": "\\operatorname{SNF}(A)=\\operatorname{diag}(1,0)",
+        "basis": "KnotLab.Surgery.singular_hopf_factorization"
+      }
+    ],
+    "uses": {
+      "summary": "零行列式不是计算失败；它告诉我们至少有一个自由方向，Smith 形把这个方向准确保留下来。",
+      "example": "[(4,1)] 映到3，且等于 [(3,0)]，因为差 (1,1) 属于关系子群。",
+      "entry": "smith-normal-form"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      },
+      {
+        "sourceId": "sage-matrices-smith-reference",
+        "locator": "Matrix_integer_dense.smith_form()，方法说明与 3×3 示例",
+        "supports": "整数变换 U、V 的 UAV=D 约定及可复算标准形；自由部分由本文商群证明给出"
+      }
+    ],
+    "proofScope": "Lean 构造奇异固定矩阵的列像余核与 ℤ 的加法同构；它不把该同调群当成边界流形分类。"
+  },
+  "surgery-trace": {
+    "aliases": [
+      "二柄",
+      "2-handle",
+      "交叉形式",
+      "intersection form",
+      "surgery trace"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "四维附加",
+          "math",
+          "B^4\\cup_{S^1\\times D^2}(D^2\\times D^2)"
+        ],
+        [
+          "边界替换",
+          "math",
+          "S^1\\times D^2\\rightsquigarrow D^2\\times S^1"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "从三维边界走到四维二柄体",
+        "text": "从 B⁴ 出发，沿带标架链环附加 n 个二柄 D²×D²，附着区域为 S¹×D²；记结果为 $W_L$。边界把每个旧 S¹×D² 换成 D²×S¹，故 $\\partial W_L=M_L$。$W_L$ 有一个零柄和 n 个二柄，$H_2(W_L)$=ℤⁿ。在由各核心圆盘与推入 B⁴ 的 Seifert 曲面组成的自然基下，交叉形式矩阵就是 A。这个范围不包括任意带一柄、三柄的 Kirby 图。",
+        "formula": "\\partial W_L=M_L,\\qquad Q_{W_L}=A",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+            "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+          }
+        ]
+      },
+      {
+        "title": "交叉形式的几何证明思路",
+        "text": "把每个二柄核心圆盘与附着圈的 Seifert 曲面接成闭曲面，再将曲面的内部推入 B⁴。两个不同基曲面的交数等于一条附着圈穿过另一张 Seifert 曲面的带符号次数，也就是链接数。一个基曲面的自交数则比较其给定标架推离与 Seifert 零标架推离，差恰为 fᵢ。于是非对角和对角条目分别是链接数与标架。这里给出几何证明机制，详细横截性和代表曲面处理依 Calegari Lemma 1.5；矩阵恒等式的 Lean 代码不覆盖这些四维几何论证。",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+            "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+          }
+        ]
+      },
+      {
+        "title": "这一章通往什么：手术表示定理",
+        "text": "Lickorish–Wallace 定理说，每个闭连通定向三维流形都可由 S³ 中某条整数标架链环的手术得到。证明路线从 Heegaard 分解开始：把粘合映射相对 S³ 的差写成有限个 Dehn twists，再将各扭转曲线推进不同领圈高度，把每个 twist 换成整数手术。它说明课程中研究的对象非常普遍，却不给出从任意输入自动寻找到最简 Kirby 图的算法。本课只把这个证明路线作为后续四维课程的入口。",
+        "references": [
+          {
+            "sourceId": "martelli-geometric-topology-2025",
+            "locator": "§11.3.5，Theorem 11.3.15 及证明，pp.359–360",
+            "supports": "Lickorish–Wallace 定理的 Heegaard 分解与 Dehn twist 证明路线"
+          }
+        ]
+      }
+    ],
+    "uses": {
+      "summary": "同一张带整数的链环图，同时描述一个三维边界与一个四维二柄体；这解释了 Kirby 图的双重角色。",
+      "example": "单个标架2的平凡结给一阶交叉形式 [2]；Hopf (2,2) 给 [[2,1],[1,2]]，其边界 H₁ 为 ℤ/3。",
+      "entry": "handle-slide"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.4，Lemma 1.5 及证明，pp.3–4",
+        "supports": "整数手术、四维二柄及交叉形式的链接矩阵"
+      },
+      {
+        "sourceId": "martelli-geometric-topology-2025",
+        "locator": "§11.3.5，Theorem 11.3.15 及证明，pp.359–360",
+        "supports": "Lickorish–Wallace 定理的 Heegaard 分解与 Dehn twist 证明路线"
+      }
+    ],
+    "proofScope": "交叉形式的几何证明为明确标注的证明思路，采用 Calegari Lemma1.5。只适用从 B⁴ 加二柄的情形；一般 Kirby 图与四维流形几何未自动构造。"
+  },
+  "handle-slide": {
+    "aliases": [
+      "handle slide",
+      "柄滑动",
+      "P^TAP",
+      "slide_congruence"
+    ],
+    "figure": {
+      "caption": "原创公式图解：与正文及内嵌实验使用相同约定；图中的等号仅在所列前提下成立。",
+      "panels": [
+        [
+          "基变换",
+          "math",
+          "e_2\\mapsto ke_1+e_2"
+        ],
+        [
+          "整数逆",
+          "math",
+          "P(k)^{-1}=P(-k)"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "title": "柄滑动的代数效果及其边界",
+        "text": "在一个实际合法的柄滑动中，将第二基向量改为 e₁+e₂、第一个保持 e₁，对应 P=[[1,1],[0,1]]，新矩阵为 PᵀAP。对于 [[a,b],[b,c]]，结果为 [[a,a+b],[a+b,a+2b+c]]；Hopf (2,2) 例变为 [[2,3],[3,6]]，余核仍为 ℤ/3。能把矩阵做这种合同变化，不等于程序已经找到或验证了具体链环图上的滑动带；相同余核更不能证明 Kirby 等价。",
+        "formula": "A'=P^TAP=\\begin{pmatrix}a&a+b\\\\a+b&a+2b+c\\end{pmatrix}",
+        "references": [
+          {
+            "sourceId": "calegari-floer-2023",
+            "locator": "§1.1.5，p.4",
+            "supports": "柄滑动的标架变化和链接矩阵的行列变化"
+          }
+        ]
+      },
+      {
+        "title": "逐项用双线性展开",
+        "text": "第一基向量保持 e₁，所以第一对角仍为 a；混合项 Q(e₁,ke₁+e₂)=ka+b；第二对角展开为 k²a+2kb+c。",
+        "basis": "KnotLab.Surgery.slide_congruence"
+      },
+      {
+        "title": "核对整数可逆性",
+        "text": "先把 e₂ 加上 ke₁，再减去 ke₁ 即恢复原基。因此 P(k)P(−k)=I；该变换保持矩阵余核的同构类型。",
+        "formula": "P(k)P(-k)=I",
+        "basis": "KnotLab.Surgery.slide_inverse"
+      },
+      {
+        "title": "限定几何结论",
+        "text": "矩阵合同不提供滑动带的位置、方向或链环嵌入信息。没有一个实际合法的几何操作作为前提，不能从这条恒等式推断任意两个 Kirby 图等价。"
+      }
+    ],
+    "uses": {
+      "summary": "这个精确恒等式描述 e₂↦ke₁+e₂ 的基变换；几何柄滑动若合法，会产生相应代数效果。",
+      "example": "对 a=c=2、b=1、k=1 得 [[2,3],[3,6]]；它的 Smith 因子仍为1、3。",
+      "entry": "hopf-surgery-homology"
+    },
+    "references": [
+      {
+        "sourceId": "calegari-floer-2023",
+        "locator": "§1.1.5，p.4",
+        "supports": "柄滑动的标架变化和链接矩阵的行列变化"
+      }
+    ],
+    "proofScope": "Lean 证明任意整数 a,b,c,k 的矩阵合同恒等式和显式逆。实际几何 handle slide 的存在与合法性没有被这个代数定理证明。"
+  }
+}

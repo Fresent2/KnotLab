@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-06T06:59:56.290Z",
+  "baseURL": "http://127.0.0.1:4187/",
+  "observations": [
+    {
+      "id": "trefoil-mirror-information",
+      "sha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d",
+      "url": "http://127.0.0.1:4187/figures/iteration-10/trefoil-mirror-information.svg",
+      "historicalEntry": null
+    },
+    {
+      "id": "cover-prefix-cycle",
+      "sha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978",
+      "url": "http://127.0.0.1:4187/figures/iteration-10/cover-prefix-cycle.svg",
+      "historicalEntry": null
+    },
+    {
+      "id": "history-shadow-switch",
+      "sha256": "186f100415bc929e93aa1cba5c92438f2aca19f433f7ef1feda30c402681fc6a",
+      "url": "http://127.0.0.1:4187/figures/iteration-10/history-shadow-switch.svg",
+      "historicalEntry": "history-tables-1877"
+    },
+    {
+      "id": "history-bracket-span",
+      "sha256": "549e6ad1192a8cada772bf607506d864ad9a868981bb00f2b232fc58a89e0f10",
+      "url": "http://127.0.0.1:4187/figures/iteration-10/history-bracket-span.svg",
+      "historicalEntry": "history-tait-minimality-1987"
+    }
+  ]
+}

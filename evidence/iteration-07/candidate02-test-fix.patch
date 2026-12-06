@@ -1,0 +1,13 @@
+--- candidate01/tests/e2e/spatial.spec.ts
++++ candidate02/tests/e2e/spatial.spec.ts
+@@ -57,7 +57,9 @@
+   await expect(studio.getByRole('button', { name: '计算 Jones 与 Alexander', exact: true })).toBeDisabled();
+   await studio.getByRole('button', { name: '寻找邻近正则投影', exact: true }).click();
+   await expect(studio.getByTestId('spatial-projection')).toHaveAttribute('data-valid', 'true');
+-  expect((await savedSpatial(page)).components[0].points).toHaveLength(4);
++  // Saving is debounced; the immediate geometric result above is independent
++  // of the previous persisted snapshot. Observe the actual four-point save.
++  await expect.poll(async () => (await savedSpatial(page)).components[0].points.length).toBe(4);
+ });
+ 
+ test('real mouse adds an independent second component and computes a two-component unlink', async ({ page }) => {

@@ -1,0 +1,46 @@
+[
+  {
+    "run": "release-02",
+    "kind": "real-lean",
+    "source": "evidence/iteration-07/release-02/real-lean/http-receipts.json",
+    "accepted": 11,
+    "rejected": 9,
+    "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "mocked": false,
+    "productionPreview": true
+  },
+  {
+    "run": "release-02",
+    "kind": "fox",
+    "source": "evidence/iteration-07/release-02/fox/http-receipts.json",
+    "accepted": 9,
+    "rejected": 33,
+    "leanRejected": 19,
+    "transportRejected": 14,
+    "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "mocked": false,
+    "productionPreview": true
+  },
+  {
+    "run": "independent-browser-02",
+    "kind": "real-lean",
+    "source": "evidence/iteration-07/independent-browser-02/real-lean/http-receipts.json",
+    "accepted": 11,
+    "rejected": 9,
+    "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "mocked": false,
+    "productionPreview": true
+  },
+  {
+    "run": "independent-browser-02",
+    "kind": "fox",
+    "source": "evidence/iteration-07/independent-browser-02/fox/http-receipts.json",
+    "accepted": 9,
+    "rejected": 33,
+    "leanRejected": 19,
+    "transportRejected": 14,
+    "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "mocked": false,
+    "productionPreview": true
+  }
+]

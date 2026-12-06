@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "iteration": "09",
+  "updatedUtc": "2026-12-05T16:17:05.996749+00:00",
+  "title": "从同一张结图读懂不变量的不同路径",
+  "purpose": "历史节点说明不同构造解决的问题；严格代换与同图并行计算是两种关系，不把年份排成强弱链。当前自由图与固定十二点参考分别绑定自己的Diagram；本轮更新一般余子式自然证明状态，不修改08原始核读记录。",
+  "existingIds": {
+    "sourceIds": [
+      "alexander-invariants-1928",
+      "jones-original-1985",
+      "kauffman-state-models-1987",
+      "kauffman-new-invariants-1988",
+      "kauffman-regular-isotopy-1990"
+    ],
+    "nodeIds": [
+      "alexander",
+      "jones",
+      "bracket",
+      "kauffman-two"
+    ],
+    "lessonIds": [
+      "invariant-test",
+      "regular-isotopy",
+      "jones-variable",
+      "fox-alexander-matrix"
+    ],
+    "missingRequestedId": "当前基线不存在invariant-relations节点ID；本记录的relations是关系面板数据，不增加知识节点。"
+  },
+  "history": [
+    {
+      "id": "history-alexander-1928",
+      "year": 1928,
+      "title": "Alexander：从区域线性方程得到可计算量",
+      "sourceId": "alexander-invariants-1928",
+      "sourceUrl": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+      "locator": "§1 p275；§3–4 pp278–281，(3.3)、(3.4)、(4.7)，§4未编号不变性命题",
+      "contribution": "把结图的区域关系转为整系数多项式矩阵，以删列行列式产生单位类；三叶得到1−t+t²。",
+      "problem": "如何从有限图式得到能区分一些结型的数值/代数量，而不先解决整个群同构问题？",
+      "normalization": "\\Delta(t)\\sim\\pm t^k\\Delta(t);\\quad t^{-1}(1-t+t^2)=t^{-1}-1+t",
+      "boundary": "原文没有声称完整分类；当前Fox路径不是原1928区域矩阵的同一矩阵。"
+    },
+    {
+      "id": "history-jones-1985",
+      "year": 1985,
+      "title": "Jones：辫表示与迹产生新的链环不变量",
+      "sourceId": "jones-original-1985",
+      "sourceUrl": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+      "locator": "pp103–105，Theorems1–3；pp106–107，Figure2、Theorem12；p107 Theorem15",
+      "contribution": "从辫群表示与迹构造同痕不变量，镜像对应变量取逆，提供新的手性检测信息。",
+      "problem": "如何让辫表示中的迹在改变辫表示后仍描述同一个有向链环？",
+      "boundary": "1985是正式刊年，收稿在1984。项目具体t规范使用1987 Theorem2.8；原文交叉标签不能脱离图直接搬用。"
+    },
+    {
+      "id": "history-bracket-1987",
+      "year": 1987,
+      "title": "Kauffman bracket：把Jones改写成局部平滑态和",
+      "sourceId": "kauffman-state-models-1987",
+      "sourceUrl": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "locator": "§2 Def2.1 p396、Prop2.2 p397、Lemmas2.3–2.4/Prop2.5 p398、Thm2.6 p399、Thm2.8 p400",
+      "contribution": "每处交叉二选一，按平滑圈数求和；先有正则同痕不变量，再用writhe补偿RI得到Jones。",
+      "problem": "如何从一张结图直接计算Jones，并看见每个系数来自哪些状态？",
+      "formula": "\\langle D\\rangle=\\sum_s A^{a(s)-b(s)}(-A^2-A^{-2})^{k(s)-1}",
+      "boundary": "单圈值1、非空链环；两态bracket本身不是二变量F。"
+    },
+    {
+      "id": "history-kauffman-1988",
+      "year": 1988,
+      "title": "二变量Kauffman：原始和式关系与独立卷曲变量",
+      "sourceId": "kauffman-new-invariants-1988",
+      "sourceUrl": "https://homepages.math.uic.edu/~kauffman/Bracket.pdf",
+      "locator": "American Mathematical Monthly95(3)，§V pp220–223，尤其p222规则及p223换元",
+      "contribution": "公开阐述未定向四图和式与独立的a卷曲因子，再归一化为有向链环F；保留可特化为Jones的二变量信息。",
+      "problem": "能否把交叉交换/平滑关系与卷曲变化分开保留，而不一开始令a=−A³？",
+      "formula": "\\Lambda_++\\Lambda_-=z(\\Lambda_0+\\Lambda_\\infty),\\qquad F_D=a^{-w(D)}\\Lambda_D",
+      "boundary": "这是1988刊物中的明确阐述，不声称首次发现于1988。一般存在唯一性的完整原论文依据另见1990 Theorem2.3。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-bracket-jones",
+      "from": "bracket",
+      "to": "jones",
+      "kind": "normalization-and-variable-change",
+      "label": "writhe归一化，再换元",
+      "formula": "V_D(t)=\\left.(-A^3)^{-w(D)}\\langle D\\rangle\\right|_{A=t^{-1/4}}",
+      "conditions": [
+        "同一非空有向Diagram的bracket和writhe",
+        "单圈值1",
+        "多分支允许半整数t指数"
+      ],
+      "sourceId": "kauffman-state-models-1987",
+      "locator": "Theorems2.6、2.8，pp399–400",
+      "implementation": "当前图实际计算。"
+    },
+    {
+      "id": "relation-kauffman-jones",
+      "from": "kauffman-two",
+      "to": "jones",
+      "kind": "classical-specialization",
+      "label": "精确特化，需约定与归一化",
+      "formula": "V_D(t)=F_D(-t^{-3/4},t^{-1/4}+t^{1/4})",
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "locator": "Proposition3.2 p432/PDF17；Monthly1988 pp222–223",
+      "conditions": [
+        "原始和式F，不是未经换元的Dubrovnik",
+        "单圈1；非空有向链环，同图writhe",
+        "形式上先在Q(A)或适当局部化中作a=−A³、z=A+A⁻¹；化简落回Z[A±1]"
+      ],
+      "implementation": "界面不提供任意图F计算；有限curl/已注明的文献三叶式可以独立核对。"
+    },
+    {
+      "id": "relation-diagram-alexander",
+      "from": "diagram",
+      "to": "alexander",
+      "kind": "parallel-construction",
+      "label": "同图追踪Wirtinger与Fox，独立于态和",
+      "formula": "D\\longmapsto\\text{Wirtinger words}\\longmapsto J(t)\\longmapsto\\Delta_K(t)\\pmod{\\pm t^k}",
+      "conditions": [
+        "当前Fox算法限单结",
+        "删末行末列及全部原始矩阵由当前Diagram实际生成",
+        "几何生成元与deck变量沿项目已有x=mu^-1约定",
+        "一般余子式到Alexander单位类的识别已在既有命题alexander-cofactor-theorem完成自然证明，当前状态C；同范围的完整Lean仍缺。"
+      ],
+      "sourceId": "uzh-fox-calculus-2018",
+      "locator": "§4.1，Definitions4.4、4.9及Proposition4.6，PDF pp.1–3；Observation4.17，PDF pp.8–9",
+      "implementation": "自由绘图区当前有效单结经明确发送后，Jones与Fox从同一个实际Diagram计算；固定十二点三叶是独立保留的参考输入。一般余子式自然证明已闭合，完整Lean仍缺；有限Fox接受回执只覆盖当前证书。Alexander1928只作为历史区域矩阵来源，不能为后来Fox构造背书。"
+    },
+    {
+      "id": "relation-no-unverified-alexander-specialization",
+      "from": "kauffman-two",
+      "to": "alexander",
+      "kind": "not-asserted",
+      "label": "本项目不声称一般F→Alexander特化",
+      "formula": "",
+      "conditions": [
+        "已核读文献明确区分HOMFLY与Kauffman两条推广",
+        "没有给出并验证F到Alexander的一般替换、归一化与链环条件，因此不画特化箭头"
+      ],
+      "sourceId": "kauffman-new-invariants-1988",
+      "locator": "§V pp220–223",
+      "implementation": "Alexander与Jones在同图上并行比较，不能凭一个三叶例的相等推出一般关系。"
+    }
+  ],
+  "conventions": {
+    "name": "原始Kauffman和式约定",
+    "rawSymbol": "\\Lambda",
+    "paperRawSymbol": "L_K",
+    "ambientSymbol": "F",
+    "coefficientRing": "\\mathbb Z[a^{\\pm1},z^{\\pm1}]",
+    "domain": "非空未定向正则链环图的Λ；有向图先忘方向计算Λ，再用原方向writhe定义F。",
+    "sameOutside": "四幅图在同一局部盘外完全相同，边界端点及接线身份固定。",
+    "skein": "\\Lambda_++\\Lambda_-=z(\\Lambda_0+\\Lambda_\\infty)",
+    "unknot": "\\Lambda_O=1",
+    "positiveCurl": "\\Lambda_{D_+}=a\\Lambda_D,\\quad w(D_+)=w(D)+1",
+    "negativeCurl": "\\Lambda_{D_-}=a^{-1}\\Lambda_D,\\quad w(D_-)=w(D)-1",
+    "normalization": "F_D=a^{-w(D)}\\Lambda_D",
+    "extraCircle": "\\delta_F=z^{-1}(a+a^{-1})-1",
+    "unlink": "\\Lambda_{O^{\\sqcup c}}=\\delta_F^{c-1},\\quad c\\ge1",
+    "orientation": "四图默认无方向；+/-仅在指定箭头后与符号对应。两个平滑不能都继承同一有向交叉的全部端点箭头。",
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "locator": "Definition2.2 p421；Definition2.4 p422；Figure4(1) p423"
+  },
+  "fourLocalDiagrams": {
+    "coordinateSystem": "数学x向右、y向上；屏幕仅渲染时反转y；CCW边界编号。",
+    "ports": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 1,
+        "name": "NE"
+      },
+      {
+        "id": 1,
+        "x": -1,
+        "y": 1,
+        "name": "NW"
+      },
+      {
+        "id": 2,
+        "x": -1,
+        "y": -1,
+        "name": "SW"
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": -1,
+        "name": "SE"
+      }
+    ],
+    "sharedOutsidePairs": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "models": [
+      {
+        "id": "D+",
+        "insidePairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "overPair": [
+          0,
+          2
+        ],
+        "componentCountAfterClosure": 1
+      },
+      {
+        "id": "D-",
+        "insidePairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "overPair": [
+          1,
+          3
+        ],
+        "componentCountAfterClosure": 1
+      },
+      {
+        "id": "D0",
+        "insidePairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "componentCountAfterClosure": 1
+      },
+      {
+        "id": "Dinf",
+        "insidePairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "componentCountAfterClosure": 2
+      }
+    ],
+    "optionalCrossingDirections": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "positiveDeterminant": 8,
+    "warning": "该有限四图闭合是共同上下文中的curl/圈因子教学例，不是当前三叶的完整二元F算法。"
+  },
+  "substitutions": [
+    {
+      "id": "original-sum-to-bracket",
+      "from": "Lambda(a,z)",
+      "to": "bracket(A)",
+      "assignment": {
+        "a": "-A^3",
+        "z": "A+A^-1"
+      },
+      "formula": "\\Lambda_D(-A^3,A+A^{-1})=\\langle D\\rangle",
+      "normalization": "F_D(-A^3,A+A^{-1})=(-A^3)^{-w(D)}\\langle D\\rangle",
+      "targetRing": "Q(A)先作合法代换，结果为Z[A±1]中的Laurent多项式；也可用Z[A±1,(A+A^-1)^-1]。",
+      "proofSteps": [
+        "把两种bracket交叉展开相加，平滑共同系数变成A+A⁻¹。",
+        "正卷曲乘−A³、负卷曲乘−A⁻³，与a及其逆匹配；单圈仍1。",
+        "调用原始和式Λ的存在唯一性识别两者，而非从单一四图恒等式直接宣称一般不变量。",
+        "乘同一writhe归一化因子，再令A=t⁻¹/⁴。"
+      ],
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "locator": "Proposition3.2 p432",
+      "status": "文献一般命题；Iteration08独立有限代数例通过。"
+    },
+    {
+      "id": "original-sum-to-dubrovnik",
+      "from": "Lambda",
+      "to": "Dubrovnik D",
+      "formula": "D_K(a,z)=-i^{-w(K)}(-1)^{c(K)}\\Lambda_K(ia,-iz),\\quad i^2=-1",
+      "normalizedFormula": "a^{-w(K)}D_K(a,z)=(-1)^{c(K)+1}F_K(ia,-iz)",
+      "conditions": [
+        "c(K)为分支数，w(K)使用同一任取定向",
+        "差式交叉与平滑对应须按原§VII的90度旋转约定",
+        "同一正/负curl仍为a/a⁻¹，单圈1；不可只把和号换成减号"
+      ],
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "locator": "§VII p466/PDF51，Lickorish命题",
+      "status": "原文明确省略一般证明；Iteration08仅独立核对双圆及curl因子的相容性。",
+      "unlinkFormula": "D_{O\\sqcup O}=1+(a-a^{-1})/z"
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "unknot",
+      "label": "单圆",
+      "writhe": 0,
+      "raw": "1",
+      "normalized": "1",
+      "steps": [
+        "\\Lambda_O=1",
+        "F_O=a^0\\cdot1=1"
+      ],
+      "scope": "规则直接计算。"
+    },
+    {
+      "id": "positive-curled-unknot",
+      "label": "给同一圆添正卷曲",
+      "writhe": 1,
+      "raw": "a",
+      "normalized": "1",
+      "steps": [
+        "\\Lambda_{O_+}=a\\Lambda_O=a",
+        "w(O_+)=1",
+        "F_{O_+}=a^{-1}a=1"
+      ],
+      "scope": "已给几何卷曲律后的代数补偿；通用空间识别另外处理。",
+      "theoremId": "kauffman-ri-normalization",
+      "lean": [
+        "KnotLab.Kauffman.positive_curled_circle"
+      ]
+    },
+    {
+      "id": "negative-curled-unknot",
+      "label": "给同一圆添负卷曲",
+      "writhe": -1,
+      "raw": "a^-1",
+      "normalized": "1",
+      "steps": [
+        "\\Lambda_{O_-}=a^{-1}\\Lambda_O=a^{-1}",
+        "w(O_-)=-1",
+        "F_{O_-}=a\\,a^{-1}=1"
+      ],
+      "scope": "已给几何卷曲律后的代数补偿。",
+      "theoremId": "kauffman-ri-normalization",
+      "lean": [
+        "KnotLab.Kauffman.negative_curled_circle"
+      ]
+    },
+    {
+      "id": "two-component-unlink",
+      "label": "由共同四图推双圆",
+      "steps": [
+        "a+a^{-1}=z(1+\\Lambda_{O\\sqcup O})",
+        "\\Lambda_{O\\sqcup O}=z^{-1}(a+a^{-1})-1",
+        "\\delta_F\\big|_{a=-A^3,z=A+A^{-1}}=-A^2-A^{-2}"
+      ],
+      "scope": "非空归一化；明确需要z可逆。原p422的加1笔误按p423推导更正。"
+    },
+    {
+      "id": "source-trefoil-specialization",
+      "label": "原文正三叶式的有限特化核对",
+      "writhe": 3,
+      "raw": "(a+a^{-1})z^2+(1+a^{-2})z-2a-a^{-1}",
+      "normalized": "(a^{-2}+a^{-4})z^2+(a^{-3}+a^{-5})z-2a^{-2}-a^{-4}",
+      "steps": [
+        "\\Lambda_T=a^3F_T",
+        "F_T(-A^3,A+A^{-1})=A^{-4}+A^{-12}-A^{-16}",
+        "\\Lambda_T(-A^3,A+A^{-1})=-A^5-A^{-3}+A^{-7}",
+        "V_T(t)=t+t^3-t^4"
+      ],
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "locator": "pp422–423，Figure4(3)",
+      "scope": "二元F系文献固定三叶例，独立代数重算；不是从任意当前Diagram计算F。"
+    },
+    {
+      "id": "historical-alexander-trefoil",
+      "label": "1928区域矩阵与当前单位规范",
+      "matrix": [
+        [
+          "-t",
+          "0",
+          "t",
+          "1",
+          "-1"
+        ],
+        [
+          "-t",
+          "1",
+          "0",
+          "t",
+          "-1"
+        ],
+        [
+          "-t",
+          "t",
+          "1",
+          "0",
+          "-1"
+        ]
+      ],
+      "steps": [
+        "\\det M_{\\text{删末两列}}=-t(1-t+t^2)",
+        "\\det M_{\\text{删首两列}}=-(1-t+t^2)",
+        "t^{-1}(1-t+t^2)=t^{-1}-1+t"
+      ],
+      "sourceId": "alexander-invariants-1928",
+      "locator": "§4 p281，(4.7)",
+      "scope": "历史区域生成元矩阵不能称为页面的实际Fox矩阵；这个独立固定三叶例直接核对两式相差允许的±t^k。本项目一般Wirtinger余子式自然证明现为C，完整Lean仍缺；该自然证明不是1928区域矩阵构造的形式验证。"
+    }
+  ],
+  "existenceUniqueness": {
+    "sourceId": "kauffman-regular-isotopy-1990",
+    "statementLocator": "Theorem2.3 p421/PDF6",
+    "proofLocator": "§VI pp452–465/PDF37–50，Definition6.4与Lemmas6.6–6.11",
+    "summary": "先以带方向基点的下降图/分支抬起序列给归纳赋值，再证明基点选择无关、四图与卷曲规则、RII/RIII不变。唯一性来自规则递归降低到已知下降图及分裂圈值。",
+    "projectStatus": "经典外部定理依据；现有KnotLab.Kauffman仅证明给定raw卷曲等式后的RI归一化代数，不形式化此一般构造。"
+  },
+  "comparison": {
+    "entry": "#invariants",
+    "canonicalInput": "makeDrawingExample(\"trefoil\")",
+    "pointCount": 12,
+    "rule": "本节canonicalInput、pointCount和actualResults只记录独立固定十二点三叶参考；当前自由绘图经明确发送后使用自己的输入。各自的Jones全部状态与Fox原始矩阵必须从同一个实际Diagram计算；旧36点空间三叶属于另一采样，只可作单位类／不变量比较。",
+    "currentFixture": "evidence/iteration-09/invariant-reference.json",
+    "fixtureStatus": "此文件是09由原内核重新导出的独立固定十二点参考，不是当前自由绘图的账本。08同一固定参考的Python独立图遍历／整数Laurent核对记录另保留在原研究证据中；均不是一般数值几何证明或当前Lean接受回执。",
+    "actualResults": {
+      "writhe": 3,
+      "stateCount": 8,
+      "bracket": "A^{-7}-A^{-3}-A^5",
+      "jones": "t+t^3-t^4",
+      "alexander": "t^{-1}-1+t",
+      "rawFoxDeterminant": "1-t+t^2",
+      "deletedRow": 2,
+      "deletedColumn": 2
+    }
+  },
+  "limitations": [
+    "不提供任意图的二变量F计算器。",
+    "有限curl补偿、文献三叶特化、一般存在唯一性与当前输入Lean接受分别标识。",
+    "不声称Alexander是此原始和式F的一般特化，也不从少数共同值推出两个不变量可相互恢复。",
+    "不把HOMFLY、原始和式Kauffman、Dubrovnik或单变量bracket混成同一规则。",
+    "旧38课与全部既有条目ID保留；本轮一般余子式自然证明由D改为C，完整匹配Lean仍缺，课程增补不提高独立教学命题分母。",
+    "真人教师、学生和参与者均为0。"
+  ],
+  "evidence": {
+    "readingLedger": "evidence/iteration-08/research/reading-ledger.json",
+    "independentAlgebra": "evidence/iteration-08/research/independent-algebra.json",
+    "independentAlgebraCount": 12,
+    "sourceReview": "docs/iteration-08/INVARIANT-SOURCE-REVIEW.md",
+    "independentReference": "evidence/iteration-08/research/independent-reference.json",
+    "independentReferenceCount": 11,
+    "curriculumAudit": "evidence/iteration-09/research/curriculum-audit.json",
+    "ownedSchemaCheck": "evidence/iteration-08/research/owned-schema-check.json"
+  }
+}

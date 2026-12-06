@@ -1,0 +1,9 @@
+{
+  "version": "4.24.0",
+  "officialUrl": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst",
+  "archiveBytes": 459625674,
+  "sha256": "b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec",
+  "seconds": 21.14,
+  "lean": "/workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean",
+  "lake": "/workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lake"
+}

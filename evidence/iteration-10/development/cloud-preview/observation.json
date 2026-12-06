@@ -1,0 +1,20 @@
+{
+  "stage": "development before runtime freeze",
+  "browser": "Cloud Chrome via cua_repl, separate from the final Playwright engines",
+  "previewCommand": "sites-preview start /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+  "observedURL": "http://127.0.0.1:4173/#history/history-fox-1954",
+  "actions": [
+    "Opened history from the official managed preview URL",
+    "Inspected rendered desktop page and accessibility tree",
+    "Typed Fox 1954 into the visible search field",
+    "Clicked the sole matching historical entry"
+  ],
+  "observed": [
+    "13 historical nodes and12 cited works",
+    "Primary Fox1954 Theorem2.1 locator",
+    "Live statuses B Fox product rule, C cover model, A Fox certificate soundness, C general cofactor",
+    "Real course, knowledge and theorem links"
+  ],
+  "humanParticipants": 0,
+  "scope": "Development inspection only; final frozen release uses independent rebuilt dist and separate browser evidence."
+}

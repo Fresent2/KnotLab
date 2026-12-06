@@ -1,0 +1,12 @@
+{
+  "taskStartedUtc": "2026-12-05T03:29:25+00:00",
+  "firstFreezeUtc": "2026-12-05T04:31:29+00:00",
+  "finalFreezeUtc": "2026-12-05T04:55:15.027679+00:00",
+  "completedBrowserGatesUtc": "2026-12-05T05:16:20.208043+00:00",
+  "frozenThroughCompletedGatesSeconds": 1265.18,
+  "frozenThroughCompletedGatesMinutes": 21.086,
+  "actualPhasePurpose": "Freeze, independent archive extraction/install/rebuild, complete original and independent production/static/Firefox gates, mathematical/documentation review. No artificial wait.",
+  "finalPackagingAndExternalVerification": "Subsequent archive checks have a separate outside-ZIP receipt to avoid self-reference.",
+  "documentFinalizedUtc": "2026-12-05T05:16:54.509886+00:00",
+  "passed": true
+}

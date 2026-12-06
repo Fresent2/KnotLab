@@ -1,0 +1,7 @@
+{
+  "source": "/workspace/scratch/5b2ca3ecb71a/iteration10-baseline/KnotLab-Iteration-09/formalization/.lake/packages",
+  "destination": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/formalization/.lake/packages",
+  "copied": "Only locked third-party Lake package caches; no KnotLab .lake/build directory, project olean, native object or binary was copied.",
+  "seconds": 13.1846764087677,
+  "projectBuildExists": false
+}

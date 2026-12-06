@@ -1,0 +1,47 @@
+{
+  "mocked": false,
+  "observations": [
+    {
+      "id": "kauffman-local-over02",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-local-over02.svg",
+      "sha256": "4237ca0825493271476eff5432970e123afd46ac34463d0b368981c729773708",
+      "bytes": 2186,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "id": "kauffman-local-over13",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-local-over13.svg",
+      "sha256": "9085e481ec45af9f7893c8c54bf2b978bec6db71c2efc2137bdaa43f1a9bf2c9",
+      "bytes": 2189,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "id": "kauffman-local-zero",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-local-zero.svg",
+      "sha256": "18f673f43d3c9231933916adf065915a21d0d8dbbb05e319dd9ede28fa89e41e",
+      "bytes": 2130,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "id": "kauffman-local-infinity",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-local-infinity.svg",
+      "sha256": "c4ef403c7bcf2856841e064e119e231efe06bbe750788a7300824c0859ba3428",
+      "bytes": 2140,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "id": "kauffman-curl-positive",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-curl-positive.svg",
+      "sha256": "be45cd9a15b29681fc0ee4ca55bc741128eee65c961c26d3f5d1b432cd4ebb84",
+      "bytes": 2486,
+      "contentType": "image/svg+xml"
+    },
+    {
+      "id": "kauffman-curl-negative",
+      "url": "http://127.0.0.1:4188/knotlab/figures/iteration-08/kauffman-curl-negative.svg",
+      "sha256": "ed91528f32d57c8181fe3413314e6de864bb71b4acdce37542b4abd76bac0c41",
+      "bytes": 2494,
+      "contentType": "image/svg+xml"
+    }
+  ]
+}

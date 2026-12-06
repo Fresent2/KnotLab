@@ -1,0 +1,2509 @@
+{
+  "version": 1,
+  "lessons": {
+    "free-groups": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "基础题：约化 $x y^{-1} y x^{-1} z^{-1} z$。",
+      "prerequisiteLessons": [
+        "read-diagram"
+      ],
+      "nextLesson": "group-presentations",
+      "experimentHref": "#draw?example=unknot",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在两个圆的楔和中，记沿第一个圆正向走一周为 $x$，沿第二个为 $y$。",
+          "targetSection": "free-geometric"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "free-normal-form"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：一次约化与一次不能做的交换；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "free-group-universal-property",
+        "free-word-normal-form"
+      ],
+      "delivery": "new-deep-lecture",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1484,
+        "sectionCount": 8,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "group-presentations": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "基础题：为什么 $\\langle x,y\\mid x=1\\rangle$ 中 $yxy^{-1}$ 也为1？",
+      "prerequisiteLessons": [
+        "free-groups"
+      ],
+      "nextLesson": "loops-and-gluing",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "一个附加圆盘的边界在局部基点读为 $r$；从全局基点先走路径 $w$ 到局部，再沿边界一周再返回，读成 $wrw^{-1}$。",
+          "targetSection": "presentation-question"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "presentation-universal"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：群呈示与交换化不能混用；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "presentation-universal-property",
+        "trefoil-group",
+        "trefoil-presentation-equivalence"
+      ],
+      "delivery": "new-deep-lecture",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2851,
+        "sectionCount": 13,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "loops-and-gluing": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "到这里，我们一直把纽结当作一条曲线？",
+      "prerequisiteLessons": [
+        "group-presentations"
+      ],
+      "nextLesson": "abelianization-homology",
+      "experimentHref": "#draw?example=unknot",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "到这里，我们一直把纽结当作一条曲线。现在把它固定为不能穿过的障碍，转而研究周围可走的路径。基本群记录这些路径的可变形性，van Kampen定理再把大空间拆成容易理解的小空间。本课用圆周、两圆楔和与环面串起定义、计算和粘合的逻辑。",
+          "targetSection": "iteration06-fundamental-question"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "van-kampen-statement"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：同样两条圈，粘不粘面会改变什么；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "solid-torus-fundamental-group",
+        "van-kampen"
+      ],
+      "delivery": "textbook-deepened-iteration06",
+      "remainingGap": "正文含明确的证明提纲：van-kampen-statement、van-kampen-proof；相关一般拓扑识别与形式化义务见统一定理页。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2551,
+        "sectionCount": 11,
+        "markedOutlineSections": [
+          "van-kampen-statement",
+          "van-kampen-proof"
+        ],
+        "markedConditionalSections": [
+          "solid-torus"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "abelianization-homology": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "所有生成元在交换化中相等，是否已足够证明群是 $\\mathbb{Z}$？",
+      "prerequisiteLessons": [
+        "loops-and-gluing"
+      ],
+      "nextLesson": "exterior-peripheral",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "对群 $G$，交换子子群 $[G,G]$ 由所有 $aba^{-1}b^{-1}$ 生成，且在共轭下保持不变，因此是正规子群。",
+          "targetSection": "abelianization-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "hurewicz-one"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：指数矩阵不只是求秩；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "abelianization-h-one",
+        "integer-presentation-abelianization",
+        "trefoil-abelianization"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "正文含明确的证明提纲：hurewicz-one、hurewicz-mechanism；相关一般拓扑识别与形式化义务见统一定理页。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1261,
+        "sectionCount": 6,
+        "markedOutlineSections": [
+          "hurewicz-one",
+          "hurewicz-mechanism"
+        ],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "read-diagram": {
+      "stageId": "geometric-intuition",
+      "stageNumber": 1,
+      "question": "把一根绳子的两端接起来，我们得到的首先是空间中的对象；相机拍出的影子只是它的一种记录方式？",
+      "prerequisiteLessons": [],
+      "nextLesson": "follow-components",
+      "experimentHref": "#spatial?example=trefoil",
+      "experimentLabel": "打开同一空间输入的可修改实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "设你把同一个控制点从 $V_0$ 改到 $V_1$，其余点保持不动。旧的嵌入检查回答“提交后的折线是否自交”；现在还要回答“按指定路径移动时是否曾经自交”。这是两个不同的量词：端点检查只看 $\\tau=0,1$，连续运动要求每个 $\\tau\\in[0,1]$ 都合法。先后两次得到相同的 Jones 或 Alexander 值，也不能填补中间时刻的空白。",
+          "targetSection": "iteration07-space-path-question"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-reidemeister-statement"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-space-evidence-ladder"
+        }
+      ],
+      "theoremIds": [
+        "ambient-isotopy-complement-homeomorphism",
+        "reidemeister-theorem"
+      ],
+      "delivery": "textbook-deepened-iteration07",
+      "remainingGap": "本轮补充指定运动、投影证据或覆盖链的连续推导与实际账本；统一定理页记录一般识别的当前证明状态。数值几何、有限组合回执与一般拓扑结论分别说明。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 4606,
+        "sectionCount": 20,
+        "markedOutlineSections": [
+          "iteration04-reidemeister-statement",
+          "iteration04-reidemeister-proof-scope"
+        ],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 7
+      }
+    },
+    "follow-components": {
+      "stageId": "geometric-intuition",
+      "stageNumber": 1,
+      "question": "为什么三叶结与 Hopf 都用两股辫，却有不同的分支数？",
+      "prerequisiteLessons": [
+        "read-diagram"
+      ],
+      "nextLesson": "crossing-arrows",
+      "experimentHref": "#spatial?example=unknot",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在空间中，一个纽结是圆周的一份嵌入；有$\\mu$个分支的链环是$\\mu$份不相交圆周的嵌入。",
+          "targetSection": "iteration04-components-geometric"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-components-braid-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整对照例：平凡结、三叶结与Hopf链环；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "braid-permutation-count"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 915,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "crossing-arrows": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "我们已经有真实空间曲线；现在要把它翻译成一份不会因画图习惯而歧义的记录？",
+      "prerequisiteLessons": [
+        "read-diagram"
+      ],
+      "nextLesson": "oriented-sign",
+      "experimentHref": "#spatial?example=trefoil",
+      "experimentLabel": "打开同一空间输入的可修改实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "一个交叉证据首先指出两条真实空间边及其稳定端点 ID，再给出边参数 $s,r$、同一个二维交点、两边插值深度、上下穿、方向和四端口的逆时针次序。只保存交叉图标或一个正负号不够：这些字段应能从原坐标和同一个投影基重新推导。",
+          "targetSection": "iteration07-projection-evidence-contract"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-arrows-reversal"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-projection-evidence-lab"
+        }
+      ],
+      "theoremIds": [
+        "crossing-sign-reversal"
+      ],
+      "delivery": "textbook-deepened-iteration07",
+      "remainingGap": "本轮补充指定运动、投影证据或覆盖链的连续推导与实际账本；统一定理页记录一般识别的当前证明状态。数值几何、有限组合回执与一般拓扑结论分别说明。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 3267,
+        "sectionCount": 16,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 7
+      }
+    },
+    "local-moves": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "我们需要回答一个比“这两幅图的多项式相同吗”更早的问题：允许用什么动作改变结图？本课以空局部圆盘为共同语言，解释RI、RII、RIII如何来自空间中不穿线的运动，并把局部合法性、代数保持性与全局Reidemeister定理分成三个清楚的证明层次？",
+      "prerequisiteLessons": [
+        "read-diagram"
+      ],
+      "nextLesson": "invariant-test",
+      "experimentHref": "#spatial?example=trefoil",
+      "experimentLabel": "打开同一空间输入的可修改实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "对固定端点 $A$ 和线性移动的 $V(\\tau)$，边 $[A,V(\\tau)]$ 的所有点组成三角形 $\\operatorname{conv}\\{A,V_0,V_1\\}$。这里三角形不是图上凭直觉圈出的安全区域，而是由运动公式精确确定的集合。另一条相邻边对应 $\\operatorname{conv}\\{B,V_0,V_1\\}$；三角形相交不自动表示同一时刻两边碰撞，因为扫掠集合暂时忘掉了时间。",
+          "targetSection": "iteration07-motion-swept-triangle"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "iteration03-sign-algebra"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-motion-lab-three-cases"
+        }
+      ],
+      "theoremIds": [
+        "certificate-sound",
+        "crossing-determinant-identity",
+        "invariant-separation"
+      ],
+      "delivery": "textbook-deepened-iteration07",
+      "remainingGap": "本轮补充指定运动、投影证据或覆盖链的连续推导与实际账本；统一定理页记录一般识别的当前证明状态。数值几何、有限组合回执与一般拓扑结论分别说明。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 4859,
+        "sectionCount": 21,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "iteration07-motion-local-global-boundary"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 7
+      }
+    },
+    "braid-ports": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "怎样从当前交叉读出同一股上的另一个端口？",
+      "prerequisiteLessons": [
+        "follow-components",
+        "crossing-arrows"
+      ],
+      "nextLesson": "four-ports",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "$n$股辫由$n$条互不相交的空间路径组成，每条路径的高度坐标从顶到底严格单调，端点落在固定的$n$个顶端与$n$个底端。",
+          "targetSection": "iteration04-braid-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-braid-relabel"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：相同交叉表，为什么结果仍可能不同；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "pd-relabeling"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 921,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "invariant-test": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "两个结的 Alexander 相同，可以宣布它们同痕吗？",
+      "prerequisiteLessons": [
+        "local-moves"
+      ],
+      "nextLesson": "ab-smoothing",
+      "experimentHref": "#invariants",
+      "experimentLabel": "在同一张图上核对Jones与Alexander",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "设$X$是要研究的对象集合，$\\sim$是指定等价关系。",
+          "targetSection": "iteration04-invariant-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-invariant-separation"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：从分支数到一个Jones系数；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "invariant-separation"
+      ],
+      "delivery": "textbook-deepened-iteration08",
+      "remainingGap": "本轮补充原始文献定位、同一Diagram上的两条计算和二元规则边界。一般二元存在唯一性仍引用文献；新增Lean仅覆盖显式卷曲假设下的归一化代数。本课既有一般结论的证明状态保持不变，以统一定理页为准。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2435,
+        "sectionCount": 11,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 8
+      }
+    },
+    "four-ports": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "为什么局部平滑只有两种接法？",
+      "prerequisiteLessons": [
+        "braid-ports"
+      ],
+      "nextLesson": "local-moves",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在数学平面中绕交叉逆时针标0、1、2、3。",
+          "targetSection": "iteration04-ports-data"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-opposite-involution"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：标准三叶$C_{1}$的四端口与PD；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "opposite-port-involution",
+        "pd-relabeling"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 893,
+        "sectionCount": 7,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "ab-smoothing": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "在正三叶结上，其他两处都选 $A$，只把 $C_{2}$ 换成 $B$，会怎样？",
+      "prerequisiteLessons": [
+        "four-ports"
+      ],
+      "nextLesson": "whole-state",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在交叉盘边界按逆时针排列0、1、2、3。",
+          "targetSection": "iteration04-smoothing-two-pairings"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-smoothing-expansion"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "精讲：$C_{2}$从AAA切到ABA，为什么两圈合成一圈；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "state-expansion-order"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 839,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "whole-state": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "一个有 $n$ 个交叉的图可以有多少个完整状态？",
+      "prerequisiteLessons": [
+        "ab-smoothing"
+      ],
+      "nextLesson": "loop-weight",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "固定$n$个有序交叉$C_{1},\\ldots ,C_{n}$。",
+          "targetSection": "iteration04-state-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-state-count-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：三叶八态中的圈数校验；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "smoothing-circle-change",
+        "smoothing-state-count"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 906,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "loop-weight": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "三叶结 AAA 有两个圈，为什么乘一次 $\\delta$？",
+      "prerequisiteLessons": [
+        "whole-state"
+      ],
+      "nextLesson": "state-sum",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "本节系数环是$\\Lambda _A=\\mathbb{Z}[A,A^{-1}]$，元素是有限和$\\sum a_{m}A^{m}$，$a_{m}$为整数、$m$可为负。",
+          "targetSection": "iteration04-loop-ring"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-loop-power-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整手算：一圈、两圈、三圈；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "extra-loop-normalization"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1049,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "state-sum": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "为什么把每个交叉改成两种没有交叉的配对，最后能得到一个多项式？关键不是猜出公式，而是规定一个可终止的递推，再把所有展开叶子按真实平滑圈计权？",
+      "prerequisiteLessons": [
+        "loop-weight"
+      ],
+      "nextLesson": "regular-isotopy",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "为什么把每个交叉改成两种没有交叉的配对，最后能得到一个多项式？关键不是猜出公式，而是规定一个可终止的递推，再把所有展开叶子按真实平滑圈计权。本课完整连接局部平滑、全局状态、圆环因子和三叶八态计算，让你能解释最终每个系数来自哪里。",
+          "targetSection": "iteration06-states-question"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration03-order-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "精讲：完整八态、分组与系数账本；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "smoothing-state-count"
+      ],
+      "delivery": "textbook-deepened-iteration06",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 3690,
+        "sectionCount": 18,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "regular-isotopy": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "未加卷曲的圆与加一个正卷曲的圆，bracket 可否不同？",
+      "prerequisiteLessons": [
+        "state-sum",
+        "local-moves"
+      ],
+      "nextLesson": "curl-correction",
+      "experimentHref": "#invariants",
+      "experimentLabel": "在同一张图上核对Jones与Alexander",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "这里的正则同痕由平面同痕、Reidemeister II与III生成，不允许RI。",
+          "targetSection": "iteration04-regular-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-regular-r2"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "精讲：RII的四态图与唯一额外圈；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "bracket-r3-invariance",
+        "r2-bracket",
+        "kauffman-ri-normalization"
+      ],
+      "delivery": "textbook-deepened-iteration08",
+      "remainingGap": "本轮补充原始文献定位、同一Diagram上的两条计算和二元规则边界。一般二元存在唯一性仍引用文献；新增Lean仅覆盖显式卷曲假设下的归一化代数。本课既有一般结论的证明状态保持不变，以统一定理页为准。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2460,
+        "sectionCount": 10,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "iteration04-regular-r3-local"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 8
+      }
+    },
+    "oriented-sign": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "翻转这一交叉的上下穿，而保持两股方向时，符号怎样变化？",
+      "prerequisiteLessons": [
+        "crossing-arrows"
+      ],
+      "nextLesson": "writhe-sum",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "固定数学平面方向，先找上穿股再找下穿股，沿各自箭头取得$u$、$v$。",
+          "targetSection": "iteration04-sign-oriented-geometric"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-sign-transform-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "用两根箭头算一次正负号；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "crossing-sign-reversal"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 764,
+        "sectionCount": 5,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "writhe-sum": {
+      "stageId": "diagram-combinatorics",
+      "stageNumber": 2,
+      "question": "插入一对相反的辫生成元，writhe 为什么保持？",
+      "prerequisiteLessons": [
+        "oriented-sign"
+      ],
+      "nextLesson": "braid-ports",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "给非空有向链环的正则图$D$，令$w(D)=\\sum \\varepsilon (c)$，求和遍历全部真实交叉，包括自交与混合交叉。",
+          "targetSection": "iteration04-writhe-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-writhe-r1"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "三叶、八字与一对逆交叉；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "writhe-regular-isotopy"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 787,
+        "sectionCount": 5,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "curl-correction": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "正卷曲的两个新因子相乘得到什么？",
+      "prerequisiteLessons": [
+        "regular-isotopy",
+        "writhe-sum"
+      ],
+      "nextLesson": "jones-normalize",
+      "experimentHref": "#draw",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "要消除RI对bracket的影响，不能只“除去一个卷曲”而不记录其符号。",
+          "targetSection": "iteration04-curl-target"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-curl-positive"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "在真实卷曲图上同时检查 $\\Delta w$、bracket 乘子、Jones 补偿和 Fox 空余子式。",
+          "targetSection": "iteration05-curl-fox-check"
+        }
+      ],
+      "theoremIds": [
+        "curl-normalization",
+        "ri-normalization-compensation"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1330,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "jones-normalize": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "bracket已经把几何转成了可计算的Laurent多项式，但一个小卷曲就会改变它？",
+      "prerequisiteLessons": [
+        "curl-correction"
+      ],
+      "nextLesson": "jones-variable",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "bracket已经把几何转成了可计算的Laurent多项式，但一个小卷曲就会改变它。Jones归一化的设计问题是：能否同时记录卷曲产生的代数因子和方向变化，再把这两种变化精确抵消？本课先证明这种抵消，再说明经典Reidemeister定理在“结的不变量”这句话中承担哪一步。",
+          "targetSection": "iteration06-jones-why"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration03-ri-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "正三叶结：八态合并后逐项得到 Jones；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "jones-mirror",
+        "jones-topological-invariance",
+        "ri-normalization-compensation"
+      ],
+      "delivery": "textbook-deepened-iteration06",
+      "remainingGap": "完整推导依赖列明的经典输入：iteration04-jones-well-defined、iteration04-jones-r2-r3；这些输入尚未全部形式化。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 4225,
+        "sectionCount": 17,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "iteration04-jones-well-defined",
+          "iteration04-jones-r2-r3"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "jones-variable": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "$-A^{-16}$ 换元后为什么是 $-t^{4}$？",
+      "prerequisiteLessons": [
+        "jones-normalize"
+      ],
+      "nextLesson": "mirror-jones",
+      "experimentHref": "#invariants",
+      "experimentLabel": "在同一张图上核对Jones与Alexander",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "内部$f_D$在整数Laurent环$\\mathbb{Z}[A,A^{-1}]$中精确保存。",
+          "targetSection": "iteration04-variable-formal"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-variable-mod-four"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "三叶三项与 Hopf 的半整数幂；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "jones-knot-exponent-integrality"
+      ],
+      "delivery": "textbook-deepened-iteration08",
+      "remainingGap": "本轮补充原始文献定位、同一Diagram上的两条计算和二元规则边界。一般二元存在唯一性仍引用文献；新增Lean仅覆盖显式卷曲假设下的归一化代数。本课既有一般结论的证明状态保持不变，以统一定理页为准。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2217,
+        "sectionCount": 8,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 8
+      }
+    },
+    "mirror-jones": {
+      "stageId": "combinatorial-invariants",
+      "stageNumber": 3,
+      "question": "如果当前图的 Jones 与镜像相等，还能否由此次比较证明它有手性？",
+      "prerequisiteLessons": [
+        "jones-variable"
+      ],
+      "nextLesson": "free-groups",
+      "experimentHref": "#draw?example=mirror-trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "固定投影轮廓及各分支方向，对每个交叉把上穿股与下穿股交换，得到镜像图mD。",
+          "targetSection": "iteration04-mirror-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-mirror-state-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "一项系数证明三叶手性；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "jones-chirality-test",
+        "mirror"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1072,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "fox-calculus": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "普通求导把$x$与$y$看作可以交换的变量，无法记录一条路径先绕哪根绳子？",
+      "prerequisiteLessons": [
+        "diagram-wirtinger",
+        "group-presentations"
+      ],
+      "nextLesson": "alexander-module",
+      "experimentHref": "#invariants",
+      "experimentLabel": "从同一Diagram逐项核对Jones与Fox",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "取真实镜像样例的第一关系 $r=x_3^{-1}x_2x_3x_1^{-1}$，列按 $(x_1,x_2,x_3)$ 排列。当前高度依次是 $0,-1,0,1,0$。第一步负字母从0退到 $-1$，贡献 $-t^{-1}e_3$；第二步贡献 $t^{-1}e_2$；第三步贡献 $e_3$；最后一步从1退回0，贡献 $-e_1$。",
+          "targetSection": "iteration07-fox-negative-lift"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "fox-inverse"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-fox-prefix-experiment"
+        }
+      ],
+      "theoremIds": [
+        "abelianized-fox-fundamental-identity",
+        "abelianized-fox-product-rule",
+        "fox-free-cancellation",
+        "fox-fundamental-identity",
+        "fox-inverse-rule",
+        "fox-product-rule",
+        "fox-row-sum-zero",
+        "fox-wirtinger-row",
+        "fox-certificate-soundness",
+        "alexander-cofactor-theorem"
+      ],
+      "delivery": "textbook-deepened-iteration09",
+      "remainingGap": "本轮一般单结Fox余子式自然证明闭合并经另一项目代理审阅，仍无完整Lean匹配。Burau闭包、Seifert公式和一般互反性保留各自D；数值几何与当前有限接受回执单列。真人教师0、学生0。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 7549,
+        "sectionCount": 28,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 9
+      }
+    },
+    "alexander-module": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "结外部的一阶同调对所有单结都只是$\\mathbb Z$；若只看它，我们已经把许多信息压掉了？",
+      "prerequisiteLessons": [
+        "fox-calculus",
+        "exterior-peripheral"
+      ],
+      "nextLesson": "fox-alexander-matrix",
+      "experimentHref": "#invariants",
+      "experimentLabel": "从同一Diagram逐项核对Jones与Fox",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "从一顶点呈示复形出发，令程序经线生成元 $x_i=\\mu_i^{-1}$ 映到整数1；几何正经线 $\\mu_i$ 映到 $-1$。覆盖的顶点记为 $v_k$，第 $j$ 类正向边从 $v_k$ 到 $v_{k+1}$。选 $v_0$ 和每类从第0层出发的边作基，正向 deck 变换 $t$ 把所有下标加1；因此 $t^ke_j$ 真正表示第 $k$ 层的那一条边。",
+          "targetSection": "iteration07-cover-choose-lifts"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "module-homology"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-cover-identification-experiment"
+        }
+      ],
+      "theoremIds": [
+        "abelianization-h-one",
+        "alexander-boundary-kernel-basis",
+        "alexander-cover-chain-model",
+        "covering-space-classification",
+        "regular-cover-deck-group",
+        "seifert-alexander-formula",
+        "wirtinger-presentation",
+        "alexander-cofactor-theorem"
+      ],
+      "delivery": "textbook-deepened-iteration09",
+      "remainingGap": "本轮一般单结Fox余子式自然证明闭合并经另一项目代理审阅，仍无完整Lean匹配。Burau闭包、Seifert公式和一般互反性保留各自D；数值几何与当前有限接受回执单列。真人教师0、学生0。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 7928,
+        "sectionCount": 28,
+        "markedOutlineSections": [
+          "iteration04-module-seifert-gluing"
+        ],
+        "markedConditionalSections": [
+          "module-homology",
+          "iteration07-cover-identification-experiment"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 9
+      }
+    },
+    "fox-alexander-matrix": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "删一行一列不是算法的起点，而是前面三项数学结构的结果：经线呈示描述结群，Fox导数描述覆盖边界，差基描述循环？",
+      "prerequisiteLessons": [
+        "alexander-module"
+      ],
+      "nextLesson": "cut-braid",
+      "experimentHref": "#invariants",
+      "experimentLabel": "从同一Diagram逐项核对Jones与Fox",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "当所有程序生成边 $x_i$ 的边界均为 $t-1$ 时，$\\ker\\partial_1$ 中的向量满足坐标和为0。选择 $b_i=e_i-e_n$，映射 $(c_1,\\ldots,c_{n-1})\\mapsto(c_1,\\ldots,c_{n-1},-\\sum c_i)$ 将 $\\Lambda^{n-1}$ 同构到这个核；反向映射就是删除最后坐标。两次复合都为恒等，因此删列没有丢失循环信息。",
+          "targetSection": "iteration07-matrix-kernel-coordinates"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "matrix-cofactor-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-matrix-comparison-experiment"
+        }
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem",
+        "fox-relator-consequence",
+        "trefoil-fox-cofactor",
+        "fox-certificate-soundness"
+      ],
+      "delivery": "textbook-deepened-iteration09",
+      "remainingGap": "本轮一般单结Fox余子式自然证明闭合并经另一项目代理审阅，仍无完整Lean匹配。Burau闭包、Seifert公式和一般互反性保留各自D；数值几何与当前有限接受回执单列。真人教师0、学生0。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 7672,
+        "sectionCount": 28,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 9
+      }
+    },
+    "cut-braid": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "第一层之前还没有经过交叉，累积作用是什么？",
+      "prerequisiteLessons": [
+        "braid-ports",
+        "fox-calculus"
+      ],
+      "nextLesson": "generator-block",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在辫的某一高度横切，$n$条股表现为圆盘中的$n$个点；在补空间中，这些点被删去，得到$n$穿孔圆盘。",
+          "targetSection": "iteration04-cut-disk"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-cut-component-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "从三股八字辫读四层；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "braid-permutation-count"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1124,
+        "sectionCount": 7,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "generator-block": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "怎么判断一个生成元应该用逆块？",
+      "prerequisiteLessons": [
+        "cut-braid"
+      ],
+      "nextLesson": "row-column",
+      "experimentHref": "#draw?example=figure-eight",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "取$\\Lambda =\\mathbb{Z}[t,t^{-1}]$。",
+          "targetSection": "iteration04-block-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-block-positive-negative"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "手验$G_{+}G_{-}$的四格；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "burau-inverse-block"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 989,
+        "sectionCount": 5,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "row-column": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "单位矩阵的末行 (0,1) 过一层正交叉后成了哪一行？",
+      "prerequisiteLessons": [
+        "generator-block"
+      ],
+      "nextLesson": "burau-product",
+      "experimentHref": "#draw?example=figure-eight",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "对同一交换环上的矩阵$B$、$G$，$(BG)_{rs}=\\sum _{k}B_{rk}G_{ks}$。",
+          "targetSection": "iteration04-cell-matrix-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-cell-positive-update"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "八字结第4层：手算第3行第2列；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "burau-inverse-block"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 819,
+        "sectionCount": 5,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "burau-product": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "若有 $m$ 个辫交叉，总乘积要做多少次生成元右乘？",
+      "prerequisiteLessons": [
+        "row-column"
+      ],
+      "nextLesson": "alex-minor",
+      "experimentHref": "#draw?example=figure-eight",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "设辫词有$m$层，对第$r$层记录$(B_{r-1},G_{r},B_{r})$，其中$B_{0}=I$、$B_{r}=B_{r-1}G_{r}$。",
+          "targetSection": "iteration04-product-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-product-fixed-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "三叶末行连续右乘三次；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "alexander-fixed-vector"
+      ],
+      "delivery": "substantially-deepened",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1061,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "alex-minor": {
+      "stageId": "alexander-theory",
+      "stageNumber": 5,
+      "question": "对两股三叶结，最后只剩哪一格？",
+      "prerequisiteLessons": [
+        "burau-product",
+        "fox-alexander-matrix"
+      ],
+      "nextLesson": "alex-unit",
+      "experimentHref": "#invariants",
+      "experimentLabel": "从同一Diagram逐项核对Jones与Fox",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "每个正Burau块$\\begin{pmatrix}1-t&t\\\\1&0\\end{pmatrix}$的行和为1，负块亦然；所以$B\\cdot 1=1$，$(I-B)\\cdot 1=0$。",
+          "targetSection": "iteration04-burau-fixed"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration04-burau-closure-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "八字结：四层矩阵到一元 Alexander；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "alexander-fixed-vector",
+        "burau-alexander-closure",
+        "alexander-cofactor-theorem"
+      ],
+      "delivery": "textbook-deepened-iteration09",
+      "remainingGap": "本轮一般单结Fox余子式自然证明闭合并经另一项目代理审阅，仍无完整Lean匹配。Burau闭包、Seifert公式和一般互反性保留各自D；数值几何与当前有限接受回执单列。真人教师0、学生0。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 3424,
+        "sectionCount": 14,
+        "markedOutlineSections": [
+          "iteration04-burau-closure-theorem"
+        ],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 9
+      }
+    },
+    "alex-unit": {
+      "stageId": "seifert-surfaces",
+      "stageNumber": 6,
+      "question": "一条结能否成为某个定向曲面的边界？Seifert算法给出一个可以从结图直接动手构造的答案？",
+      "prerequisiteLessons": [
+        "alex-minor",
+        "fox-alexander-matrix"
+      ],
+      "nextLesson": "primitive-slopes",
+      "experimentHref": "#spatial?example=trefoil",
+      "experimentLabel": "打开同一空间输入的可修改实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "固定有向曲面 $F$ 及与环境定向相容的正法向 $n$。局部把曲面写成 $z=0$ 且正法向为 $+z$ 时，曲线上一点的正推离是沿 $+\\varepsilon n$ 离开曲面。旋转相机不会改变这个方向；屏幕上“向上挪一点”一般不等于正推离。图只画局部曲面片和两段基曲线，不冒充闭合的全局基环。",
+          "targetSection": "iteration07-seifert-positive-normal"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "iteration03-unique-proof"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-seifert-provenance-experiment"
+        }
+      ],
+      "theoremIds": [
+        "alexander-unit-normalization",
+        "laurent-integer-units",
+        "seifert-circle-band-euler"
+      ],
+      "delivery": "textbook-deepened-iteration07",
+      "remainingGap": "本轮补充指定运动、投影证据或覆盖链的连续推导与实际账本；统一定理页记录一般识别的当前证明状态。数值几何、有限组合回执与一般拓扑结论分别说明。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 6353,
+        "sectionCount": 28,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 7
+      }
+    },
+    "exterior-peripheral": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "为什么不能把三维管道上任意一条平行曲线直接叫作首选纬线？",
+      "prerequisiteLessons": [
+        "abelianization-homology"
+      ],
+      "nextLesson": "diagram-wirtinger",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "本课假设 $K$ 是 $S^{3}$ 中的定向光滑结，或等价地采用有管状邻域的驯结。",
+          "targetSection": "exterior-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "exterior-h-one"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：改正一条有三次扭转的纬线；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "mayer-vietoris-sequence",
+        "meridian-longitude"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "完整推导依赖列明的经典输入：exterior-h-one、mv-proof；这些输入尚未全部形式化。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1878,
+        "sectionCount": 7,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "exterior-h-one",
+          "mv-proof"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "diagram-wirtinger": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "一个交叉为什么产生共轭，而不是普通的加减关系？关键是生成元并非结上的弧，而是从共同基点出发、绕弧一圈再返回的经线路径？",
+      "prerequisiteLessons": [
+        "group-presentations",
+        "exterior-peripheral",
+        "four-ports"
+      ],
+      "nextLesson": "wirtinger-trefoil",
+      "experimentHref": "#spatial?example=trefoil",
+      "experimentLabel": "打开同一空间输入的可修改实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "取共同基点 $*$、一条从 $*$ 到小经线起点的路径 $a$，以及链接数为 $+1$ 的几何正经线圈 $\\mu$。正经线基点环路是 $g=a\\mu a^{-1}$，程序生成元则为 $x=g^{-1}$；两者都不是结上彩色弧本身。若先走基点闭路 $h$ 再沿 $a$，新接柄为 $ha$，新的正经线基点环路是 $(ha)\\mu(ha)^{-1}=hgh^{-1}$；程序标签相应变成 $hx h^{-1}$。这一等式只用路径连接和逆路径，不把结上的两条弧相加。",
+          "targetSection": "iteration07-wirtinger-handles"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；本课包含完整代数论证，并明确标出所依赖的经典拓扑输入。",
+          "targetSection": "wirtinger-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "先完成本轮手算和反例，再打开同一输入的实验；每道新增概念、手算、证明与实验题都有独立目标及解答。",
+          "targetSection": "iteration07-wirtinger-handle-experiment"
+        }
+      ],
+      "theoremIds": [
+        "wirtinger-abelianization",
+        "wirtinger-presentation"
+      ],
+      "delivery": "textbook-deepened-iteration07",
+      "remainingGap": "本轮补充指定运动、投影证据或覆盖链的连续推导与实际账本；统一定理页记录一般识别的当前证明状态。数值几何、有限组合回执与一般拓扑结论分别说明。真人教师0人、学生0人。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 5790,
+        "sectionCount": 22,
+        "markedOutlineSections": [
+          "wirtinger-theorem",
+          "wirtinger-proof-route"
+        ],
+        "markedConditionalSections": [
+          "iteration07-wirtinger-completeness-checklist"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 7
+      }
+    },
+    "wirtinger-trefoil": {
+      "stageId": "groups-and-exteriors",
+      "stageNumber": 4,
+      "question": "删掉第三条交叉关系会不会让群变大？",
+      "prerequisiteLessons": [
+        "diagram-wirtinger"
+      ],
+      "nextLesson": "fox-calculus",
+      "experimentHref": "#draw?example=trefoil",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "Wirtinger 弧是沿结从一次下穿到下一次下穿之间的最大连续段，中途可以经过上穿。",
+          "targetSection": "wirtinger-arcs"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "wirtinger-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：点击 $C_{2}$，再消去 $z$；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "trefoil-abelianization",
+        "trefoil-group",
+        "wirtinger-presentation",
+        "trefoil-presentation-equivalence"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "正文含明确的证明提纲：wirtinger-theorem、geometric-proof；相关一般拓扑识别与形式化义务见统一定理页。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1597,
+        "sectionCount": 7,
+        "markedOutlineSections": [
+          "wirtinger-theorem",
+          "geometric-proof"
+        ],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "primitive-slopes": {
+      "stageId": "low-dimensional-manifolds",
+      "stageNumber": 7,
+      "question": "为什么不把 (2,4) 静默约分，然后当作合法原输入？",
+      "prerequisiteLessons": [
+        "exterior-peripheral"
+      ],
+      "nextLesson": "dehn-filling-group",
+      "experimentHref": "#surgery/dehn?p=5&q=2",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "在固定基 $(\\mu ,\\lambda )$ 下，将边界环面认作 $\\mathbb{R}^{2}/\\mathbb{Z}^{2}$。",
+          "targetSection": "slope-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "primitive-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：5/2 的曲线与补基；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "primitive-slope",
+        "primitive-torus-embedding"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "本节局部定义、推导和案例已连通；全部引用定理的形式化覆盖以统一注册表为准，尚无真人教学试用证据。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1115,
+        "sectionCount": 5,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "dehn-filling-group": {
+      "stageId": "low-dimensional-manifolds",
+      "stageNumber": 7,
+      "question": "把一个结的管状邻域挖掉，会留下一个带环面边界的三维流形？",
+      "prerequisiteLessons": [
+        "primitive-slopes",
+        "loops-and-gluing"
+      ],
+      "nextLesson": "dehn-homology-examples",
+      "experimentHref": "#surgery/dehn?p=5&q=2",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "把一个结的管状邻域挖掉，会留下一个带环面边界的三维流形。我们可以沿不同方式把实心环面粘回去，得到不同的闭三维流形。关键参数是新实心环面中可缩的经线，被粘到旧边界的哪条本原斜率。本课把这个几何动作逐步转译成基本群的正规商。",
+          "targetSection": "iteration06-filling-why-boundary"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "surgery-group-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例：平凡结的 5/2 填充；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "meridian-filling-sphere",
+        "surgery-group"
+      ],
+      "delivery": "textbook-deepened-iteration06",
+      "remainingGap": "完整推导依赖列明的经典输入：surgery-group-theorem、group-proof；这些输入尚未全部形式化。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2939,
+        "sectionCount": 11,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "surgery-group-theorem",
+          "group-proof"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "dehn-homology-examples": {
+      "stageId": "low-dimensional-manifolds",
+      "stageNumber": 7,
+      "question": "$H_{1}$ 不依赖 $q$，为什么还要输入 $q$？",
+      "prerequisiteLessons": [
+        "dehn-filling-group",
+        "abelianization-homology"
+      ],
+      "nextLesson": "framed-link-homology",
+      "experimentHref": "#surgery/dehn?p=5&q=2",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "$K$ 必须是 $S^{3}$ 中的一个单分支定向驯结；$\\mu$、$\\lambda$ 是本课程的正经线与首选零链接纬线；$p$、$q$ 是互素整数且不同时为零。",
+          "targetSection": "hypotheses"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "homology-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整算例表：同一实验的五次输入；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "dehn-surgery-homology",
+        "unknot-zero-surgery"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "完整推导依赖列明的经典输入：homology-theorem、homology-proof；这些输入尚未全部形式化。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 1539,
+        "sectionCount": 6,
+        "markedOutlineSections": [],
+        "markedConditionalSections": [
+          "homology-theorem",
+          "homology-proof"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    },
+    "framed-link-homology": {
+      "stageId": "low-dimensional-manifolds",
+      "stageNumber": 7,
+      "question": "为什么 $|\\operatorname{det} A|$ 不是完整的一阶同调答案？",
+      "prerequisiteLessons": [
+        "dehn-homology-examples"
+      ],
+      "nextLesson": null,
+      "experimentHref": "#surgery/surgery-matrix?preset=hopf&f=2,2",
+      "experimentLabel": "打开当前主题的真实计算实验",
+      "depths": [
+        {
+          "id": "intuition",
+          "title": "几何直觉",
+          "goal": "对定向分支 $K_{i}$，标架是法向二维圆盘束的平凡化；相对于 $K_{i}$ 作为 $S^{3}$ 中单结的首选纬线，整数 $f_{i}$ 表示推离曲线 $\\lambda _{i}+f_{i}\\mu _{i}$。",
+          "targetSection": "framing-definition"
+        },
+        {
+          "id": "theory",
+          "title": "定义与证明",
+          "goal": "按正文逐项检查假设、定义和推导；已有论证的完整性与Lean范围按正文标记；短课不能代替尚未补齐的完整证明。",
+          "targetSection": "linking-matrix-theorem"
+        },
+        {
+          "id": "calculation",
+          "title": "计算与深入",
+          "goal": "完整对照：有限群、自由部分与非循环挠群；先预测，再修改输入并核对，最后查看对应Lean或形式化缺口。",
+          "targetSection": "worked-example"
+        }
+      ],
+      "theoremIds": [
+        "hopf-smith-instance",
+        "linking-matrix",
+        "mayer-vietoris-sequence",
+        "smith-cokernel-decomposition",
+        "surgery-trace"
+      ],
+      "delivery": "retained-and-path-connected",
+      "remainingGap": "正文含明确的证明提纲：trace-intersection、intersection-proof；相关一般拓扑识别与形式化义务见统一定理页。",
+      "completion": {
+        "lectureKind": "continuous-lecture",
+        "structuralChecks": {
+          "problem": true,
+          "prerequisites": true,
+          "objectives": true,
+          "geometricExplanation": true,
+          "definitions": true,
+          "propositions": true,
+          "naturalProofOrMarkedGap": true,
+          "leanOrExplicitGap": true,
+          "workedExample": true,
+          "modifiableExperiment": true,
+          "hintedExercises": true,
+          "pitfalls": true,
+          "nodesAndPreciseReferences": true,
+          "nextStep": true
+        },
+        "structuralChecksSatisfied": 14,
+        "structuralChecksTotal": 14,
+        "lectureCharacters": 2711,
+        "sectionCount": 9,
+        "markedOutlineSections": [
+          "trace-intersection",
+          "intersection-proof"
+        ],
+        "markedConditionalSections": [
+          "linking-matrix-theorem",
+          "cokernel-proof"
+        ],
+        "assessment": "十四项结构检查只验证教学内容入口与证据存在；不认证所有数学证明完整，也不代表真人教学效果已验证。",
+        "reviewedIteration": 6
+      }
+    }
+  }
+}

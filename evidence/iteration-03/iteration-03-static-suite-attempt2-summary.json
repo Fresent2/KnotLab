@@ -1,0 +1,21 @@
+{
+  "iteration": "03",
+  "attempt": 2,
+  "phase": "production static root and subpath with surgery Worker",
+  "startedAt": "2026-12-04T06:00:30.732Z",
+  "node": "v24.22.3",
+  "npm": "11.13.0",
+  "chromium": "<BROWSER_EXECUTABLE>",
+  "command": "npm run test:static -- --reporter=line,json",
+  "distIndexSha256": "2bc116571dc71c0803f2d20d7f1331816cf94ae4b4fa4a1a48d032f1518f5aab",
+  "endedAt": "2026-12-04T06:01:15.824Z",
+  "exitCode": 1,
+  "stats": {
+    "startTime": "2026-12-04T06:00:32.216Z",
+    "duration": 43522.018,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "sourceDirectory": {
+    "unit": {
+      "passed": 336,
+      "failed": 0
+    },
+    "productionBrowser": {
+      "passed": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    "ordinaryStatic": {
+      "passed": 22,
+      "failed": 0
+    },
+    "screenshots": 23,
+    "typeScript": "passed",
+    "data": "passed",
+    "build": "passed"
+  },
+  "formal": {
+    "lean": "4.24.0",
+    "mathlib": "4.24.0",
+    "declarations": 416,
+    "theorems": 251,
+    "sourceHash": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+    "r2Cases": 8,
+    "smoothingAccepted": 9,
+    "smoothingRejected": 12,
+    "foxAccepted": 9,
+    "foxRejected": 33
+  },
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 143,
+    "lectureSections": 351,
+    "sources": 41,
+    "readSources": 40,
+    "auditedDeclarations": 416,
+    "auditedTheorems": 251,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "originalFigures": 35,
+    "computedFigures": 12,
+    "teachingTheorems": 100,
+    "naturalProofs": 90,
+    "dualProofs": 48
+  },
+  "preservationPassed": true,
+  "humanParticipants": 0,
+  "independentUnpack": {
+    "status": "passed",
+    "completedAtUtc": "2026-12-04T17:38:38.308401+00:00",
+    "candidate": "KnotLab-Iteration-06-candidate-v2.zip",
+    "candidateSha256": "f830c9af2c9a72aef45ad6525dbf75382e698e596169204a161bb1991ae8e2a1",
+    "commandExitCode": 0,
+    "fixedNpmReinstalled": true,
+    "shippedDistStatic": {
+      "passed": 22,
+      "failed": 0
+    },
+    "rebuiltUnit": {
+      "passed": 336,
+      "failed": 0
+    },
+    "rebuiltBrowser": {
+      "passed": 156,
+      "failed": 0,
+      "skipped": 0,
+      "durationReported": "8.1m"
+    },
+    "rebuiltStatic": {
+      "passed": 22,
+      "failed": 0
+    },
+    "runtimeFilesByteIdentical": 411,
+    "distFilesByteIdentical": 158,
+    "freshProjectLeanModules": 43,
+    "auditAndCheckerByteIdentical": true,
+    "dependencyCacheReused": "Only locked Lake dependency packages; project .lake/build absent before build. npm used its download cache via actual npm ci.",
+    "mathChecksPassed": 5,
+    "newHttpReceipts": "fresh-http-evidence.json; spatial-fox/; lean-fox-cli-receipts.json",
+    "humanParticipants": 0
+  }
+}

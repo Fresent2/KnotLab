@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:static
+> playwright test --config playwright.static.config.ts --reporter=line
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 8 tests using 1 worker
+
+(node:56) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/8] [static-root] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+[2/8] [static-root] › tests/static/site.spec.ts:31:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[3/8] [static-root] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations
+[4/8] [static-root] › tests/static/site.spec.ts:79:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+(node:195) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/8] [static-subpath] › tests/static/site.spec.ts:3:1 › loads local Worker and fonts, computes AAA/ABA and traces the final Jones term
+[6/8] [static-subpath] › tests/static/site.spec.ts:31:1 › refreshes old and new deep links, reads a proof and follows its named source into the catalog
+[7/8] [static-subpath] › tests/static/site.spec.ts:65:1 › honestly reports offline Lean and preserves browser calculations
+[8/8] [static-subpath] › tests/static/site.spec.ts:79:1 › works without WebGL and keeps the mobile plane and keyboard selection visible
+  8 passed (22.1s)

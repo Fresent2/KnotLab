@@ -1,0 +1,55 @@
+{
+  "environment": "Vite development server, port 4190; not production validation",
+  "command": "KNOTLAB_E2E_URL=http://127.0.0.1:4190 PLAYWRIGHT_EXECUTABLE_PATH=/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell node node_modules/@playwright/test/cli.js test tests/e2e/invariant-routes.spec.ts --output=/workspace/scratch/5b2ca3ecb71a/iteration08-dev-results/round-02/results --reporter=list",
+  "exitCode": 0,
+  "passed": 4,
+  "failed": 0,
+  "durationSeconds": 10.5,
+  "screenshots": [
+    {
+      "file": "evidence/iteration-08/invariant-dev-browser/round-02/results/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/fox-cell-desktop.png",
+      "size": [
+        1440,
+        1424
+      ]
+    },
+    {
+      "file": "evidence/iteration-08/invariant-dev-browser/round-02/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/fox-cell-mobile-390.png",
+      "size": [
+        390,
+        2278
+      ]
+    },
+    {
+      "file": "evidence/iteration-08/invariant-dev-browser/round-02/results/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/kauffman-mobile-390.png",
+      "size": [
+        390,
+        2829
+      ]
+    },
+    {
+      "file": "evidence/iteration-08/invariant-dev-browser/round-02/results/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/jones-states-desktop.png",
+      "size": [
+        1440,
+        1910
+      ]
+    },
+    {
+      "file": "evidence/iteration-08/invariant-dev-browser/round-02/results/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/kauffman-negative-curl-desktop.png",
+      "size": [
+        1440,
+        2191
+      ]
+    }
+  ],
+  "humanParticipants": 0,
+  "firstRun": "2 passed, 2 failed; original logs retained. Accessible-name issue fixed with explicit A/B button labels. Nested caption SVG sizing fixed by direct-child CSS. Root also corrected the global mobile navigation overflow before the passing round.",
+  "targetedFinalRetest": {
+    "passed": 2,
+    "failed": 0,
+    "exitCode": 0,
+    "durationSeconds": 5.1,
+    "scope": "Only the Fox and mobile tests after limiting color-dot CSS to .ir-arc-dot, which restores the visible x1/x2/x3 labels and giving these buttons explicit accessible names.",
+    "log": "evidence/iteration-08/invariant-dev-browser/round-03/tests.log"
+  }
+}

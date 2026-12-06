@@ -1,0 +1,33 @@
+{
+  "mode": "browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07",
+  "startedUtc": "2026-12-05T04:42:43.742906+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/test-results/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07",
+      "startedUtc": "2026-12-05T04:42:43.743040+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/spatial-fox"
+      },
+      "endedUtc": "2026-12-05T04:52:20.718664+00:00",
+      "seconds": 576.976,
+      "exitCode": 1
+    }
+  ],
+  "passed": false,
+  "error": "production-e2e failed; raw output in /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/evidence/iteration-07/independent-browser/production-e2e.log",
+  "endedUtc": "2026-12-05T04:52:20.719515+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "directory",
+  "directory": "KnotLab-Iteration-10",
+  "archiveRoot": "KnotLab-Iteration-10",
+  "manifestRecords": 6311,
+  "checkedFiles": 6311,
+  "checkedBytes": 461544200,
+  "failures": [],
+  "checkedAt": "2026-12-06T06:42:59.971288+00:00",
+  "passed": true
+}

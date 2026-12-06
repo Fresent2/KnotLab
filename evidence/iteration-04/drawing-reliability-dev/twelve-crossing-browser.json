@@ -1,0 +1,38 @@
+{
+  "scope": "One real Chromium run; Worker startup/serialization included. UI timings include automation waits, not a device-independent guarantee.",
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "input": {
+    "crossings": 12,
+    "points": 376,
+    "components": 1,
+    "braid": {
+      "strands": 3,
+      "word": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "worker": {
+    "milliseconds": 314.30000000074506,
+    "states": 4096,
+    "minor": 11,
+    "resultBytes": 1045727
+  },
+  "clickToJonesVisibleMilliseconds": 652.8999999994412,
+  "openAndTurnStatePageMilliseconds": 765.5,
+  "openFoxAndDeterminantLedgerMilliseconds": 1396,
+  "statePageRows": 32,
+  "statePages": 128,
+  "independentBurauAndMatchingAgree": true
+}

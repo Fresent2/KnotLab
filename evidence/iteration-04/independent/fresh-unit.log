@@ -1,0 +1,45 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit --reporter=default --reporter=json --outputFile=<WORKSPACE>/verify-iteration-04/evidence/unit-results.json
+
+
+ RUN  v5.1.2 <WORKSPACE>/verify-iteration-04/KnotLab-Iteration-04
+
+ ✓ tests/unit/mathematics.test.ts (29 tests) 275ms
+ ✓ tests/unit/drawing-alexander.test.ts (15 tests) 629ms
+ ✓ tests/unit/surgery.test.ts (25 tests) 793ms
+   ✓ exact Smith form and framed-link homology (13)
+     ✓ checks every small 2×2 integer matrix against minors and the full transformation witness 351ms
+ ✓ tests/unit/calculation.test.ts (8 tests) 831ms
+   ✓ arc-contracted state enumeration (3)
+     ✓ preserves every state and prefix sum at the 4096-state input boundary 743ms
+ ✓ tests/unit/learning-paths.test.ts (8 tests) 279ms
+ ✓ tests/unit/drawing.test.ts (16 tests) 352ms
+ ✓ tests/unit/drawing-reliability.test.ts (9 tests) 180ms
+ ✓ tests/unit/theorem-registry.test.ts (6 tests) 93ms
+ ✓ tests/unit/rii-geometry.test.ts (5 tests) 793ms
+   ✓ RII annular deformation (5)
+     ✓ creates both inverse orders at every trefoil gap without moving the old crossings 586ms
+ ✓ tests/unit/fox-alexander.test.ts (32 tests) 2264ms
+   ✓ general planar diagrams → Wirtinger → Fox–Alexander (19)
+     ✓ cross-checks 128 independently generated single-component braid closures through 12 crossings 1577ms
+ ✓ tests/unit/knowledge.test.ts (6 tests) 965ms
+   ✓ published course and evidence contracts (6)
+     ✓ every rendered formula and math panel parses, including inline formulas in the new prose 701ms
+ ✓ tests/unit/drawing-calculation.test.ts (5 tests) 323ms
+ ✓ tests/unit/alexander.test.ts (5 tests) 37ms
+ ✓ tests/unit/smoothing-view.test.ts (3 tests) 555ms
+ ✓ tests/unit/tangle.test.ts (21 tests) 3166ms
+   ✓ four-end RII exterior (4)
+     ✓ agrees with independent state sums on either side of every certified cut in the sample words 2829ms
+
+ Test Files  15 passed (15)
+      Tests  193 passed (193)
+   Start at  20:27:02
+   Duration  3.97s (tests 55%, transform 32%, import 11%, worker 1%)
+
+    Isolate  15 workers spawned · ~359ms startup each (spawn + environment, per file)
+             at least ~314ms faster with isolate: false — reuses workers across files instead of one per file
+
+JSON report written to <WORKSPACE>/verify-iteration-04/evidence/unit-results.json

@@ -1,0 +1,79 @@
+✔ [651/950] Built KnotLab.Braid (256ms)
+✔ [1320/1436] Built KnotLab.Certificates (284ms)
+✔ [1417/1436] Built KnotLab.TemperleyLieb (1.6s)
+✔ [1418/1436] Built KnotLab.TwoStrand (1.9s)
+✔ [1419/1436] Built KnotLab.Tangle (2.2s)
+✔ [1420/1436] Built KnotLab.BraidState (2.9s)
+✔ [1421/1436] Built KnotLab.MatchingSurgery (2.4s)
+✔ [1422/1436] Built KnotLab.BraidMatching (2.4s)
+✔ [1423/1436] Built KnotLab.Gluing (2.1s)
+✔ [1424/1436] Built KnotLab.LocalSkein (1.7s)
+✔ [1425/1436] Built KnotLab.MatchingConnectivity (1.5s)
+✔ [1426/1436] Built KnotLab.FiniteConnectivity (1.8s)
+✔ [1427/1436] Built KnotLab.GluingPaths (2.3s)
+✔ [1428/1436] Built KnotLab.GluingClosure (1.4s)
+✔ [1429/1436] Built KnotLab.BraidGluing (2.3s)
+✔ [1430/1436] Built KnotLab.GluingPlanarity (2.6s)
+✔ [1431/1436] Built KnotLab.GluingIdentity (1.5s)
+✔ [1432/1436] Built KnotLab.GluingAssociativity (2.2s)
+✔ [1433/1436] Built KnotLab.VerticalStack (1.5s)
+✔ [1434/1436] Built KnotLab.VerticalUnit (1.5s)
+✔ [1435/1436] Built KnotLab.MatchingAlgebra (3.5s)
+✖ [1436/1436] Building KnotLab.SixPort (2.4s)
+trace: .> LEAN_PATH=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean /workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin/lean /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/KnotLab/SixPort.lean -o /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean/KnotLab/SixPort.olean -i /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/lib/lean/KnotLab/SixPort.ilean -c /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/ir/KnotLab/SixPort.c --setup /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07/formalization/.lake/build/ir/KnotLab/SixPort.setup.json --json
+error: KnotLab/SixPort.lean:42:19: failed to synthesize
+  Decidable (Function.Involutive ![1, 0, 5, 4, 3, 2])
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: KnotLab/SixPort.lean:49:19: failed to synthesize
+  Decidable (Function.Involutive ![3, 2, 1, 0, 5, 4])
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: KnotLab/SixPort.lean:58:4: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Finset.toList', which is 'noncomputable'
+error: KnotLab/SixPort.lean:73:4: failed to compile definition, compiler IR check failed at `internalCircleCount`. Error: depends on declaration 'KnotLab.SixPort.stackEdges', which has no executable code; consider marking definition as 'noncomputable'
+error: KnotLab/SixPort.lean:112:2: Tactic `decide` failed for proposition
+  internalCircleCount leftTurnback rightTurnback = 0
+because its `Decidable` instance
+  instDecidableEqNat (internalCircleCount leftTurnback rightTurnback) 0
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `List.decidableBAll`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (internalCircleCount leftTurnback rightTurnback).beq 0 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+error: KnotLab/SixPort.lean:118:2: Tactic `decide` failed for proposition
+  internalCircleCount rightTurnback leftTurnback = 0
+because its `Decidable` instance
+  instDecidableEqNat (internalCircleCount rightTurnback leftTurnback) 0
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `List.decidableBAll`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (internalCircleCount rightTurnback leftTurnback).beq 0 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+error: KnotLab/SixPort.lean:124:2: Tactic `decide` failed for proposition
+  internalCircleCount leftRight leftTurnback = 0
+because its `Decidable` instance
+  instDecidableEqNat (internalCircleCount leftRight leftTurnback) 0
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `List.decidableBAll`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (internalCircleCount leftRight leftTurnback).beq 0 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+error: KnotLab/SixPort.lean:130:2: Tactic `decide` failed for proposition
+  internalCircleCount rightLeft rightTurnback = 0
+because its `Decidable` instance
+  instDecidableEqNat (internalCircleCount rightLeft rightTurnback) 0
+did not reduce to `isTrue` or `isFalse`.
+
+After unfolding the instances `decEq`, `instDecidableEqFin`, `instDecidableEqNat`, `instDecidableNot`, `List.decidableBAll`, and `Nat.decEq`, reduction got stuck at the `Decidable` instance
+  match h : (internalCircleCount rightLeft rightTurnback).beq 0 with
+  | true => isTrue ⋯
+  | false => isFalse ⋯
+error: Lean exited with code 1
+Some required targets logged failures:
+- KnotLab.SixPort
+error: build failed
+
+Exit code: 1

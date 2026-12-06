@@ -1,0 +1,14 @@
+{
+  "recordedUtc": "2026-12-06T05:44:24.464676+00:00",
+  "archive": "KnotLab-Iteration-09.zip",
+  "bytes": 321076679,
+  "sha256": "6a9f5af7c24582493a12a2d01aed029a445a190fa52ff3a88ec85b8a5b1f8b27",
+  "payloadFiles": 5979,
+  "manifestSha256": "8db6cd1c066f49475f2f3893f6dc41bebdbffbaa22049e5d309eab77efa4eba0",
+  "libraryFileId": "libfile_603c4b9a899c81918302fd366a7c8aa4",
+  "backingFileId": "file_00000000b0648212bbab85f54757470b",
+  "libraryVersion": 0,
+  "sourceDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+  "workingDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+  "allPayloadsVerified": true
+}

@@ -1,0 +1,4976 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: cofactor-proof-iteration09.spec.ts >> reads the completed cofactor argument, its actual formal gap and the old cover lemma with a return path
+- Location: tests/e2e/cofactor-proof-iteration09.spec.ts:9:1
+
+# Error details
+
+```
+Error: locator.click: Error: strict mode violation: getByTestId('proof-workspace').locator('.source-reference').filter({ has: locator('summary').filter({ hasText: 'Free Differential Calculus. II.' }) }).locator('summary') resolved to 2 elements:
+    1) <summary>…</summary> aka getByText('来源 Free Differential Calculus. II. The Isomorphism Problem of Groups§1 pp.197–')
+    2) <summary>…</summary> aka getByText('来源 Free Differential Calculus. II. The Isomorphism Problem of Groups§1–2与§4；此前核读')
+
+Call log:
+  - waiting for getByTestId('proof-workspace').locator('.source-reference').filter({ has: locator('summary').filter({ hasText: 'Free Differential Calculus. II.' }) }).locator('summary')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e13]:
+      - strong [ref=e14]: KnotLab
+      - generic [ref=e15]: 纽结理论实验室
+    - navigation "工作区" [ref=e16]:
+      - button "课程学院" [ref=e17] [cursor=pointer]
+      - button "图与几何" [ref=e20] [cursor=pointer]
+      - button "知识图谱" [ref=e24] [cursor=pointer]
+      - button "不变量脉络" [ref=e30] [cursor=pointer]
+      - button "结理论历史" [ref=e35] [cursor=pointer]
+      - button "文献图书馆" [ref=e40] [cursor=pointer]
+    - generic [ref=e43]:
+      - button "导入工作文件" [ref=e44] [cursor=pointer]:
+        - generic [ref=e48]: 导入
+      - button "导出当前闭辫" [ref=e49] [cursor=pointer]:
+        - generic [ref=e53]: 导出
+      - button "显示设置" [ref=e55] [cursor=pointer]
+      - button "切换深色主题" [ref=e59] [cursor=pointer]
+  - main [ref=e63]:
+    - navigation [ref=e64]:
+      - button "返回工作台" [ref=e65] [cursor=pointer]
+      - link "继续绘制纽结" [ref=e66] [cursor=pointer]:
+        - /url: "#draw"
+      - link "全库证明状态" [ref=e67] [cursor=pointer]:
+        - /url: "#proofs"
+      - link "学习路线" [ref=e68] [cursor=pointer]:
+        - /url: "#academy"
+      - link "不变量脉络" [ref=e69] [cursor=pointer]:
+        - /url: "#invariants"
+    - article [ref=e71]:
+      - link "全部定理与覆盖率" [ref=e72] [cursor=pointer]:
+        - /url: "#proofs"
+      - generic [ref=e75]:
+        - generic [ref=e76]: 群与Alexander理论 · Wirtinger cofactor theorem for knots
+        - heading "单结Wirtinger余子式定理" [level=1] [ref=e77]
+        - generic [ref=e78]: C · 尚待形式化
+        - paragraph [ref=e79]: 本条完整结论尚无匹配的正式证明。
+      - navigation "定理页内导航" [ref=e80]:
+        - button "陈述与假设" [ref=e81] [cursor=pointer]
+        - button "自然语言证明" [ref=e82] [cursor=pointer]
+        - button "证明依赖" [ref=e83] [cursor=pointer]
+        - button "文献来源" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - heading "为什么需要这个结论" [level=2] [ref=e86]
+        - paragraph [ref=e87]: 删行与删列已经给出同一个覆盖模的方阵呈示；还必须证明有限呈示的最大子式理想不变，才能合法地从一张图的一次计算走向结的单位类。
+      - region "数学陈述" [ref=e88]:
+        - heading "数学陈述" [level=2] [ref=e89]
+        - paragraph [ref=e90]: 对驯单结正则平面图的标准经线Wirtinger–Fox方阵，删除任一行与列所得行列式代表Alexander单位类；该命题不适用于任意群表示或未验证的抽象矩阵。
+        - generic [ref=e94]:
+          - math [ref=e96]:
+            - generic [ref=e98]:
+              - generic [ref=e99]:
+                - generic [ref=e100]: Δ
+                - generic [ref=e101]: K
+              - generic [ref=e102]: (
+              - generic [ref=e103]: t
+              - generic [ref=e104]: )
+              - generic [ref=e105]: ≐
+              - generic [ref=e106]: det
+              - generic: ⁡
+              - generic [ref=e107]:
+                - generic [ref=e108]: J
+                - generic [ref=e109]:
+                  - generic [ref=e110]:
+                    - generic [ref=e111]: c
+                    - generic [ref=e112]: ^
+                  - generic [ref=e113]: ","
+                  - generic [ref=e114]:
+                    - generic [ref=e115]: j
+                    - generic [ref=e116]: ^
+          - generic [aria-hidden] [ref=e117]:
+            - generic [ref=e118]:
+              - generic [ref=e119]:
+                - text: Δ
+                - generic [ref=e120]: K
+              - text: (t) ≐
+            - generic [ref=e128]:
+              - text: det
+              - generic [ref=e129]:
+                - text: J
+                - generic [ref=e135]:
+                  - generic [ref=e136]: c
+                  - text: ","
+                  - generic [ref=e143]: j
+        - heading "对象与假设" [level=3] [ref=e153]
+        - list [ref=e154]:
+          - listitem [ref=e155]:
+            - generic [ref=e157]:
+              - math [ref=e159]:
+                - generic [ref=e162]:
+                  - generic [ref=e163]: S
+                  - generic [ref=e164]: "3"
+              - generic [ref=e167]:
+                - text: S
+                - generic [ref=e168]: "3"
+            - text: 中驯单结的正则平面图；标准经线Wirtinger生成元与关系字、所有经线映到
+            - generic [ref=e175]:
+              - math [ref=e177]:
+                - generic [ref=e178]: t
+              - generic [ref=e182]: t
+            - text: 。
+          - listitem [ref=e183]: 采用真实Wirtinger几何识别、平面冗余关系及无限循环覆盖边界对应；不得用于任意群呈示或多分支链环。
+      - region "证明中的数学图解" [ref=e184]:
+        - heading "几何与组合解释" [level=2] [ref=e185]
+        - figure "图 46：从欠弧循环到非零余子式" [ref=e186]:
+          - button "放大图形" [ref=e188] [cursor=pointer]
+          - img "当前十二点三叶的真实欠弧标签构成有向循环：$C_1$为$x_2\\to x_1$、$C_2$为$x_3\\to x_2$、$C_3$为$x_1\\to x_3$。删$C_3$并以$x_3$为根，约化关联矩阵行列式为1。这是实际Diagram导出的关联图，不是结本身的几何图。" [ref=e190]
+          - generic [ref=e191]:
+            - strong [ref=e192]: 图 46 · 从欠弧循环到非零余子式
+            - paragraph [ref=e193]:
+              - text: 当前十二点三叶的真实欠弧标签构成有向循环：
+              - generic [ref=e195]:
+                - math [ref=e197]:
+                  - generic [ref=e200]:
+                    - generic [ref=e201]: C
+                    - generic [ref=e202]: "1"
+                - generic [ref=e205]:
+                  - text: C
+                  - generic [ref=e206]: "1"
+              - text: 为
+              - generic [ref=e215]:
+                - math [ref=e217]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]:
+                      - generic [ref=e221]: x
+                      - generic [ref=e222]: "2"
+                    - generic [ref=e223]: →
+                    - generic [ref=e224]:
+                      - generic [ref=e225]: x
+                      - generic [ref=e226]: "1"
+                - generic [aria-hidden] [ref=e227]:
+                  - generic [ref=e228]:
+                    - generic [ref=e229]:
+                      - text: x
+                      - generic [ref=e230]: "2"
+                    - text: →
+                  - generic [ref=e239]:
+                    - text: x
+                    - generic [ref=e240]: "1"
+              - text: 、
+              - generic [ref=e249]:
+                - math [ref=e251]:
+                  - generic [ref=e254]:
+                    - generic [ref=e255]: C
+                    - generic [ref=e256]: "2"
+                - generic [ref=e259]:
+                  - text: C
+                  - generic [ref=e260]: "2"
+              - text: 为
+              - generic [ref=e269]:
+                - math [ref=e271]:
+                  - generic [ref=e273]:
+                    - generic [ref=e274]:
+                      - generic [ref=e275]: x
+                      - generic [ref=e276]: "3"
+                    - generic [ref=e277]: →
+                    - generic [ref=e278]:
+                      - generic [ref=e279]: x
+                      - generic [ref=e280]: "2"
+                - generic [aria-hidden] [ref=e281]:
+                  - generic [ref=e282]:
+                    - generic [ref=e283]:
+                      - text: x
+                      - generic [ref=e284]: "3"
+                    - text: →
+                  - generic [ref=e293]:
+                    - text: x
+                    - generic [ref=e294]: "2"
+              - text: 、
+              - generic [ref=e303]:
+                - math [ref=e305]:
+                  - generic [ref=e308]:
+                    - generic [ref=e309]: C
+                    - generic [ref=e310]: "3"
+                - generic [ref=e313]:
+                  - text: C
+                  - generic [ref=e314]: "3"
+              - text: 为
+              - generic [ref=e323]:
+                - math [ref=e325]:
+                  - generic [ref=e327]:
+                    - generic [ref=e328]:
+                      - generic [ref=e329]: x
+                      - generic [ref=e330]: "1"
+                    - generic [ref=e331]: →
+                    - generic [ref=e332]:
+                      - generic [ref=e333]: x
+                      - generic [ref=e334]: "3"
+                - generic [aria-hidden] [ref=e335]:
+                  - generic [ref=e336]:
+                    - generic [ref=e337]:
+                      - text: x
+                      - generic [ref=e338]: "1"
+                    - text: →
+                  - generic [ref=e347]:
+                    - text: x
+                    - generic [ref=e348]: "3"
+              - text: 。删
+              - generic [ref=e357]:
+                - math [ref=e359]:
+                  - generic [ref=e362]:
+                    - generic [ref=e363]: C
+                    - generic [ref=e364]: "3"
+                - generic [ref=e367]:
+                  - text: C
+                  - generic [ref=e368]: "3"
+              - text: 并以
+              - generic [ref=e377]:
+                - math [ref=e379]:
+                  - generic [ref=e382]:
+                    - generic [ref=e383]: x
+                    - generic [ref=e384]: "3"
+                - generic [ref=e387]:
+                  - text: x
+                  - generic [ref=e388]: "3"
+              - text: 为根，约化关联矩阵行列式为1。这是实际Diagram导出的关联图，不是结本身的几何图。
+          - group [ref=e396]:
+            - generic "由实际数学对象生成 · 原创图与约定" [ref=e397] [cursor=pointer]
+        - figure "图 47：新增生成元后，最大子式怎样保持" [ref=e398]:
+          - button "放大图形" [ref=e400] [cursor=pointer]
+          - 'img "精确有限例取$p=1-t+t^2$、$H=\\Lambda/(p)$，新增$y=tx$。关系矩阵由$(p)$扩大为$\\left(\\begin{smallmatrix}p&-t\\\\0&1\\end{smallmatrix}\\right)$；左乘可逆$U=\\left(\\begin{smallmatrix}1&t\\\\0&1\\end{smallmatrix}\\right)$成为$\\operatorname{diag}(p,1)$，行列式仍为$p$。图中关系作列，和Fox关系作行的约定通过转置明确区别。" [ref=e402]'
+          - generic [ref=e403]:
+            - strong [ref=e404]: 图 47 · 新增生成元后，最大子式怎样保持
+            - paragraph [ref=e405]:
+              - text: 精确有限例取
+              - generic [ref=e407]:
+                - math [ref=e409]:
+                  - generic [ref=e411]:
+                    - generic [ref=e412]: p
+                    - generic [ref=e413]: =
+                    - generic [ref=e414]: "1"
+                    - generic [ref=e415]: −
+                    - generic [ref=e416]: t
+                    - generic [ref=e417]: +
+                    - generic [ref=e418]:
+                      - generic [ref=e419]: t
+                      - generic [ref=e420]: "2"
+                - generic [aria-hidden] [ref=e421]:
+                  - generic [ref=e422]: p =
+                  - generic [ref=e423]: 1 −
+                  - generic [ref=e424]: t +
+                  - generic [ref=e426]:
+                    - text: t
+                    - generic [ref=e427]: "2"
+              - text: 、
+              - generic [ref=e433]:
+                - math [ref=e435]:
+                  - generic [ref=e437]:
+                    - generic [ref=e438]: H
+                    - generic [ref=e439]: =
+                    - generic [ref=e440]: Λ
+                    - generic [ref=e441]: /
+                    - generic [ref=e442]: (
+                    - generic [ref=e443]: p
+                    - generic [ref=e444]: )
+                - generic [aria-hidden] [ref=e445]:
+                  - generic [ref=e446]: H =
+                  - generic [ref=e447]: Λ/(p)
+              - text: ，新增
+              - generic [ref=e449]:
+                - math [ref=e451]:
+                  - generic [ref=e453]:
+                    - generic [ref=e454]: "y"
+                    - generic [ref=e455]: =
+                    - generic [ref=e456]: t
+                    - generic [ref=e457]: x
+                - generic [aria-hidden] [ref=e458]:
+                  - generic [ref=e459]: y =
+                  - generic [ref=e460]: tx
+              - text: 。关系矩阵由
+              - generic [ref=e462]:
+                - math [ref=e464]:
+                  - generic [ref=e466]:
+                    - generic [ref=e467]: (
+                    - generic [ref=e468]: p
+                    - generic [ref=e469]: )
+                - generic [ref=e471]: (p)
+              - text: 扩大为
+              - generic [ref=e473]:
+                - math [ref=e475]:
+                  - generic [ref=e477]:
+                    - generic [ref=e478]: (
+                    - generic [ref=e480]:
+                      - generic [ref=e481]:
+                        - generic [ref=e482]: p
+                        - generic [ref=e487]:
+                          - generic [ref=e488]: −
+                          - generic [ref=e489]: t
+                      - generic [ref=e490]:
+                        - generic [ref=e491]: "0"
+                        - generic [ref=e494]: "1"
+                    - generic [ref=e497]: )
+                - generic [ref=e500]:
+                  - generic [ref=e501]: (
+                  - generic [ref=e503]:
+                    - generic [ref=e507]:
+                      - generic [ref=e508]: p
+                      - generic [ref=e509]: "0"
+                    - generic [ref=e516]:
+                      - generic [ref=e517]: −t
+                      - generic [ref=e518]: "1"
+                  - generic [ref=e522]: )
+              - text: ；左乘可逆
+              - generic [ref=e524]:
+                - math [ref=e526]:
+                  - generic [ref=e528]:
+                    - generic [ref=e529]: U
+                    - generic [ref=e530]: =
+                    - generic [ref=e531]:
+                      - generic [ref=e532]: (
+                      - generic [ref=e534]:
+                        - generic [ref=e535]:
+                          - generic [ref=e536]: "1"
+                          - generic [ref=e539]: t
+                        - generic [ref=e542]:
+                          - generic [ref=e543]: "0"
+                          - generic [ref=e546]: "1"
+                      - generic [ref=e549]: )
+                - generic [aria-hidden] [ref=e550]:
+                  - generic [ref=e551]: U =
+                  - generic [ref=e553]:
+                    - generic [ref=e554]: (
+                    - generic [ref=e556]:
+                      - generic [ref=e560]:
+                        - generic [ref=e561]: "1"
+                        - generic [ref=e562]: "0"
+                      - generic [ref=e569]:
+                        - generic [ref=e570]: t
+                        - generic [ref=e571]: "1"
+                    - generic [ref=e575]: )
+              - text: 成为
+              - generic [ref=e577]:
+                - math [ref=e579]:
+                  - generic [ref=e581]:
+                    - generic [ref=e582]: diag
+                    - generic: ⁡
+                    - generic [ref=e583]: (
+                    - generic [ref=e584]: p
+                    - generic [ref=e585]: ","
+                    - generic [ref=e586]: "1"
+                    - generic [ref=e587]: )
+                - generic [ref=e589]:
+                  - generic [ref=e590]: diag
+                  - text: (p, 1)
+              - text: ，行列式仍为
+              - generic [ref=e592]:
+                - math [ref=e594]:
+                  - generic [ref=e595]: p
+                - generic [ref=e599]: p
+              - text: 。图中关系作列，和Fox关系作行的约定通过转置明确区别。
+          - group [ref=e600]:
+            - generic "由实际数学对象生成 · 原创图与约定" [ref=e601] [cursor=pointer]
+      - generic [ref=e602]:
+        - heading "自然语言证明" [level=2] [ref=e604]
+        - paragraph [ref=e605]:
+          - strong [ref=e606]: 思路：
+          - text: 对真实有向驯单结的标准经线Wirtinger图，先把
+          - generic [ref=e608]:
+            - math [ref=e610]:
+              - generic [ref=e612]:
+                - generic [ref=e613]:
+                  - generic [ref=e614]: ∂
+                  - generic [ref=e615]: "2"
+                - generic [ref=e616]: =
+                - generic [ref=e617]:
+                  - generic [ref=e618]: J
+                  - generic [ref=e619]: T
+            - generic [aria-hidden] [ref=e620]:
+              - generic [ref=e621]:
+                - generic [ref=e622]:
+                  - text: ∂
+                  - generic [ref=e623]: "2"
+                - text: =
+              - generic [ref=e632]:
+                - text: J
+                - generic [ref=e633]: T
+          - text: 的绝对覆盖模用任意删行列写成方阵余核；用共同生成元证明Fitting理想不依赖有限呈示；在
+          - generic [ref=e640]:
+            - math [ref=e642]:
+              - generic [ref=e644]:
+                - generic [ref=e645]: t
+                - generic [ref=e646]: =
+                - generic [ref=e647]: "1"
+            - generic [aria-hidden] [ref=e648]:
+              - generic [ref=e649]: t =
+              - generic [ref=e650]: "1"
+          - text: 用单分支欠弧循环证明非零；从同一非零主理想推出所有余子式相差
+          - generic [ref=e652]:
+            - math [ref=e654]:
+              - generic [ref=e656]:
+                - generic [ref=e657]: ±
+                - generic [ref=e658]:
+                  - generic [ref=e659]: t
+                  - generic [ref=e660]: k
+            - generic [ref=e662]:
+              - text: ±
+              - generic [ref=e663]:
+                - text: t
+                - generic [ref=e664]: k
+          - text: 。零交叉圆另保留一生成元、零模与空行列式1。
+        - generic [ref=e670]:
+          - heading "固定绝对模、关系方向和两种评价" [level=3] [ref=e671]: 01固定绝对模、关系方向和两种评价
+          - paragraph [ref=e672]:
+            - text: 设
+            - generic [ref=e674]:
+              - math [ref=e676]:
+                - generic [ref=e678]:
+                  - generic [ref=e679]: K
+                  - generic [ref=e680]: ⊂
+                  - generic [ref=e681]:
+                    - generic [ref=e682]: S
+                    - generic [ref=e683]: "3"
+              - generic [aria-hidden] [ref=e684]:
+                - generic [ref=e685]: K ⊂
+                - generic [ref=e687]:
+                  - text: S
+                  - generic [ref=e688]: "3"
+            - text: 是定向驯单结，正则图有
+            - generic [ref=e694]:
+              - math [ref=e696]:
+                - generic [ref=e698]:
+                  - generic [ref=e699]: "n"
+                  - generic [ref=e700]: ">"
+                  - generic [ref=e701]: "0"
+              - generic [aria-hidden] [ref=e702]:
+                - generic [ref=e703]: n >
+                - generic [ref=e704]: "0"
+            - text: 个横截交叉且已指定上下穿；
+            - generic [ref=e706]:
+              - math [ref=e708]:
+                - generic [ref=e710]:
+                  - generic [ref=e711]: E
+                  - generic [ref=e712]: =
+                  - generic [ref=e713]:
+                    - generic [ref=e714]: S
+                    - generic [ref=e715]: "3"
+                  - generic [ref=e716]: ∖
+                  - generic [ref=e717]: int
+                  - generic: ⁡
+                  - generic [ref=e718]: "N"
+                  - generic [ref=e719]: (
+                  - generic [ref=e720]: K
+                  - generic [ref=e721]: )
+              - generic [aria-hidden] [ref=e722]:
+                - generic [ref=e723]: E =
+                - generic [ref=e724]:
+                  - generic [ref=e725]:
+                    - text: S
+                    - generic [ref=e726]: "3"
+                  - text: ∖
+                - generic [ref=e731]:
+                  - generic [ref=e732]: int
+                  - text: N(K)
+            - text: 。按既有相容基点路径，程序生成元为几何正经线的逆
+            - generic [ref=e734]:
+              - math [ref=e736]:
+                - generic [ref=e738]:
+                  - generic [ref=e739]:
+                    - generic [ref=e740]: x
+                    - generic [ref=e741]: i
+                  - generic [ref=e742]: =
+                  - generic [ref=e743]:
+                    - generic [ref=e744]: μ
+                    - generic [ref=e745]: i
+                    - generic [ref=e746]:
+                      - generic [ref=e747]: −
+                      - generic [ref=e748]: "1"
+              - generic [aria-hidden] [ref=e749]:
+                - generic [ref=e750]:
+                  - generic [ref=e751]:
+                    - text: x
+                    - generic [ref=e752]: i
+                  - text: =
+                - generic [ref=e761]:
+                  - text: μ
+                  - generic [ref=e765]:
+                    - generic [ref=e766]: i
+                    - generic [ref=e767]: −1
+            - text: 。整数指数
+            - generic [ref=e773]:
+              - math [ref=e775]:
+                - generic [ref=e777]:
+                  - generic [ref=e778]: φ
+                  - generic [ref=e779]: (
+                  - generic [ref=e780]:
+                    - generic [ref=e781]: x
+                    - generic [ref=e782]: i
+                  - generic [ref=e783]: )
+                  - generic [ref=e784]: =
+                  - generic [ref=e785]: "1"
+              - generic [aria-hidden] [ref=e786]:
+                - generic [ref=e787]:
+                  - text: φ(
+                  - generic [ref=e788]:
+                    - text: x
+                    - generic [ref=e789]: i
+                  - text: ) =
+                - generic [ref=e797]: "1"
+            - text: 、
+            - generic [ref=e799]:
+              - math [ref=e801]:
+                - generic [ref=e803]:
+                  - generic [ref=e804]: φ
+                  - generic [ref=e805]: (
+                  - generic [ref=e806]:
+                    - generic [ref=e807]: μ
+                    - generic [ref=e808]: i
+                  - generic [ref=e809]: )
+                  - generic [ref=e810]: =
+                  - generic [ref=e811]: −
+                  - generic [ref=e812]: "1"
+              - generic [aria-hidden] [ref=e813]:
+                - generic [ref=e814]:
+                  - text: φ(
+                  - generic [ref=e815]:
+                    - text: μ
+                    - generic [ref=e816]: i
+                  - text: ) =
+                - generic [ref=e824]: −1
+            - text: ，群环同态
+            - generic [ref=e826]:
+              - math [ref=e828]:
+                - generic [ref=e830]:
+                  - generic [ref=e831]: α
+                  - generic [ref=e832]: (
+                  - generic [ref=e833]: g
+                  - generic [ref=e834]: )
+                  - generic [ref=e835]: =
+                  - generic [ref=e836]:
+                    - generic [ref=e837]: t
+                    - generic [ref=e838]:
+                      - generic [ref=e839]: φ
+                      - generic [ref=e840]: (
+                      - generic [ref=e841]: g
+                      - generic [ref=e842]: )
+              - generic [aria-hidden] [ref=e843]:
+                - generic [ref=e844]: α(g) =
+                - generic [ref=e846]:
+                  - text: t
+                  - generic [ref=e847]: φ(g)
+            - text: ；采用左
+            - generic [ref=e854]:
+              - math [ref=e856]:
+                - generic [ref=e858]:
+                  - generic [ref=e859]: Λ
+                  - generic [ref=e860]: =
+                  - generic [ref=e861]: Z
+                  - generic [ref=e862]: "["
+                  - generic [ref=e863]: t
+                  - generic [ref=e864]: ","
+                  - generic [ref=e865]:
+                    - generic [ref=e866]: t
+                    - generic [ref=e867]:
+                      - generic [ref=e868]: −
+                      - generic [ref=e869]: "1"
+                  - generic [ref=e870]: "]"
+              - generic [aria-hidden] [ref=e871]:
+                - generic [ref=e872]: Λ =
+                - generic [ref=e873]:
+                  - text: Z[t,
+                  - generic [ref=e874]:
+                    - text: t
+                    - generic [ref=e875]: −1
+                  - text: "]"
+            - text: 模，
+            - generic [ref=e882]:
+              - math [ref=e884]:
+                - generic [ref=e885]: t
+              - generic [ref=e889]: t
+            - text: 使覆盖层号增加1。
+            - generic [ref=e891]:
+              - math [ref=e893]:
+                - generic [ref=e895]:
+                  - generic [ref=e896]:
+                    - generic [ref=e897]: A
+                    - generic [ref=e898]: K
+                  - generic [ref=e899]: =
+                  - generic [ref=e900]:
+                    - generic [ref=e901]: H
+                    - generic [ref=e902]: "1"
+                  - generic [ref=e903]: (
+                  - generic [ref=e904]:
+                    - generic [ref=e905]: E
+                    - generic [ref=e906]: "~"
+                  - generic [ref=e907]: ;
+                  - generic [ref=e908]: Z
+                  - generic [ref=e909]: )
+              - generic [aria-hidden] [ref=e910]:
+                - generic [ref=e911]:
+                  - generic [ref=e912]:
+                    - text: A
+                    - generic [ref=e913]: K
+                  - text: =
+                - generic [ref=e921]:
+                  - generic [ref=e922]:
+                    - text: H
+                    - generic [ref=e923]: "1"
+                  - text: (
+                  - generic [ref=e931]: E
+                  - text: ; Z)
+            - text: 是绝对 Alexander 模。关系
+            - generic [ref=e939]:
+              - math [ref=e941]:
+                - generic [ref=e943]:
+                  - generic [ref=e944]:
+                    - generic [ref=e945]: r
+                    - generic [ref=e946]: i
+                  - generic [ref=e947]: =
+                  - generic [ref=e948]:
+                    - generic [ref=e949]: x
+                    - generic [ref=e950]:
+                      - generic [ref=e951]: o
+                      - generic [ref=e952]: i
+                    - generic [ref=e953]:
+                      - generic [ref=e954]: ε
+                      - generic [ref=e955]: i
+                  - generic [ref=e956]:
+                    - generic [ref=e957]: x
+                    - generic [ref=e958]:
+                      - generic [ref=e959]: u
+                      - generic [ref=e960]: i
+                  - generic [ref=e961]:
+                    - generic [ref=e962]: x
+                    - generic [ref=e963]:
+                      - generic [ref=e964]: o
+                      - generic [ref=e965]: i
+                    - generic [ref=e966]:
+                      - generic [ref=e967]: −
+                      - generic [ref=e968]:
+                        - generic [ref=e969]: ε
+                        - generic [ref=e970]: i
+                  - generic [ref=e971]:
+                    - generic [ref=e972]: x
+                    - generic [ref=e973]:
+                      - generic [ref=e974]: v
+                      - generic [ref=e975]: i
+                    - generic [ref=e976]:
+                      - generic [ref=e977]: −
+                      - generic [ref=e978]: "1"
+              - generic [aria-hidden] [ref=e979]:
+                - generic [ref=e980]:
+                  - generic [ref=e981]:
+                    - text: r
+                    - generic [ref=e982]: i
+                  - text: =
+                - generic [ref=e990]:
+                  - generic [ref=e991]:
+                    - text: x
+                    - generic [ref=e995]:
+                      - generic [ref=e998]:
+                        - text: o
+                        - generic [ref=e999]: i
+                      - generic [ref=e1009]:
+                        - text: ε
+                        - generic [ref=e1010]: i
+                  - generic [ref=e1021]:
+                    - text: x
+                    - generic [ref=e1028]:
+                      - text: u
+                      - generic [ref=e1029]: i
+                  - generic [ref=e1040]:
+                    - text: x
+                    - generic [ref=e1044]:
+                      - generic [ref=e1047]:
+                        - text: o
+                        - generic [ref=e1048]: i
+                      - generic [ref=e1057]:
+                        - text: −
+                        - generic [ref=e1058]:
+                          - text: ε
+                          - generic [ref=e1059]: i
+                  - generic [ref=e1070]:
+                    - text: x
+                    - generic [ref=e1074]:
+                      - generic [ref=e1077]:
+                        - text: v
+                        - generic [ref=e1078]: i
+                      - generic [ref=e1086]: −1
+            - text: ，其中标签允许重复；
+            - generic [ref=e1092]:
+              - math [ref=e1094]:
+                - generic [ref=e1096]:
+                  - generic [ref=e1097]:
+                    - generic [ref=e1098]: J
+                    - generic [ref=e1099]:
+                      - generic [ref=e1100]: i
+                      - generic [ref=e1101]: j
+                  - generic [ref=e1102]: =
+                  - generic [ref=e1103]: α
+                  - generic [ref=e1104]: (
+                  - generic [ref=e1105]: ∂
+                  - generic [ref=e1106]:
+                    - generic [ref=e1107]: r
+                    - generic [ref=e1108]: i
+                  - generic [ref=e1109]: /
+                  - generic [ref=e1110]: ∂
+                  - generic [ref=e1111]:
+                    - generic [ref=e1112]: x
+                    - generic [ref=e1113]: j
+                  - generic [ref=e1114]: )
+              - generic [aria-hidden] [ref=e1115]:
+                - generic [ref=e1116]:
+                  - generic [ref=e1117]:
+                    - text: J
+                    - generic [ref=e1118]: ij
+                  - text: =
+                - generic [ref=e1127]:
+                  - text: α(∂
+                  - generic [ref=e1128]:
+                    - text: r
+                    - generic [ref=e1129]: i
+                  - text: /∂
+                  - generic [ref=e1137]:
+                    - text: x
+                    - generic [ref=e1138]: j
+                  - text: )
+            - text: ，行标关系、列标生成元。记
+            - generic [ref=e1147]:
+              - math [ref=e1149]:
+                - generic [ref=e1151]:
+                  - generic [ref=e1152]:
+                    - generic [ref=e1153]: Q
+                    - generic [ref=e1154]:
+                      - generic [ref=e1155]: r
+                      - generic [ref=e1156]: c
+                  - generic [ref=e1157]: =
+                  - generic [ref=e1158]:
+                    - generic [ref=e1159]: J
+                    - generic [ref=e1160]:
+                      - generic [ref=e1161]:
+                        - generic [ref=e1162]: r
+                        - generic [ref=e1163]: ^
+                      - generic [ref=e1164]: ","
+                      - generic [ref=e1165]:
+                        - generic [ref=e1166]: c
+                        - generic [ref=e1167]: ^
+              - generic [aria-hidden] [ref=e1168]:
+                - generic [ref=e1169]:
+                  - generic [ref=e1170]:
+                    - text: Q
+                    - generic [ref=e1171]: rc
+                  - text: =
+                - generic [ref=e1181]:
+                  - text: J
+                  - generic [ref=e1187]:
+                    - generic [ref=e1188]: r
+                    - text: ","
+                    - generic [ref=e1195]: c
+            - text: 。原假设中的“经线映到
+            - generic [ref=e1203]:
+              - math [ref=e1205]:
+                - generic [ref=e1206]: t
+              - generic [ref=e1210]: t
+            - text: ”指选定程序经线
+            - generic [ref=e1212]:
+              - math [ref=e1214]:
+                - generic [ref=e1217]:
+                  - generic [ref=e1218]: x
+                  - generic [ref=e1219]: i
+              - generic [ref=e1222]:
+                - text: x
+                - generic [ref=e1223]: i
+            - text: ，不是把几何正向
+            - generic [ref=e1232]:
+              - math [ref=e1234]:
+                - generic [ref=e1237]:
+                  - generic [ref=e1238]: μ
+                  - generic [ref=e1239]: i
+              - generic [ref=e1242]:
+                - text: μ
+                - generic [ref=e1243]: i
+            - text: 同时也送到
+            - generic [ref=e1252]:
+              - math [ref=e1254]:
+                - generic [ref=e1255]: t
+              - generic [ref=e1259]: t
+            - text: 。
+          - paragraph [ref=e1260]:
+            - text: 本步依据：
+            - link "无限循环覆盖的Alexander模" [ref=e1261] [cursor=pointer]:
+              - /url: "#knowledge/alexander-module"
+        - generic [ref=e1263]:
+          - heading "绝对模与完整 Fox 相对余核分别是什么" [level=3] [ref=e1264]: 02绝对模与完整 Fox 相对余核分别是什么
+          - paragraph [ref=e1265]:
+            - text: 定义
+            - generic [ref=e1268]:
+              - math [ref=e1270]:
+                - generic [ref=e1272]:
+                  - generic [ref=e1273]:
+                    - generic [ref=e1274]: A
+                    - generic [ref=e1275]: K
+                  - generic [ref=e1276]: =
+                  - generic [ref=e1277]:
+                    - generic [ref=e1278]: H
+                    - generic [ref=e1279]: "1"
+                  - generic [ref=e1280]: (
+                  - generic [ref=e1281]:
+                    - generic [ref=e1282]: E
+                    - generic [ref=e1283]: "~"
+                  - generic [ref=e1284]: ;
+                  - generic [ref=e1285]: Z
+                  - generic [ref=e1286]: )
+                  - generic [ref=e1287]: ","
+              - generic [aria-hidden] [ref=e1288]:
+                - generic [ref=e1289]:
+                  - generic [ref=e1290]:
+                    - text: A
+                    - generic [ref=e1291]: K
+                  - text: =
+                - generic [ref=e1299]:
+                  - generic [ref=e1300]:
+                    - text: H
+                    - generic [ref=e1301]: "1"
+                  - text: (
+                  - generic [ref=e1309]: E
+                  - text: ; Z),
+            - text: 其中
+            - generic [ref=e1317]:
+              - math [ref=e1319]:
+                - generic [ref=e1322]:
+                  - generic [ref=e1323]: E
+                  - generic [ref=e1324]: "~"
+              - generic [ref=e1326]: E
+            - text: 对应
+            - generic [ref=e1335]:
+              - math [ref=e1337]:
+                - generic [ref=e1339]:
+                  - generic [ref=e1340]: "N"
+                  - generic [ref=e1341]: =
+                  - generic [ref=e1342]: ker
+                  - generic: ⁡
+                  - generic [ref=e1343]: φ
+              - generic [aria-hidden] [ref=e1344]:
+                - generic [ref=e1345]: N =
+                - generic [ref=e1346]: ker φ
+            - text: 。已有覆盖链证明给出
+            - generic [ref=e1349]:
+              - math [ref=e1351]:
+                - generic [ref=e1354]:
+                  - generic [ref=e1357]:
+                    - generic [ref=e1358]:
+                      - generic [ref=e1359]: Λ
+                      - generic [ref=e1360]: "n"
+                    - generic [ref=e1361]:
+                      - generic [ref=e1362]: →
+                      - generic [ref=e1364]:
+                        - generic [ref=e1365]: J
+                        - generic [ref=e1366]: T
+                    - generic [ref=e1367]:
+                      - generic [ref=e1368]: Λ
+                      - generic [ref=e1369]: "n"
+                    - generic [ref=e1370]:
+                      - generic [ref=e1371]: →
+                      - generic [ref=e1373]:
+                        - generic [ref=e1374]: ∂
+                        - generic [ref=e1375]: "1"
+                    - generic [ref=e1376]: Λ
+                    - generic [ref=e1377]: ","
+                    - generic [ref=e1378]:
+                      - generic [ref=e1379]: ∂
+                      - generic [ref=e1380]: "1"
+                    - generic [ref=e1381]: (
+                    - generic [ref=e1382]:
+                      - generic [ref=e1383]: a
+                      - generic [ref=e1384]: "1"
+                    - generic [ref=e1385]: ","
+                    - generic [ref=e1386]: …
+                    - generic [ref=e1387]: ","
+                    - generic [ref=e1388]:
+                      - generic [ref=e1389]: a
+                      - generic [ref=e1390]: "n"
+                    - generic [ref=e1391]: )
+                    - generic [ref=e1392]: =
+                    - generic [ref=e1393]: (
+                    - generic [ref=e1394]: t
+                    - generic [ref=e1395]: −
+                    - generic [ref=e1396]: "1"
+                    - generic [ref=e1397]: )
+                    - generic [ref=e1398]:
+                      - generic [ref=e1399]: ∑
+                      - generic [ref=e1400]: j
+                    - generic [ref=e1401]:
+                      - generic [ref=e1402]: a
+                      - generic [ref=e1403]: j
+                    - generic [ref=e1404]: ","
+                    - generic [ref=e1405]:
+                      - generic [ref=e1406]: A
+                      - generic [ref=e1407]: K
+                    - generic [ref=e1408]:
+                      - generic [ref=e1409]: ≅
+                      - generic [ref=e1410]: Λ
+                    - generic [ref=e1411]: ker
+                    - generic: ⁡
+                    - generic [ref=e1412]:
+                      - generic [ref=e1413]: ∂
+                      - generic [ref=e1414]: "1"
+                    - generic [ref=e1415]: /
+                    - generic [ref=e1416]: im
+                    - generic: ⁡
+                    - generic [ref=e1417]:
+                      - generic [ref=e1418]: J
+                      - generic [ref=e1419]: T
+                    - generic [ref=e1420]: .
+                  - generic [ref=e1422]: (1)
+              - generic [aria-hidden] [ref=e1424]:
+                - generic [ref=e1425]:
+                  - generic [ref=e1426]:
+                    - text: Λ
+                    - generic [ref=e1427]: "n"
+                  - generic [ref=e1438]:
+                    - text: J
+                    - generic [ref=e1439]: T
+                - generic [ref=e1451]:
+                  - generic [ref=e1452]:
+                    - text: Λ
+                    - generic [ref=e1453]: "n"
+                  - generic [ref=e1464]:
+                    - text: ∂
+                    - generic [ref=e1465]: "1"
+                - generic [ref=e1479]:
+                  - text: Λ,
+                  - generic [ref=e1480]:
+                    - text: ∂
+                    - generic [ref=e1481]: "1"
+                  - text: (
+                  - generic [ref=e1489]:
+                    - text: a
+                    - generic [ref=e1490]: "1"
+                  - text: ", … ,"
+                  - generic [ref=e1498]:
+                    - text: a
+                    - generic [ref=e1499]: "n"
+                  - text: ) =
+                - generic [ref=e1507]: (t −
+                - generic [ref=e1508]:
+                  - text: 1)
+                  - generic [ref=e1512]:
+                    - generic [ref=e1513]: j
+                    - generic [ref=e1514]: ∑
+                  - generic [ref=e1518]:
+                    - text: a
+                    - generic [ref=e1519]: j
+                  - text: ","
+                  - generic [ref=e1527]:
+                    - text: A
+                    - generic [ref=e1528]: K
+                  - generic [ref=e1536]:
+                    - text: ≅
+                    - generic [ref=e1537]: Λ
+                - generic [ref=e1545]:
+                  - text: ker
+                  - generic [ref=e1546]:
+                    - text: ∂
+                    - generic [ref=e1547]: "1"
+                  - text: /
+                  - generic [ref=e1555]: im
+                  - generic [ref=e1556]:
+                    - text: J
+                    - generic [ref=e1557]: T
+                  - text: .
+                - generic [ref=e1564]:
+                  - text: (
+                  - generic [ref=e1565]: "1"
+                  - text: )
+            - text: 这里仅需
+            - generic [ref=e1567]:
+              - math [ref=e1569]:
+                - generic [ref=e1571]:
+                  - generic [ref=e1572]: P
+                  - generic [ref=e1573]: →
+                  - generic [ref=e1574]: E
+              - generic [aria-hidden] [ref=e1575]:
+                - generic [ref=e1576]: P →
+                - generic [ref=e1577]: E
+            - text: 诱导基本群同构。两个循环覆盖的基本群分别识别为同一个核
+            - generic [ref=e1579]:
+              - math [ref=e1581]:
+                - generic [ref=e1582]: "N"
+              - generic [ref=e1586]: "N"
+            - text: ；一阶 Hurewicz 给
+            - generic [ref=e1588]:
+              - math [ref=e1590]:
+                - generic [ref=e1592]:
+                  - generic [ref=e1593]:
+                    - generic [ref=e1594]: H
+                    - generic [ref=e1595]: "1"
+                  - generic [ref=e1596]: ≅
+                  - generic [ref=e1597]: "N"
+                  - generic [ref=e1598]: /
+                  - generic [ref=e1599]: "["
+                  - generic [ref=e1600]: "N"
+                  - generic [ref=e1601]: ","
+                  - generic [ref=e1602]: "N"
+                  - generic [ref=e1603]: "]"
+              - generic [aria-hidden] [ref=e1604]:
+                - generic [ref=e1605]:
+                  - generic [ref=e1606]:
+                    - text: H
+                    - generic [ref=e1607]: "1"
+                  - text: ≅
+                - generic [ref=e1615]: N/[N, N]
+            - text: ，并且选取指数 1 的环路
+            - generic [ref=e1617]:
+              - math [ref=e1619]:
+                - generic [ref=e1620]: x
+              - generic [ref=e1624]: x
+            - text: 后 deck 作用为
+            - generic [ref=e1626]:
+              - math [ref=e1628]:
+                - generic [ref=e1630]:
+                  - generic [ref=e1631]: "["
+                  - generic [ref=e1632]: h
+                  - generic [ref=e1633]: "]"
+                  - generic [ref=e1634]: ↦
+                  - generic [ref=e1635]: "["
+                  - generic [ref=e1636]: x
+                  - generic [ref=e1637]: h
+                  - generic [ref=e1638]:
+                    - generic [ref=e1639]: x
+                    - generic [ref=e1640]:
+                      - generic [ref=e1641]: −
+                      - generic [ref=e1642]: "1"
+                  - generic [ref=e1643]: "]"
+              - generic [aria-hidden] [ref=e1644]:
+                - generic [ref=e1645]: "[h] ↦"
+                - generic [ref=e1646]:
+                  - text: "[xh"
+                  - generic [ref=e1647]:
+                    - text: x
+                    - generic [ref=e1648]: −1
+                  - text: "]"
+            - text: 。另选这样的
+            - generic [ref=e1655]:
+              - math [ref=e1657]:
+                - generic [ref=e1658]: x
+              - generic [ref=e1662]: x
+            - text: 只改变一个核内共轭，在交换化上为恒等。因此该同构保持
+            - generic [ref=e1664]:
+              - math [ref=e1666]:
+                - generic [ref=e1667]: t
+              - generic [ref=e1671]: t
+            - text: 作用，不要求
+            - generic [ref=e1673]:
+              - math [ref=e1675]:
+                - generic [ref=e1676]: P
+              - generic [ref=e1680]: P
+            - text: 是整个结外部的形变收缩，也不要求
+            - generic [ref=e1682]:
+              - math [ref=e1684]:
+                - generic [ref=e1685]: P
+              - generic [ref=e1689]: P
+            - text: 无高阶同伦。 令
+            - generic [ref=e1691]:
+              - math [ref=e1693]:
+                - generic [ref=e1695]:
+                  - generic [ref=e1696]: B
+                  - generic [ref=e1697]: =
+                  - generic [ref=e1698]: coker
+                  - generic: ⁡
+                  - generic [ref=e1699]:
+                    - generic [ref=e1700]: J
+                    - generic [ref=e1701]: T
+              - generic [aria-hidden] [ref=e1702]:
+                - generic [ref=e1703]: B =
+                - generic [ref=e1704]:
+                  - generic [ref=e1705]: coker
+                  - generic [ref=e1706]:
+                    - text: J
+                    - generic [ref=e1707]: T
+            - text: 。把全部覆盖顶点作为相对空间，链群的
+            - generic [ref=e1714]:
+              - math [ref=e1716]:
+                - generic [ref=e1719]:
+                  - generic [ref=e1720]: C
+                  - generic [ref=e1721]: "0"
+              - generic [ref=e1724]:
+                - text: C
+                - generic [ref=e1725]: "0"
+            - text: 消失，故这是相对第一同调。由
+            - generic [ref=e1734]:
+              - math [ref=e1736]:
+                - generic [ref=e1738]:
+                  - generic [ref=e1739]:
+                    - generic [ref=e1740]: ∂
+                    - generic [ref=e1741]: "1"
+                  - generic [ref=e1742]:
+                    - generic [ref=e1743]: J
+                    - generic [ref=e1744]: T
+                  - generic [ref=e1745]: =
+                  - generic [ref=e1746]: "0"
+              - generic [aria-hidden] [ref=e1747]:
+                - generic [ref=e1748]:
+                  - generic [ref=e1749]:
+                    - text: ∂
+                    - generic [ref=e1750]: "1"
+                  - generic [ref=e1758]:
+                    - text: J
+                    - generic [ref=e1759]: T
+                  - text: =
+                - generic [ref=e1765]: "0"
+            - text: 得明确正合列
+            - generic [ref=e1768]:
+              - math [ref=e1770]:
+                - generic [ref=e1773]:
+                  - generic [ref=e1776]:
+                    - generic [ref=e1777]: "0"
+                    - generic [ref=e1778]: ⟶
+                    - generic [ref=e1779]:
+                      - generic [ref=e1780]: A
+                      - generic [ref=e1781]: K
+                    - generic [ref=e1782]: ⟶
+                    - generic [ref=e1783]: B
+                    - generic [ref=e1784]:
+                      - generic [ref=e1785]: →
+                      - generic [ref=e1787]:
+                        - generic [ref=e1788]:
+                          - generic [ref=e1789]: ∂
+                          - generic [ref=e1790]: ‾
+                        - generic [ref=e1791]: "1"
+                    - generic [ref=e1792]: (
+                    - generic [ref=e1793]: t
+                    - generic [ref=e1794]: −
+                    - generic [ref=e1795]: "1"
+                    - generic [ref=e1796]: )
+                    - generic [ref=e1797]: Λ
+                    - generic [ref=e1798]: ⟶
+                    - generic [ref=e1799]: "0."
+                  - generic [ref=e1801]: (2)
+              - generic [aria-hidden] [ref=e1803]:
+                - generic [ref=e1804]: 0 ⟶
+                - generic [ref=e1805]:
+                  - generic [ref=e1806]:
+                    - text: A
+                    - generic [ref=e1807]: K
+                  - text: ⟶
+                - generic [ref=e1815]:
+                  - text: B
+                  - generic [ref=e1822]:
+                    - generic [ref=e1823]: ∂
+                    - generic [ref=e1829]: "1"
+                - generic [ref=e1843]: (t −
+                - generic [ref=e1844]: 1)Λ ⟶
+                - generic [ref=e1845]: "0."
+                - generic [ref=e1847]:
+                  - text: (
+                  - generic [ref=e1848]: "2"
+                  - text: )
+            - text: 固定
+            - generic [ref=e1850]:
+              - math [ref=e1852]:
+                - generic [ref=e1853]: c
+              - generic [ref=e1857]: c
+            - text: ，将
+            - generic [ref=e1859]:
+              - math [ref=e1861]:
+                - generic [ref=e1863]:
+                  - generic [ref=e1864]: (
+                  - generic [ref=e1865]: t
+                  - generic [ref=e1866]: −
+                  - generic [ref=e1867]: "1"
+                  - generic [ref=e1868]: )
+                  - generic [ref=e1869]: f
+              - generic [aria-hidden] [ref=e1870]:
+                - generic [ref=e1871]: (t −
+                - generic [ref=e1872]: 1)f
+            - text: 送到
+            - generic [ref=e1874]:
+              - math [ref=e1876]:
+                - generic [ref=e1878]:
+                  - generic [ref=e1879]: f
+                  - generic [ref=e1880]: "["
+                  - generic [ref=e1881]:
+                    - generic [ref=e1882]: e
+                    - generic [ref=e1883]: c
+                  - generic [ref=e1884]: "]"
+                  - generic [ref=e1885]: ∈
+                  - generic [ref=e1886]: B
+              - generic [aria-hidden] [ref=e1887]:
+                - generic [ref=e1888]:
+                  - text: f[
+                  - generic [ref=e1889]:
+                    - text: e
+                    - generic [ref=e1890]: c
+                  - text: "] ∈"
+                - generic [ref=e1898]: B
+            - text: ，给出一个
+            - generic [ref=e1900]:
+              - math [ref=e1902]:
+                - generic [ref=e1903]: Λ
+              - generic [ref=e1907]: Λ
+            - text: 线性截面：因为
+            - generic [ref=e1909]:
+              - math [ref=e1911]:
+                - generic [ref=e1913]:
+                  - generic [ref=e1914]: t
+                  - generic [ref=e1915]: −
+                  - generic [ref=e1916]: "1"
+              - generic [aria-hidden] [ref=e1917]:
+                - generic [ref=e1918]: t −
+                - generic [ref=e1919]: "1"
+            - text: 非零且
+            - generic [ref=e1921]:
+              - math [ref=e1923]:
+                - generic [ref=e1924]: Λ
+              - generic [ref=e1928]: Λ
+            - text: 无零因子，
+            - generic [ref=e1930]:
+              - math [ref=e1932]:
+                - generic [ref=e1933]: f
+              - generic [ref=e1937]: f
+            - text: 唯一；合成
+            - generic [ref=e1939]:
+              - math [ref=e1941]:
+                - generic [ref=e1944]:
+                  - generic [ref=e1945]:
+                    - generic [ref=e1946]: ∂
+                    - generic [ref=e1947]: ‾
+                  - generic [ref=e1948]: "1"
+              - generic [ref=e1951]:
+                - generic [ref=e1952]: ∂
+                - generic [ref=e1958]: "1"
+            - text: 确为恒等。因此
+            - generic [ref=e1967]:
+              - math [ref=e1969]:
+                - generic [ref=e1971]:
+                  - generic [ref=e1972]: B
+                  - generic [ref=e1973]: ≅
+                  - generic [ref=e1974]:
+                    - generic [ref=e1975]: A
+                    - generic [ref=e1976]: K
+                  - generic [ref=e1977]: ⊕
+                  - generic [ref=e1978]: Λ
+              - generic [aria-hidden] [ref=e1979]:
+                - generic [ref=e1980]: B ≅
+                - generic [ref=e1981]:
+                  - generic [ref=e1982]:
+                    - text: A
+                    - generic [ref=e1983]: K
+                  - text: ⊕
+                - generic [ref=e1991]: Λ
+            - text: 。这里额外的自由方向是可以直接定位的，完整
+            - generic [ref=e1993]:
+              - math [ref=e1995]:
+                - generic [ref=e1996]: J
+              - generic [ref=e2000]: J
+            - text: 的零行列式并不表示 Alexander 多项式为零。相对外部模和相对呈示复形模也相同：它们的相对同调长正合列中，绝对
+            - generic [ref=e2002]:
+              - math [ref=e2004]:
+                - generic [ref=e2007]:
+                  - generic [ref=e2008]: H
+                  - generic [ref=e2009]: "1"
+              - generic [ref=e2012]:
+                - text: H
+                - generic [ref=e2013]: "1"
+            - text: 、顶点集
+            - generic [ref=e2022]:
+              - math [ref=e2024]:
+                - generic [ref=e2027]:
+                  - generic [ref=e2028]: H
+                  - generic [ref=e2029]: "0"
+              - generic [ref=e2032]:
+                - text: H
+                - generic [ref=e2033]: "0"
+            - text: 和连通覆盖
+            - generic [ref=e2042]:
+              - math [ref=e2044]:
+                - generic [ref=e2047]:
+                  - generic [ref=e2048]: H
+                  - generic [ref=e2049]: "0"
+              - generic [ref=e2052]:
+                - text: H
+                - generic [ref=e2053]: "0"
+            - text: 的映射均为同构，直接追逐正合列得到中间同构。
+          - paragraph [ref=e2061]:
+            - text: 本步依据：
+            - link "呈示复形覆盖与结外部的 Alexander 模" [ref=e2062] [cursor=pointer]:
+              - /url: "#theorem/alexander-cover-chain-model"
+        - generic [ref=e2064]:
+          - heading "正规后果公式保证任意删行保持边界像" [level=3] [ref=e2065]: 03正规后果公式保证任意删行保持边界像
+          - paragraph [ref=e2066]:
+            - text: 固定欲删除的关系
+            - generic [ref=e2068]:
+              - math [ref=e2070]:
+                - generic [ref=e2073]:
+                  - generic [ref=e2074]: r
+                  - generic [ref=e2075]: r
+              - generic [ref=e2078]:
+                - text: r
+                - generic [ref=e2079]: r
+            - text: 。已有平面冗余证明在施加任何关系前构造了自由群中的关系恒等式，因此可把
+            - generic [ref=e2088]:
+              - math [ref=e2090]:
+                - generic [ref=e2093]:
+                  - generic [ref=e2094]: r
+                  - generic [ref=e2095]: r
+              - generic [ref=e2098]:
+                - text: r
+                - generic [ref=e2099]: r
+            - text: 写成
+            - generic [ref=e2109]:
+              - math [ref=e2111]:
+                - generic [ref=e2113]:
+                  - generic [ref=e2114]:
+                    - generic [ref=e2115]: r
+                    - generic [ref=e2116]: r
+                  - generic [ref=e2117]: =
+                  - generic [ref=e2118]:
+                    - generic [ref=e2119]: ∏
+                    - generic [ref=e2120]:
+                      - generic [ref=e2121]: k
+                      - generic [ref=e2122]: =
+                      - generic [ref=e2123]: "1"
+                    - generic [ref=e2124]: q
+                  - generic [ref=e2125]:
+                    - generic [ref=e2126]: w
+                    - generic [ref=e2127]: k
+                  - generic [ref=e2128]:
+                    - generic [ref=e2129]: r
+                    - generic [ref=e2130]:
+                      - generic [ref=e2131]: i
+                      - generic [ref=e2132]: k
+                    - generic [ref=e2133]:
+                      - generic [ref=e2134]: η
+                      - generic [ref=e2135]: k
+                  - generic [ref=e2136]:
+                    - generic [ref=e2137]: w
+                    - generic [ref=e2138]: k
+                    - generic [ref=e2139]:
+                      - generic [ref=e2140]: −
+                      - generic [ref=e2141]: "1"
+                  - generic [ref=e2142]: ","
+                  - generic [ref=e2143]:
+                    - generic [ref=e2144]: i
+                    - generic [ref=e2145]: k
+                  - generic [ref=e2146]: ≠
+                  - generic [ref=e2147]: r
+                  - generic [ref=e2148]: ","
+                  - generic [ref=e2149]:
+                    - generic [ref=e2150]: η
+                    - generic [ref=e2151]: k
+                  - generic [ref=e2152]: ∈
+                  - generic [ref=e2153]: "{"
+                  - generic [ref=e2154]: "1"
+                  - generic [ref=e2155]: ","
+                  - generic [ref=e2156]: −
+                  - generic [ref=e2157]: "1"
+                  - generic [ref=e2158]: "}"
+                  - generic [ref=e2159]: .
+              - generic [aria-hidden] [ref=e2160]:
+                - generic [ref=e2161]:
+                  - generic [ref=e2162]:
+                    - text: r
+                    - generic [ref=e2163]: r
+                  - text: =
+                - generic [ref=e2171]:
+                  - generic [ref=e2175]:
+                    - generic [ref=e2176]: k=1
+                    - generic [ref=e2178]: ∏
+                    - generic [ref=e2179]: q
+                  - generic [ref=e2183]:
+                    - text: w
+                    - generic [ref=e2184]: k
+                  - generic [ref=e2192]:
+                    - text: r
+                    - generic [ref=e2196]:
+                      - generic [ref=e2199]:
+                        - text: i
+                        - generic [ref=e2200]: k
+                      - generic [ref=e2210]:
+                        - text: η
+                        - generic [ref=e2211]: k
+                  - generic [ref=e2222]:
+                    - text: w
+                    - generic [ref=e2226]:
+                      - generic [ref=e2227]: k
+                      - generic [ref=e2228]: −1
+                  - text: ","
+                  - generic [ref=e2233]:
+                    - text: i
+                    - generic [ref=e2234]: k
+                  - generic [ref=e2242]:
+                    - generic [ref=e2243]: 
+                    - text: =
+                - generic [ref=e2245]:
+                  - text: r,
+                  - generic [ref=e2246]:
+                    - text: η
+                    - generic [ref=e2247]: k
+                  - text: ∈
+                - generic [ref=e2255]: "{1, −1}."
+            - text: 令
+            - generic [ref=e2257]:
+              - math [ref=e2259]:
+                - generic [ref=e2261]:
+                  - generic [ref=e2262]:
+                    - generic [ref=e2263]: D
+                    - generic [ref=e2264]: ‾
+                  - generic [ref=e2265]: =
+                  - generic [ref=e2266]: α
+                  - generic [ref=e2267]: ∘
+                  - generic [ref=e2268]: D
+              - generic [aria-hidden] [ref=e2269]:
+                - generic [ref=e2270]:
+                  - generic [ref=e2271]: D
+                  - text: =
+                - generic [ref=e2277]: α ∘
+                - generic [ref=e2278]: D
+            - text: 表示先作左 Fox 微分再施
+            - generic [ref=e2280]:
+              - math [ref=e2282]:
+                - generic [ref=e2283]: α
+              - generic [ref=e2287]: α
+            - text: 。每个
+            - generic [ref=e2289]:
+              - math [ref=e2291]:
+                - generic [ref=e2294]:
+                  - generic [ref=e2295]: r
+                  - generic [ref=e2296]: i
+              - generic [ref=e2299]:
+                - text: r
+                - generic [ref=e2300]: i
+            - text: 的指数和为 0，即
+            - generic [ref=e2309]:
+              - math [ref=e2311]:
+                - generic [ref=e2313]:
+                  - generic [ref=e2314]: α
+                  - generic [ref=e2315]: (
+                  - generic [ref=e2316]:
+                    - generic [ref=e2317]: r
+                    - generic [ref=e2318]: i
+                  - generic [ref=e2319]: )
+                  - generic [ref=e2320]: =
+                  - generic [ref=e2321]: "1"
+              - generic [aria-hidden] [ref=e2322]:
+                - generic [ref=e2323]:
+                  - text: α(
+                  - generic [ref=e2324]:
+                    - text: r
+                    - generic [ref=e2325]: i
+                  - text: ) =
+                - generic [ref=e2333]: "1"
+            - text: 。乘积、逆元和共轭公式逐项给
+            - generic [ref=e2336]:
+              - math [ref=e2338]:
+                - generic [ref=e2340]:
+                  - generic [ref=e2341]:
+                    - generic [ref=e2342]: D
+                    - generic [ref=e2343]: ‾
+                  - generic [ref=e2344]: (
+                  - generic [ref=e2345]:
+                    - generic [ref=e2346]: r
+                    - generic [ref=e2347]: i
+                    - generic [ref=e2348]:
+                      - generic [ref=e2349]: −
+                      - generic [ref=e2350]: "1"
+                  - generic [ref=e2351]: )
+                  - generic [ref=e2352]: =
+                  - generic [ref=e2353]: −
+                  - generic [ref=e2354]:
+                    - generic [ref=e2355]: D
+                    - generic [ref=e2356]: ‾
+                  - generic [ref=e2357]: (
+                  - generic [ref=e2358]:
+                    - generic [ref=e2359]: r
+                    - generic [ref=e2360]: i
+                  - generic [ref=e2361]: )
+                  - generic [ref=e2362]: ","
+                  - generic [ref=e2363]:
+                    - generic [ref=e2364]: D
+                    - generic [ref=e2365]: ‾
+                  - generic [ref=e2366]: (
+                  - generic [ref=e2367]: w
+                  - generic [ref=e2368]:
+                    - generic [ref=e2369]: r
+                    - generic [ref=e2370]: i
+                  - generic [ref=e2371]:
+                    - generic [ref=e2372]: w
+                    - generic [ref=e2373]:
+                      - generic [ref=e2374]: −
+                      - generic [ref=e2375]: "1"
+                  - generic [ref=e2376]: )
+                  - generic [ref=e2377]: =
+                  - generic [ref=e2378]:
+                    - generic [ref=e2379]: t
+                    - generic [ref=e2380]:
+                      - generic [ref=e2381]: φ
+                      - generic [ref=e2382]: (
+                      - generic [ref=e2383]: w
+                      - generic [ref=e2384]: )
+                  - generic [ref=e2385]:
+                    - generic [ref=e2386]: D
+                    - generic [ref=e2387]: ‾
+                  - generic [ref=e2388]: (
+                  - generic [ref=e2389]:
+                    - generic [ref=e2390]: r
+                    - generic [ref=e2391]: i
+                  - generic [ref=e2392]: )
+                  - generic [ref=e2393]: .
+              - generic [aria-hidden] [ref=e2394]:
+                - generic [ref=e2395]:
+                  - generic [ref=e2396]: D
+                  - text: (
+                  - generic [ref=e2402]:
+                    - text: r
+                    - generic [ref=e2406]:
+                      - generic [ref=e2407]: i
+                      - generic [ref=e2408]: −1
+                  - text: ) =
+                - generic [ref=e2413]:
+                  - text: −
+                  - generic [ref=e2414]: D
+                  - text: (
+                  - generic [ref=e2420]:
+                    - text: r
+                    - generic [ref=e2421]: i
+                  - text: ),
+                  - generic [ref=e2429]: D
+                  - text: (w
+                  - generic [ref=e2435]:
+                    - text: r
+                    - generic [ref=e2436]: i
+                  - generic [ref=e2444]:
+                    - text: w
+                    - generic [ref=e2445]: −1
+                  - text: ) =
+                - generic [ref=e2451]:
+                  - generic [ref=e2452]:
+                    - text: t
+                    - generic [ref=e2453]: φ(w)
+                  - generic [ref=e2459]: D
+                  - text: (
+                  - generic [ref=e2465]:
+                    - text: r
+                    - generic [ref=e2466]: i
+                  - text: ).
+            - text: 第二式中含
+            - generic [ref=e2475]:
+              - math [ref=e2477]:
+                - generic [ref=e2479]:
+                  - generic [ref=e2480]:
+                    - generic [ref=e2481]: D
+                    - generic [ref=e2482]: ‾
+                  - generic [ref=e2483]: (
+                  - generic [ref=e2484]: w
+                  - generic [ref=e2485]: )
+              - generic [ref=e2487]:
+                - generic [ref=e2488]: D
+                - text: (w)
+            - text: 的两项因
+            - generic [ref=e2495]:
+              - math [ref=e2497]:
+                - generic [ref=e2499]:
+                  - generic [ref=e2500]: α
+                  - generic [ref=e2501]: (
+                  - generic [ref=e2502]:
+                    - generic [ref=e2503]: r
+                    - generic [ref=e2504]: i
+                  - generic [ref=e2505]: )
+                  - generic [ref=e2506]: =
+                  - generic [ref=e2507]: "1"
+              - generic [aria-hidden] [ref=e2508]:
+                - generic [ref=e2509]:
+                  - text: α(
+                  - generic [ref=e2510]:
+                    - text: r
+                    - generic [ref=e2511]: i
+                  - text: ) =
+                - generic [ref=e2519]: "1"
+            - text: 恰好消去；整段共轭因子的评价也为 1，所以外层乘积没有额外前缀。故
+            - generic [ref=e2522]:
+              - math [ref=e2524]:
+                - generic [ref=e2527]:
+                  - generic [ref=e2530]:
+                    - generic [ref=e2531]:
+                      - generic [ref=e2532]: J
+                      - generic [ref=e2533]:
+                        - generic [ref=e2534]: r
+                        - generic [ref=e2535]: ","
+                        - generic [ref=e2536]: ∗
+                    - generic [ref=e2537]: =
+                    - generic [ref=e2538]:
+                      - generic [ref=e2539]: ∑
+                      - generic [ref=e2540]:
+                        - generic [ref=e2541]: k
+                        - generic [ref=e2542]: =
+                        - generic [ref=e2543]: "1"
+                      - generic [ref=e2544]: q
+                    - generic [ref=e2545]:
+                      - generic [ref=e2546]: η
+                      - generic [ref=e2547]: k
+                    - generic [ref=e2548]:
+                      - generic [ref=e2549]: t
+                      - generic [ref=e2550]:
+                        - generic [ref=e2551]: φ
+                        - generic [ref=e2552]: (
+                        - generic [ref=e2553]:
+                          - generic [ref=e2554]: w
+                          - generic [ref=e2555]: k
+                        - generic [ref=e2556]: )
+                    - generic [ref=e2557]:
+                      - generic [ref=e2558]: J
+                      - generic [ref=e2559]:
+                        - generic [ref=e2560]:
+                          - generic [ref=e2561]: i
+                          - generic [ref=e2562]: k
+                        - generic [ref=e2563]: ","
+                        - generic [ref=e2564]: ∗
+                    - generic [ref=e2565]: .
+                  - generic [ref=e2567]: (3)
+              - generic [aria-hidden] [ref=e2569]:
+                - generic [ref=e2570]:
+                  - generic [ref=e2571]:
+                    - text: J
+                    - generic [ref=e2572]: r,∗
+                  - text: =
+                - generic [ref=e2581]:
+                  - generic [ref=e2585]:
+                    - generic [ref=e2586]: k=1
+                    - generic [ref=e2588]: ∑
+                    - generic [ref=e2589]: q
+                  - generic [ref=e2593]:
+                    - text: η
+                    - generic [ref=e2594]: k
+                  - generic [ref=e2602]:
+                    - text: t
+                    - generic [ref=e2608]:
+                      - text: φ(
+                      - generic [ref=e2609]:
+                        - text: w
+                        - generic [ref=e2610]: k
+                      - text: )
+                  - generic [ref=e2618]:
+                    - text: J
+                    - generic [ref=e2624]:
+                      - generic [ref=e2625]:
+                        - text: i
+                        - generic [ref=e2626]: k
+                      - text: ",∗"
+                  - text: .
+                - generic [ref=e2638]:
+                  - text: (
+                  - generic [ref=e2639]: "3"
+                  - text: )
+            - text: 被删行在其余行张成的子模内。删行前后在
+            - generic [ref=e2641]:
+              - math [ref=e2643]:
+                - generic [ref=e2646]:
+                  - generic [ref=e2647]: C
+                  - generic [ref=e2648]: "1"
+              - generic [ref=e2651]:
+                - text: C
+                - generic [ref=e2652]: "1"
+            - text: 的边界像相等，因此式 (1) 中可把
+            - generic [ref=e2661]:
+              - math [ref=e2663]:
+                - generic [ref=e2664]: J
+              - generic [ref=e2668]: J
+            - text: 换成
+            - generic [ref=e2670]:
+              - math [ref=e2672]:
+                - generic [ref=e2675]:
+                  - generic [ref=e2676]: J
+                  - generic [ref=e2677]:
+                    - generic [ref=e2678]:
+                      - generic [ref=e2679]: r
+                      - generic [ref=e2680]: ^
+                    - generic [ref=e2681]: ","
+                    - generic [ref=e2682]: ∗
+              - generic [ref=e2685]:
+                - text: J
+                - generic [ref=e2691]:
+                  - generic [ref=e2692]: r
+                  - text: ",∗"
+            - text: 。这一步依靠任一几何关系的正规冗余；仅知所有行的坐标和为零并不足够。Fox II 的 §2，印刷 p.199，正是此三种关系操作的原始出处；这里已经给出当前变量下的完整推导。
+          - paragraph [ref=e2699]:
+            - text: 本步依据：
+            - link "连通结图的 Wirtinger 冗余关系" [ref=e2700] [cursor=pointer]:
+              - /url: "#theorem/wirtinger-redundant-relation"
+        - generic [ref=e2702]:
+          - heading "删任意列是边界核的可逆坐标选择" [level=3] [ref=e2703]: 04删任意列是边界核的可逆坐标选择
+          - paragraph [ref=e2704]:
+            - text: Fox 基本恒等式给
+            - generic [ref=e2706]:
+              - math [ref=e2708]:
+                - generic [ref=e2710]:
+                  - generic [ref=e2711]: (
+                  - generic [ref=e2712]: t
+                  - generic [ref=e2713]: −
+                  - generic [ref=e2714]: "1"
+                  - generic [ref=e2715]: )
+                  - generic [ref=e2716]:
+                    - generic [ref=e2717]: ∑
+                    - generic [ref=e2718]: j
+                  - generic [ref=e2719]:
+                    - generic [ref=e2720]: J
+                    - generic [ref=e2721]:
+                      - generic [ref=e2722]: i
+                      - generic [ref=e2723]: j
+                  - generic [ref=e2724]: =
+                  - generic [ref=e2725]: "0"
+              - generic [aria-hidden] [ref=e2726]:
+                - generic [ref=e2727]: (t −
+                - generic [ref=e2728]:
+                  - text: 1)
+                  - generic [ref=e2729]:
+                    - text: ∑
+                    - generic [ref=e2730]: j
+                  - generic [ref=e2738]:
+                    - text: J
+                    - generic [ref=e2739]: ij
+                  - text: =
+                - generic [ref=e2748]: "0"
+            - text: ，整环性推出每行坐标和为 0。对任意所选列
+            - generic [ref=e2750]:
+              - math [ref=e2752]:
+                - generic [ref=e2753]: c
+              - generic [ref=e2757]: c
+            - text: ，定义
+            - generic [ref=e2760]:
+              - math [ref=e2762]:
+                - generic [ref=e2764]:
+                  - generic [ref=e2765]:
+                    - generic [ref=e2766]: b
+                    - generic [ref=e2767]: j
+                  - generic [ref=e2768]: =
+                  - generic [ref=e2769]:
+                    - generic [ref=e2770]: e
+                    - generic [ref=e2771]: j
+                  - generic [ref=e2772]: −
+                  - generic [ref=e2773]:
+                    - generic [ref=e2774]: e
+                    - generic [ref=e2775]: c
+                  - generic [ref=e2776]: (
+                  - generic [ref=e2777]: j
+                  - generic [ref=e2778]: ≠
+                  - generic [ref=e2779]: c
+                  - generic [ref=e2780]: )
+                  - generic [ref=e2781]: ","
+                  - generic [ref=e2782]:
+                    - generic [ref=e2783]: Ψ
+                    - generic [ref=e2784]: c
+                  - generic [ref=e2785]: ":"
+                  - generic [ref=e2786]:
+                    - generic [ref=e2787]: Λ
+                    - generic [ref=e2788]:
+                      - generic [ref=e2789]: "n"
+                      - generic [ref=e2790]: −
+                      - generic [ref=e2791]: "1"
+                  - generic [ref=e2792]: ⟶
+                  - generic [ref=e2793]: ker
+                  - generic: ⁡
+                  - generic [ref=e2794]:
+                    - generic [ref=e2795]: ∂
+                    - generic [ref=e2796]: "1"
+                  - generic [ref=e2797]: ","
+                  - generic [ref=e2798]: (
+                  - generic [ref=e2799]:
+                    - generic [ref=e2800]: q
+                    - generic [ref=e2801]: j
+                  - generic [ref=e2802]:
+                    - generic [ref=e2803]: )
+                    - generic [ref=e2804]:
+                      - generic [ref=e2805]: j
+                      - generic [ref=e2806]: ≠
+                      - generic [ref=e2807]: c
+                  - generic [ref=e2808]: ⟼
+                  - generic [ref=e2809]:
+                    - generic [ref=e2810]: ∑
+                    - generic [ref=e2811]:
+                      - generic [ref=e2812]: j
+                      - generic [ref=e2813]: ≠
+                      - generic [ref=e2814]: c
+                  - generic [ref=e2815]:
+                    - generic [ref=e2816]: q
+                    - generic [ref=e2817]: j
+                  - generic [ref=e2818]:
+                    - generic [ref=e2819]: b
+                    - generic [ref=e2820]: j
+                  - generic [ref=e2821]: .
+              - generic [aria-hidden] [ref=e2822]:
+                - generic [ref=e2823]:
+                  - generic [ref=e2824]:
+                    - text: b
+                    - generic [ref=e2825]: j
+                  - text: =
+                - generic [ref=e2833]:
+                  - generic [ref=e2834]:
+                    - text: e
+                    - generic [ref=e2835]: j
+                  - text: −
+                - generic [ref=e2843]:
+                  - generic [ref=e2844]:
+                    - text: e
+                    - generic [ref=e2845]: c
+                  - text: (j
+                  - generic [ref=e2853]:
+                    - generic [ref=e2854]: 
+                    - text: =
+                - generic [ref=e2856]:
+                  - text: c),
+                  - generic [ref=e2857]:
+                    - text: Ψ
+                    - generic [ref=e2858]: c
+                  - text: ":"
+                - generic [ref=e2866]:
+                  - generic [ref=e2867]:
+                    - text: Λ
+                    - generic [ref=e2868]: n−1
+                  - text: ⟶
+                - generic [ref=e2874]:
+                  - text: ker
+                  - generic [ref=e2875]:
+                    - text: ∂
+                    - generic [ref=e2876]: "1"
+                  - text: ", ("
+                  - generic [ref=e2884]:
+                    - text: q
+                    - generic [ref=e2885]: j
+                  - generic [ref=e2893]:
+                    - text: )
+                    - generic [ref=e2899]:
+                      - text: j
+                      - generic [ref=e2900]:
+                        - generic [ref=e2901]: 
+                        - text: =
+                      - text: c
+                  - text: ⟼
+                - generic [ref=e2906]:
+                  - generic [ref=e2910]:
+                    - generic [ref=e2912]:
+                      - text: j
+                      - generic [ref=e2913]:
+                        - generic [ref=e2914]: 
+                        - text: =
+                      - text: c
+                    - generic [ref=e2916]: ∑
+                  - generic [ref=e2920]:
+                    - text: q
+                    - generic [ref=e2921]: j
+                  - generic [ref=e2929]:
+                    - text: b
+                    - generic [ref=e2930]: j
+                  - text: .
+            - text: 其逆为丢弃第
+            - generic [ref=e2939]:
+              - math [ref=e2941]:
+                - generic [ref=e2942]: c
+              - generic [ref=e2946]: c
+            - text: 个坐标。因为核中
+            - generic [ref=e2948]:
+              - math [ref=e2950]:
+                - generic [ref=e2952]:
+                  - generic [ref=e2953]:
+                    - generic [ref=e2954]: a
+                    - generic [ref=e2955]: c
+                  - generic [ref=e2956]: =
+                  - generic [ref=e2957]: −
+                  - generic [ref=e2958]:
+                    - generic [ref=e2959]: ∑
+                    - generic [ref=e2960]:
+                      - generic [ref=e2961]: j
+                      - generic [ref=e2962]: ≠
+                      - generic [ref=e2963]: c
+                  - generic [ref=e2964]:
+                    - generic [ref=e2965]: a
+                    - generic [ref=e2966]: j
+              - generic [aria-hidden] [ref=e2967]:
+                - generic [ref=e2968]:
+                  - generic [ref=e2969]:
+                    - text: a
+                    - generic [ref=e2970]: c
+                  - text: =
+                - generic [ref=e2978]:
+                  - text: −
+                  - generic [ref=e2979]:
+                    - text: ∑
+                    - generic [ref=e2985]:
+                      - text: j
+                      - generic [ref=e2986]:
+                        - generic [ref=e2987]: 
+                        - text: =
+                      - text: c
+                  - generic [ref=e2992]:
+                    - text: a
+                    - generic [ref=e2993]: j
+            - text: ，丢弃后可唯一恢复；检查其余坐标又直接证明独立性。于是
+            - generic [ref=e3003]:
+              - math [ref=e3005]:
+                - generic [ref=e3008]:
+                  - generic [ref=e3011]:
+                    - generic [ref=e3012]:
+                      - generic [ref=e3013]: ∂
+                      - generic [ref=e3014]: "2"
+                    - generic [ref=e3015]: (
+                    - generic [ref=e3016]:
+                      - generic [ref=e3017]: d
+                      - generic [ref=e3018]: i
+                    - generic [ref=e3019]: )
+                    - generic [ref=e3020]: =
+                    - generic [ref=e3021]:
+                      - generic [ref=e3022]: ∑
+                      - generic [ref=e3023]:
+                        - generic [ref=e3024]: j
+                        - generic [ref=e3025]: ≠
+                        - generic [ref=e3026]: c
+                    - generic [ref=e3027]:
+                      - generic [ref=e3028]: J
+                      - generic [ref=e3029]:
+                        - generic [ref=e3030]: i
+                        - generic [ref=e3031]: j
+                    - generic [ref=e3032]:
+                      - generic [ref=e3033]: b
+                      - generic [ref=e3034]: j
+                    - generic [ref=e3035]: (
+                    - generic [ref=e3036]: i
+                    - generic [ref=e3037]: ≠
+                    - generic [ref=e3038]: r
+                    - generic [ref=e3039]: )
+                    - generic [ref=e3040]: ","
+                    - generic [ref=e3041]:
+                      - generic [ref=e3042]: A
+                      - generic [ref=e3043]: K
+                    - generic [ref=e3044]:
+                      - generic [ref=e3045]: ≅
+                      - generic [ref=e3046]: Λ
+                    - generic [ref=e3047]: coker
+                    - generic: ⁡
+                    - generic [ref=e3048]: (
+                    - generic [ref=e3049]:
+                      - generic [ref=e3050]: Q
+                      - generic [ref=e3051]:
+                        - generic [ref=e3052]: r
+                        - generic [ref=e3053]: c
+                      - generic [ref=e3054]: T
+                    - generic [ref=e3055]: )
+                    - generic [ref=e3056]: .
+                  - generic [ref=e3058]: (4)
+              - generic [aria-hidden] [ref=e3060]:
+                - generic [ref=e3061]:
+                  - generic [ref=e3062]:
+                    - text: ∂
+                    - generic [ref=e3063]: "2"
+                  - text: (
+                  - generic [ref=e3071]:
+                    - text: d
+                    - generic [ref=e3072]: i
+                  - text: ) =
+                - generic [ref=e3080]:
+                  - generic [ref=e3084]:
+                    - generic [ref=e3086]:
+                      - text: j
+                      - generic [ref=e3087]:
+                        - generic [ref=e3088]: 
+                        - text: =
+                      - text: c
+                    - generic [ref=e3090]: ∑
+                  - generic [ref=e3094]:
+                    - text: J
+                    - generic [ref=e3095]: ij
+                  - generic [ref=e3104]:
+                    - text: b
+                    - generic [ref=e3105]: j
+                  - text: (i
+                  - generic [ref=e3113]:
+                    - generic [ref=e3114]: 
+                    - text: =
+                - generic [ref=e3116]:
+                  - text: r),
+                  - generic [ref=e3117]:
+                    - text: A
+                    - generic [ref=e3118]: K
+                  - generic [ref=e3126]:
+                    - text: ≅
+                    - generic [ref=e3127]: Λ
+                - generic [ref=e3135]:
+                  - generic [ref=e3136]: coker
+                  - text: (
+                  - generic [ref=e3137]:
+                    - text: Q
+                    - generic [ref=e3141]:
+                      - generic [ref=e3142]: rc
+                      - generic [ref=e3144]: T
+                  - text: ).
+                - generic [ref=e3150]:
+                  - text: (
+                  - generic [ref=e3151]: "4"
+                  - text: )
+            - text: 这是每个
+            - generic [ref=e3153]:
+              - math [ref=e3155]:
+                - generic [ref=e3157]:
+                  - generic [ref=e3158]: (
+                  - generic [ref=e3159]: r
+                  - generic [ref=e3160]: ","
+                  - generic [ref=e3161]: c
+                  - generic [ref=e3162]: )
+              - generic [ref=e3164]: (r, c)
+            - text: 都成立的
+            - generic [ref=e3166]:
+              - math [ref=e3168]:
+                - generic [ref=e3170]:
+                  - generic [ref=e3171]: (
+                  - generic [ref=e3172]: "n"
+                  - generic [ref=e3173]: −
+                  - generic [ref=e3174]: "1"
+                  - generic [ref=e3175]: )
+                  - generic [ref=e3176]: ×
+                  - generic [ref=e3177]: (
+                  - generic [ref=e3178]: "n"
+                  - generic [ref=e3179]: −
+                  - generic [ref=e3180]: "1"
+                  - generic [ref=e3181]: )
+              - generic [aria-hidden] [ref=e3182]:
+                - generic [ref=e3183]: (n −
+                - generic [ref=e3184]: 1) ×
+                - generic [ref=e3185]: (n −
+                - generic [ref=e3186]: 1)
+            - text: 方阵呈示。没有将
+            - generic [ref=e3188]:
+              - math [ref=e3190]:
+                - generic [ref=e3192]:
+                  - generic [ref=e3193]: coker
+                  - generic: ⁡
+                  - generic [ref=e3194]: Q
+              - generic [ref=e3196]:
+                - generic [ref=e3197]: coker
+                - text: Q
+            - text: 和
+            - generic [ref=e3199]:
+              - math [ref=e3201]:
+                - generic [ref=e3203]:
+                  - generic [ref=e3204]: coker
+                  - generic: ⁡
+                  - generic [ref=e3205]:
+                    - generic [ref=e3206]: Q
+                    - generic [ref=e3207]: T
+              - generic [ref=e3209]:
+                - generic [ref=e3210]: coker
+                - generic [ref=e3211]:
+                  - text: Q
+                  - generic [ref=e3212]: T
+            - text: 混同；后续仅使用二者行列式相等。
+            - generic [ref=e3219]:
+              - math [ref=e3221]:
+                - generic [ref=e3223]:
+                  - generic [ref=e3224]: "n"
+                  - generic [ref=e3225]: =
+                  - generic [ref=e3226]: "1"
+              - generic [aria-hidden] [ref=e3227]:
+                - generic [ref=e3228]: n =
+                - generic [ref=e3229]: "1"
+            - text: 时这里为零模的空基与
+            - generic [ref=e3231]:
+              - math [ref=e3233]:
+                - generic [ref=e3235]:
+                  - generic [ref=e3236]: "0"
+                  - generic [ref=e3237]: ×
+                  - generic [ref=e3238]: "0"
+              - generic [aria-hidden] [ref=e3239]:
+                - generic [ref=e3240]: 0 ×
+                - generic [ref=e3241]: "0"
+            - text: 呈示。
+          - paragraph [ref=e3242]:
+            - text: 本步依据：
+            - link "引理：核中的差基" [ref=e3243] [cursor=pointer]:
+              - /url: "#theorem/alexander-boundary-kernel-basis"
+        - generic [ref=e3245]:
+          - heading "定义将要证明呈示无关的 Fitting 理想" [level=3] [ref=e3246]: 05定义将要证明呈示无关的 Fitting 理想
+          - paragraph [ref=e3247]:
+            - text: 下面在任意含幺交换环
+            - generic [ref=e3249]:
+              - math [ref=e3251]:
+                - generic [ref=e3252]: R
+              - generic [ref=e3256]: R
+            - text: 上证明，因而无需假设
+            - generic [ref=e3258]:
+              - math [ref=e3260]:
+                - generic [ref=e3261]: R
+              - generic [ref=e3265]: R
+            - text: 是整环或 PID。设有限呈示
+            - generic [ref=e3268]:
+              - math [ref=e3270]:
+                - generic [ref=e3272]:
+                  - generic [ref=e3273]:
+                    - generic [ref=e3274]: R
+                    - generic [ref=e3275]: s
+                  - generic [ref=e3276]:
+                    - generic [ref=e3277]: →
+                    - generic [ref=e3278]: M
+                  - generic [ref=e3280]:
+                    - generic [ref=e3281]: R
+                    - generic [ref=e3282]: m
+                  - generic [ref=e3283]:
+                    - generic [ref=e3284]: →
+                    - generic [ref=e3285]: q
+                  - generic [ref=e3287]: H
+                  - generic [ref=e3288]: ⟶
+                  - generic [ref=e3289]: "0."
+              - generic [aria-hidden] [ref=e3290]:
+                - generic [ref=e3291]:
+                  - generic [ref=e3292]:
+                    - text: R
+                    - generic [ref=e3293]: s
+                  - generic [ref=e3298]: M
+                - generic [ref=e3310]:
+                  - generic [ref=e3311]:
+                    - text: R
+                    - generic [ref=e3312]: m
+                  - generic [ref=e3317]: q
+                - generic [ref=e3329]: H ⟶
+                - generic [ref=e3330]: "0."
+            - text: 列是关系。记
+            - generic [ref=e3332]:
+              - math [ref=e3334]:
+                - generic [ref=e3336]:
+                  - generic [ref=e3337]:
+                    - generic [ref=e3338]: I
+                    - generic [ref=e3339]: k
+                  - generic [ref=e3340]: (
+                  - generic [ref=e3341]: M
+                  - generic [ref=e3342]: )
+              - generic [ref=e3344]:
+                - generic [ref=e3345]:
+                  - text: I
+                  - generic [ref=e3346]: k
+                - text: (M)
+            - text: 为全部
+            - generic [ref=e3355]:
+              - math [ref=e3357]:
+                - generic [ref=e3359]:
+                  - generic [ref=e3360]: k
+                  - generic [ref=e3361]: ×
+                  - generic [ref=e3362]: k
+              - generic [aria-hidden] [ref=e3363]:
+                - generic [ref=e3364]: k ×
+                - generic [ref=e3365]: k
+            - text: 子式生成的理想；
+            - generic [ref=e3367]:
+              - math [ref=e3369]:
+                - generic [ref=e3371]:
+                  - generic [ref=e3372]:
+                    - generic [ref=e3373]: I
+                    - generic [ref=e3374]: "0"
+                  - generic [ref=e3375]: (
+                  - generic [ref=e3376]: M
+                  - generic [ref=e3377]: )
+                  - generic [ref=e3378]: =
+                  - generic [ref=e3379]: R
+              - generic [aria-hidden] [ref=e3380]:
+                - generic [ref=e3381]:
+                  - generic [ref=e3382]:
+                    - text: I
+                    - generic [ref=e3383]: "0"
+                  - text: (M) =
+                - generic [ref=e3391]: R
+            - text: ，尺寸不足时
+            - generic [ref=e3393]:
+              - math [ref=e3395]:
+                - generic [ref=e3397]:
+                  - generic [ref=e3398]:
+                    - generic [ref=e3399]: I
+                    - generic [ref=e3400]: k
+                  - generic [ref=e3401]: (
+                  - generic [ref=e3402]: M
+                  - generic [ref=e3403]: )
+                  - generic [ref=e3404]: =
+                  - generic [ref=e3405]: "0"
+              - generic [aria-hidden] [ref=e3406]:
+                - generic [ref=e3407]:
+                  - generic [ref=e3408]:
+                    - text: I
+                    - generic [ref=e3409]: k
+                  - text: (M) =
+                - generic [ref=e3417]: "0"
+            - text: 。定义候选
+            - generic [ref=e3420]:
+              - math [ref=e3422]:
+                - generic [ref=e3424]:
+                  - generic [ref=e3425]:
+                    - generic [ref=e3426]:
+                      - generic [ref=e3427]: Fitt
+                      - generic: ⁡
+                    - generic [ref=e3428]: ℓ
+                  - generic [ref=e3429]: (
+                  - generic [ref=e3430]: H
+                  - generic [ref=e3431]: ;
+                  - generic [ref=e3432]: M
+                  - generic [ref=e3433]: )
+                  - generic [ref=e3434]: =
+                  - generic [ref=e3435]:
+                    - generic [ref=e3436]: I
+                    - generic [ref=e3437]:
+                      - generic [ref=e3438]: m
+                      - generic [ref=e3439]: −
+                      - generic [ref=e3440]: ℓ
+                  - generic [ref=e3441]: (
+                  - generic [ref=e3442]: M
+                  - generic [ref=e3443]: )
+                  - generic [ref=e3444]: (
+                  - generic [ref=e3445]: "0"
+                  - generic [ref=e3446]: ≤
+                  - generic [ref=e3447]: ℓ
+                  - generic [ref=e3448]: <
+                  - generic [ref=e3449]: m
+                  - generic [ref=e3450]: )
+                  - generic [ref=e3451]: ","
+                  - generic [ref=e3452]:
+                    - generic [ref=e3453]:
+                      - generic [ref=e3454]: Fitt
+                      - generic: ⁡
+                    - generic [ref=e3455]: ℓ
+                  - generic [ref=e3456]: (
+                  - generic [ref=e3457]: H
+                  - generic [ref=e3458]: ;
+                  - generic [ref=e3459]: M
+                  - generic [ref=e3460]: )
+                  - generic [ref=e3461]: =
+                  - generic [ref=e3462]: R
+                  - generic [ref=e3463]: (
+                  - generic [ref=e3464]: ℓ
+                  - generic [ref=e3465]: ≥
+                  - generic [ref=e3466]: m
+                  - generic [ref=e3467]: )
+                  - generic [ref=e3468]: .
+              - generic [aria-hidden] [ref=e3469]:
+                - generic [ref=e3470]:
+                  - generic [ref=e3471]:
+                    - generic [ref=e3472]: Fitt
+                    - generic [ref=e3473]: ℓ
+                  - text: (H; M) =
+                - generic [ref=e3481]:
+                  - generic [ref=e3482]:
+                    - text: I
+                    - generic [ref=e3483]: m−ℓ
+                  - text: (M) (0 ≤
+                - generic [ref=e3492]: ℓ <
+                - generic [ref=e3493]:
+                  - text: m),
+                  - generic [ref=e3494]:
+                    - generic [ref=e3495]: Fitt
+                    - generic [ref=e3496]: ℓ
+                  - text: (H; M) =
+                - generic [ref=e3504]: R (ℓ ≥
+                - generic [ref=e3505]: m).
+            - text: 本命题最终只需要
+            - generic [ref=e3507]:
+              - math [ref=e3509]:
+                - generic [ref=e3511]:
+                  - generic [ref=e3512]: ℓ
+                  - generic [ref=e3513]: =
+                  - generic [ref=e3514]: "0"
+              - generic [aria-hidden] [ref=e3515]:
+                - generic [ref=e3516]: ℓ =
+                - generic [ref=e3517]: "0"
+            - text: ，同时核对一般下标是为了准确对应完整 Fox 相对矩阵的第一初等理想。
+        - generic [ref=e3519]:
+          - heading "固定生成元，更换关系集的双向子式包含" [level=3] [ref=e3520]: 06固定生成元，更换关系集的双向子式包含
+          - paragraph [ref=e3521]:
+            - text: 固定满射
+            - generic [ref=e3523]:
+              - math [ref=e3525]:
+                - generic [ref=e3526]: q
+              - generic [ref=e3530]: q
+            - text: 。若矩阵
+            - generic [ref=e3532]:
+              - math [ref=e3534]:
+                - generic [ref=e3536]:
+                  - generic [ref=e3537]: M
+                  - generic [ref=e3538]: ","
+                  - generic [ref=e3539]:
+                    - generic [ref=e3540]: M
+                    - generic [ref=e3541]: ′
+              - generic [ref=e3543]:
+                - text: M,
+                - generic [ref=e3544]:
+                  - text: M
+                  - generic [ref=e3545]: ′
+            - text: 的列均生成
+            - generic [ref=e3552]:
+              - math [ref=e3554]:
+                - generic [ref=e3556]:
+                  - generic [ref=e3557]: ker
+                  - generic: ⁡
+                  - generic [ref=e3558]: q
+              - generic [ref=e3560]: ker q
+            - text: ，每个
+            - generic [ref=e3562]:
+              - math [ref=e3564]:
+                - generic [ref=e3567]:
+                  - generic [ref=e3568]: M
+                  - generic [ref=e3569]: ′
+              - generic [ref=e3572]:
+                - text: M
+                - generic [ref=e3573]: ′
+            - text: 列是
+            - generic [ref=e3580]:
+              - math [ref=e3582]:
+                - generic [ref=e3583]: M
+              - generic [ref=e3587]: M
+            - text: 列的有限线性组合，故存在矩阵
+            - generic [ref=e3589]:
+              - math [ref=e3591]:
+                - generic [ref=e3592]: U
+              - generic [ref=e3596]: U
+            - text: 使
+            - generic [ref=e3598]:
+              - math [ref=e3600]:
+                - generic [ref=e3602]:
+                  - generic [ref=e3603]:
+                    - generic [ref=e3604]: M
+                    - generic [ref=e3605]: ′
+                  - generic [ref=e3606]: =
+                  - generic [ref=e3607]: M
+                  - generic [ref=e3608]: U
+              - generic [aria-hidden] [ref=e3609]:
+                - generic [ref=e3610]:
+                  - generic [ref=e3611]:
+                    - text: M
+                    - generic [ref=e3612]: ′
+                  - text: =
+                - generic [ref=e3618]: MU
+            - text: ；反向也有
+            - generic [ref=e3620]:
+              - math [ref=e3622]:
+                - generic [ref=e3624]:
+                  - generic [ref=e3625]: M
+                  - generic [ref=e3626]: =
+                  - generic [ref=e3627]:
+                    - generic [ref=e3628]: M
+                    - generic [ref=e3629]: ′
+                  - generic [ref=e3630]: V
+              - generic [aria-hidden] [ref=e3631]:
+                - generic [ref=e3632]: M =
+                - generic [ref=e3633]:
+                  - generic [ref=e3634]:
+                    - text: M
+                    - generic [ref=e3635]: ′
+                  - text: V
+            - text: 。对任意选定
+            - generic [ref=e3642]:
+              - math [ref=e3644]:
+                - generic [ref=e3645]: k
+              - generic [ref=e3649]: k
+            - text: 行与
+            - generic [ref=e3651]:
+              - math [ref=e3653]:
+                - generic [ref=e3654]: k
+              - generic [ref=e3658]: k
+            - text: 列，把
+            - generic [ref=e3660]:
+              - math [ref=e3662]:
+                - generic [ref=e3664]:
+                  - generic [ref=e3665]: M
+                  - generic [ref=e3666]: U
+              - generic [ref=e3668]: MU
+            - text: 的各列展开为
+            - generic [ref=e3670]:
+              - math [ref=e3672]:
+                - generic [ref=e3673]: M
+              - generic [ref=e3677]: M
+            - text: 列的线性组合，再用行列式多线性展开。含两个相同原列的项为零；将剩下的互异列按顺序整理，每项是一个
+            - generic [ref=e3679]:
+              - math [ref=e3681]:
+                - generic [ref=e3682]: M
+              - generic [ref=e3686]: M
+            - text: 的
+            - generic [ref=e3688]:
+              - math [ref=e3690]:
+                - generic [ref=e3691]: k
+              - generic [ref=e3695]: k
+            - text: 阶子式乘某个
+            - generic [ref=e3697]:
+              - math [ref=e3699]:
+                - generic [ref=e3700]: R
+              - generic [ref=e3704]: R
+            - text: 元素。因此
+            - generic [ref=e3706]:
+              - math [ref=e3708]:
+                - generic [ref=e3710]:
+                  - generic [ref=e3711]:
+                    - generic [ref=e3712]: I
+                    - generic [ref=e3713]: k
+                  - generic [ref=e3714]: (
+                  - generic [ref=e3715]:
+                    - generic [ref=e3716]: M
+                    - generic [ref=e3717]: ′
+                  - generic [ref=e3718]: )
+                  - generic [ref=e3719]: ⊆
+                  - generic [ref=e3720]:
+                    - generic [ref=e3721]: I
+                    - generic [ref=e3722]: k
+                  - generic [ref=e3723]: (
+                  - generic [ref=e3724]: M
+                  - generic [ref=e3725]: )
+              - generic [aria-hidden] [ref=e3726]:
+                - generic [ref=e3727]:
+                  - generic [ref=e3728]:
+                    - text: I
+                    - generic [ref=e3729]: k
+                  - text: (
+                  - generic [ref=e3737]:
+                    - text: M
+                    - generic [ref=e3738]: ′
+                  - text: ) ⊆
+                - generic [ref=e3744]:
+                  - generic [ref=e3745]:
+                    - text: I
+                    - generic [ref=e3746]: k
+                  - text: (M)
+            - text: ，反向同理，相等。 这包括添加后果关系、删除已是其余列组合的关系；不要求两份关系列表等长。任意可逆目标基变换也保持
+            - generic [ref=e3755]:
+              - math [ref=e3757]:
+                - generic [ref=e3760]:
+                  - generic [ref=e3761]: I
+                  - generic [ref=e3762]: k
+              - generic [ref=e3765]:
+                - text: I
+                - generic [ref=e3766]: k
+            - text: ：先对行作同样的多线性展开得一个包含，再对逆矩阵得另一个。可逆关系基变换同理。
+        - generic [ref=e3775]:
+          - heading "新增生成元和定义关系的实际增广矩阵" [level=3] [ref=e3776]: 07新增生成元和定义关系的实际增广矩阵
+          - paragraph [ref=e3777]:
+            - text: 若新生成元
+            - generic [ref=e3779]:
+              - math [ref=e3781]:
+                - generic [ref=e3783]:
+                  - generic [ref=e3784]: "y"
+                  - generic [ref=e3785]: ∈
+                  - generic [ref=e3786]: H
+              - generic [aria-hidden] [ref=e3787]:
+                - generic [ref=e3788]: y ∈
+                - generic [ref=e3789]: H
+            - text: 表示为
+            - generic [ref=e3791]:
+              - math [ref=e3793]:
+                - generic [ref=e3795]:
+                  - generic [ref=e3796]: q
+                  - generic [ref=e3797]: (
+                  - generic [ref=e3798]: a
+                  - generic [ref=e3799]: )
+              - generic [ref=e3801]: q(a)
+            - text: ，其中
+            - generic [ref=e3803]:
+              - math [ref=e3805]:
+                - generic [ref=e3807]:
+                  - generic [ref=e3808]: a
+                  - generic [ref=e3809]: ∈
+                  - generic [ref=e3810]:
+                    - generic [ref=e3811]: R
+                    - generic [ref=e3812]: m
+              - generic [aria-hidden] [ref=e3813]:
+                - generic [ref=e3814]: a ∈
+                - generic [ref=e3816]:
+                  - text: R
+                  - generic [ref=e3817]: m
+            - text: ，扩大的生成元满射是
+            - generic [ref=e3823]:
+              - math [ref=e3825]:
+                - generic [ref=e3827]:
+                  - generic [ref=e3828]: (
+                  - generic [ref=e3829]: u
+                  - generic [ref=e3830]: ","
+                  - generic [ref=e3831]: v
+                  - generic [ref=e3832]: )
+                  - generic [ref=e3833]: ↦
+                  - generic [ref=e3834]: q
+                  - generic [ref=e3835]: (
+                  - generic [ref=e3836]: u
+                  - generic [ref=e3837]: )
+                  - generic [ref=e3838]: +
+                  - generic [ref=e3839]: q
+                  - generic [ref=e3840]: (
+                  - generic [ref=e3841]: a
+                  - generic [ref=e3842]: )
+                  - generic [ref=e3843]: v
+              - generic [aria-hidden] [ref=e3844]:
+                - generic [ref=e3845]: (u, v) ↦
+                - generic [ref=e3846]: q(u) +
+                - generic [ref=e3847]: q(a)v
+            - text: 。其核恰由旧关系列
+            - generic [ref=e3849]:
+              - math [ref=e3851]:
+                - generic [ref=e3853]:
+                  - generic [ref=e3854]: (
+                  - generic [ref=e3855]:
+                    - generic [ref=e3856]: M
+                    - generic [ref=e3857]: j
+                  - generic [ref=e3858]: ","
+                  - generic [ref=e3859]: "0"
+                  - generic [ref=e3860]: )
+              - generic [ref=e3862]:
+                - text: (
+                - generic [ref=e3863]:
+                  - text: M
+                  - generic [ref=e3864]: j
+                - text: ", 0)"
+            - text: 和新定义关系
+            - generic [ref=e3873]:
+              - math [ref=e3875]:
+                - generic [ref=e3877]:
+                  - generic [ref=e3878]: (
+                  - generic [ref=e3879]: −
+                  - generic [ref=e3880]: a
+                  - generic [ref=e3881]: ","
+                  - generic [ref=e3882]: "1"
+                  - generic [ref=e3883]: )
+              - generic [ref=e3885]: (−a, 1)
+            - text: 生成：核元素
+            - generic [ref=e3887]:
+              - math [ref=e3889]:
+                - generic [ref=e3891]:
+                  - generic [ref=e3892]: (
+                  - generic [ref=e3893]: u
+                  - generic [ref=e3894]: ","
+                  - generic [ref=e3895]: v
+                  - generic [ref=e3896]: )
+              - generic [ref=e3898]: (u, v)
+            - text: 减去
+            - generic [ref=e3900]:
+              - math [ref=e3902]:
+                - generic [ref=e3904]:
+                  - generic [ref=e3905]: v
+                  - generic [ref=e3906]: (
+                  - generic [ref=e3907]: −
+                  - generic [ref=e3908]: a
+                  - generic [ref=e3909]: ","
+                  - generic [ref=e3910]: "1"
+                  - generic [ref=e3911]: )
+              - generic [ref=e3913]: v(−a, 1)
+            - text: 后为
+            - generic [ref=e3915]:
+              - math [ref=e3917]:
+                - generic [ref=e3919]:
+                  - generic [ref=e3920]: (
+                  - generic [ref=e3921]: u
+                  - generic [ref=e3922]: +
+                  - generic [ref=e3923]: a
+                  - generic [ref=e3924]: v
+                  - generic [ref=e3925]: ","
+                  - generic [ref=e3926]: "0"
+                  - generic [ref=e3927]: )
+              - generic [aria-hidden] [ref=e3928]:
+                - generic [ref=e3929]: (u +
+                - generic [ref=e3930]: av, 0)
+            - text: ，其首分量在
+            - generic [ref=e3932]:
+              - math [ref=e3934]:
+                - generic [ref=e3936]:
+                  - generic [ref=e3937]: ker
+                  - generic: ⁡
+                  - generic [ref=e3938]: q
+              - generic [ref=e3940]: ker q
+            - text: 。呈示矩阵为
+            - generic [ref=e3943]:
+              - math [ref=e3945]:
+                - generic [ref=e3947]:
+                  - generic [ref=e3948]:
+                    - generic [ref=e3949]: (
+                    - generic [ref=e3950]:
+                      - generic [ref=e3951]:
+                        - generic [ref=e3952]: M
+                        - generic [ref=e3957]:
+                          - generic [ref=e3958]: −
+                          - generic [ref=e3959]: a
+                      - generic [ref=e3960]:
+                        - generic [ref=e3961]: "0"
+                        - generic [ref=e3964]: "1"
+                    - generic [ref=e3967]: )
+                  - generic [ref=e3968]: .
+              - generic [ref=e3970]:
+                - generic [ref=e3971]:
+                  - generic [ref=e3972]: (
+                  - generic [ref=e3974]:
+                    - generic [ref=e3978]:
+                      - generic [ref=e3979]: M
+                      - generic [ref=e3980]: "0"
+                    - generic [ref=e3987]:
+                      - generic [ref=e3988]: −a
+                      - generic [ref=e3989]: "1"
+                  - generic [ref=e3993]: )
+                - text: .
+            - text: 左乘可逆矩阵
+            - generic [ref=e3995]:
+              - math [ref=e3997]:
+                - generic [ref=e3999]:
+                  - generic [ref=e4000]: (
+                  - generic [ref=e4001]:
+                    - generic [ref=e4002]:
+                      - generic [ref=e4003]: I
+                      - generic [ref=e4006]: a
+                    - generic [ref=e4009]:
+                      - generic [ref=e4010]: "0"
+                      - generic [ref=e4013]: "1"
+                  - generic [ref=e4016]: )
+              - generic [ref=e4019]:
+                - generic [ref=e4020]: (
+                - generic [ref=e4022]:
+                  - generic [ref=e4026]:
+                    - generic [ref=e4027]: I
+                    - generic [ref=e4028]: "0"
+                  - generic [ref=e4035]:
+                    - generic [ref=e4036]: a
+                    - generic [ref=e4037]: "1"
+                - generic [ref=e4041]: )
+            - text: 得
+            - generic [ref=e4043]:
+              - math [ref=e4045]:
+                - generic [ref=e4047]:
+                  - generic [ref=e4048]: diag
+                  - generic: ⁡
+                  - generic [ref=e4049]: (
+                  - generic [ref=e4050]: M
+                  - generic [ref=e4051]: ","
+                  - generic [ref=e4052]: "1"
+                  - generic [ref=e4053]: )
+              - generic [ref=e4055]:
+                - generic [ref=e4056]: diag
+                - text: (M, 1)
+            - text: 。旧
+            - generic [ref=e4058]:
+              - math [ref=e4060]:
+                - generic [ref=e4062]:
+                  - generic [ref=e4063]: k
+                  - generic [ref=e4064]: =
+                  - generic [ref=e4065]: m
+                  - generic [ref=e4066]: −
+                  - generic [ref=e4067]: ℓ
+              - generic [aria-hidden] [ref=e4068]:
+                - generic [ref=e4069]: k =
+                - generic [ref=e4070]: m −
+                - generic [ref=e4071]: ℓ
+            - text: 阶子式全部可加上末行末列，成为新
+            - generic [ref=e4073]:
+              - math [ref=e4075]:
+                - generic [ref=e4077]:
+                  - generic [ref=e4078]: (
+                  - generic [ref=e4079]: k
+                  - generic [ref=e4080]: +
+                  - generic [ref=e4081]: "1"
+                  - generic [ref=e4082]: )
+              - generic [aria-hidden] [ref=e4083]:
+                - generic [ref=e4084]: (k +
+                - generic [ref=e4085]: 1)
+            - text: 阶子式。反过来，新
+            - generic [ref=e4087]:
+              - math [ref=e4089]:
+                - generic [ref=e4091]:
+                  - generic [ref=e4092]: (
+                  - generic [ref=e4093]: k
+                  - generic [ref=e4094]: +
+                  - generic [ref=e4095]: "1"
+                  - generic [ref=e4096]: )
+              - generic [aria-hidden] [ref=e4097]:
+                - generic [ref=e4098]: (k +
+                - generic [ref=e4099]: 1)
+            - text: 阶子式若同时包含末行末列，就是旧
+            - generic [ref=e4101]:
+              - math [ref=e4103]:
+                - generic [ref=e4104]: k
+              - generic [ref=e4108]: k
+            - text: 阶子式的正负；只包含其一便为零；两者都不含时，是
+            - generic [ref=e4110]:
+              - math [ref=e4112]:
+                - generic [ref=e4113]: M
+              - generic [ref=e4117]: M
+            - text: 的
+            - generic [ref=e4119]:
+              - math [ref=e4121]:
+                - generic [ref=e4123]:
+                  - generic [ref=e4124]: (
+                  - generic [ref=e4125]: k
+                  - generic [ref=e4126]: +
+                  - generic [ref=e4127]: "1"
+                  - generic [ref=e4128]: )
+              - generic [aria-hidden] [ref=e4129]:
+                - generic [ref=e4130]: (k +
+                - generic [ref=e4131]: 1)
+            - text: 阶子式，沿一行展开属于
+            - generic [ref=e4133]:
+              - math [ref=e4135]:
+                - generic [ref=e4137]:
+                  - generic [ref=e4138]:
+                    - generic [ref=e4139]: I
+                    - generic [ref=e4140]: k
+                  - generic [ref=e4141]: (
+                  - generic [ref=e4142]: M
+                  - generic [ref=e4143]: )
+              - generic [ref=e4145]:
+                - generic [ref=e4146]:
+                  - text: I
+                  - generic [ref=e4147]: k
+                - text: (M)
+            - text: 。故
+            - generic [ref=e4157]:
+              - math [ref=e4159]:
+                - generic [ref=e4162]:
+                  - generic [ref=e4165]:
+                    - generic [ref=e4166]:
+                      - generic [ref=e4167]: I
+                      - generic [ref=e4168]:
+                        - generic [ref=e4169]: m
+                        - generic [ref=e4170]: +
+                        - generic [ref=e4171]: "1"
+                        - generic [ref=e4172]: −
+                        - generic [ref=e4173]: ℓ
+                    - generic [ref=e4174]: (
+                    - generic [ref=e4175]: diag
+                    - generic: ⁡
+                    - generic [ref=e4176]: (
+                    - generic [ref=e4177]: M
+                    - generic [ref=e4178]: ","
+                    - generic [ref=e4179]: "1"
+                    - generic [ref=e4180]: )
+                    - generic [ref=e4181]: )
+                    - generic [ref=e4182]: =
+                    - generic [ref=e4183]:
+                      - generic [ref=e4184]: I
+                      - generic [ref=e4185]:
+                        - generic [ref=e4186]: m
+                        - generic [ref=e4187]: −
+                        - generic [ref=e4188]: ℓ
+                    - generic [ref=e4189]: (
+                    - generic [ref=e4190]: M
+                    - generic [ref=e4191]: )
+                    - generic [ref=e4192]: .
+                  - generic [ref=e4194]: (5)
+              - generic [aria-hidden] [ref=e4196]:
+                - generic [ref=e4197]:
+                  - generic [ref=e4198]:
+                    - text: I
+                    - generic [ref=e4199]: m+1−ℓ
+                  - text: (
+                  - generic [ref=e4208]: diag
+                  - text: (M, 1)) =
+                - generic [ref=e4209]:
+                  - generic [ref=e4210]:
+                    - text: I
+                    - generic [ref=e4211]: m−ℓ
+                  - text: (M).
+                - generic [ref=e4221]:
+                  - text: (
+                  - generic [ref=e4222]: "5"
+                  - text: )
+            - text: 若
+            - generic [ref=e4224]:
+              - math [ref=e4226]:
+                - generic [ref=e4228]:
+                  - generic [ref=e4229]: ℓ
+                  - generic [ref=e4230]: ≥
+                  - generic [ref=e4231]: m
+              - generic [aria-hidden] [ref=e4232]:
+                - generic [ref=e4233]: ℓ ≥
+                - generic [ref=e4234]: m
+            - text: ，按
+            - generic [ref=e4236]:
+              - math [ref=e4238]:
+                - generic [ref=e4240]:
+                  - generic [ref=e4241]:
+                    - generic [ref=e4242]: I
+                    - generic [ref=e4243]: "0"
+                  - generic [ref=e4244]: =
+                  - generic [ref=e4245]: R
+              - generic [aria-hidden] [ref=e4246]:
+                - generic [ref=e4247]:
+                  - generic [ref=e4248]:
+                    - text: I
+                    - generic [ref=e4249]: "0"
+                  - text: =
+                - generic [ref=e4257]: R
+            - text: 及单位块同样得到理想
+            - generic [ref=e4259]:
+              - math [ref=e4261]:
+                - generic [ref=e4262]: R
+              - generic [ref=e4266]: R
+            - text: 。因此添加或删除这样的生成元—定义关系对保持各阶候选理想。特别对零阶，任何非零最大子式都必须取单位块，从而直接回到旧最大子式。
+        - generic [ref=e4268]:
+          - heading "任意有限呈示通过共同生成元比较" [level=3] [ref=e4269]: 08任意有限呈示通过共同生成元比较
+          - paragraph [ref=e4270]:
+            - text: 设另一份呈示为
+            - generic [ref=e4272]:
+              - math [ref=e4274]:
+                - generic [ref=e4276]:
+                  - generic [ref=e4277]:
+                    - generic [ref=e4278]: R
+                    - generic [ref=e4279]:
+                      - generic [ref=e4280]: s
+                      - generic [ref=e4281]: ′
+                  - generic [ref=e4282]:
+                    - generic [ref=e4283]: →
+                    - generic [ref=e4285]:
+                      - generic [ref=e4286]: M
+                      - generic [ref=e4287]: ′
+                  - generic [ref=e4288]:
+                    - generic [ref=e4289]: R
+                    - generic [ref=e4290]:
+                      - generic [ref=e4291]: m
+                      - generic [ref=e4292]: ′
+                  - generic [ref=e4293]:
+                    - generic [ref=e4294]: →
+                    - generic [ref=e4296]:
+                      - generic [ref=e4297]: q
+                      - generic [ref=e4298]: ′
+                  - generic [ref=e4299]: H
+                  - generic [ref=e4300]: →
+                  - generic [ref=e4301]: "0"
+              - generic [aria-hidden] [ref=e4302]:
+                - generic [ref=e4303]:
+                  - generic [ref=e4304]:
+                    - text: R
+                    - generic [ref=e4311]:
+                      - text: s
+                      - generic [ref=e4312]: ′
+                  - generic [ref=e4324]:
+                    - text: M
+                    - generic [ref=e4325]: ′
+                - generic [ref=e4337]:
+                  - generic [ref=e4338]:
+                    - text: R
+                    - generic [ref=e4345]:
+                      - text: m
+                      - generic [ref=e4346]: ′
+                  - generic [ref=e4358]:
+                    - text: q
+                    - generic [ref=e4359]: ′
+                - generic [ref=e4371]: H →
+                - generic [ref=e4372]: "0"
+            - text: 。对
+            - generic [ref=e4374]:
+              - math [ref=e4376]:
+                - generic [ref=e4379]:
+                  - generic [ref=e4380]: q
+                  - generic [ref=e4381]: ′
+              - generic [ref=e4384]:
+                - text: q
+                - generic [ref=e4385]: ′
+            - text: 的每个生成元选择通过
+            - generic [ref=e4392]:
+              - math [ref=e4394]:
+                - generic [ref=e4395]: q
+              - generic [ref=e4399]: q
+            - text: 的提升，组成
+            - generic [ref=e4401]:
+              - math [ref=e4403]:
+                - generic [ref=e4405]:
+                  - generic [ref=e4406]: L
+                  - generic [ref=e4407]: ":"
+                  - generic [ref=e4408]:
+                    - generic [ref=e4409]: R
+                    - generic [ref=e4410]:
+                      - generic [ref=e4411]: m
+                      - generic [ref=e4412]: ′
+                  - generic [ref=e4413]: →
+                  - generic [ref=e4414]:
+                    - generic [ref=e4415]: R
+                    - generic [ref=e4416]: m
+              - generic [aria-hidden] [ref=e4417]:
+                - generic [ref=e4418]: "L :"
+                - generic [ref=e4419]:
+                  - generic [ref=e4420]:
+                    - text: R
+                    - generic [ref=e4427]:
+                      - text: m
+                      - generic [ref=e4428]: ′
+                  - text: →
+                - generic [ref=e4435]:
+                  - text: R
+                  - generic [ref=e4436]: m
+            - text: ，满足
+            - generic [ref=e4442]:
+              - math [ref=e4444]:
+                - generic [ref=e4446]:
+                  - generic [ref=e4447]: q
+                  - generic [ref=e4448]: L
+                  - generic [ref=e4449]: =
+                  - generic [ref=e4450]:
+                    - generic [ref=e4451]: q
+                    - generic [ref=e4452]: ′
+              - generic [aria-hidden] [ref=e4453]:
+                - generic [ref=e4454]: qL =
+                - generic [ref=e4456]:
+                  - text: q
+                  - generic [ref=e4457]: ′
+            - text: 。考虑共同满射
+            - generic [ref=e4465]:
+              - math [ref=e4467]:
+                - generic [ref=e4469]:
+                  - generic [ref=e4470]: Q
+                  - generic [ref=e4471]: ":"
+                  - generic [ref=e4472]:
+                    - generic [ref=e4473]: R
+                    - generic [ref=e4474]: m
+                  - generic [ref=e4475]: ⊕
+                  - generic [ref=e4476]:
+                    - generic [ref=e4477]: R
+                    - generic [ref=e4478]:
+                      - generic [ref=e4479]: m
+                      - generic [ref=e4480]: ′
+                  - generic [ref=e4481]: ⟶
+                  - generic [ref=e4482]: H
+                  - generic [ref=e4483]: ","
+                  - generic [ref=e4484]: Q
+                  - generic [ref=e4485]: (
+                  - generic [ref=e4486]: u
+                  - generic [ref=e4487]: ","
+                  - generic [ref=e4488]: v
+                  - generic [ref=e4489]: )
+                  - generic [ref=e4490]: =
+                  - generic [ref=e4491]: q
+                  - generic [ref=e4492]: (
+                  - generic [ref=e4493]: u
+                  - generic [ref=e4494]: )
+                  - generic [ref=e4495]: +
+                  - generic [ref=e4496]:
+                    - generic [ref=e4497]: q
+                    - generic [ref=e4498]: ′
+                  - generic [ref=e4499]: (
+                  - generic [ref=e4500]: v
+                  - generic [ref=e4501]: )
+                  - generic [ref=e4502]: .
+              - generic [aria-hidden] [ref=e4503]:
+                - generic [ref=e4504]: "Q :"
+                - generic [ref=e4505]:
+                  - generic [ref=e4506]:
+                    - text: R
+                    - generic [ref=e4507]: m
+                  - text: ⊕
+                - generic [ref=e4512]:
+                  - generic [ref=e4513]:
+                    - text: R
+                    - generic [ref=e4520]:
+                      - text: m
+                      - generic [ref=e4521]: ′
+                  - text: ⟶
+                - generic [ref=e4527]: H, Q(u, v) =
+                - generic [ref=e4528]: q(u) +
+                - generic [ref=e4529]:
+                  - generic [ref=e4530]:
+                    - text: q
+                    - generic [ref=e4531]: ′
+                  - text: (v).
+            - text: 其核由列
+            - generic [ref=e4538]:
+              - math [ref=e4540]:
+                - generic [ref=e4542]:
+                  - generic [ref=e4543]: (
+                  - generic [ref=e4544]:
+                    - generic [ref=e4545]: M
+                    - generic [ref=e4546]: j
+                  - generic [ref=e4547]: ","
+                  - generic [ref=e4548]: "0"
+                  - generic [ref=e4549]: )
+              - generic [ref=e4551]:
+                - text: (
+                - generic [ref=e4552]:
+                  - text: M
+                  - generic [ref=e4553]: j
+                - text: ", 0)"
+            - text: 和
+            - generic [ref=e4562]:
+              - math [ref=e4564]:
+                - generic [ref=e4566]:
+                  - generic [ref=e4567]: (
+                  - generic [ref=e4568]: −
+                  - generic [ref=e4569]: L
+                  - generic [ref=e4570]:
+                    - generic [ref=e4571]: e
+                    - generic [ref=e4572]: a
+                  - generic [ref=e4573]: ","
+                  - generic [ref=e4574]:
+                    - generic [ref=e4575]: e
+                    - generic [ref=e4576]: a
+                  - generic [ref=e4577]: )
+              - generic [ref=e4579]:
+                - text: (−L
+                - generic [ref=e4580]:
+                  - text: e
+                  - generic [ref=e4581]: a
+                - text: ","
+                - generic [ref=e4589]:
+                  - text: e
+                  - generic [ref=e4590]: a
+                - text: )
+            - text: 生成：对核元素
+            - generic [ref=e4599]:
+              - math [ref=e4601]:
+                - generic [ref=e4603]:
+                  - generic [ref=e4604]: (
+                  - generic [ref=e4605]: u
+                  - generic [ref=e4606]: ","
+                  - generic [ref=e4607]: v
+                  - generic [ref=e4608]: )
+              - generic [ref=e4610]: (u, v)
+            - text: ，减去
+            - generic [ref=e4612]:
+              - math [ref=e4614]:
+                - generic [ref=e4616]:
+                  - generic [ref=e4617]: (
+                  - generic [ref=e4618]: −
+                  - generic [ref=e4619]: L
+                  - generic [ref=e4620]: v
+                  - generic [ref=e4621]: ","
+                  - generic [ref=e4622]: v
+                  - generic [ref=e4623]: )
+              - generic [ref=e4625]: (−Lv, v)
+            - text: 后为
+            - generic [ref=e4627]:
+              - math [ref=e4629]:
+                - generic [ref=e4631]:
+                  - generic [ref=e4632]: (
+                  - generic [ref=e4633]: u
+                  - generic [ref=e4634]: +
+                  - generic [ref=e4635]: L
+                  - generic [ref=e4636]: v
+                  - generic [ref=e4637]: ","
+                  - generic [ref=e4638]: "0"
+                  - generic [ref=e4639]: )
+              - generic [aria-hidden] [ref=e4640]:
+                - generic [ref=e4641]: (u +
+                - generic [ref=e4642]: Lv, 0)
+            - text: ，恰落入旧核。所以从
+            - generic [ref=e4644]:
+              - math [ref=e4646]:
+                - generic [ref=e4647]: q
+              - generic [ref=e4651]: q
+            - text: 出发逐一添加
+            - generic [ref=e4653]:
+              - math [ref=e4655]:
+                - generic [ref=e4658]:
+                  - generic [ref=e4659]: q
+                  - generic [ref=e4660]: ′
+              - generic [ref=e4663]:
+                - text: q
+                - generic [ref=e4664]: ′
+            - text: 的生成元及其定义关系，确实得到
+            - generic [ref=e4671]:
+              - math [ref=e4673]:
+                - generic [ref=e4674]: Q
+              - generic [ref=e4678]: Q
+            - text: 的一份有限呈示；对
+            - generic [ref=e4680]:
+              - math [ref=e4682]:
+                - generic [ref=e4685]:
+                  - generic [ref=e4686]: q
+                  - generic [ref=e4687]: ′
+              - generic [ref=e4690]:
+                - text: q
+                - generic [ref=e4691]: ′
+            - text: 作对称构造，也得到同一个
+            - generic [ref=e4698]:
+              - math [ref=e4700]:
+                - generic [ref=e4701]: Q
+              - generic [ref=e4705]: Q
+            - text: 的另一份有限呈示。第 4.2 节保证前后理想不变，第 4.1 节保证固定
+            - generic [ref=e4707]:
+              - math [ref=e4709]:
+                - generic [ref=e4710]: Q
+              - generic [ref=e4714]: Q
+            - text: 下两份关系列表给相同理想。由此候选只依赖
+            - generic [ref=e4716]:
+              - math [ref=e4718]:
+                - generic [ref=e4719]: H
+              - generic [ref=e4723]: H
+            - text: ，记为
+            - generic [ref=e4725]:
+              - math [ref=e4727]:
+                - generic [ref=e4729]:
+                  - generic [ref=e4730]:
+                    - generic [ref=e4731]:
+                      - generic [ref=e4732]: Fitt
+                      - generic: ⁡
+                    - generic [ref=e4733]: ℓ
+                  - generic [ref=e4734]: (
+                  - generic [ref=e4735]: H
+                  - generic [ref=e4736]: )
+              - generic [ref=e4738]:
+                - generic [ref=e4739]:
+                  - generic [ref=e4740]: Fitt
+                  - generic [ref=e4741]: ℓ
+                - text: (H)
+            - text: 。 这既证明呈示不变性，也覆盖相同模的不同基、生成元数和关系数。它不依赖“任何同构呈示都只差同阶方阵的左右可逆变换”这一过强断言。参见 Stacks Project，Lemma 15.8.2，Tag 07Z8；本节用共同生成元显式证明所需有限情形，没有把该引理名称当作未展开的证明。
+        - generic [ref=e4750]:
+          - heading "实际群呈示操作与可缩覆盖链块" [level=3] [ref=e4751]: 09实际群呈示操作与可缩覆盖链块
+          - paragraph [ref=e4752]:
+            - text: 在同一自由群生成元下，添加正规后果关系的 Fox 行由式 (3) 给出；取逆、共轭和在两个关系之间作乘法分别给负号、
+            - generic [ref=e4754]:
+              - math [ref=e4756]:
+                - generic [ref=e4759]:
+                  - generic [ref=e4760]: t
+                  - generic [ref=e4761]: k
+              - generic [ref=e4764]:
+                - text: t
+                - generic [ref=e4765]: k
+            - text: 倍和加行。这些都保持相应关系子模，落在第 4.1 节范围内。 添加群生成元
+            - generic [ref=e4771]:
+              - math [ref=e4773]:
+                - generic [ref=e4775]:
+                  - generic [ref=e4776]: "y"
+                  - generic [ref=e4777]: =
+                  - generic [ref=e4778]: w
+                  - generic [ref=e4779]: (
+                  - generic [ref=e4780]:
+                    - generic [ref=e4781]: x
+                    - generic [ref=e4782]: "1"
+                  - generic [ref=e4783]: ","
+                  - generic [ref=e4784]: …
+                  - generic [ref=e4785]: ","
+                  - generic [ref=e4786]:
+                    - generic [ref=e4787]: x
+                    - generic [ref=e4788]: "n"
+                  - generic [ref=e4789]: )
+              - generic [aria-hidden] [ref=e4790]:
+                - generic [ref=e4791]: y =
+                - generic [ref=e4792]:
+                  - text: w(
+                  - generic [ref=e4793]:
+                    - text: x
+                    - generic [ref=e4794]: "1"
+                  - text: ", … ,"
+                  - generic [ref=e4802]:
+                    - text: x
+                    - generic [ref=e4803]: "n"
+                  - text: )
+            - text: 时，必须运输指数。为允许反复作此操作，记当前旧生成元的整数指数为
+            - generic [ref=e4812]:
+              - math [ref=e4814]:
+                - generic [ref=e4816]:
+                  - generic [ref=e4817]:
+                    - generic [ref=e4818]: m
+                    - generic [ref=e4819]: j
+                  - generic [ref=e4820]: =
+                  - generic [ref=e4821]: φ
+                  - generic [ref=e4822]: (
+                  - generic [ref=e4823]:
+                    - generic [ref=e4824]: x
+                    - generic [ref=e4825]: j
+                  - generic [ref=e4826]: )
+              - generic [aria-hidden] [ref=e4827]:
+                - generic [ref=e4828]:
+                  - generic [ref=e4829]:
+                    - text: m
+                    - generic [ref=e4830]: j
+                  - text: =
+                - generic [ref=e4838]:
+                  - text: φ(
+                  - generic [ref=e4839]:
+                    - text: x
+                    - generic [ref=e4840]: j
+                  - text: )
+            - text: ；初始标准Wirtinger情形全部
+            - generic [ref=e4849]:
+              - math [ref=e4851]:
+                - generic [ref=e4853]:
+                  - generic [ref=e4854]:
+                    - generic [ref=e4855]: m
+                    - generic [ref=e4856]: j
+                  - generic [ref=e4857]: =
+                  - generic [ref=e4858]: "1"
+              - generic [aria-hidden] [ref=e4859]:
+                - generic [ref=e4860]:
+                  - generic [ref=e4861]:
+                    - text: m
+                    - generic [ref=e4862]: j
+                  - text: =
+                - generic [ref=e4870]: "1"
+            - text: 。令
+            - generic [ref=e4872]:
+              - math [ref=e4874]:
+                - generic [ref=e4876]:
+                  - generic [ref=e4877]: m
+                  - generic [ref=e4878]: =
+                  - generic [ref=e4879]: φ
+                  - generic [ref=e4880]: (
+                  - generic [ref=e4881]: w
+                  - generic [ref=e4882]: )
+              - generic [aria-hidden] [ref=e4883]:
+                - generic [ref=e4884]: m =
+                - generic [ref=e4885]: φ(w)
+            - text: ，新生成元满足
+            - generic [ref=e4887]:
+              - math [ref=e4889]:
+                - generic [ref=e4891]:
+                  - generic [ref=e4892]: φ
+                  - generic [ref=e4893]: (
+                  - generic [ref=e4894]: "y"
+                  - generic [ref=e4895]: )
+                  - generic [ref=e4896]: =
+                  - generic [ref=e4897]: m
+              - generic [aria-hidden] [ref=e4898]:
+                - generic [ref=e4899]: φ(y) =
+                - generic [ref=e4900]: m
+            - text: ，不能擅自仍令每个新生成元都映到 1。添加关系
+            - generic [ref=e4902]:
+              - math [ref=e4904]:
+                - generic [ref=e4906]:
+                  - generic [ref=e4907]: s
+                  - generic [ref=e4908]: =
+                  - generic [ref=e4909]: "y"
+                  - generic [ref=e4910]:
+                    - generic [ref=e4911]: w
+                    - generic [ref=e4912]:
+                      - generic [ref=e4913]: −
+                      - generic [ref=e4914]: "1"
+              - generic [aria-hidden] [ref=e4915]:
+                - generic [ref=e4916]: s =
+                - generic [ref=e4917]:
+                  - text: "y"
+                  - generic [ref=e4918]:
+                    - text: w
+                    - generic [ref=e4919]: −1
+            - text: 。其交换化 Fox 行是
+            - generic [ref=e4927]:
+              - math [ref=e4929]:
+                - generic [ref=e4931]:
+                  - generic [ref=e4932]: (
+                  - generic [ref=e4933]: −
+                  - generic [ref=e4934]:
+                    - generic [ref=e4935]:
+                      - generic [ref=e4936]: D
+                      - generic [ref=e4937]: ‾
+                    - generic [ref=e4938]: "1"
+                  - generic [ref=e4939]: w
+                  - generic [ref=e4940]: ","
+                  - generic [ref=e4941]: …
+                  - generic [ref=e4942]: ","
+                  - generic [ref=e4943]: −
+                  - generic [ref=e4944]:
+                    - generic [ref=e4945]:
+                      - generic [ref=e4946]: D
+                      - generic [ref=e4947]: ‾
+                    - generic [ref=e4948]: "n"
+                  - generic [ref=e4949]: w
+                  - generic [ref=e4950]: ","
+                  - generic [ref=e4951]: "1"
+                  - generic [ref=e4952]: )
+                  - generic [ref=e4953]: ","
+              - generic [ref=e4955]:
+                - generic [ref=e4956]: (
+                - text: −
+                - generic [ref=e4957]:
+                  - generic [ref=e4958]: D
+                  - generic [ref=e4964]: "1"
+                - text: w, … , −
+                - generic [ref=e4972]:
+                  - generic [ref=e4973]: D
+                  - generic [ref=e4979]: "n"
+                - text: w, 1
+                - generic [ref=e4987]: )
+                - text: ","
+            - text: 旧关系对新列的导数为 0。这里
+            - generic [ref=e4989]:
+              - math [ref=e4991]:
+                - generic [ref=e4993]:
+                  - generic [ref=e4994]: −
+                  - generic [ref=e4995]:
+                    - generic [ref=e4996]:
+                      - generic [ref=e4997]: D
+                      - generic [ref=e4998]: ‾
+                    - generic [ref=e4999]: j
+                  - generic [ref=e5000]: w
+              - generic [ref=e5002]:
+                - text: −
+                - generic [ref=e5003]:
+                  - generic [ref=e5004]: D
+                  - generic [ref=e5010]: j
+                - text: w
+            - text: 来自
+            - generic [ref=e5019]:
+              - math [ref=e5021]:
+                - generic [ref=e5023]:
+                  - generic [ref=e5024]:
+                    - generic [ref=e5025]:
+                      - generic [ref=e5026]: D
+                      - generic [ref=e5027]: ‾
+                    - generic [ref=e5028]: j
+                  - generic [ref=e5029]: (
+                  - generic [ref=e5030]: "y"
+                  - generic [ref=e5031]:
+                    - generic [ref=e5032]: w
+                    - generic [ref=e5033]:
+                      - generic [ref=e5034]: −
+                      - generic [ref=e5035]: "1"
+                  - generic [ref=e5036]: )
+                  - generic [ref=e5037]: =
+                  - generic [ref=e5038]:
+                    - generic [ref=e5039]: t
+                    - generic [ref=e5040]: m
+                  - generic [ref=e5041]: (
+                  - generic [ref=e5042]: −
+                  - generic [ref=e5043]:
+                    - generic [ref=e5044]: t
+                    - generic [ref=e5045]:
+                      - generic [ref=e5046]: −
+                      - generic [ref=e5047]: m
+                  - generic [ref=e5048]:
+                    - generic [ref=e5049]:
+                      - generic [ref=e5050]: D
+                      - generic [ref=e5051]: ‾
+                    - generic [ref=e5052]: j
+                  - generic [ref=e5053]: w
+                  - generic [ref=e5054]: )
+              - generic [aria-hidden] [ref=e5055]:
+                - generic [ref=e5056]:
+                  - generic [ref=e5057]:
+                    - generic [ref=e5058]: D
+                    - generic [ref=e5064]: j
+                  - text: (y
+                  - generic [ref=e5072]:
+                    - text: w
+                    - generic [ref=e5073]: −1
+                  - text: ) =
+                - generic [ref=e5079]:
+                  - generic [ref=e5080]:
+                    - text: t
+                    - generic [ref=e5081]: m
+                  - text: (−
+                  - generic [ref=e5086]:
+                    - text: t
+                    - generic [ref=e5087]: −m
+                  - generic [ref=e5093]:
+                    - generic [ref=e5094]: D
+                    - generic [ref=e5100]: j
+                  - text: w)
+            - text: ，并非遗漏前缀。覆盖一胞腔的新基取
+            - generic [ref=e5110]:
+              - math [ref=e5112]:
+                - generic [ref=e5114]:
+                  - generic [ref=e5115]:
+                    - generic [ref=e5116]: e
+                    - generic [ref=e5117]: "y"
+                    - generic [ref=e5118]: ′
+                  - generic [ref=e5119]: =
+                  - generic [ref=e5120]:
+                    - generic [ref=e5121]: e
+                    - generic [ref=e5122]: "y"
+                  - generic [ref=e5123]: −
+                  - generic [ref=e5124]:
+                    - generic [ref=e5125]: ∑
+                    - generic [ref=e5126]: j
+                  - generic [ref=e5127]:
+                    - generic [ref=e5128]:
+                      - generic [ref=e5129]: D
+                      - generic [ref=e5130]: ‾
+                    - generic [ref=e5131]: j
+                  - generic [ref=e5132]: w
+                  - generic [ref=e5133]:
+                    - generic [ref=e5134]: e
+                    - generic [ref=e5135]: j
+                  - generic [ref=e5136]: .
+              - generic [aria-hidden] [ref=e5137]:
+                - generic [ref=e5138]:
+                  - generic [ref=e5139]:
+                    - text: e
+                    - generic [ref=e5143]:
+                      - generic [ref=e5144]: "y"
+                      - generic [ref=e5145]: ′
+                  - text: =
+                - generic [ref=e5150]:
+                  - generic [ref=e5151]:
+                    - text: e
+                    - generic [ref=e5152]: "y"
+                  - text: −
+                - generic [ref=e5160]:
+                  - generic [ref=e5164]:
+                    - generic [ref=e5165]: j
+                    - generic [ref=e5166]: ∑
+                  - generic [ref=e5170]:
+                    - generic [ref=e5171]: D
+                    - generic [ref=e5177]: j
+                  - text: w
+                  - generic [ref=e5185]:
+                    - text: e
+                    - generic [ref=e5186]: j
+                  - text: .
+            - text: 这是三角可逆基变换。当前第j类旧边的边界是
+            - generic [ref=e5195]:
+              - math [ref=e5197]:
+                - generic [ref=e5199]:
+                  - generic [ref=e5200]:
+                    - generic [ref=e5201]: t
+                    - generic [ref=e5202]:
+                      - generic [ref=e5203]: m
+                      - generic [ref=e5204]: j
+                  - generic [ref=e5205]: −
+                  - generic [ref=e5206]: "1"
+              - generic [aria-hidden] [ref=e5207]:
+                - generic [ref=e5208]:
+                  - generic [ref=e5209]:
+                    - text: t
+                    - generic [ref=e5216]:
+                      - text: m
+                      - generic [ref=e5217]: j
+                  - text: −
+                - generic [ref=e5225]: "1"
+            - text: 。Fox 基本恒等式给
+            - generic [ref=e5227]:
+              - math [ref=e5229]:
+                - generic [ref=e5231]:
+                  - generic [ref=e5232]:
+                    - generic [ref=e5233]: ∑
+                    - generic [ref=e5234]: j
+                  - generic [ref=e5235]:
+                    - generic [ref=e5236]:
+                      - generic [ref=e5237]: D
+                      - generic [ref=e5238]: ‾
+                    - generic [ref=e5239]: j
+                  - generic [ref=e5240]: w
+                  - generic [ref=e5241]: (
+                  - generic [ref=e5242]:
+                    - generic [ref=e5243]: t
+                    - generic [ref=e5244]:
+                      - generic [ref=e5245]: m
+                      - generic [ref=e5246]: j
+                  - generic [ref=e5247]: −
+                  - generic [ref=e5248]: "1"
+                  - generic [ref=e5249]: )
+                  - generic [ref=e5250]: =
+                  - generic [ref=e5251]:
+                    - generic [ref=e5252]: t
+                    - generic [ref=e5253]: m
+                  - generic [ref=e5254]: −
+                  - generic [ref=e5255]: "1"
+              - generic [aria-hidden] [ref=e5256]:
+                - generic [ref=e5257]:
+                  - generic [ref=e5258]:
+                    - text: ∑
+                    - generic [ref=e5259]: j
+                  - generic [ref=e5267]:
+                    - generic [ref=e5268]: D
+                    - generic [ref=e5274]: j
+                  - text: w(
+                  - generic [ref=e5282]:
+                    - text: t
+                    - generic [ref=e5289]:
+                      - text: m
+                      - generic [ref=e5290]: j
+                  - text: −
+                - generic [ref=e5298]: 1) =
+                - generic [ref=e5299]:
+                  - generic [ref=e5300]:
+                    - text: t
+                    - generic [ref=e5301]: m
+                  - text: −
+                - generic [ref=e5306]: "1"
+            - text: ，所以
+            - generic [ref=e5308]:
+              - math [ref=e5310]:
+                - generic [ref=e5312]:
+                  - generic [ref=e5313]:
+                    - generic [ref=e5314]: ∂
+                    - generic [ref=e5315]: "1"
+                  - generic [ref=e5316]:
+                    - generic [ref=e5317]: e
+                    - generic [ref=e5318]: "y"
+                    - generic [ref=e5319]: ′
+                  - generic [ref=e5320]: =
+                  - generic [ref=e5321]: "0"
+              - generic [aria-hidden] [ref=e5322]:
+                - generic [ref=e5323]:
+                  - generic [ref=e5324]:
+                    - text: ∂
+                    - generic [ref=e5325]: "1"
+                  - generic [ref=e5333]:
+                    - text: e
+                    - generic [ref=e5337]:
+                      - generic [ref=e5338]: "y"
+                      - generic [ref=e5339]: ′
+                  - text: =
+                - generic [ref=e5344]: "0"
+            - text: ，而新增二胞腔的边界恰为
+            - generic [ref=e5346]:
+              - math [ref=e5348]:
+                - generic [ref=e5351]:
+                  - generic [ref=e5352]: e
+                  - generic [ref=e5353]: "y"
+                  - generic [ref=e5354]: ′
+              - generic [ref=e5357]:
+                - text: e
+                - generic [ref=e5361]:
+                  - generic [ref=e5362]: "y"
+                  - generic [ref=e5363]: ′
+            - text: 。因此链复形分裂增加一个
+            - generic [ref=e5369]:
+              - math [ref=e5371]:
+                - generic [ref=e5373]:
+                  - generic [ref=e5374]: Λ
+                  - generic [ref=e5375]:
+                    - generic [ref=e5376]: →
+                    - generic [ref=e5377]: "1"
+                  - generic [ref=e5379]: Λ
+              - generic [aria-hidden] [ref=e5380]:
+                - generic [ref=e5381]:
+                  - text: Λ
+                  - generic [ref=e5382]: "1"
+                - generic [ref=e5394]: Λ
+            - text: 的二维—一维可缩块，绝对
+            - generic [ref=e5396]:
+              - math [ref=e5398]:
+                - generic [ref=e5401]:
+                  - generic [ref=e5402]: H
+                  - generic [ref=e5403]: "1"
+              - generic [ref=e5406]:
+                - text: H
+                - generic [ref=e5407]: "1"
+            - text: 不变；在有限模呈示中就是第 4.2 节的单位稳定化。删除该定义生成元是逆过程。 这逐一说明实际生成元、关系和矩阵怎样改变。Fox II，§1–2，Theorem (1.1) p.198、(2.1) p.200 给出 Tietze 与 Jacobian 的经典完整背景；本页的呈示不变性已由第 4 节独立证明，不需要另假设任意图之间有已形式化的 Reidemeister 序列。
+          - paragraph [ref=e5415]:
+            - text: 本步依据：
+            - link "正规冗余关系给出 Fox 行冗余" [ref=e5416] [cursor=pointer]:
+              - /url: "#theorem/fox-relator-consequence"
+        - generic [ref=e5418]:
+          - heading "单分支欠弧循环使所有余子式在1取±1" [level=3] [ref=e5419]: 10单分支欠弧循环使所有余子式在1取±1
+          - paragraph [ref=e5420]:
+            - text: 由项目关系字的直接 Fox 微分，允许
+            - generic [ref=e5422]:
+              - math [ref=e5424]:
+                - generic [ref=e5426]:
+                  - generic [ref=e5427]:
+                    - generic [ref=e5428]: o
+                    - generic [ref=e5429]: i
+                  - generic [ref=e5430]: ","
+                  - generic [ref=e5431]:
+                    - generic [ref=e5432]: u
+                    - generic [ref=e5433]: i
+                  - generic [ref=e5434]: ","
+                  - generic [ref=e5435]:
+                    - generic [ref=e5436]: v
+                    - generic [ref=e5437]: i
+              - generic [ref=e5439]:
+                - generic [ref=e5440]:
+                  - text: o
+                  - generic [ref=e5441]: i
+                - text: ","
+                - generic [ref=e5449]:
+                  - text: u
+                  - generic [ref=e5450]: i
+                - text: ","
+                - generic [ref=e5458]:
+                  - text: v
+                  - generic [ref=e5459]: i
+            - text: 重合时仍有
+            - generic [ref=e5469]:
+              - math [ref=e5471]:
+                - generic [ref=e5474]:
+                  - generic [ref=e5477]:
+                    - generic [ref=e5478]:
+                      - generic [ref=e5479]: J
+                      - generic [ref=e5480]:
+                        - generic [ref=e5481]: i
+                        - generic [ref=e5482]: ","
+                        - generic [ref=e5483]: ∗
+                    - generic [ref=e5484]: =
+                    - generic [ref=e5485]: (
+                    - generic [ref=e5486]: "1"
+                    - generic [ref=e5487]: −
+                    - generic [ref=e5488]:
+                      - generic [ref=e5489]: t
+                      - generic [ref=e5490]:
+                        - generic [ref=e5491]: ε
+                        - generic [ref=e5492]: i
+                    - generic [ref=e5493]: )
+                    - generic [ref=e5494]:
+                      - generic [ref=e5495]: e
+                      - generic [ref=e5496]:
+                        - generic [ref=e5497]: o
+                        - generic [ref=e5498]: i
+                    - generic [ref=e5499]: +
+                    - generic [ref=e5500]:
+                      - generic [ref=e5501]: t
+                      - generic [ref=e5502]:
+                        - generic [ref=e5503]: ε
+                        - generic [ref=e5504]: i
+                    - generic [ref=e5505]:
+                      - generic [ref=e5506]: e
+                      - generic [ref=e5507]:
+                        - generic [ref=e5508]: u
+                        - generic [ref=e5509]: i
+                    - generic [ref=e5510]: −
+                    - generic [ref=e5511]:
+                      - generic [ref=e5512]: e
+                      - generic [ref=e5513]:
+                        - generic [ref=e5514]: v
+                        - generic [ref=e5515]: i
+                    - generic [ref=e5516]: ","
+                    - generic [ref=e5517]:
+                      - generic [ref=e5518]: J
+                      - generic [ref=e5519]:
+                        - generic [ref=e5520]: i
+                        - generic [ref=e5521]: ","
+                        - generic [ref=e5522]: ∗
+                    - generic [ref=e5523]: (
+                    - generic [ref=e5524]: "1"
+                    - generic [ref=e5525]: )
+                    - generic [ref=e5526]: =
+                    - generic [ref=e5527]:
+                      - generic [ref=e5528]: e
+                      - generic [ref=e5529]:
+                        - generic [ref=e5530]: u
+                        - generic [ref=e5531]: i
+                    - generic [ref=e5532]: −
+                    - generic [ref=e5533]:
+                      - generic [ref=e5534]: e
+                      - generic [ref=e5535]:
+                        - generic [ref=e5536]: v
+                        - generic [ref=e5537]: i
+                    - generic [ref=e5538]: .
+                  - generic [ref=e5540]: (6)
+              - generic [aria-hidden] [ref=e5542]:
+                - generic [ref=e5543]:
+                  - generic [ref=e5544]:
+                    - text: J
+                    - generic [ref=e5545]: i,∗
+                  - text: =
+                - generic [ref=e5554]: (1 −
+                - generic [ref=e5555]:
+                  - generic [ref=e5556]:
+                    - text: t
+                    - generic [ref=e5563]:
+                      - text: ε
+                      - generic [ref=e5564]: i
+                  - text: )
+                  - generic [ref=e5572]:
+                    - text: e
+                    - generic [ref=e5579]:
+                      - text: o
+                      - generic [ref=e5580]: i
+                  - text: +
+                - generic [ref=e5591]:
+                  - generic [ref=e5592]:
+                    - text: t
+                    - generic [ref=e5599]:
+                      - text: ε
+                      - generic [ref=e5600]: i
+                  - generic [ref=e5608]:
+                    - text: e
+                    - generic [ref=e5615]:
+                      - text: u
+                      - generic [ref=e5616]: i
+                  - text: −
+                - generic [ref=e5627]:
+                  - generic [ref=e5628]:
+                    - text: e
+                    - generic [ref=e5635]:
+                      - text: v
+                      - generic [ref=e5636]: i
+                  - text: ","
+                  - generic [ref=e5647]:
+                    - text: J
+                    - generic [ref=e5648]: i,∗
+                  - text: (1) =
+                - generic [ref=e5657]:
+                  - generic [ref=e5658]:
+                    - text: e
+                    - generic [ref=e5665]:
+                      - text: u
+                      - generic [ref=e5666]: i
+                  - text: −
+                - generic [ref=e5677]:
+                  - generic [ref=e5678]:
+                    - text: e
+                    - generic [ref=e5685]:
+                      - text: v
+                      - generic [ref=e5686]: i
+                  - text: .
+                - generic [ref=e5698]:
+                  - text: (
+                  - generic [ref=e5699]: "6"
+                  - text: )
+            - text: 沿有向结遍历每一次下穿。每个生成弧从一次下穿出发、到下一次下穿结束，因此在以生成弧为顶点、以交叉处“入弧接出弧”为有向边的图上，每点一入一出；由于原输入只有一个分支，遍历到全部
+            - generic [ref=e5701]:
+              - math [ref=e5703]:
+                - generic [ref=e5704]: "n"
+              - generic [ref=e5708]: "n"
+            - text: 个顶点和
+            - generic [ref=e5710]:
+              - math [ref=e5712]:
+                - generic [ref=e5713]: "n"
+              - generic [ref=e5717]: "n"
+            - text: 条边，是一条有向循环。此关联图不是结的投影四价图，也不是 Seifert 圈图。式 (6) 正是它的负关联矩阵。 删去任意一条边
+            - generic [ref=e5719]:
+              - math [ref=e5721]:
+                - generic [ref=e5722]: r
+              - generic [ref=e5726]: r
+            - text: ，得到覆盖全部
+            - generic [ref=e5728]:
+              - math [ref=e5730]:
+                - generic [ref=e5731]: "n"
+              - generic [ref=e5735]: "n"
+            - text: 个顶点的路径树。再删去任意顶点列
+            - generic [ref=e5737]:
+              - math [ref=e5739]:
+                - generic [ref=e5740]: c
+              - generic [ref=e5744]: c
+            - text: ，把该点当根。其约化关联矩阵的行列式为
+            - generic [ref=e5746]:
+              - math [ref=e5748]:
+                - generic [ref=e5750]:
+                  - generic [ref=e5751]: ±
+                  - generic [ref=e5752]: "1"
+              - generic [ref=e5754]: ±1
+            - text: ：若
+            - generic [ref=e5756]:
+              - math [ref=e5758]:
+                - generic [ref=e5760]:
+                  - generic [ref=e5761]: "n"
+                  - generic [ref=e5762]: ≥
+                  - generic [ref=e5763]: "2"
+              - generic [aria-hidden] [ref=e5764]:
+                - generic [ref=e5765]: n ≥
+                - generic [ref=e5766]: "2"
+            - text: ，树有一个不等于根的叶点；对应列只含一个
+            - generic [ref=e5768]:
+              - math [ref=e5770]:
+                - generic [ref=e5772]:
+                  - generic [ref=e5773]: ±
+                  - generic [ref=e5774]: "1"
+              - generic [ref=e5776]: ±1
+            - text: ，沿该列展开后删去这片叶和边，得到较小树的同一问题。归纳最终到一个根、没有边的
+            - generic [ref=e5778]:
+              - math [ref=e5780]:
+                - generic [ref=e5782]:
+                  - generic [ref=e5783]: "0"
+                  - generic [ref=e5784]: ×
+                  - generic [ref=e5785]: "0"
+              - generic [aria-hidden] [ref=e5786]:
+                - generic [ref=e5787]: 0 ×
+                - generic [ref=e5788]: "0"
+            - text: 矩阵，其行列式为 1。
+            - generic [ref=e5790]:
+              - math [ref=e5792]:
+                - generic [ref=e5794]:
+                  - generic [ref=e5795]: "n"
+                  - generic [ref=e5796]: =
+                  - generic [ref=e5797]: "1"
+              - generic [aria-hidden] [ref=e5798]:
+                - generic [ref=e5799]: n =
+                - generic [ref=e5800]: "1"
+            - text: 时循环为单个自环，
+            - generic [ref=e5802]:
+              - math [ref=e5804]:
+                - generic [ref=e5806]:
+                  - generic [ref=e5807]: J
+                  - generic [ref=e5808]: (
+                  - generic [ref=e5809]: "1"
+                  - generic [ref=e5810]: )
+                  - generic [ref=e5811]: =
+                  - generic [ref=e5812]: (
+                  - generic [ref=e5813]: "0"
+                  - generic [ref=e5814]: )
+              - generic [aria-hidden] [ref=e5815]:
+                - generic [ref=e5816]: J(1) =
+                - generic [ref=e5817]: (0)
+            - text: ，任删行列直接得到相同的空矩阵基例。因此
+            - generic [ref=e5820]:
+              - math [ref=e5822]:
+                - generic [ref=e5825]:
+                  - generic [ref=e5828]:
+                    - generic [ref=e5829]: det
+                    - generic: ⁡
+                    - generic [ref=e5830]:
+                      - generic [ref=e5831]: Q
+                      - generic [ref=e5832]:
+                        - generic [ref=e5833]: r
+                        - generic [ref=e5834]: c
+                    - generic [ref=e5835]: (
+                    - generic [ref=e5836]: "1"
+                    - generic [ref=e5837]: )
+                    - generic [ref=e5838]: =
+                    - generic [ref=e5839]: ±
+                    - generic [ref=e5840]: "1"
+                    - generic [ref=e5841]: ","
+                    - generic [ref=e5842]: det
+                    - generic: ⁡
+                    - generic [ref=e5843]:
+                      - generic [ref=e5844]: Q
+                      - generic [ref=e5845]:
+                        - generic [ref=e5846]: r
+                        - generic [ref=e5847]: c
+                    - generic [ref=e5848]: ≠
+                    - generic [ref=e5849]: "0."
+                  - generic [ref=e5851]: (7)
+              - generic [aria-hidden] [ref=e5853]:
+                - generic [ref=e5854]:
+                  - text: det
+                  - generic [ref=e5855]:
+                    - text: Q
+                    - generic [ref=e5856]: rc
+                  - text: (1) =
+                - generic [ref=e5865]:
+                  - text: ±1, det
+                  - generic [ref=e5866]:
+                    - text: Q
+                    - generic [ref=e5867]: rc
+                  - generic [ref=e5876]:
+                    - generic [ref=e5877]: 
+                    - text: =
+                - generic [ref=e5879]: "0."
+                - generic [ref=e5881]:
+                  - text: (
+                  - generic [ref=e5882]: "7"
+                  - text: )
+            - text: 这证明任一余子式非零，并证明其整数系数公因子为 1。伴随矩阵恒等式
+            - generic [ref=e5884]:
+              - math [ref=e5886]:
+                - generic [ref=e5888]:
+                  - generic [ref=e5889]:
+                    - generic [ref=e5890]: Q
+                    - generic [ref=e5891]:
+                      - generic [ref=e5892]: r
+                      - generic [ref=e5893]: c
+                    - generic [ref=e5894]: T
+                  - generic [ref=e5895]: adj
+                  - generic: ⁡
+                  - generic [ref=e5896]: (
+                  - generic [ref=e5897]:
+                    - generic [ref=e5898]: Q
+                    - generic [ref=e5899]:
+                      - generic [ref=e5900]: r
+                      - generic [ref=e5901]: c
+                    - generic [ref=e5902]: T
+                  - generic [ref=e5903]: )
+                  - generic [ref=e5904]: =
+                  - generic [ref=e5905]: (
+                  - generic [ref=e5906]: det
+                  - generic: ⁡
+                  - generic [ref=e5907]:
+                    - generic [ref=e5908]: Q
+                    - generic [ref=e5909]:
+                      - generic [ref=e5910]: r
+                      - generic [ref=e5911]: c
+                  - generic [ref=e5912]: )
+                  - generic [ref=e5913]: I
+              - generic [aria-hidden] [ref=e5914]:
+                - generic [ref=e5915]:
+                  - generic [ref=e5916]:
+                    - text: Q
+                    - generic [ref=e5920]:
+                      - generic [ref=e5921]: rc
+                      - generic [ref=e5923]: T
+                  - generic [ref=e5928]: adj
+                  - text: (
+                  - generic [ref=e5929]:
+                    - text: Q
+                    - generic [ref=e5933]:
+                      - generic [ref=e5934]: rc
+                      - generic [ref=e5936]: T
+                  - text: ) =
+                - generic [ref=e5941]:
+                  - text: (det
+                  - generic [ref=e5942]:
+                    - text: Q
+                    - generic [ref=e5943]: rc
+                  - text: )I
+            - text: 还说明此非零行列式杀掉整个余核，所以
+            - generic [ref=e5953]:
+              - math [ref=e5955]:
+                - generic [ref=e5958]:
+                  - generic [ref=e5959]: A
+                  - generic [ref=e5960]: K
+              - generic [ref=e5963]:
+                - text: A
+                - generic [ref=e5964]: K
+            - text: 是有限呈示挠
+            - generic [ref=e5973]:
+              - math [ref=e5975]:
+                - generic [ref=e5976]: Λ
+              - generic [ref=e5980]: Λ
+            - text: 模。没有利用一般互反性，也没有把一次具体矩阵计算当作所有单结的证明。
+          - paragraph [ref=e5981]:
+            - text: 本步依据：
+            - link "Wirtinger关系的Fox矩阵行" [ref=e5982] [cursor=pointer]:
+              - /url: "#theorem/fox-wirtinger-row"
+        - generic [ref=e5984]:
+          - heading "方阵生成同一个非零阶理想，因此只差单位" [level=3] [ref=e5985]: 11方阵生成同一个非零阶理想，因此只差单位
+          - paragraph [ref=e5986]:
+            - text: 式 (4) 的呈示具有
+            - generic [ref=e5988]:
+              - math [ref=e5990]:
+                - generic [ref=e5992]:
+                  - generic [ref=e5993]: "n"
+                  - generic [ref=e5994]: −
+                  - generic [ref=e5995]: "1"
+              - generic [aria-hidden] [ref=e5996]:
+                - generic [ref=e5997]: n −
+                - generic [ref=e5998]: "1"
+            - text: 个模生成元与同样多的关系。它恰有一个最大阶子式，故
+            - generic [ref=e6001]:
+              - math [ref=e6003]:
+                - generic [ref=e6006]:
+                  - generic [ref=e6009]:
+                    - generic [ref=e6010]:
+                      - generic [ref=e6011]:
+                        - generic [ref=e6012]: Fitt
+                        - generic: ⁡
+                      - generic [ref=e6013]: "0"
+                    - generic [ref=e6014]: (
+                    - generic [ref=e6015]:
+                      - generic [ref=e6016]: A
+                      - generic [ref=e6017]: K
+                    - generic [ref=e6018]: )
+                    - generic [ref=e6019]: =
+                    - generic [ref=e6020]: (
+                    - generic [ref=e6021]: det
+                    - generic: ⁡
+                    - generic [ref=e6022]:
+                      - generic [ref=e6023]: Q
+                      - generic [ref=e6024]:
+                        - generic [ref=e6025]: r
+                        - generic [ref=e6026]: c
+                      - generic [ref=e6027]: T
+                    - generic [ref=e6028]: )
+                    - generic [ref=e6029]: =
+                    - generic [ref=e6030]: (
+                    - generic [ref=e6031]: det
+                    - generic: ⁡
+                    - generic [ref=e6032]:
+                      - generic [ref=e6033]: Q
+                      - generic [ref=e6034]:
+                        - generic [ref=e6035]: r
+                        - generic [ref=e6036]: c
+                    - generic [ref=e6037]: )
+                    - generic [ref=e6038]: ≠
+                    - generic [ref=e6039]: (
+                    - generic [ref=e6040]: "0"
+                    - generic [ref=e6041]: )
+                    - generic [ref=e6042]: .
+                  - generic [ref=e6044]: (8)
+              - generic [aria-hidden] [ref=e6046]:
+                - generic [ref=e6047]:
+                  - generic [ref=e6048]:
+                    - generic [ref=e6049]: Fitt
+                    - generic [ref=e6050]: "0"
+                  - text: (
+                  - generic [ref=e6058]:
+                    - text: A
+                    - generic [ref=e6059]: K
+                  - text: ) =
+                - generic [ref=e6067]:
+                  - generic [ref=e6068]: (
+                  - text: det
+                  - generic [ref=e6069]:
+                    - text: Q
+                    - generic [ref=e6073]:
+                      - generic [ref=e6074]: rc
+                      - generic [ref=e6076]: T
+                  - generic [ref=e6081]: )
+                  - text: =
+                - generic [ref=e6082]:
+                  - generic [ref=e6083]: (
+                  - text: det
+                  - generic [ref=e6084]:
+                    - text: Q
+                    - generic [ref=e6085]: rc
+                  - generic [ref=e6094]: )
+                  - generic [ref=e6095]:
+                    - generic [ref=e6096]: 
+                    - text: =
+                - generic [ref=e6098]: (0).
+                - generic [ref=e6100]:
+                  - text: (
+                  - generic [ref=e6101]: "8"
+                  - text: )
+            - text: 第 4 节证明左边与所有有限呈示的选择无关。因而对任意另外的
+            - generic [ref=e6103]:
+              - math [ref=e6105]:
+                - generic [ref=e6107]:
+                  - generic [ref=e6108]: (
+                  - generic [ref=e6109]:
+                    - generic [ref=e6110]: r
+                    - generic [ref=e6111]: ′
+                  - generic [ref=e6112]: ","
+                  - generic [ref=e6113]:
+                    - generic [ref=e6114]: c
+                    - generic [ref=e6115]: ′
+                  - generic [ref=e6116]: )
+              - generic [ref=e6118]:
+                - text: (
+                - generic [ref=e6119]:
+                  - text: r
+                  - generic [ref=e6120]: ′
+                - text: ","
+                - generic [ref=e6126]:
+                  - text: c
+                  - generic [ref=e6127]: ′
+                - text: )
+            - text: ，两个非零行列式
+            - generic [ref=e6134]:
+              - math [ref=e6136]:
+                - generic [ref=e6138]:
+                  - generic [ref=e6139]: f
+                  - generic [ref=e6140]: ","
+                  - generic [ref=e6141]: g
+              - generic [ref=e6143]: f, g
+            - text: 生成同一理想。写
+            - generic [ref=e6145]:
+              - math [ref=e6147]:
+                - generic [ref=e6149]:
+                  - generic [ref=e6150]: f
+                  - generic [ref=e6151]: =
+                  - generic [ref=e6152]: a
+                  - generic [ref=e6153]: g
+              - generic [aria-hidden] [ref=e6154]:
+                - generic [ref=e6155]: f =
+                - generic [ref=e6156]: ag
+            - text: 、
+            - generic [ref=e6158]:
+              - math [ref=e6160]:
+                - generic [ref=e6162]:
+                  - generic [ref=e6163]: g
+                  - generic [ref=e6164]: =
+                  - generic [ref=e6165]: b
+                  - generic [ref=e6166]: f
+              - generic [aria-hidden] [ref=e6167]:
+                - generic [ref=e6168]: g =
+                - generic [ref=e6169]: bf
+            - text: ，得
+            - generic [ref=e6171]:
+              - math [ref=e6173]:
+                - generic [ref=e6175]:
+                  - generic [ref=e6176]: (
+                  - generic [ref=e6177]: "1"
+                  - generic [ref=e6178]: −
+                  - generic [ref=e6179]: a
+                  - generic [ref=e6180]: b
+                  - generic [ref=e6181]: )
+                  - generic [ref=e6182]: f
+                  - generic [ref=e6183]: =
+                  - generic [ref=e6184]: "0"
+              - generic [aria-hidden] [ref=e6185]:
+                - generic [ref=e6186]: (1 −
+                - generic [ref=e6187]: ab)f =
+                - generic [ref=e6188]: "0"
+            - text: ；
+            - generic [ref=e6190]:
+              - math [ref=e6192]:
+                - generic [ref=e6193]: Λ
+              - generic [ref=e6197]: Λ
+            - text: 是整环且
+            - generic [ref=e6199]:
+              - math [ref=e6201]:
+                - generic [ref=e6203]:
+                  - generic [ref=e6204]: f
+                  - generic [ref=e6205]: ≠
+                  - generic [ref=e6206]: "0"
+              - generic [aria-hidden] [ref=e6207]:
+                - generic [ref=e6208]:
+                  - text: f
+                  - generic [ref=e6209]:
+                    - generic [ref=e6210]: 
+                    - text: =
+                - generic [ref=e6212]: "0"
+            - text: ，所以
+            - generic [ref=e6214]:
+              - math [ref=e6216]:
+                - generic [ref=e6218]:
+                  - generic [ref=e6219]: a
+                  - generic [ref=e6220]: b
+                  - generic [ref=e6221]: =
+                  - generic [ref=e6222]: "1"
+              - generic [aria-hidden] [ref=e6223]:
+                - generic [ref=e6224]: ab =
+                - generic [ref=e6225]: "1"
+            - text: ，即
+            - generic [ref=e6227]:
+              - math [ref=e6229]:
+                - generic [ref=e6230]: a
+              - generic [ref=e6234]: a
+            - text: 是单位。 整数 Laurent 环的单位恰为
+            - generic [ref=e6236]:
+              - math [ref=e6238]:
+                - generic [ref=e6240]:
+                  - generic [ref=e6241]: ±
+                  - generic [ref=e6242]:
+                    - generic [ref=e6243]: t
+                    - generic [ref=e6244]: k
+              - generic [ref=e6246]:
+                - text: ±
+                - generic [ref=e6247]:
+                  - text: t
+                  - generic [ref=e6248]: k
+            - text: 。证明是：非零 Laurent 多项式的最高、最低指数在乘法下分别相加，因为极端系数乘积非零；若
+            - generic [ref=e6254]:
+              - math [ref=e6256]:
+                - generic [ref=e6258]:
+                  - generic [ref=e6259]: f
+                  - generic [ref=e6260]: g
+                  - generic [ref=e6261]: =
+                  - generic [ref=e6262]: "1"
+              - generic [aria-hidden] [ref=e6263]:
+                - generic [ref=e6264]: fg =
+                - generic [ref=e6265]: "1"
+            - text: ，两者指数宽度都必须为 0。于是
+            - generic [ref=e6267]:
+              - math [ref=e6269]:
+                - generic [ref=e6271]:
+                  - generic [ref=e6272]: f
+                  - generic [ref=e6273]: =
+                  - generic [ref=e6274]: c
+                  - generic [ref=e6275]:
+                    - generic [ref=e6276]: t
+                    - generic [ref=e6277]: k
+              - generic [aria-hidden] [ref=e6278]:
+                - generic [ref=e6279]: f =
+                - generic [ref=e6280]:
+                  - text: c
+                  - generic [ref=e6281]:
+                    - text: t
+                    - generic [ref=e6282]: k
+            - text: 、
+            - generic [ref=e6288]:
+              - math [ref=e6290]:
+                - generic [ref=e6292]:
+                  - generic [ref=e6293]: g
+                  - generic [ref=e6294]: =
+                  - generic [ref=e6295]: d
+                  - generic [ref=e6296]:
+                    - generic [ref=e6297]: t
+                    - generic [ref=e6298]:
+                      - generic [ref=e6299]: −
+                      - generic [ref=e6300]: k
+              - generic [aria-hidden] [ref=e6301]:
+                - generic [ref=e6302]: g =
+                - generic [ref=e6303]:
+                  - text: d
+                  - generic [ref=e6304]:
+                    - text: t
+                    - generic [ref=e6305]: −k
+            - text: ，整数系数满足
+            - generic [ref=e6312]:
+              - math [ref=e6314]:
+                - generic [ref=e6316]:
+                  - generic [ref=e6317]: c
+                  - generic [ref=e6318]: d
+                  - generic [ref=e6319]: =
+                  - generic [ref=e6320]: "1"
+              - generic [aria-hidden] [ref=e6321]:
+                - generic [ref=e6322]: cd =
+                - generic [ref=e6323]: "1"
+            - text: ，所以
+            - generic [ref=e6325]:
+              - math [ref=e6327]:
+                - generic [ref=e6329]:
+                  - generic [ref=e6330]: c
+                  - generic [ref=e6331]: =
+                  - generic [ref=e6332]: d
+                  - generic [ref=e6333]: =
+                  - generic [ref=e6334]: ±
+                  - generic [ref=e6335]: "1"
+              - generic [aria-hidden] [ref=e6336]:
+                - generic [ref=e6337]: c =
+                - generic [ref=e6338]: d =
+                - generic [ref=e6339]: ±1
+            - text: 。因此
+            - generic [ref=e6342]:
+              - math [ref=e6344]:
+                - generic [ref=e6347]:
+                  - generic [ref=e6350]:
+                    - generic [ref=e6351]: det
+                    - generic: ⁡
+                    - generic [ref=e6352]:
+                      - generic [ref=e6353]: Q
+                      - generic [ref=e6354]:
+                        - generic [ref=e6355]:
+                          - generic [ref=e6356]: r
+                          - generic [ref=e6357]: ′
+                        - generic [ref=e6358]:
+                          - generic [ref=e6359]: c
+                          - generic [ref=e6360]: ′
+                    - generic [ref=e6361]: =
+                    - generic [ref=e6362]: ±
+                    - generic [ref=e6363]:
+                      - generic [ref=e6364]: t
+                      - generic [ref=e6365]: k
+                    - generic [ref=e6366]: det
+                    - generic: ⁡
+                    - generic [ref=e6367]:
+                      - generic [ref=e6368]: Q
+                      - generic [ref=e6369]:
+                        - generic [ref=e6370]: r
+                        - generic [ref=e6371]: c
+                    - generic [ref=e6372]: .
+                  - generic [ref=e6374]: (9)
+              - generic [aria-hidden] [ref=e6376]:
+                - generic [ref=e6377]:
+                  - text: det
+                  - generic [ref=e6378]:
+                    - text: Q
+                    - generic [ref=e6384]:
+                      - generic [ref=e6385]:
+                        - text: r
+                        - generic [ref=e6386]: ′
+                      - generic [ref=e6392]:
+                        - text: c
+                        - generic [ref=e6393]: ′
+                  - text: =
+                - generic [ref=e6402]:
+                  - text: ±
+                  - generic [ref=e6403]:
+                    - text: t
+                    - generic [ref=e6404]: k
+                  - text: det
+                  - generic [ref=e6409]:
+                    - text: Q
+                    - generic [ref=e6410]: rc
+                  - text: .
+                - generic [ref=e6420]:
+                  - text: (
+                  - generic [ref=e6421]: "9"
+                  - text: )
+            - text: 这不是说
+            - generic [ref=e6423]:
+              - math [ref=e6425]:
+                - generic [ref=e6426]: Λ
+              - generic [ref=e6430]: Λ
+            - text: 的所有理想均为主理想。本题的零阶 Fitting 理想为主理想，是因为已构造了这个特定模的方阵呈示。作为反例，
+            - generic [ref=e6432]:
+              - math [ref=e6434]:
+                - generic [ref=e6436]:
+                  - generic [ref=e6437]: (
+                  - generic [ref=e6438]: "2"
+                  - generic [ref=e6439]: ","
+                  - generic [ref=e6440]: t
+                  - generic [ref=e6441]: −
+                  - generic [ref=e6442]: "1"
+                  - generic [ref=e6443]: )
+              - generic [aria-hidden] [ref=e6444]:
+                - generic [ref=e6445]: (2, t −
+                - generic [ref=e6446]: 1)
+            - text: 是非主理想：若有生成元，它须同时整除 2 和
+            - generic [ref=e6448]:
+              - math [ref=e6450]:
+                - generic [ref=e6452]:
+                  - generic [ref=e6453]: t
+                  - generic [ref=e6454]: −
+                  - generic [ref=e6455]: "1"
+              - generic [aria-hidden] [ref=e6456]:
+                - generic [ref=e6457]: t −
+                - generic [ref=e6458]: "1"
+            - text: 。按刚才的指数宽度论证，2的因子只能是
+            - generic [ref=e6460]:
+              - math [ref=e6462]:
+                - generic [ref=e6464]:
+                  - generic [ref=e6465]: c
+                  - generic [ref=e6466]:
+                    - generic [ref=e6467]: t
+                    - generic [ref=e6468]: k
+              - generic [ref=e6470]:
+                - text: c
+                - generic [ref=e6471]:
+                  - text: t
+                  - generic [ref=e6472]: k
+            - text: 且整数c整除2；若c为±2就不能整除系数为1的
+            - generic [ref=e6478]:
+              - math [ref=e6480]:
+                - generic [ref=e6482]:
+                  - generic [ref=e6483]: t
+                  - generic [ref=e6484]: −
+                  - generic [ref=e6485]: "1"
+              - generic [aria-hidden] [ref=e6486]:
+                - generic [ref=e6487]: t −
+                - generic [ref=e6488]: "1"
+            - text: ，故只能是单位；但
+            - generic [ref=e6490]:
+              - math [ref=e6492]:
+                - generic [ref=e6494]:
+                  - generic [ref=e6495]: t
+                  - generic [ref=e6496]: ↦
+                  - generic [ref=e6497]: "1"
+              - generic [aria-hidden] [ref=e6498]:
+                - generic [ref=e6499]: t ↦
+                - generic [ref=e6500]: "1"
+            - text: 后再模 2 的环同态把这个理想送到 0，故它不是全环。 对于有限呈示挠模，通常把零阶 Fitting 理想的所有生成子式的最大公因子（只取到单位）称为模的阶；
+            - generic [ref=e6502]:
+              - math [ref=e6504]:
+                - generic [ref=e6505]: Λ
+              - generic [ref=e6509]: Λ
+            - text: 是唯一分解环，因为它由
+            - generic [ref=e6511]:
+              - math [ref=e6513]:
+                - generic [ref=e6515]:
+                  - generic [ref=e6516]: Z
+                  - generic [ref=e6517]: "["
+                  - generic [ref=e6518]: t
+                  - generic [ref=e6519]: "]"
+              - generic [ref=e6521]: Z[t]
+            - text: 局部化于
+            - generic [ref=e6523]:
+              - math [ref=e6525]:
+                - generic [ref=e6526]: t
+              - generic [ref=e6530]: t
+            - text: 得到。这里不需对一个非主理想强行找生成元：式 (8) 已给主理想，其最大公因子就是该行列式。本项目的 Alexander 单位类正是绝对 Alexander 模的这个阶。若采用完整 Fox 相对矩阵的传统第一初等理想定义，也完全一致：将
+            - generic [ref=e6532]:
+              - math [ref=e6534]:
+                - generic [ref=e6537]:
+                  - generic [ref=e6538]: C
+                  - generic [ref=e6539]: "1"
+              - generic [ref=e6542]:
+                - text: C
+                - generic [ref=e6543]: "1"
+            - text: 换成
+            - generic [ref=e6552]:
+              - math [ref=e6554]:
+                - generic [ref=e6556]:
+                  - generic [ref=e6557]: (
+                  - generic [ref=e6558]:
+                    - generic [ref=e6559]: b
+                    - generic [ref=e6560]: j
+                  - generic [ref=e6561]:
+                    - generic [ref=e6562]: )
+                    - generic [ref=e6563]:
+                      - generic [ref=e6564]: j
+                      - generic [ref=e6565]: ≠
+                      - generic [ref=e6566]: c
+                  - generic [ref=e6567]: ","
+                  - generic [ref=e6568]:
+                    - generic [ref=e6569]: e
+                    - generic [ref=e6570]: c
+              - generic [ref=e6572]:
+                - text: (
+                - generic [ref=e6573]:
+                  - text: b
+                  - generic [ref=e6574]: j
+                - generic [ref=e6582]:
+                  - text: )
+                  - generic [ref=e6588]:
+                    - text: j
+                    - generic [ref=e6589]:
+                      - generic [ref=e6590]: 
+                      - text: =
+                    - text: c
+                - text: ","
+                - generic [ref=e6595]:
+                  - text: e
+                  - generic [ref=e6596]: c
+            - text: 基，删掉冗余关系列后，
+            - generic [ref=e6605]:
+              - math [ref=e6607]:
+                - generic [ref=e6608]: B
+              - generic [ref=e6612]: B
+            - text: 的呈示矩阵是上方
+            - generic [ref=e6614]:
+              - math [ref=e6616]:
+                - generic [ref=e6619]:
+                  - generic [ref=e6620]: Q
+                  - generic [ref=e6621]:
+                    - generic [ref=e6622]: r
+                    - generic [ref=e6623]: c
+                  - generic [ref=e6624]: T
+              - generic [ref=e6627]:
+                - text: Q
+                - generic [ref=e6631]:
+                  - generic [ref=e6632]: rc
+                  - generic [ref=e6634]: T
+            - text: 、下方一行 0。其全部
+            - generic [ref=e6640]:
+              - math [ref=e6642]:
+                - generic [ref=e6644]:
+                  - generic [ref=e6645]: "n"
+                  - generic [ref=e6646]: −
+                  - generic [ref=e6647]: "1"
+              - generic [aria-hidden] [ref=e6648]:
+                - generic [ref=e6649]: n −
+                - generic [ref=e6650]: "1"
+            - text: 阶子式仅有省略零行的一项可能非零，故
+            - generic [ref=e6653]:
+              - math [ref=e6655]:
+                - generic [ref=e6657]:
+                  - generic [ref=e6658]:
+                    - generic [ref=e6659]:
+                      - generic [ref=e6660]: Fitt
+                      - generic: ⁡
+                    - generic [ref=e6661]: "1"
+                  - generic [ref=e6662]: (
+                  - generic [ref=e6663]: B
+                  - generic [ref=e6664]: )
+                  - generic [ref=e6665]: =
+                  - generic [ref=e6666]:
+                    - generic [ref=e6667]:
+                      - generic [ref=e6668]: Fitt
+                      - generic: ⁡
+                    - generic [ref=e6669]: "0"
+                  - generic [ref=e6670]: (
+                  - generic [ref=e6671]:
+                    - generic [ref=e6672]: A
+                    - generic [ref=e6673]: K
+                  - generic [ref=e6674]: )
+                  - generic [ref=e6675]: =
+                  - generic [ref=e6676]: (
+                  - generic [ref=e6677]: det
+                  - generic: ⁡
+                  - generic [ref=e6678]:
+                    - generic [ref=e6679]: Q
+                    - generic [ref=e6680]:
+                      - generic [ref=e6681]: r
+                      - generic [ref=e6682]: c
+                  - generic [ref=e6683]: )
+                  - generic [ref=e6684]: .
+              - generic [aria-hidden] [ref=e6685]:
+                - generic [ref=e6686]:
+                  - generic [ref=e6687]:
+                    - generic [ref=e6688]: Fitt
+                    - generic [ref=e6689]: "1"
+                  - text: (B) =
+                - generic [ref=e6697]:
+                  - generic [ref=e6698]:
+                    - generic [ref=e6699]: Fitt
+                    - generic [ref=e6700]: "0"
+                  - text: (
+                  - generic [ref=e6708]:
+                    - text: A
+                    - generic [ref=e6709]: K
+                  - text: ) =
+                - generic [ref=e6717]:
+                  - generic [ref=e6718]: (
+                  - text: det
+                  - generic [ref=e6719]:
+                    - text: Q
+                    - generic [ref=e6720]: rc
+                  - generic [ref=e6729]: )
+                  - text: .
+            - text: Fox II §4 的“第
+            - generic [ref=e6731]:
+              - math [ref=e6733]:
+                - generic [ref=e6734]: d
+              - generic [ref=e6738]: d
+            - text: 初等理想”以行标关系矩阵的“列数减
+            - generic [ref=e6740]:
+              - math [ref=e6742]:
+                - generic [ref=e6743]: d
+              - generic [ref=e6747]: d
+            - text: ”阶子式定义；故本处
+            - generic [ref=e6749]:
+              - math [ref=e6751]:
+                - generic [ref=e6752]: B
+              - generic [ref=e6756]: B
+            - text: 用第 1 阶，
+            - generic [ref=e6758]:
+              - math [ref=e6760]:
+                - generic [ref=e6763]:
+                  - generic [ref=e6764]: A
+                  - generic [ref=e6765]: K
+              - generic [ref=e6768]:
+                - text: A
+                - generic [ref=e6769]: K
+            - text: 用第 0 阶，不可无说明地互换下标。
+        - generic [ref=e6778]:
+          - heading "环境同痕保持带deck作用的绝对模" [level=3] [ref=e6779]: 12环境同痕保持带deck作用的绝对模
+          - paragraph [ref=e6780]:
+            - text: 绝对模由配对
+            - generic [ref=e6782]:
+              - math [ref=e6784]:
+                - generic [ref=e6786]:
+                  - generic [ref=e6787]: (
+                  - generic [ref=e6788]: E
+                  - generic [ref=e6789]: ","
+                  - generic [ref=e6790]: φ
+                  - generic [ref=e6791]: )
+              - generic [ref=e6793]: (E, φ)
+            - text: 的覆盖同调定义。保持有向结的环境同痕在外部诱导同胚，运输相同的逆正经线指数
+            - generic [ref=e6795]:
+              - math [ref=e6797]:
+                - generic [ref=e6798]: φ
+              - generic [ref=e6802]: φ
+            - text: ，并提升为交换 deck 作用的覆盖同胚。因此诱导
+            - generic [ref=e6804]:
+              - math [ref=e6806]:
+                - generic [ref=e6807]: Λ
+              - generic [ref=e6811]: Λ
+            - text: 模同构。第 4 节使其零阶 Fitting 理想不变，第 7 节把每一张有效标准 Wirtinger 图的任意余子式识别为这个相同理想的非零生成元，得到原命题的全部选择无关性及拓扑意义。 这条论证通过覆盖模直接比较，不需要本项目仍未闭合的一般 Reidemeister 完备性。改变 deck 方向时得到
+            - generic [ref=e6813]:
+              - math [ref=e6815]:
+                - generic [ref=e6817]:
+                  - generic [ref=e6818]: t
+                  - generic [ref=e6819]: ↦
+                  - generic [ref=e6820]:
+                    - generic [ref=e6821]: t
+                    - generic [ref=e6822]:
+                      - generic [ref=e6823]: −
+                      - generic [ref=e6824]: "1"
+              - generic [aria-hidden] [ref=e6825]:
+                - generic [ref=e6826]: t ↦
+                - generic [ref=e6828]:
+                  - text: t
+                  - generic [ref=e6829]: −1
+            - text: 的变量变换；本文没有进一步证明在固定变量下这种反演仍只差一个单位。一般互反性、Seifert 呈示、Burau 闭包公式仍保留各自尚缺的证明。
+          - paragraph [ref=e6835]:
+            - text: 本步依据：
+            - link "呈示复形覆盖与结外部的 Alexander 模" [ref=e6836] [cursor=pointer]:
+              - /url: "#theorem/alexander-cover-chain-model"
+        - generic [ref=e6838]:
+          - heading "零交叉圆保留一生成元，独立定义空呈示阶为1" [level=3] [ref=e6839]: 13零交叉圆保留一生成元，独立定义空呈示阶为1
+          - paragraph [ref=e6840]:
+            - text: 零交叉正则单结图为一条平面简单闭曲线，已有 Wirtinger 证明的零交叉部分用平面 Jordan–Schoenflies 识别它为平凡结。其群呈示是
+            - generic [ref=e6842]:
+              - math [ref=e6844]:
+                - generic [ref=e6846]:
+                  - generic [ref=e6847]: ⟨
+                  - generic [ref=e6848]: x
+                  - generic [ref=e6849]: ∣
+                  - generic [ref=e6850]: ⟩
+              - generic [aria-hidden] [ref=e6851]:
+                - generic [ref=e6852]: ⟨x ∣
+                - generic [ref=e6854]: ⟩
+            - text: ，保留一个经线生成元、没有关系；不能建成空生成元的平凡群。覆盖链是
+            - generic [ref=e6857]:
+              - math [ref=e6859]:
+                - generic [ref=e6861]:
+                  - generic [ref=e6862]: "0"
+                  - generic [ref=e6863]: ⟶
+                  - generic [ref=e6864]: Λ
+                  - generic [ref=e6865]:
+                    - generic [ref=e6866]: →
+                    - generic [ref=e6868]:
+                      - generic [ref=e6869]: t
+                      - generic [ref=e6870]: −
+                      - generic [ref=e6871]: "1"
+                  - generic [ref=e6872]: Λ
+                  - generic [ref=e6873]: .
+              - generic [aria-hidden] [ref=e6874]:
+                - generic [ref=e6875]: 0 ⟶
+                - generic [ref=e6876]:
+                  - text: Λ
+                  - generic [ref=e6877]: t−1
+                - generic [ref=e6889]: Λ.
+            - text: 乘
+            - generic [ref=e6891]:
+              - math [ref=e6893]:
+                - generic [ref=e6895]:
+                  - generic [ref=e6896]: t
+                  - generic [ref=e6897]: −
+                  - generic [ref=e6898]: "1"
+              - generic [aria-hidden] [ref=e6899]:
+                - generic [ref=e6900]: t −
+                - generic [ref=e6901]: "1"
+            - text: 单射，所以
+            - generic [ref=e6903]:
+              - math [ref=e6905]:
+                - generic [ref=e6907]:
+                  - generic [ref=e6908]:
+                    - generic [ref=e6909]: A
+                    - generic [ref=e6910]: U
+                  - generic [ref=e6911]: =
+                  - generic [ref=e6912]: "0"
+              - generic [aria-hidden] [ref=e6913]:
+                - generic [ref=e6914]:
+                  - generic [ref=e6915]:
+                    - text: A
+                    - generic [ref=e6916]: U
+                  - text: =
+                - generic [ref=e6924]: "0"
+            - text: 。零模的方阵呈示为
+            - generic [ref=e6926]:
+              - math [ref=e6928]:
+                - generic [ref=e6930]:
+                  - generic [ref=e6931]:
+                    - generic [ref=e6932]: Λ
+                    - generic [ref=e6933]: "0"
+                  - generic [ref=e6934]: →
+                  - generic [ref=e6935]:
+                    - generic [ref=e6936]: Λ
+                    - generic [ref=e6937]: "0"
+              - generic [aria-hidden] [ref=e6938]:
+                - generic [ref=e6939]:
+                  - generic [ref=e6940]:
+                    - text: Λ
+                    - generic [ref=e6941]: "0"
+                  - text: →
+                - generic [ref=e6947]:
+                  - text: Λ
+                  - generic [ref=e6948]: "0"
+            - text: ，零阶 Fitting 理想为全环，空行列式为 1。因此定义
+            - generic [ref=e6954]:
+              - math [ref=e6956]:
+                - generic [ref=e6958]:
+                  - generic [ref=e6959]:
+                    - generic [ref=e6960]: Δ
+                    - generic [ref=e6961]: U
+                  - generic [ref=e6962]: ≐
+                  - generic [ref=e6963]: "1"
+              - generic [aria-hidden] [ref=e6964]:
+                - generic [ref=e6965]:
+                  - generic [ref=e6966]:
+                    - text: Δ
+                    - generic [ref=e6967]: U
+                  - text: ≐
+                - generic [ref=e6975]: "1"
+            - text: 。程序中“空行列式为 1”实施的是这条已写明的数学约定，而不是对一个不存在的
+            - generic [ref=e6977]:
+              - math [ref=e6979]:
+                - generic [ref=e6981]:
+                  - generic [ref=e6982]: "0"
+                  - generic [ref=e6983]: ×
+                  - generic [ref=e6984]: "0"
+              - generic [aria-hidden] [ref=e6985]:
+                - generic [ref=e6986]: 0 ×
+                - generic [ref=e6987]: "0"
+            - text: Fox 方阵硬删行列。
+          - paragraph [ref=e6988]:
+            - text: 本步依据：
+            - link "从弧与交叉构造 Wirtinger 表示" [ref=e6989] [cursor=pointer]:
+              - /url: "#theorem/wirtinger-presentation"
+        - generic [ref=e6991]:
+          - heading "回看假设：任意行和零矩阵没有本定理" [level=3] [ref=e6992]: 14回看假设：任意行和零矩阵没有本定理
+          - paragraph [ref=e6993]:
+            - text: 已完成的推导包含：任意合法删行列的绝对模方阵呈示；各阶 Fitting 理想的有限呈示不变性；实际 Tietze 操作的 Fox 行和可缩块；单结余子式非零及在 1 取
+            - generic [ref=e6995]:
+              - math [ref=e6997]:
+                - generic [ref=e6999]:
+                  - generic [ref=e7000]: ±
+                  - generic [ref=e7001]: "1"
+              - generic [ref=e7003]: ±1
+            - text: ；所有余子式的
+            - generic [ref=e7005]:
+              - math [ref=e7007]:
+                - generic [ref=e7009]:
+                  - generic [ref=e7010]: ±
+                  - generic [ref=e7011]:
+                    - generic [ref=e7012]: t
+                    - generic [ref=e7013]: k
+              - generic [ref=e7015]:
+                - text: ±
+                - generic [ref=e7016]:
+                  - text: t
+                  - generic [ref=e7017]: k
+            - text: 单位等价；零交叉边界情形；同图和不同有效图的模阶识别。 一般行和为零的矩阵没有这些结论。例如
+            - generic [ref=e7024]:
+              - math [ref=e7026]:
+                - generic [ref=e7028]:
+                  - generic [ref=e7029]: (
+                  - generic [ref=e7030]:
+                    - generic [ref=e7031]:
+                      - generic [ref=e7032]: "2"
+                      - generic [ref=e7037]:
+                        - generic [ref=e7038]: −
+                        - generic [ref=e7039]: "2"
+                    - generic [ref=e7040]:
+                      - generic [ref=e7041]: "3"
+                      - generic [ref=e7046]:
+                        - generic [ref=e7047]: −
+                        - generic [ref=e7048]: "3"
+                  - generic [ref=e7049]: )
+              - generic [ref=e7052]:
+                - generic [ref=e7053]: (
+                - generic [ref=e7055]:
+                  - generic [ref=e7059]:
+                    - generic [ref=e7060]: "2"
+                    - generic [ref=e7061]: "3"
+                  - generic [ref=e7068]:
+                    - generic [ref=e7069]: −2
+                    - generic [ref=e7070]: −3
+                - generic [ref=e7074]: )
+            - text: 的各行和均为零，但其一阶余子式含 2 与 3，二者不相差 Laurent 单位。缺少的是本文真实 Wirtinger 几何、任一行的正规冗余与单分支循环条件。 本文不推出一般多分支链环的同一删行列定理，不推出任意有限群呈示的任意余子式都代表此阶，不证明 Alexander 模由其阶完全分类，也不完成中心化、反演对称的普遍归一化定理。
+            - code [ref=e7075]: alexander-knot-symmetry
+            - text: 的“在 1 取值”部分在本页单位类层面已获得证明，其完整原陈述仍含一般互反性，故该既有条目不能仅据此改为完整。Fox 的软件预算与上述数学量词分开：实时证书仍限单结 6 交叉、5 阶余子式和 256 KiB；数学命题对任意有限交叉数成立。
+        - paragraph [ref=e7076]: 以上论证只给出陈述中列出的结论；其假设与对象范围须一并保留。
+      - generic [ref=e7080]:
+        - heading "计算与应用" [level=2] [ref=e7081]
+        - paragraph [ref=e7082]: 完整手算：三叶换一个余子式会发生什么
+        - generic [ref=e7083]:
+          - link "Fox 微分：从自由字读出一整行多项式" [ref=e7084] [cursor=pointer]:
+            - /url: "#course/fox-calculus"
+          - link "无限循环覆盖与 Alexander 模：为什么会出现 t" [ref=e7087] [cursor=pointer]:
+            - /url: "#course/alexander-module"
+          - link "Fox–Alexander 矩阵：从每一行到精确余子式" [ref=e7090] [cursor=pointer]:
+            - /url: "#course/fox-alexander-matrix"
+          - link "删行列，再取行列式" [ref=e7093] [cursor=pointer]:
+            - /url: "#course/alex-minor"
+      - generic [ref=e7096]:
+        - heading "适用边界与常见误解" [level=2] [ref=e7097]
+        - list [ref=e7098]:
+          - listitem [ref=e7099]:
+            - text: 完整
+            - generic [ref=e7101]:
+              - math [ref=e7103]:
+                - generic [ref=e7106]:
+                  - generic [ref=e7107]: J
+                  - generic [ref=e7108]: T
+              - generic [ref=e7111]:
+                - text: J
+                - generic [ref=e7112]: T
+            - text: 呈示的是带一个自由方向的相对模；绝对模是先取边界核再商掉像。
+          - listitem [ref=e7118]:
+            - generic [ref=e7120]:
+              - math [ref=e7122]:
+                - generic [ref=e7124]:
+                  - generic [ref=e7125]: Λ
+                  - generic [ref=e7126]: =
+                  - generic [ref=e7127]: Z
+                  - generic [ref=e7128]: "["
+                  - generic [ref=e7129]: t
+                  - generic [ref=e7130]: ","
+                  - generic [ref=e7131]:
+                    - generic [ref=e7132]: t
+                    - generic [ref=e7133]:
+                      - generic [ref=e7134]: −
+                      - generic [ref=e7135]: "1"
+                  - generic [ref=e7136]: "]"
+              - generic [aria-hidden] [ref=e7137]:
+                - generic [ref=e7138]: Λ =
+                - generic [ref=e7139]:
+                  - text: Z[t,
+                  - generic [ref=e7140]:
+                    - text: t
+                    - generic [ref=e7141]: −1
+                  - text: "]"
+            - text: 不是PID；本题理想为主理想来自特定方阵呈示，不能把Smith标准形应用到任意Laurent矩阵。
+          - listitem [ref=e7147]: 本证明不关闭一般互反性、Seifert–Alexander、Burau闭包或Reidemeister完备性；中心化对称规范的整条原命题仍有自己的未闭合依赖。
+          - listitem [ref=e7148]: 保留四个原证明步骤ID，包括名字含gap的历史ID；它们现在承载已补齐的对应推导，避免旧深链接失效。
+      - generic [ref=e7149]:
+        - heading "证明依赖" [level=2] [ref=e7150]
+        - heading "人工整理的数学依赖" [level=3] [ref=e7151]
+        - list [ref=e7152]:
+          - listitem [ref=e7153]:
+            - link "呈示复形覆盖与结外部的 Alexander 模" [ref=e7154] [cursor=pointer]:
+              - /url: "#theorem/alexander-cover-chain-model"
+            - generic [ref=e7155]: C · 尚待形式化
+          - listitem [ref=e7156]:
+            - link "引理：核中的差基" [ref=e7157] [cursor=pointer]:
+              - /url: "#theorem/alexander-boundary-kernel-basis"
+            - generic [ref=e7158]: C · 尚待形式化
+          - listitem [ref=e7159]:
+            - link "正规冗余关系给出 Fox 行冗余" [ref=e7160] [cursor=pointer]:
+              - /url: "#theorem/fox-relator-consequence"
+            - generic [ref=e7161]: C · 尚待形式化
+          - listitem [ref=e7162]:
+            - link "连通结图的 Wirtinger 冗余关系" [ref=e7163] [cursor=pointer]:
+              - /url: "#theorem/wirtinger-redundant-relation"
+            - generic [ref=e7164]: C · 尚待形式化
+          - listitem [ref=e7165]:
+            - link "Wirtinger关系的Fox矩阵行" [ref=e7166] [cursor=pointer]:
+              - /url: "#theorem/fox-wirtinger-row"
+            - generic [ref=e7167]: A · 完整双重证明
+          - listitem [ref=e7168]:
+            - link "从弧与交叉构造 Wirtinger 表示" [ref=e7169] [cursor=pointer]:
+              - /url: "#theorem/wirtinger-presentation"
+            - generic [ref=e7170]: C · 尚待形式化
+        - heading "证明所用定义" [level=3] [ref=e7171]
+        - generic [ref=e7172]:
+          - link "无限循环覆盖的Alexander模" [ref=e7173] [cursor=pointer]:
+            - /url: "#knowledge/alexander-module"
+          - link "Fox–Alexander矩阵" [ref=e7174] [cursor=pointer]:
+            - /url: "#knowledge/alexander-matrix"
+        - heading "学习前置知识 · 人工教学整理" [level=3] [ref=e7175]
+        - paragraph [ref=e7176]: 来源：知识节点 prerequisites 与定理审查记录，由项目作者/代理维护；这些先修边不是 Lean 提取的形式证明依赖。
+        - generic [ref=e7177]:
+          - link "Fox–Alexander矩阵" [ref=e7178] [cursor=pointer]:
+            - /url: "#knowledge/alexander-matrix"
+          - link "从弧与交叉构造 Wirtinger 表示" [ref=e7179] [cursor=pointer]:
+            - /url: "#knowledge/wirtinger-presentation"
+      - generic [ref=e7180]:
+        - heading "尚未完成的证明义务" [level=2] [ref=e7181]
+        - list [ref=e7182]:
+          - listitem [ref=e7183]: 完整自然语言证明已给出；尚需在正式 Lean 对象上陈述并证明本条全部结论。
+          - listitem [ref=e7184]: 本条自然语言证明已由另一项目代理独立审阅；尚无完整匹配的Lean形式证明，保持C而非A。
+          - listitem [ref=e7185]: 完整Lean仍须构造相容覆盖与左模、有限呈示Fitting理想及其不变性、单分支循环的约化关联行列式，并把实际Diagram的几何识别接入。
+          - listitem [ref=e7186]: FoxCheck.check_sound只检查给定有限代数证书；其接受前提、6交叉/5阶/256KiB实时预算与本条无交叉数上限的数学量词分别说明。
+      - generic [ref=e7187]:
+        - heading "文献与课程位置" [active] [level=2] [ref=e7188]
+        - generic "本段文献依据" [ref=e7189]:
+          - group [ref=e7190]:
+            - generic "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)" [ref=e7191] [cursor=pointer]:
+              - text: 来源 Free Differential Calculus. II. The Isomorphism Problem of Groups
+              - generic [ref=e7192]: §1 pp.197–198，Theorem (1.1)；§2 pp.199–202，Theorem (2.1)；§4 pp.204–205，(4.1)
+          - group [ref=e7193]:
+            - 'generic "来源 The Stacks Project — Section 15.8: Fitting ideals §15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文" [ref=e7194] [cursor=pointer]':
+              - text: "来源 The Stacks Project — Section 15.8: Fitting ideals"
+              - generic [ref=e7195]: §15.8，Lemma 15.8.2 (Tag 07Z8)、Definition 15.8.3；2026-12-05读取官方正文
+          - group [ref=e7196]:
+            - generic "来源 Grid Homology for Knots and Links — author preliminary version §11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6" [ref=e7197] [cursor=pointer]:
+              - text: 来源 Grid Homology for Knots and Links — author preliminary version
+              - generic [ref=e7198]: §11.5 pp.199–201，Remark 11.5.1、Proposition 11.5.2；§11.5.1 Theorem 11.5.5、Corollary 11.5.6
+          - group [ref=e7199]:
+            - generic "来源 Grid Homology for Knots and Links — author preliminary version §2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202" [ref=e7200] [cursor=pointer]:
+              - text: 来源 Grid Homology for Knots and Links — author preliminary version
+              - generic [ref=e7201]: §2.4.1，pp.29–30，Theorem 2.4.16；§11.5.1，pp.201–202
+          - group [ref=e7202]:
+            - generic "来源 Knots Knotes §8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读" [ref=e7203] [cursor=pointer]:
+              - text: 来源 Knots Knotes
+              - generic [ref=e7204]: §8.4，Theorem 8.4.4 与证明，pp.125–126；Iteration03 已核读
+          - group [ref=e7205]:
+            - generic "来源 Grid Homology for Knots and Links — author preliminary version §11.5，pp.199–201；§11.5.1，Theorem 11.5.5" [ref=e7206] [cursor=pointer]:
+              - text: 来源 Grid Homology for Knots and Links — author preliminary version
+              - generic [ref=e7207]: §11.5，pp.199–201；§11.5.1，Theorem 11.5.5
+          - group [ref=e7208]:
+            - generic "来源 Grid Homology for Knots and Links — author preliminary version §11.5–11.5.1，印刷pp.199–202，Theorem11.5.5及Corollary11.5.6" [ref=e7209] [cursor=pointer]:
+              - text: 来源 Grid Homology for Knots and Links — author preliminary version
+              - generic [ref=e7210]: §11.5–11.5.1，印刷pp.199–202，Theorem11.5.5及Corollary11.5.6
+          - group [ref=e7211]:
+            - generic "来源 Introduction to Knot Theory — 4.1 Fox calculus §4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9" [ref=e7212] [cursor=pointer]:
+              - text: 来源 Introduction to Knot Theory — 4.1 Fox calculus
+              - generic [ref=e7213]: §4.1，Definitions4.1、4.4与Proposition4.6，PDF pp.1–2；Observation4.17，pp.8–9
+          - group [ref=e7214]:
+            - 'generic "来源 The Stacks Project — Section 15.8: Fitting ideals Definition15.8.3与Lemma15.8.2，Tags07Z6/07Z8；此前核读" [ref=e7215] [cursor=pointer]':
+              - text: "来源 The Stacks Project — Section 15.8: Fitting ideals"
+              - generic [ref=e7216]: Definition15.8.3与Lemma15.8.2，Tags07Z6/07Z8；此前核读
+          - group [ref=e7217]:
+            - generic "来源 Free Differential Calculus. II. The Isomorphism Problem of Groups §1–2与§4；此前核读" [ref=e7218] [cursor=pointer]:
+              - text: 来源 Free Differential Calculus. II. The Isomorphism Problem of Groups
+              - generic [ref=e7219]: §1–2与§4；此前核读
+          - group [ref=e7220]:
+            - 'generic "来源 The Stacks Project — Section 15.8: Fitting ideals §15.8，定义与呈示不变性；此前核读" [ref=e7221] [cursor=pointer]':
+              - text: "来源 The Stacks Project — Section 15.8: Fitting ideals"
+              - generic [ref=e7222]: §15.8，定义与呈示不变性；此前核读
+        - group [ref=e7223]:
+          - generic "原知识节点保留的来源链接" [ref=e7224] [cursor=pointer]
+        - generic [ref=e7225]:
+          - link "Fox 微分：从自由字读出一整行多项式" [ref=e7226] [cursor=pointer]:
+            - /url: "#course/fox-calculus"
+          - link "无限循环覆盖与 Alexander 模：为什么会出现 t" [ref=e7227] [cursor=pointer]:
+            - /url: "#course/alexander-module"
+          - link "Fox–Alexander 矩阵：从每一行到精确余子式" [ref=e7228] [cursor=pointer]:
+            - /url: "#course/fox-alexander-matrix"
+          - link "删行列，再取行列式" [ref=e7229] [cursor=pointer]:
+            - /url: "#course/alex-minor"
+        - paragraph [ref=e7230]:
+          - text: 唯一 ID：
+          - code [ref=e7231]: alexander-cofactor-theorem
+          - text: 。课程中的重复引用归并到本记录，不重复计数。
+  - contentinfo [ref=e7232]:
+    - generic [ref=e7233]: 浏览器内精确计算
+    - link "第三方许可" [ref=e7235] [cursor=pointer]:
+      - /url: ./THIRD_PARTY_NOTICES.md
+    - generic [ref=e7236]:
+      - text: Lean 4.24
+      - generic [ref=e7237]: ·
+      - text: 静态声明审计已保存 · 实时核验需本机服务
+```
+
+# Test source
+
+```ts
+  1   | import { expect, test } from '@playwright/test';
+  2   | import { createHash } from 'node:crypto';
+  3   | import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+  4   | import figures from '../../data/knowledge/iteration-09/figure-catalogue.json' with { type: 'json' };
+  5   | 
+  6   | const directory = process.env.KNOTLAB_MATH_EVIDENCE_DIR || 'evidence/iteration-09/math-browser';
+  7   | test.beforeEach(() => mkdirSync(directory, { recursive: true }));
+  8   | 
+  9   | test('reads the completed cofactor argument, its actual formal gap and the old cover lemma with a return path', async ({ page }) => {
+  10  |   const errors: string[] = [];
+  11  |   page.on('pageerror', error => errors.push(error.message));
+  12  |   await page.goto('/#theorem/alexander-cofactor-theorem');
+  13  |   const proof = page.getByTestId('proof-workspace');
+  14  |   await expect(proof.locator('.proof-title .proof-badge')).toHaveText('C · 尚待形式化');
+  15  |   await expect(proof.locator('.proof-scope')).toContainText('本条完整结论尚无匹配的正式证明');
+  16  |   await expect(proof.locator('.proof-step')).toHaveCount(14);
+  17  |   await expect(proof.locator('.proof-formal')).toHaveCount(0);
+  18  |   await expect(proof.locator('#alexander-cofactor-fitting-common-generators-i09')).toContainText('共同生成元');
+  19  |   await expect(proof.locator('#alexander-cofactor-nonzero-cycle-i09')).toContainText('单分支');
+  20  |   await expect(proof.locator('#alexander-cofactor-zero-crossing-i09')).toContainText('零交叉');
+  21  |   await expect(proof.locator('.proof-obligations')).toContainText('Fitting理想');
+  22  |   await expect(proof.locator('.proof-obligations')).toContainText('FoxCheck.check_sound只检查给定有限代数证书');
+  23  | 
+  24  |   await proof.getByRole('navigation', { name: '定理页内导航' }).getByRole('button', { name: '自然语言证明', exact: true }).click();
+  25  |   await expect(proof.locator('#proof-natural')).toBeFocused();
+  26  |   const cover = proof.locator('.proof-step-basis a[href="#theorem/alexander-cover-chain-model"]').first();
+  27  |   await cover.click();
+  28  |   await expect(page).toHaveURL(/#theorem\/alexander-cover-chain-model$/);
+  29  |   await expect(proof.locator('.proof-title .proof-badge')).toHaveText('C · 尚待形式化');
+  30  |   await page.getByRole('navigation', { name: '证明追溯返回' }).getByRole('link').click();
+  31  |   await expect(page).toHaveURL(/#theorem\/alexander-cofactor-theorem$/);
+  32  |   await expect(proof.locator('.proof-step')).toHaveCount(14);
+  33  | 
+  34  |   await proof.getByRole('navigation', { name: '定理页内导航' }).getByRole('button', { name: '文献来源', exact: true }).click();
+  35  |   const primary = proof.locator('.source-reference').filter({ has: page.locator('summary', { hasText: 'Free Differential Calculus. II.' }) });
+> 36  |   await primary.locator('summary').click();
+      |                                    ^ Error: locator.click: Error: strict mode violation: getByTestId('proof-workspace').locator('.source-reference').filter({ has: locator('summary').filter({ hasText: 'Free Differential Calculus. II.' }) }).locator('summary') resolved to 2 elements:
+  37  |   await expect(primary).toContainText('pp.199–202');
+  38  |   await expect(primary).toContainText('已核读所列段落');
+  39  |   await expect(primary.getByRole('link', { name: /打开原文/ })).toHaveAttribute('href', 'https://webhomes.maths.ed.ac.uk/~v1ranick/papers/fox2.pdf');
+  40  |   await expect(proof.locator('.katex-error')).toHaveCount(0);
+  41  |   await proof.locator('#alexander-cofactor-fitting-common-generators-i09').scrollIntoViewIfNeeded();
+  42  |   await page.screenshot({ path: directory + '/cofactor-common-generators.png' });
+  43  |   expect(errors).toEqual([]);
+  44  | });
+  45  | 
+  46  | test('reads the four deepened lessons and exact new diagrams, primary locators and answered activities at 390px', async ({ page }, info) => {
+  47  |   test.setTimeout(90_000);
+  48  |   await page.setViewportSize({ width: 390, height: 844 });
+  49  |   const errors: string[] = [];
+  50  |   page.on('pageerror', error => errors.push(error.message));
+  51  |   const observations: object[] = [];
+  52  |   const sections: Record<string, string> = {
+  53  |     'fox-calculus': 'iteration09-fox-normal-consequence',
+  54  |     'alexander-module': 'iteration09-module-fitting-common-generators',
+  55  |     'fox-alexander-matrix': 'iteration09-matrix-underarc-cycle',
+  56  |     'alex-minor': 'iteration09-minor-empty-and-one-crossing',
+  57  |   };
+  58  |   for (const [lesson, sectionId] of Object.entries(sections)) {
+  59  |     await page.goto('/#course/' + lesson);
+  60  |     const article = page.locator('.course-article');
+  61  |     const section = article.locator('[data-lecture-section="' + sectionId + '"]');
+  62  |     await section.scrollIntoViewIfNeeded();
+  63  |     await expect(section).toBeVisible();
+  64  |     const primary = section.locator('.source-reference').first();
+  65  |     await primary.locator('summary').click();
+  66  |     await expect(primary.getByRole('link', { name: /打开原文/ })).toHaveAttribute('href', /^https:\/\//);
+  67  |     await expect(primary).toContainText('已核读所列段落');
+  68  |     const exercises = article.locator('.course-exercise').filter({ hasText: 'Iteration09 · ' });
+  69  |     await expect(exercises).toHaveCount(2);
+  70  |     for (let index = 0; index < 2; index++) {
+  71  |       const exercise = exercises.nth(index);
+  72  |       await exercise.getByText('先看提示', { exact: true }).click();
+  73  |       await exercise.getByText('核对答案与理由', { exact: true }).click();
+  74  |       await expect(exercise.locator('details[open]')).toHaveCount(2);
+  75  |     }
+  76  |     await expect(article.locator('.katex-error')).toHaveCount(0);
+  77  |     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), lesson).toBe(true);
+  78  |     observations.push({ lesson, sectionId, actualSourceText: await primary.innerText(), newAnsweredActivities: 2 });
+  79  |   }
+  80  |   for (const [index, item] of figures.figures.entries()) {
+  81  |     await page.goto('/#course/' + item.lessonIds[0]);
+  82  |     if (index === 1) await page.getByRole('button', { name: '切换深色主题', exact: true }).click();
+  83  |     const figure = page.locator('[data-figure-id="' + item.id + '"]').first();
+  84  |     await figure.scrollIntoViewIfNeeded();
+  85  |     await expect.poll(() => figure.locator('img').evaluate(image => (image as HTMLImageElement).naturalWidth)).toBe(900);
+  86  |     await figure.getByRole('button', { name: '放大图形', exact: true }).click();
+  87  |     const measured = await figure.locator('.textbook-figure-paper').evaluate(element => ({
+  88  |       localWidth: element.clientWidth, contentWidth: element.scrollWidth,
+  89  |       pageWidth: document.documentElement.scrollWidth, viewport: innerWidth,
+  90  |     }));
+  91  |     expect(measured.contentWidth).toBeGreaterThan(measured.localWidth);
+  92  |     expect(measured.pageWidth).toBeLessThanOrEqual(measured.viewport + 1);
+  93  |     await figure.getByRole('button', { name: '适合页面', exact: true }).click();
+  94  |     await figure.locator('summary').click();
+  95  |     await expect(figure).toContainText('由实际数学对象生成');
+  96  |     const downloadPromise = page.waitForEvent('download');
+  97  |     await figure.getByRole('link', { name: '下载原创 SVG', exact: true }).click();
+  98  |     const download = await downloadPromise;
+  99  |     const bytes = readFileSync((await download.path())!);
+  100 |     expect(createHash('sha256').update(bytes).digest('hex')).toBe(item.sha256);
+  101 |     expect(bytes.equals(readFileSync('apps/web/public/' + item.path))).toBe(true);
+  102 |     await figure.scrollIntoViewIfNeeded();
+  103 |     await page.screenshot({ path: directory + '/' + item.id + '-390.png' });
+  104 |     observations.push({ figure: item.id, measured, actualDownloadedSha256: item.sha256,
+  105 |       theme: await page.locator('html').getAttribute('data-theme') });
+  106 |   }
+  107 |   expect(errors).toEqual([]);
+  108 |   const body = JSON.stringify({
+  109 |     checkedAt: new Date().toISOString(), browser: info.project.use.browserName || 'chromium',
+  110 |     baseURL: info.project.use.baseURL, productionPreview: process.env.KNOTLAB_E2E_PREVIEW === '1',
+  111 |     humanParticipants: 0, mockedLean: false,
+  112 |     scope: 'Real rendered proof/course/source links, SVG loading and downloads, local enlargement and new answer disclosures. No new Lean theorem is claimed.',
+  113 |     observations,
+  114 |   }, null, 2) + '\n';
+  115 |   writeFileSync(directory + '/cofactor-reading-observations.json', body);
+  116 |   await info.attach('Actual cofactor reading observations', { body, contentType: 'application/json' });
+  117 | });
+  118 | 
+```

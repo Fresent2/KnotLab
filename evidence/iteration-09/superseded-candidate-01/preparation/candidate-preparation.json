@@ -1,0 +1,72 @@
+{
+  "startedUtc": "2026-12-05T16:06:18.583641+00:00",
+  "commands": [
+    {
+      "label": "freeze",
+      "argv": [
+        "python3",
+        "scripts/freeze-release.py"
+      ],
+      "startedUtc": "2026-12-05T16:06:18.583660+00:00",
+      "endedUtc": "2026-12-05T16:06:18.894830+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "freeze-check",
+      "argv": [
+        "python3",
+        "scripts/check-release-freeze.py"
+      ],
+      "startedUtc": "2026-12-05T16:06:18.895103+00:00",
+      "endedUtc": "2026-12-05T16:06:19.239635+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "package-candidate",
+      "argv": [
+        "python3",
+        "scripts/package-release.py",
+        "--output",
+        "/workspace/scratch/5b2ca3ecb71a/releases/KnotLab-Iteration-09-candidate.zip"
+      ],
+      "startedUtc": "2026-12-05T16:06:19.240724+00:00",
+      "endedUtc": "2026-12-05T16:06:34.322813+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "verify-candidate",
+      "argv": [
+        "python3",
+        "scripts/verify-archive.py",
+        "/workspace/scratch/5b2ca3ecb71a/releases/KnotLab-Iteration-09-candidate.zip",
+        "--expected-sha256",
+        "91b5b2debee5ada2d1223fddfb9018ea3f2ad91dce953ddee0cd391e37f61951"
+      ],
+      "startedUtc": "2026-12-05T16:06:34.323480+00:00",
+      "endedUtc": "2026-12-05T16:06:36.411480+00:00",
+      "exitCode": 0
+    },
+    {
+      "label": "verify-untouched-extract",
+      "argv": [
+        "python3",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09/scripts/verify-archive.py",
+        "--root",
+        "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09"
+      ],
+      "startedUtc": "2026-12-05T16:06:39.000404+00:00",
+      "endedUtc": "2026-12-05T16:06:39.956456+00:00",
+      "exitCode": 0
+    }
+  ],
+  "candidate": {
+    "archive": "KnotLab-Iteration-09-candidate.zip",
+    "bytes": 191766851,
+    "sha256": "91b5b2debee5ada2d1223fddfb9018ea3f2ad91dce953ddee0cd391e37f61951",
+    "payloadFiles": 3502,
+    "normalizedTextFiles": []
+  },
+  "freshRoot": "/workspace/scratch/5b2ca3ecb71a/iteration09-independent/KnotLab-Iteration-09",
+  "freezeSha256": "c547c183697eb5d782d70bf0e2da16018702aae8f3652eef56e7e052f4f2a05e",
+  "endedUtc": "2026-12-05T16:06:39.957419+00:00"
+}

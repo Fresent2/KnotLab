@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "iteration": "10",
+  "title": "问题怎样改变：结理论的历史与学习路线",
+  "introduction": "沿着“怎样认出同一个结”追踪对象的变化：从物理动机与投影图表，到局部变形、补空间、覆盖与多项式，再到不变量看不见的差异。每站同时给出原文定位、适用边界和可做的学习任务；年份只说明文献位置，不代替证明状态。",
+  "readingGuide": [
+    "初学路线：先读1867动机与1877图表，再进入1927局部变形和课程“读懂一张结图”。每次区分空间结、带上下穿的图与纯影子。",
+    "同图研究路线：1928区域构造→1954 Fox计算，与1985 Jones→1987括号态和并行比较；二元Kauffman另列其四图关系与存在唯一性。",
+    "评审路线：点每站关联命题，核对实际假设、中文证明与Lean覆盖。此处人工历史/教学边与自动提取的形式依赖分开；经典文献成立不等于项目已全形式化。",
+    "每个“核读范围”只声明实际查看的页段。Thomson只核读官方原文摘录；收稿、卷期和数字上线时间分别标注。全部练习的提示与答案均可展开。"
+  ],
+  "kindLabels": {
+    "historical-motivation": "人工历史动机",
+    "representation": "人工对象/表示关联",
+    "computation": "人工计算路线关联",
+    "normalization": "有公式的归一化或特化",
+    "theorem-application": "有条件的经典定理应用",
+    "limitation": "有量词的局限反例"
+  },
+  "eras": [
+    {
+      "id": "origins",
+      "title": "动机与图表",
+      "question": "为什么要分类，图记录了什么？"
+    },
+    {
+      "id": "topological-language",
+      "title": "允许变形与拓扑对象",
+      "question": "怎样把看图变成可证明的问题？"
+    },
+    {
+      "id": "polynomial-routes",
+      "title": "三条计算路线",
+      "question": "关系字、状态与局部规则各保留什么？"
+    },
+    {
+      "id": "comparison-limits",
+      "title": "用处与局限",
+      "question": "哪些旧问题得到回答，哪些推论仍不成立？"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "history-vortex-1867",
+      "year": 1867,
+      "yearLabel": "1867 会议时期；所读会议卷标 1869",
+      "eraId": "origins",
+      "title": "物理动机：为什么有人想给绳圈分类？",
+      "question": "不改变连通方式的涡旋环，能否用不同结型表达不同种类的物质？",
+      "contribution": "Thomson 从理想无黏流体中的涡旋持续性出发提出原子模型；这给结型分类提供了一个具体研究动机。",
+      "explanation": [
+        "先分开两个问题：物理问题问一种模型能否解释物质，数学问题问两条闭曲线能否在保持嵌入的运动中互相变形。后一个问题可以独立陈述，其答案并不以涡旋原子假说成立为前提。",
+        "Thomson 原文开篇把 Helmholtz 的涡旋运动定律作为动机。Tait 后来在《On Knots》开头明确说，这一理论促使他研究结的形状。这里追踪的是有文献见证的研究动机，不是把物理机制当成结论的数学证明。",
+        "本路线从这一段历史开始，但不声称结的数学研究始于1867。Tait 的同一篇文章明确讨论 Listing 1847 的先行工作；“课程从哪里开始”与“谁最早做过什么”是不同判断。"
+      ],
+      "boundary": "核读范围只到出版商公开的原文开篇摘录及卷页信息，未核读 Thomson 全文。会议卷给出 Proceedings 1866–67、卷6标1869；2014是数字上线时间，不能当作发现年份。",
+      "citations": [
+        {
+          "sourceId": "thomson-vortex-atoms-1867",
+          "locator": "原文开篇摘录；Proceedings 卷6 pp.94–105；页面标 Proceedings 1866–67、卷年1869",
+          "url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-society-of-edinburgh/article/abs/4-on-vortex-atoms/12A04500F99264C9BFB6B029DF7F798E",
+          "readScope": "实际核读官方开放摘录与卷期元数据；未取得全文",
+          "supports": "理想流体、涡旋持续性与原子模型的动机"
+        },
+        {
+          "sourceId": "tait-on-knots-1877",
+          "locator": "再版 p.273 开头及 p.274（对应原刊 pp.145–146）",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/knotsi.pdf",
+          "readScope": "实际核读原作扫描指定两页",
+          "supports": "Tait 本人说明 Thomson 的影响，并承认 Listing 的先行工作"
+        }
+      ],
+      "lessonIds": [
+        "read-diagram",
+        "local-moves"
+      ],
+      "nodeIds": [
+        "projection",
+        "knot-link-components"
+      ],
+      "theoremIds": [
+        "ambient-isotopy-complement-homeomorphism"
+      ],
+      "activity": {
+        "question": "如果将来某个物理模型被放弃，“三叶结不能无碰撞地变成圆”是否也随之失去意义？",
+        "hint": "把研究动机、对象定义和证明依赖分别写成三句话。",
+        "answer": "不会。闭曲线、嵌入及允许变形可以独立定义；结论需要这些数学定义下的证明。物理模型只能解释为何有人提出问题，不能替代或撤销证明。",
+        "experimentEntry": "#course/read-diagram",
+        "experimentLabel": "进入“读懂一张结图”"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-tables-1877",
+      "year": 1877,
+      "yearLabel": "1877 原刊；1898 再版扫描",
+      "eraId": "origins",
+      "title": "列举与图表：怎样避免把同一个结记两次？",
+      "question": "按交叉画出的许多图，哪些只是同一个结的不同画法？",
+      "contribution": "Tait 把投影的交叉结构作为系统研究与列举的对象；图表使“如何判别重复”和“交叉是否已最少”成为明确问题。",
+      "explanation": [
+        "一张图先记录有限的平面组合数据，但每个双点还必须记录谁从上方经过。只保留影子会丢失信息：本页原创计算图在同一十二点影子上仅切换一个交叉，两个 Jones 结果便不同。",
+        "图的交叉数 c(D) 可以直接数；结的最小交叉数 c(K) 则在所有表示该结的图中取最小值。画出一个有 n 个交叉的图只证明 c(K)≤n；还需要下界，才能说 n 是最少。",
+        "列举的可靠性还含两项不同工作：候选是否穷尽目标范围、已列对象是否互不等价。少数不变量相同不能删除一项；一串合法变形可以证明重复，而不变量不同可以证明应保留两项。"
+      ],
+      "boundary": "这里不把1877论文或有限表格称为任意结的完整分类。来源是历史动机与列举方法；本项目新增图中的多项式由当前计算内核生成，数学输入另存账本，不是照抄历史图表。",
+      "citations": [
+        {
+          "sourceId": "tait-on-knots-1877",
+          "locator": "再版 pp.273–275（对应原刊 pp.145–147），引言及 Part I 开始",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/knotsi.pdf",
+          "readScope": "实际核读原作扫描指定段落",
+          "supports": "结型列举、投影交叉的组合研究动机"
+        },
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "§2，Theorem 2.10 与后续一般跨度上界，pp.402–403",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "readScope": "实际核读命题、证明与上界的条件",
+          "supports": "交叉数下界为何需要不变量及额外假设"
+        }
+      ],
+      "lessonIds": [
+        "read-diagram",
+        "crossing-arrows",
+        "invariant-test"
+      ],
+      "nodeIds": [
+        "projection",
+        "pd",
+        "jones"
+      ],
+      "theoremIds": [
+        "invariant-separation"
+      ],
+      "activity": {
+        "question": "同一张三交叉影子，如果只切换 C1 的上下穿，还能只凭“都有三个交叉”判断为同一结吗？",
+        "hint": "先确认影子相同，再比较两个完整 Diagram 的 Jones 值。",
+        "answer": "不能。交叉数只描述当前图。原创账本中的两图分别给出 t+t³−t⁴ 与1，故在经典 Jones 不变性前提下可排除它们等价；Jones 等于1本身并不构成普遍的平凡结识别证明。",
+        "experimentEntry": "#invariants",
+        "experimentLabel": "打开同图两条计算路线"
+      },
+      "figureIds": [
+        "history-shadow-switch"
+      ]
+    },
+    {
+      "id": "history-moves-1927",
+      "year": 1927,
+      "yearLabel": "1927 收稿；Annals 第28卷标1926–1927",
+      "eraId": "topological-language",
+      "title": "局部变形：把连续问题送到有限图式",
+      "question": "检验几个局部图式变化，为什么能够服务于空间结的同痕问题？",
+      "contribution": "Alexander–Briggs 从空间折线的三角形变形出发讨论投影的基本变化；局部移动成为比较图式和证明不变量的桥梁。",
+      "explanation": [
+        "原文先定义空间折线结。把边 AB 换成 AC∪CB 时，新增边及整个三角区域都必须避开其余结；仅比较变形前后是否没有自交是不够的。这正好解释了本项目为什么把连续运动见证与普通编辑分开。",
+        "随后要研究一般位置投影，把空间变形分解为可追踪的图式变化。原文§4按其自身记号列四类基本投影变形；不能把原图编号直接当成现代 RI、RII、RIII 的三个编号。现代课程用三种 Reidemeister 移动加平面同痕组织这一结果。",
+        "对一个候选量逐一核对局部不变性，与证明所有同痕都能由这些移动表达，是两项不同的论证。前者完成后仍须调用后者，才能推出一般拓扑不变性。"
+      ],
+      "boundary": "经典理论的局部移动定理与本仓库的证明完成度分开显示：reidemeister-theorem 的一般完备性仍按注册表标 D。当前空间单点运动检查器只认证明确受限的操作，不是通用环境同痕算法。",
+      "citations": [
+        {
+          "sourceId": "alexander-briggs-knotted-curves-1927",
+          "locator": "§2 p.563；§3 p.564；§4 pp.565–567 与 Fig.2",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexbriggs.pdf",
+          "readScope": "实际核读空间三角形条件、一般位置投影及四类变化段落",
+          "supports": "空间嵌入条件和图式基本变形的连接"
+        }
+      ],
+      "lessonIds": [
+        "local-moves",
+        "regular-isotopy"
+      ],
+      "nodeIds": [
+        "projection",
+        "r2-step",
+        "braid-r3"
+      ],
+      "theoremIds": [
+        "reidemeister-theorem",
+        "bracket-r3-invariance",
+        "curl-normalization"
+      ],
+      "activity": {
+        "question": "某点移动的开始和结束都合法，能否据此宣布中间的结型没有改变？",
+        "hint": "想象被移动的两条边扫过一条固定边，检查需要控制的时间区间。",
+        "answer": "不能。必须排除整个运动中不同参数点的碰撞。端点检查只是两个时刻的信息；有限采样也不能自动填满连续时间。三角形扫掠条件提供的是充分条件，未能认证不等于已经证明非法。",
+        "experimentEntry": "#course/local-moves",
+        "experimentLabel": "进入“局部移动”"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-complement-group-1927",
+      "year": 1927,
+      "yearLabel": "1927 论文中的补空间群与覆盖路线",
+      "eraId": "topological-language",
+      "title": "补空间与群：绕着结走路能记住什么？",
+      "question": "只看绳子很难比较，能否通过周围空间里的闭路记录结的结构？",
+      "contribution": "Alexander–Briggs 的引言把可计算的覆盖同调与补空间群研究联系起来；这展示了从结图走向拓扑空间及代数对象的路线。",
+      "explanation": [
+        "在补空间选基点，闭路的复合给出群。结图把这一无限对象组织成有限生成元与关系：经线描述怎样绕弧走，交叉说明经线怎样共轭。课程中的 Wirtinger 呈示证明需要具体开覆盖和 van Kampen，并不是“在图上写几个字”就自动完成。",
+        "原文讨论有限分支循环覆盖的同调与扭结系数，并在引言说明 Reidemeister 从补空间群得到这些量。这里引用它说明研究对象为何改变，不把1927论文说成 Wirtinger 方法的首次发现，也不把其有限分支覆盖等同于本项目后来的无限循环覆盖。",
+        "研究生接下来会看到一个信息损失：单结补空间的交换化只有 Z，不能单靠它区分三叶与圆。但交换化满射的核仍编码一个覆盖空间；保留该覆盖的第一同调及 deck 作用，便导向 Alexander 模。"
+      ],
+      "boundary": "群、交换化、有限分支覆盖和无限循环覆盖是不同对象。历史关联不替代每一接口的证明；实际经线方向采用本项目 x_i=μ_i⁻¹ 约定，必须在现代证明页核对。",
+      "citations": [
+        {
+          "sourceId": "alexander-briggs-knotted-curves-1927",
+          "locator": "§1 pp.562–563；§10 pp.577–580",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexbriggs.pdf",
+          "readScope": "实际核读引言及覆盖构造的指定段落",
+          "supports": "补空间群、覆盖同调与可计算不变量的历史联系"
+        }
+      ],
+      "lessonIds": [
+        "loops-and-gluing",
+        "diagram-wirtinger",
+        "abelianization-homology",
+        "alexander-module"
+      ],
+      "nodeIds": [
+        "knot-exterior",
+        "van-kampen",
+        "wirtinger-presentation",
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation",
+        "wirtinger-abelianization",
+        "alexander-cover-chain-model"
+      ],
+      "activity": {
+        "question": "三叶群和圆的群交换化同为 Z，是否说明两个群相同或两个结相同？",
+        "hint": "回想交换化商掉了哪些关系，比较“保留全部乘法”和“只记总经线次数”。",
+        "answer": "都不能推出。交换化只记录群的一个商，会抹去非交换信息；Alexander 路线保留交换化所决定的无限循环覆盖的 H₁ 及 deck 平移，获得另一层可计算信息。",
+        "experimentEntry": "#course/diagram-wirtinger",
+        "experimentLabel": "进入“从结图读出 Wirtinger 呈示”"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-alexander-1928",
+      "year": 1928,
+      "yearLabel": "1928 正式发表",
+      "eraId": "polynomial-routes",
+      "title": "Alexander：从图的线性关系得到单位类",
+      "question": "如何从有限图式得到可计算的不变量，而不用先解决整个群同构问题？",
+      "contribution": "Alexander 用区域变量写线性关系，以适当删列后的行列式构造多项式；变更选择只确定到允许的单位因子。",
+      "explanation": [
+        "原文§3在每个交叉周围给区域变量写方程。n 个交叉配 n+2 个区域，所以原始矩阵并非本软件 n×n 的 Fox 矩阵。理解“它们计算同一个不变量”之前，必须先承认它们的生成元、矩阵尺寸与删取规则不同。",
+        "§4比较删去相邻指数区域的选择，证明所得量相差 ±x^k。原文三叶式化为 1−x+x²；换成当前 t 变量后，乘单位 t⁻¹ 得到 t⁻¹−1+t。这个单位调整不是随意改答案，而是同一等价类中的代表选择。",
+        "当前程序经由 Wirtinger、交换化 Fox 导数、覆盖链和边界核的差基到达 Alexander 模。一般余子式命题已在09闭合自然证明，状态C；有限 Fox 检查器接受只证明所提交关系字、矩阵和指定余子式之间的代数主张。"
+      ],
+      "boundary": "1928原文的区域矩阵不能冒充当前输入的 Fox 矩阵；同名不变量需要接口定理连接。完整的几何—覆盖—模阶链尚未全部匹配 Lean，页面保留具体缺口。",
+      "citations": [
+        {
+          "sourceId": "alexander-invariants-1928",
+          "locator": "§3–4 pp.278–281，(3.3)、(3.4)、(4.1)–(4.7)",
+          "url": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+          "readScope": "实际逐页查看原作扫描，核对区域数、单位因子和三叶矩阵",
+          "supports": "区域构造、合法删列及三叶单位代表"
+        }
+      ],
+      "lessonIds": [
+        "alex-minor",
+        "alex-unit",
+        "fox-alexander-matrix"
+      ],
+      "nodeIds": [
+        "alexander",
+        "alexander-matrix",
+        "alexander-cofactor-theorem"
+      ],
+      "theoremIds": [
+        "alexander-cofactor-theorem",
+        "trefoil-fox-cofactor",
+        "fox-certificate-soundness"
+      ],
+      "activity": {
+        "question": "1−t+t²、t⁻¹−1+t 和 −t³+t⁴−t⁵ 是否给出同一 Alexander 单位类？",
+        "hint": "分别找出后两个式子相对于第一个的 ±t^k。",
+        "answer": "是。第二个等于 t⁻¹(1−t+t²)，第三个等于 −t³(1−t+t²)。证明单位类相同不需要先证明它们是某个结的 Alexander 多项式；后一个识别还需合法图、呈示和覆盖模的条件。",
+        "experimentEntry": "#theorem/alexander-cofactor-theorem",
+        "experimentLabel": "追溯一般余子式证明"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-seifert-1935",
+      "year": 1935,
+      "yearLabel": "1934-06 收稿；1935-12 卷期",
+      "eraId": "topological-language",
+      "title": "Seifert：给结找一张跨越曲面",
+      "question": "能否把一维结的复杂程度转成一张有边界曲面的复杂程度？",
+      "contribution": "Seifert 从有向投影构造可定向跨越曲面，并研究其亏格与覆盖同调、Alexander 数据的联系。",
+      "explanation": [
+        "原文先把结的亏格定义为所有可定向嵌入跨越曲面的最小亏格。随后沿方向平滑交叉得到圆，给圆填盘，再以带恢复交叉；这是一个实际构造，而“构造所得的曲面”不自动就是所有曲面中亏格最小的一张。",
+        "对单结，若构造得到 s 个盘、c 条带，曲面连通且只有一个边界分支，欧拉示性数给 h=(c−s+1)/2。这个 h 是该构造曲面的亏格，所以 g(K)≤h。若要取等号，还需要一个匹配的下界或其它证明。",
+        "在现代课程中，曲面还引导另一种 Alexander 呈示：选真实的有向基环，沿正法向推离，再记录链接数。配对的现代明确约定可见 Collins 的 Definition2.10。圈数与带数本身并不提供这种矩阵；没有基环、法向和无碰撞推离账本，就不能从期待多项式倒填矩阵。"
+      ],
+      "boundary": "刊年按出版社标1935；1934是收稿日期。本条不升级 seifert-alexander-formula，当前一般曲面呈示与 Alexander 公式仍按注册表标 D。",
+      "citations": [
+        {
+          "sourceId": "seifert-genus-1935",
+          "locator": "pp.571–573，§1 的跨越曲面构造及 h=(d−f+1)/2",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/seifert.pdf",
+          "readScope": "实际查看原作三页扫描，保留原符号 d=交叉数、f=圆数",
+          "supports": "最小亏格定义、构造曲面及其欧拉计数"
+        },
+        {
+          "sourceId": "seifert-genus-1935",
+          "locator": "出版社书目信息：Received 27 June 1934；Issue December 1935",
+          "url": "https://link.springer.com/article/10.1007/BF01448044",
+          "readScope": "实际核对官方元数据；此项只支持日期",
+          "supports": "区分收稿与正式卷期"
+        },
+        {
+          "sourceId": "collins-seifert-2007",
+          "locator": "§2.1，Definition2.10及2.11，印刷p.5（2007稿，2013更正）",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+          "readScope": "实际补读作者论文的基环、法向正推离和矩阵定义；这是现代接口说明，不是1935原文同页内容",
+          "supports": "把构造曲面与真实Seifert配对数据区分"
+        }
+      ],
+      "lessonIds": [
+        "whole-state",
+        "alexander-module",
+        "alex-minor"
+      ],
+      "nodeIds": [
+        "smoothing",
+        "seifert-matrix-check",
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler",
+        "seifert-alexander-formula"
+      ],
+      "activity": {
+        "question": "一张单结图有 c=5、s=4，构造亏格 h=1；能否据此断定 g(K)=1？",
+        "hint": "将“存在一张亏格1曲面”写成关于最小值的量词句。",
+        "answer": "只能先得 g(K)≤1，还须排除 g(K)=0。圈带计算给构造曲面的亏格，不能独自给出最小亏格；若另有非平凡性证明，再结合亏格0的刻画才可得到等号。",
+        "experimentEntry": "#course/alexander-module",
+        "experimentLabel": "进入“Alexander 模”"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-fox-1954",
+      "year": 1954,
+      "yearLabel": "1954：Free Differential Calculus II",
+      "eraId": "polynomial-routes",
+      "title": "Fox：把关系字变成可复核的矩阵",
+      "question": "群的关系字怎样变成既能计算、又能比较呈示改变的线性数据？",
+      "contribution": "Fox II 明确把关系作行、生成元作列的 Jacobian 组织起来，并分析 Tietze 操作对矩阵的影响。",
+      "explanation": [
+        "Fox 导数保留非交换词的前缀信息，之后才按指定同态交换化。正字母的贡献位于到达它之前的层；负字母 x⁻¹ 的贡献为 −x⁻¹，故其层号需要先下降一次。这解释了当前同图页面为何展示每一字母的前缀账本。",
+        "原文§2直接计算呈示变化：增加一个由旧关系推出的新关系，导数行是旧行的左线性组合；加入定义生成元 y=f 时，新增一行一列，交点为1，新列其余为0。Theorem 2.1据此比较呈示的 Jacobian 等价类。",
+        "现代 Alexander 路线还要指定到整数 Laurent 环的同态、绝对覆盖 H₁ 的边界核、合法删列坐标和 Fitting 理想。只凭“每行和为零”不足以推出任意余子式单位等价；整数 Laurent 环也不能未经条件当作 PID 使用。"
+      ],
+      "boundary": "1954是所读第二篇论文的刊年，不把它写成 Alexander 多项式的诞生年，也不把有限 Fox 证书可靠性扩大为整个拓扑不变性。程序仍限单结，实时 Fox 最多6交叉、5阶余子式、256KiB证书。",
+      "citations": [
+        {
+          "sourceId": "fox-free-differential-calculus-ii-1954",
+          "locator": "§1 pp.196–198；§2 pp.198–201，Theorem (2.1) p.200",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/fox2.pdf",
+          "readScope": "实际核读 Tietze 操作、行列对应及定理的量词",
+          "supports": "关系字到 Jacobian 及呈示变化的有限代数接口"
+        }
+      ],
+      "lessonIds": [
+        "fox-calculus",
+        "fox-alexander-matrix",
+        "alex-minor"
+      ],
+      "nodeIds": [
+        "fox-derivative",
+        "fox-product-rule",
+        "alexander-matrix"
+      ],
+      "theoremIds": [
+        "fox-product-rule",
+        "alexander-cover-chain-model",
+        "fox-certificate-soundness",
+        "alexander-cofactor-theorem"
+      ],
+      "activity": {
+        "question": "词 xyx⁻¹y⁻¹ 在 α(x)=α(y)=t 下，对 x 的交换化 Fox 导数是什么？为什么负字母不是 −t²？",
+        "hint": "沿词写层号0→1→2→1→0；负字母贡献使用下降后的层。",
+        "answer": "答案为1−t。首个 x 在层0贡献1；x⁻¹ 出现前在层2，先下降到层1，再贡献−t。对 y 的导数为t−1，因此两列之和为0。这个手算是词层面的有限代数核对，不凭它识别某个具体结的 Alexander 模。",
+        "experimentEntry": "#theorem/fox-certificate-soundness",
+        "experimentLabel": "打开 Fox 证书可靠性示范"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-jones-1985",
+      "year": 1985,
+      "yearLabel": "1984-08 收稿；1985-01 刊出",
+      "eraId": "polynomial-routes",
+      "title": "Jones：辫表示与迹带来另一种信息",
+      "question": "一个辫子的代数表示怎样在改变辫表示后仍只依赖闭包链环？",
+      "contribution": "Jones 借助辫群表示与适当的迹构造有向链环不变量；其产生机制不同于覆盖同调的 Alexander 路线。",
+      "explanation": [
+        "同一个有向链环可以有许多闭辫表示，甚至股数不同。因此给一个辫矩阵取迹并不自动成为链环不变量；还要控制共轭与稳定化。1985原文先说明这一问题，再把迹的性质与 Markov 移动联系起来。",
+        "原作源于算子代数研究，而本课程不要求读者先掌握这一背景：下一站用局部平滑态和重新计算同一个 Jones 不变量。应区分一个对象的历史发现路径与更适合当前学习阶段的计算入口。",
+        "在本项目的同一十二点正三叶上，Jones 为 t+t³−t⁴，交换全部上下穿后的镜像对应 t→t⁻¹。当前 Alexander 中心代表在镜像下相同，因此这对案例展示两条路线保留信息的差异；一个案例不能排成所有结上的绝对强弱关系。"
+      ],
+      "boundary": "1984是原文收稿年，1985是刊年。本项目的具体变量与交叉约定按1987 Theorem2.8核对。经典拓扑不变性成立与本仓库一般 Reidemeister 接口仍未全部形式化，是两个口径。",
+      "citations": [
+        {
+          "sourceId": "jones-original-1985",
+          "locator": "pp.103–105，Theorems1–3；p.103 收稿日期；pp.106–107 的性质与例子",
+          "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+          "readScope": "实际核读原作前五页，核对闭辫问题、迹构造及刊年",
+          "supports": "Jones 构造的问题、代数来源及日期"
+        },
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Proposition2.7 与 Theorem2.8，pp.399–400",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "readScope": "实际核读镜像取逆及 A=t⁻¹⁄⁴ 代换",
+          "supports": "当前变量规范与镜像比较"
+        }
+      ],
+      "lessonIds": [
+        "invariant-test",
+        "jones-normalize",
+        "mirror-jones",
+        "braid-ports"
+      ],
+      "nodeIds": [
+        "braid",
+        "jones",
+        "mirror"
+      ],
+      "theoremIds": [
+        "jones-topological-invariance",
+        "jones-chirality-test",
+        "mirror"
+      ],
+      "activity": {
+        "question": "一个量能区分三叶与其镜像，而另一个量不能；能否推出前者能区分后者区分的所有结？",
+        "hint": "“存在一对能区分”与“对所有结对都至少同样强”是不同量词。",
+        "answer": "不能。这个实例只说明两者在这一对对象上的表现；全局强弱需要证明一个不变量可由另一个恢复，或对所有结对证明相应蕴含。",
+        "experimentEntry": "#invariants",
+        "experimentLabel": "比较同图 Alexander 与 Jones"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-bracket-1987",
+      "year": 1987,
+      "yearLabel": "1987 正式发表",
+      "eraId": "polynomial-routes",
+      "title": "Kauffman bracket：把 Jones 展开为可见的状态",
+      "question": "Jones 的每个系数能否追到图上具体的平滑选择？",
+      "contribution": "Kauffman 把交叉逐一作 A/B 平滑，按闭合圈数求和，并用 writhe 校正得到 Jones。",
+      "explanation": [
+        "对非空图，单圈值取1、额外一圈乘 δ=−A²−A⁻²。每个状态 s 的权重为 A^(a(s)−b(s))δ^(k(s)−1)，其中 k(s) 必须沿全图真实弧闭合后计数，不能把每个交叉附近的小圈各自相加。",
+        "这给出一条可执行路线：列全部2^n个状态，记录每态圈数与贡献，合并同次幂，最后乘(−A³)^−w(D)。再置 A=t⁻¹⁄⁴，得到同一有向图的 Jones 多项式。",
+        "原始括号在正则同痕下不变，RI 会带来卷曲因子；归一化补偿了这一变化。把计算过程分成这两层，读者才看得清“状态算对了”和“最终量属于结型”分别依靠什么。"
+      ],
+      "boundary": "单变量 bracket 的每处二选一态和，不是二元 Kauffman F 的通用求值算法。2^n是组合状态数；当前完整精确预算12交叉是软件上限，不是数学定义的假设。",
+      "citations": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Definition2.1 p.396；Proposition2.2 p.397；Lemmas2.3–2.4、Proposition2.5 p.398；Theorems2.6、2.8 pp.399–400",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "readScope": "实际核读定义、态和、局部关系及归一化段落",
+          "supports": "括号、圈因子、RI补偿和 Jones 代换"
+        }
+      ],
+      "lessonIds": [
+        "ab-smoothing",
+        "whole-state",
+        "loop-weight",
+        "state-sum",
+        "jones-normalize"
+      ],
+      "nodeIds": [
+        "smoothing",
+        "bracket",
+        "writhe",
+        "jones"
+      ],
+      "theoremIds": [
+        "state-expansion-order",
+        "extra-loop-normalization",
+        "curl-normalization",
+        "jones-topological-invariance"
+      ],
+      "activity": {
+        "question": "给同一状态改变“展开交叉的先后顺序”，为什么最终状态贡献应不变？",
+        "hint": "先固定全体 A/B 选择；区分遍历顺序与状态本身。",
+        "answer": "固定状态由每个交叉的选择和全图弧接线确定，因子乘法交换且最终闭合圈数不取决于计算顺序。不同顺序只是在重新枚举同一有限状态集。全状态总和不变；这还不是任意空间同痕的证明。",
+        "experimentEntry": "#course/state-sum",
+        "experimentLabel": "进入“把所有状态相加”"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-tait-minimality-1987",
+      "year": 1987,
+      "yearLabel": "1987：用多项式返回旧图表问题",
+      "eraId": "comparison-limits",
+      "title": "从跨度到最小交叉：新工具回答旧问题",
+      "question": "一个三交叉图为什么不能再画成只有两个交叉的同一个结？",
+      "contribution": "对连通、约化、交替图，括号的最高与最低次数相差4c；一般连通图的跨度不超过4c，因此得到交叉数下界。",
+      "explanation": [
+        "对约化交替图，最高项与最低项由极端状态控制，且不会被其它状态抵消。棋盘区域计数和欧拉公式给 span_A〈D〉=4c(D)。去掉约化或交替假设就不能直接使用这一等式。",
+        "乘 writhe 归一化单项式只平移所有次数，不改变跨度。这里先对单结 K：它的每一张结图 E 都连通，因此都满足4c(E)≥span_A=4c(D)，所以 D 已达最小交叉数。若讨论多分支链环，断开的投影还须另行处理，不能悄悄沿用连通图上界。",
+        "本页第二幅原创图同时画出三叶的极端状态账本与次数支撑：真实八态合并后最低次数−7、最高次数5，跨度12；在明确图为约化交替的前提下，得到3交叉的下界。"
+      ],
+      "boundary": "来源将这一工作与 Murasugi、Thistlethwaite 的同时研究相联系；本条不把所有 Tait 猜想都归给一篇论文。跨越度判据不是所有图的最小交叉算法，也未新增该一般命题的 Lean 证明。",
+      "citations": [
+        {
+          "sourceId": "kauffman-state-models-1987",
+          "locator": "Proposition2.9 pp.400–402；Theorem2.10 p.402；Dual State Lemma2.11及一般上界 p.403",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+          "readScope": "实际核读极端状态证明、欧拉计数和一般上界的条件",
+          "supports": "约化交替图等式与一般图上界，及其最小性交接"
+        }
+      ],
+      "lessonIds": [
+        "read-diagram",
+        "whole-state",
+        "state-sum",
+        "invariant-test"
+      ],
+      "nodeIds": [
+        "bracket",
+        "trefoil-eight-states",
+        "jones"
+      ],
+      "theoremIds": [
+        "trefoil-bracket-instance",
+        "jones-topological-invariance"
+      ],
+      "activity": {
+        "question": "三叶括号的次数支撑为{−7,−3,5}。只用跨度和一般上界，任何表示它的图至少有几个交叉？",
+        "hint": "跨度是最大次数减最小次数，不是非零项个数。",
+        "answer": "跨度5−(−7)=12，所以任何连通结图满足12≤4c，得到c≥3。已知当前图有3个交叉，才同时得到上界和下界。这个推导调用经典括号归一化不变性及跨度上界，不是由三项数目直接得出。",
+        "experimentEntry": "#history/history-tables-1877",
+        "experimentLabel": "返回列举与图表问题"
+      },
+      "figureIds": [
+        "history-bracket-span"
+      ]
+    },
+    {
+      "id": "history-kauffman-1988",
+      "year": 1988,
+      "yearLabel": "1988 刊物中的阐述；不宣称首次发现于此年",
+      "eraId": "polynomial-routes",
+      "title": "二元 Kauffman：让卷曲与平滑各有变量",
+      "question": "能否保留独立的卷曲信息，而不在定义时就令卷曲因子为 −A³？",
+      "contribution": "原始和式把交叉交换与两种平滑联系起来，并以独立变量 a 记录卷曲，归一化后得到 F。",
+      "explanation": [
+        "四个局部图必须使用同一局部盘和完全相同的盘外接线，关系为 Λ₊+Λ₋=z(Λ₀+Λ∞)。原始 Λ 作用于未定向图；需要给图定向、计算同一图的 writhe 后，才写 F_D(a,z)=a^−w(D)Λ_D(a,z)。",
+        "正卷曲乘a，负卷曲乘a⁻¹，单圆值1。于是正卷曲圆的归一化为a⁻¹·a=1，负卷曲圆为a·a⁻¹=1。当前 Lean 证明的就是明确给定这些卷曲律后的代数补偿，几何识别与一般存在性并未由此自动得到。",
+        "与 bracket 的联系需写出代换 a=−A³、z=A+A⁻¹，再使用相同 writhe 归一化；随后 A=t⁻¹⁄⁴ 得 Jones。因 A+A⁻¹ 不是整数 Laurent 环的单位，一般代换先放在 Q(A) 或相应局部化中。"
+      ],
+      "boundary": "这与单变量 bracket 及 Dubrovnik 差式约定分别命名。本项目保留单圆、卷曲与明确注明来源的固定三叶例，不提供任意当前输入的二元 F 求值；也不声称一般 F→Alexander 特化。",
+      "citations": [
+        {
+          "sourceId": "kauffman-new-invariants-1988",
+          "locator": "§V，pp.220–223，尤其 p.222 的四图/卷曲律与 p.223 的代换",
+          "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmannew.pdf",
+          "readScope": "实际查看原作规则与代换页；与既有08核读记录互核",
+          "supports": "原始和式、归一化以及进入 Jones 的变量代换"
+        }
+      ],
+      "lessonIds": [
+        "regular-isotopy",
+        "curl-correction",
+        "jones-variable"
+      ],
+      "nodeIds": [
+        "kauffman-two",
+        "bracket",
+        "jones"
+      ],
+      "theoremIds": [
+        "kauffman-ri-normalization"
+      ],
+      "activity": {
+        "question": "若 Λ(D₊)=aΛ(D) 且 w(D₊)=w(D)+1，写出归一化不变的每一步；哪一步使用了几何前提？",
+        "hint": "先把 F(D₊) 写成定义，再替换两个已给等式。",
+        "answer": "F(D₊)=a^−(w(D)+1)·aΛ(D)=a^−w(D)Λ(D)=F(D)。第一处替换使用明确给定的卷曲律和 writhe 变化；剩余是a可逆时的代数。证明代数恒等式不等于已证明任意图上的卷曲识别。",
+        "experimentEntry": "#invariants",
+        "experimentLabel": "查看四图与卷曲算例"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-kauffman-existence-1990",
+      "year": 1990,
+      "yearLabel": "1990：An Invariant of Regular Isotopy",
+      "eraId": "polynomial-routes",
+      "title": "存在唯一性：局部规则为什么真的定义了一个量？",
+      "question": "从不同交叉开始递归，会不会给同一图算出不同结果？",
+      "contribution": "Kauffman 的 Theorem2.3陈述原始和式多项式的存在唯一性，§VI通过递归构造及选择独立性、局部不变性证明规则相容。",
+      "explanation": [
+        "局部关系只是约束，还不是一个已经证明终止且选择无关的程序。原文先选有向基点，组织使图成为下降图的交叉交换序列；平滑项降低交叉数，下降图与分离分支给出可计算的起点。",
+        "Definition6.4明确给出归纳定义；Definition6.5同时列出良定义、规则和局部不变性的归纳条件。Lemma6.6处理交换序列循环移位，Lemma6.9处理基点选择，Lemma6.10核对关系，Lemma6.11给出RII/RIII不变性。证明这些接口，才可以放心把递归输出视为图的不变量。",
+        "因此研究原作的价值不只是找到一条漂亮公式，而是辨认“算法怎样终止”“输出是否依赖选择”“局部规则是否兼容”各自由什么引理承担。这个阅读方法也适用于检查今天的软件与形式证明。"
+      ],
+      "boundary": "本条把原作一般存在唯一性作为明确的外部经典输入；项目 KnotLab.Kauffman 仍只覆盖给定卷曲律后的条件归一化。SumSkein 只是等式谓词，不能替代本条构造。",
+      "citations": [
+        {
+          "sourceId": "kauffman-regular-isotopy-1990",
+          "locator": "Definition2.2 / Theorem2.3 p.421；§VI pp.452–465，Definition6.4 pp.455–456、Lemmas6.6/6.9/6.10/6.11",
+          "url": "https://homepages.math.uic.edu/~kauffman/IRH.pdf",
+          "readScope": "实际查看p421/p452扫描，并核读指定定义与引理段落；扫描公式与08核读记录互核",
+          "supports": "一般存在唯一性声明及承担选择独立和正则同痕不变性的证明结构"
+        }
+      ],
+      "lessonIds": [
+        "state-sum",
+        "regular-isotopy",
+        "jones-normalize"
+      ],
+      "nodeIds": [
+        "kauffman-two",
+        "state-expansion-order"
+      ],
+      "theoremIds": [
+        "kauffman-ri-normalization",
+        "bracket-r3-invariance"
+      ],
+      "activity": {
+        "question": "一个新二元求值器能通过圆和三叶两个案例，并满足一次四图关系，是否已证明它是一般 F？",
+        "hint": "列出终止、选择独立、卷曲、分离圈、RII/RIII各项的地位。",
+        "answer": "没有。固定例只检查有限输入；还需要合法递归及下降度量、各选择给相同结果、四图与卷曲/分离圈规则相容，以及相应不变性。要把输出认作唯一的经典 F，还需满足同一对象与约定下的存在唯一性定理。",
+        "experimentEntry": "#theorem/kauffman-ri-normalization",
+        "experimentLabel": "核对项目实际 Lean 范围"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-invariant-limits-2003",
+      "year": 2003,
+      "yearLabel": "2001 收稿；2003 卷期",
+      "eraId": "comparison-limits",
+      "title": "相同多项式的反例：不变量怎样告诉我们自己的边界？",
+      "question": "当两个不变量同时相同，读者可以得出多强的结论？",
+      "contribution": "Eliahou–Kauffman–Thistlethwaite 构造多分支链环的无穷族，其 Jones 值等于相应分支数的无链接；其中一些二分支族的 Alexander 值也相同。",
+      "explanation": [
+        "Corollary3.3.1 的量词是每个 k≥2：存在无穷多个互不等价的素 k 分支链环，Jones 与 k 分支无链接相同。它给出清楚的反例，说明多分支情形下“Jones相同”不能反推同痕。",
+        "§4.1进一步讨论二分支族 LL₂(n)。n为偶数时，所述链环不仅 Jones 与双无链接相同，Alexander 也为0。不同数学路线都保留部分信息；把两张表的结果同时比对仍不自动得到完整分类。",
+        "必须守住定义域。上述反例是多分支链环，不能用它宣称已经构造出一个 Jones=1 的非平凡单结。论文引言还描述了写作当时的未知问题；这里不把2003年的时间语句升级成2026年的最新状态。"
+      ],
+      "boundary": "本项目当前 Fox–Alexander 限单结，不能把文献中的多分支值0送入单结归一化当作实时计算结果。本条是带原文定位的历史反例阅读，不是假装软件已经生成这些复杂族。",
+      "citations": [
+        {
+          "sourceId": "eliahou-kauffman-thistlethwaite-2003",
+          "locator": "pp.155–156；Theorem3.3 与 Corollary3.3.1 p.164；Theorem4.1及后续段落 p.165",
+          "url": "https://homepages.math.uic.edu/~kauffman/ekt.pdf",
+          "readScope": "实际核读摘要、引言、定理量词与偶数参数的两种多项式结论",
+          "supports": "多分支相等值反例与其不可外推的单结边界"
+        }
+      ],
+      "lessonIds": [
+        "invariant-test",
+        "jones-normalize",
+        "alexander-module"
+      ],
+      "nodeIds": [
+        "knot-link-components",
+        "jones",
+        "alexander"
+      ],
+      "theoremIds": [
+        "invariant-separation"
+      ],
+      "activity": {
+        "question": "“每个 k≥2 都有 Jones 与 k 分支无链接相同的非平凡链环”能推出“存在 Jones=1 的非平凡单结”吗？",
+        "hint": "把单结写成k=1，检查它是否属于定理的量词范围。",
+        "answer": "不能，k=1不在定理范围。它确实否定了多分支链环上Jones相等就同痕的推论，但不解决单结的对应问题。核查不变量的结论必须同时读分支数、归一化和假设。",
+        "experimentEntry": "#course/invariant-test",
+        "experimentLabel": "回到“不变量如何排除等价”"
+      },
+      "figureIds": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "history-relation-vortex-tables",
+      "from": "history-vortex-1867",
+      "to": "history-tables-1877",
+      "kind": "historical-motivation",
+      "label": "物理问题促使列举",
+      "meaning": "Tait本人记述受Thomson涡旋原子理论启发，开始研究结形与投影。",
+      "boundary": "这是历史动机，不是物理定律蕴含数学分类。",
+      "sourceIds": [
+        "tait-on-knots-1877"
+      ]
+    },
+    {
+      "id": "history-relation-tables-moves",
+      "from": "history-tables-1877",
+      "to": "history-moves-1927",
+      "kind": "representation",
+      "label": "把图表等价问题转为允许移动",
+      "meaning": "列举要求知道哪些画法表示同一对象；局部移动提供可逐步核查的图式语言。",
+      "boundary": "人工教学关联，不声称历史先后自动推出完备性。",
+      "sourceIds": [
+        "alexander-briggs-knotted-curves-1927"
+      ]
+    },
+    {
+      "id": "history-relation-moves-invariance",
+      "from": "history-moves-1927",
+      "to": "history-bracket-1987",
+      "kind": "theorem-application",
+      "label": "以局部检查支撑不变性",
+      "meaning": "括号先验证RII/RIII，RI用writhe补偿，再经Reidemeister完备性得到拓扑不变性。",
+      "boundary": "本仓库一般Reidemeister接口仍D；这条人工边不是Lean证明项依赖导出。",
+      "sourceIds": [
+        "kauffman-state-models-1987"
+      ]
+    },
+    {
+      "id": "history-relation-group-alexander",
+      "from": "history-complement-group-1927",
+      "to": "history-alexander-1928",
+      "kind": "historical-motivation",
+      "label": "寻找更直接的可计算量",
+      "meaning": "补空间和覆盖提供拓扑对象；区域线性关系提供另一种可执行计算入口。",
+      "boundary": "1928区域矩阵不是当前Fox矩阵，也不把群同构判定化约写成已实现功能。",
+      "sourceIds": [
+        "alexander-briggs-knotted-curves-1927",
+        "alexander-invariants-1928"
+      ]
+    },
+    {
+      "id": "history-relation-alexander-fox",
+      "from": "history-alexander-1928",
+      "to": "history-fox-1954",
+      "kind": "computation",
+      "label": "用关系字与导数进入同一单位类",
+      "meaning": "当前课程从Wirtinger关系、交换化Fox矩阵及覆盖模识别计算Alexander单位类。",
+      "boundary": "需调用一般余子式的合法呈示与边界核条件，有限例相同不能代替接口证明。",
+      "sourceIds": [
+        "fox-free-differential-calculus-ii-1954"
+      ]
+    },
+    {
+      "id": "history-relation-seifert-alexander",
+      "from": "history-seifert-1935",
+      "to": "history-alexander-1928",
+      "kind": "representation",
+      "label": "曲面提供另一种呈示方向",
+      "meaning": "基环与正推离配对引导Seifert矩阵及Alexander呈示的研究；这是由历史回看先前对象的关系。",
+      "boundary": "本项目一般Seifert公式D；箭头不表示现有圈带数据已经给出真实配对矩阵。",
+      "sourceIds": [
+        "seifert-genus-1935",
+        "collins-seifert-2007"
+      ]
+    },
+    {
+      "id": "history-relation-jones-bracket",
+      "from": "history-jones-1985",
+      "to": "history-bracket-1987",
+      "kind": "computation",
+      "label": "把迹路线改写为图上的状态",
+      "meaning": "同一Jones不变量可以通过每交叉两种平滑及全图圈数计算。",
+      "boundary": "历史发现路线与教学计算路线不同，不是两个彼此独立的新Jones不变量。",
+      "sourceIds": [
+        "kauffman-state-models-1987"
+      ]
+    },
+    {
+      "id": "history-relation-bracket-jones",
+      "from": "history-bracket-1987",
+      "to": "history-jones-1985",
+      "kind": "normalization",
+      "label": "writhe校正并换元",
+      "meaning": "V_D(t)=((-A³)^−w(D)〈D〉)|A=t^−1/4，单圈值1；非空有向链环多分支可有半整数t指数。",
+      "boundary": "需固定同一图、方向及A/B约定；原始括号本身不具一般RI不变性。",
+      "sourceIds": [
+        "kauffman-state-models-1987"
+      ]
+    },
+    {
+      "id": "history-relation-tables-span",
+      "from": "history-tables-1877",
+      "to": "history-tait-minimality-1987",
+      "kind": "historical-motivation",
+      "label": "旧图表问题得到新的下界工具",
+      "meaning": "约化交替图的交叉最小性可用括号跨度及一般上界证明。",
+      "boundary": "不把全部Tait猜想合并成一个已证命题；具体假设必须保留。",
+      "sourceIds": [
+        "kauffman-state-models-1987"
+      ]
+    },
+    {
+      "id": "history-relation-bracket-span",
+      "from": "history-bracket-1987",
+      "to": "history-tait-minimality-1987",
+      "kind": "theorem-application",
+      "label": "极端状态给次数界",
+      "meaning": "连通约化交替图有span_A=4c；一般连通图span_A≤4c；归一化不改变跨度。",
+      "boundary": "后一个不等式不能反向认定任意图都是约化交替图。",
+      "sourceIds": [
+        "kauffman-state-models-1987"
+      ]
+    },
+    {
+      "id": "history-relation-kauffman-jones",
+      "from": "history-kauffman-1988",
+      "to": "history-jones-1985",
+      "kind": "normalization",
+      "label": "在明示约定下特化为Jones",
+      "meaning": "原始和式F取a=−A³、z=A+A⁻¹，得到归一化括号，再取A=t⁻¹⁄⁴。一般识别使用原始和式存在唯一性。",
+      "boundary": "先在Q(A)或Z[A±1,(A+A⁻¹)⁻¹]代换；不是整数Laurent环中的任意单位替换，不建立F→Alexander箭头。",
+      "sourceIds": [
+        "kauffman-new-invariants-1988",
+        "kauffman-regular-isotopy-1990"
+      ]
+    },
+    {
+      "id": "history-relation-rules-existence",
+      "from": "history-kauffman-1988",
+      "to": "history-kauffman-existence-1990",
+      "kind": "theorem-application",
+      "label": "规则需良定义证明",
+      "meaning": "原作存在唯一性构造说明局部关系可组成选择无关的全局赋值。",
+      "boundary": "当前Lean条件卷曲补偿不能承担存在唯一性、RII/RIII或通用求值器的任务。",
+      "sourceIds": [
+        "kauffman-regular-isotopy-1990"
+      ]
+    },
+    {
+      "id": "history-relation-jones-limits",
+      "from": "history-jones-1985",
+      "to": "history-invariant-limits-2003",
+      "kind": "limitation",
+      "label": "相等值不能反推同痕",
+      "meaning": "2003原作给出每个k≥2的无穷多素链环与k分支无链接具有同一Jones。",
+      "boundary": "严格是多分支结论，不能外推为Jones=1非平凡单结的构造。",
+      "sourceIds": [
+        "eliahou-kauffman-thistlethwaite-2003"
+      ]
+    },
+    {
+      "id": "history-relation-alexander-limits",
+      "from": "history-alexander-1928",
+      "to": "history-invariant-limits-2003",
+      "kind": "limitation",
+      "label": "同时相等也可能遗漏信息",
+      "meaning": "文献偶数参数的二分支族同时具有与无链接相同的Jones和Alexander值。",
+      "boundary": "这是外部多分支结果，未声称当前单结Fox功能能计算该族。",
+      "sourceIds": [
+        "eliahou-kauffman-thistlethwaite-2003"
+      ]
+    }
+  ],
+  "comparisonQuestions": [
+    {
+      "id": "history-question-date",
+      "question": "为什么某条历史记录同时出现1867与1869、或1934与1935？",
+      "hint": "分别找会议/收稿日期、纸本卷期和数字上线日期。",
+      "answer": "它们可能是不同事件。Thomson所读页面把内容列在1866–67会议，卷6标1869；Seifert1934收稿而卷期1935。应标明事件类型，不把搜索结果的上线年当成发现年。"
+    },
+    {
+      "id": "history-question-definition",
+      "question": "说“这个多项式由一条局部关系定义”时，还欠什么？",
+      "hint": "设想不同展开顺序及不同基点给出不同输出。",
+      "answer": "至少需要给出存在的构造、终止或有效归纳、选择独立、局部关系相容，以及所需不变性。唯一性只能在完全相同的对象、归一化与规则下调用。"
+    },
+    {
+      "id": "history-question-arrows",
+      "question": "“后来受到启发”“可以由此计算”“可以特化得到”和“证明依赖”能用同一种箭头吗？",
+      "hint": "分别写出一句历史陈述、一个算法、一条变量代换和一个形式声明。",
+      "answer": "不能。本页把历史/教学关系由人工标注，计算说明具体输入，特化给出变量与环，形式依赖则在证明页由Lean声明与证明项提取。年代相邻本身不产生任何数学蕴含。"
+    },
+    {
+      "id": "history-question-evidence",
+      "question": "一幅三叶图的Jones和Alexander都计算正确，评审还应问哪三个问题？",
+      "hint": "检查输入身份、数学识别接口和当前证书状态。",
+      "answer": "先问两分支是否来自同一份Diagram；再问代数值与拓扑不变量之间的假设/接口是否成立；最后问当前证书是否真正得到检查器接受，还是仅有已编译定理。有限例不能代替一般证明。"
+    }
+  ]
+}

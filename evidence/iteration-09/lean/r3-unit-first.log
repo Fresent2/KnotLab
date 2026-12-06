@@ -1,0 +1,31 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09
+
+ ❯ tests/unit/r3-certificate.test.ts (6 tests | 1 failed) 280ms
+   ❯ restricted current three-strand RIII protocol (6)
+     × transport schema admits mathematical counterexamples for actual Lean to reject 117ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/r3-certificate.test.ts > restricted current three-strand RIII protocol > transport schema admits mathematical counterexamples for actual Lean to reject
+Error: strict mode: missing type "number" for keyword "maximum" at "https://knotlab.local/schema/r3-certificate/v1#/allOf/1/properties/circles" (strictTypes)
+ ❯ checkStrictMode node_modules/ajv/lib/compile/util.ts:211:28
+ ❯ strictTypesError node_modules/ajv/lib/compile/validate/index.ts:331:18
+ ❯ checkKeywordTypes node_modules/ajv/lib/compile/validate/index.ts:305:9
+ ❯ checkStrictTypes node_modules/ajv/lib/compile/validate/index.ts:275:3
+ ❯ schemaKeywords node_modules/ajv/lib/compile/validate/index.ts:231:18
+ ❯ typeAndKeywords node_modules/ajv/lib/compile/validate/index.ts:161:3
+ ❯ subSchemaObjCode node_modules/ajv/lib/compile/validate/index.ts:147:3
+ ❯ subschemaCode node_modules/ajv/lib/compile/validate/index.ts:124:7
+ ❯ KeywordCxt.subschema node_modules/ajv/lib/compile/validate/index.ts:500:5
+ ❯ applyPropertySchema node_modules/ajv/lib/vocabularies/applicator/properties.ts:45:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 passed (6)
+   Start at  23:03:06
+   Duration  1.31s (tests 43%, transform 30%, import 25%, worker 1%)
+

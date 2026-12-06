@@ -1,0 +1,297 @@
+{
+  "$id": "https://knotlab.local/schema/curriculum/v1",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "title",
+      "lessons"
+    ],
+    "properties": {
+      "id": {
+        "$ref": "#/definitions/id"
+      },
+      "title": {
+        "$ref": "#/definitions/text"
+      },
+      "lessons": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "#/definitions/lesson"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][-a-z0-9]*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "node",
+        "target",
+        "body",
+        "question",
+        "answer",
+        "formula",
+        "basis",
+        "lean",
+        "action"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/text"
+        },
+        "node": {
+          "$ref": "#/definitions/id"
+        },
+        "target": {
+          "enum": [
+            "diagram",
+            "components",
+            "crossing",
+            "ports",
+            "moves",
+            "mirror",
+            "smooth",
+            "sum",
+            "writhe",
+            "normalize",
+            "jones",
+            "origin",
+            "layer",
+            "cell",
+            "product",
+            "minor",
+            "unit",
+            "topology",
+            "wirtinger",
+            "dehn",
+            "surgery-matrix"
+          ]
+        },
+        "body": {
+          "$ref": "#/definitions/text"
+        },
+        "question": {
+          "$ref": "#/definitions/text"
+        },
+        "answer": {
+          "$ref": "#/definitions/text"
+        },
+        "formula": {
+          "$ref": "#/definitions/text"
+        },
+        "basis": {
+          "$ref": "#/definitions/text"
+        },
+        "lean": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^KnotLab\\."
+          }
+        },
+        "action": {
+          "$ref": "#/definitions/text"
+        },
+        "references": {
+          "$ref": "https://knotlab.local/schema/sources/v1#/definitions/references"
+        },
+        "evidence": {
+          "$ref": "https://knotlab.local/schema/sources/v1#/definitions/evidence"
+        },
+        "workedExample": {
+          "$ref": "https://knotlab.local/schema/sources/v1#/definitions/example"
+        },
+        "exercises": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "https://knotlab.local/schema/sources/v1#/definitions/exercise"
+          }
+        },
+        "pitfall": {
+          "type": "string",
+          "minLength": 1
+        },
+        "objectives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/text"
+          }
+        },
+        "prerequisites": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/definitions/id"
+          }
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "title",
+              "kind",
+              "body"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/definitions/id"
+              },
+              "title": {
+                "$ref": "#/definitions/text"
+              },
+              "kind": {
+                "enum": [
+                  "explanation",
+                  "definition",
+                  "theorem",
+                  "proof",
+                  "example"
+                ]
+              },
+              "body": {
+                "$ref": "#/definitions/text"
+              },
+              "formula": {
+                "$ref": "#/definitions/text"
+              },
+              "lean": {
+                "type": "array",
+                "minItems": 0,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^KnotLab\\."
+                }
+              },
+              "references": {
+                "$ref": "https://knotlab.local/schema/sources/v1#/definitions/references"
+              },
+              "theoremId": {
+                "$ref": "#/definitions/id"
+              },
+              "proofStatus": {
+                "enum": [
+                  "complete",
+                  "conditional",
+                  "outline"
+                ]
+              },
+              "figures": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "$ref": "#/definitions/id"
+                }
+              }
+            }
+          }
+        },
+        "experiment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "peripheral",
+                "wirtinger",
+                "dehn",
+                "surgery-matrix"
+              ]
+            },
+            "p": {
+              "type": "integer",
+              "minimum": -1000000,
+              "maximum": 1000000
+            },
+            "q": {
+              "type": "integer",
+              "minimum": -1000000,
+              "maximum": 1000000
+            },
+            "preset": {
+              "enum": [
+                "unknot",
+                "trefoil",
+                "hopf",
+                "unlink"
+              ]
+            },
+            "framings": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "items": {
+                "type": "integer",
+                "minimum": -1000000,
+                "maximum": 1000000
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "lean": {
+                "maxItems": 0,
+                "type": "array"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "evidence",
+              "references"
+            ],
+            "properties": {
+              "evidence": {
+                "properties": {
+                  "kind": {
+                    "const": "literature"
+                  }
+                },
+                "type": "object"
+              },
+              "references": {
+                "minItems": 1,
+                "type": "array"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

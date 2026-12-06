@@ -1,0 +1,12 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 formal:prepare
+> node scripts/formalize.mjs prepare
+
+Current branch: HEAD
+Using cache (Azure) from origin: leanprover-community/mathlib4
+Attempting to download 2 file(s) from leanprover-community/mathlib4 cache
+Downloaded: 1 file(s) [attempted 1/2 = 50%, 22 KB/s]Downloaded: 2 file(s) [attempted 2/2 = 100%, 22 KB/s]
+Decompressing 1470 file(s)
+Unpacked in 34 ms
+Completed successfully!

@@ -1,0 +1,100 @@
+"""Idempotent Iteration-05 authored additions; earlier lessons/examples stay intact.
+Run before the audited registry export. This script never fabricates Lean evidence.
+"""
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def read(p):return json.loads((ROOT/p).read_text())
+def write(p,v):(ROOT/p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
+chapters=read('data/knowledge/curriculum.json');lessons={l['id']:l for c in chapters for l in c['lessons']}
+teaching=read('data/knowledge/teaching.json');review=read('data/knowledge/iteration-05/theorem-review.json');baseline=read('evidence/iteration-05/curriculum/baseline-theorems.json')
+
+def section(id,title,body,kind='explanation',**kw):return dict(id=id,title=title,kind=kind,body=body.replace(r'\n','\n'),**kw)
+def add_sections(id,items):
+ lesson=lessons[id];keys={s['id']:i for i,s in enumerate(lesson['sections'])}
+ for s in items:
+  if s['id'] in keys:lesson['sections'][keys[s['id']]]=s
+  else:lesson['sections'].append(s)
+def exercise(id,q,h,a):
+ items=lessons[id]['exercises'];e={'question':q,'hint':h,'answer':a}
+ for i,x in enumerate(items):
+  if x['question']==q:items[i]=e;return
+ items.append(e)
+def supplemental(r):
+ for i,x in enumerate(review['supplemental']):
+  if x['id']==r['id']:review['supplemental'][i]=r;return
+ review['supplemental'].append(r)
+
+# Keep the original mathematical statements. These two formerly outlined proofs
+# now explain the finite objects and every algebraic step, using existing lemmas.
+matching_steps=[
+ {'id':'matching-algebra-module','title':'把图的线性组合写成有限支撑函数','text':r'固定上下各有 $n$ 个端点的平面配对集合 $\mathcal P_n$，系数环取 $R=\mathbb Z[A,A^{-1}]$。一个线性组合是有限支撑函数 $x:\mathcal P_n\to R$；记 $[p]$ 为在 $p$ 处取值 $1$、其余处取值 $0$ 的函数。因而每个 $x$ 都有逐坐标相等的有限展开 $x=\sum_p x(p)[p]$。这一定义消除了“把不同图的系数相加”的歧义：只有同一个配对坐标才合并。正式库对任意交换环证明下述结论，本课的整数 Laurent 环是其特例。','lean':['KnotLab.MatchingAlgebra.coefficients_basis']},
+ {'id':'matching-algebra-gluing','title':'明确一个基底对产生的配对和圆环','text':r'把 $p$ 的下边与 $q$ 的上边按位置粘合。沿匹配边与接缝走，连通分支分成完全在内部闭合的圈，以及连接两个外露端点的路径。设内部圈数为 $c(p,q)$；外露路径给出配对 $p\circ q$。前置的垂直拼接定理保证它仍是无交错、无不动点的合法配对。定义这一对基底的输出为 $\delta^{c(p,q)}[p\circ q]$，其中 $\delta=-A^2-A^{-2}$。这一乘子来自每个脱离外边界的圆环各贡献一个 $\delta$，没有在此提前做最终闭包的单圆归一化。','basis':'seam-planarity'},
+ {'id':'matching-algebra-bilinear','title':'逐坐标定义双线性延拓并证明唯一','text':r'对任意有限和 $x,y$，定义 $x*y=\sum_{p\in\operatorname{supp}x}\sum_{q\in\operatorname{supp}y}x(p)y(q)\delta^{c(p,q)}[p\circ q]$。两重指标集有限，故结果仍是有限支撑函数。扩大求和集合只增加系数为零的项，因此该定义不依赖写法。固定右边并使用 $R$ 的分配律，就得到 $(x+x^{\prime})*y=x*y+x^{\prime}*y$ 及 $(a x)*y=a(x*y)$；固定左边同理。任何符合基底规则的双线性映射都必须在有限展开上给出同一个双重和，所以延拓唯一。','formula':r'(x*y)(r)=\sum_{\substack{p,q\\p\circ q=r}}x(p)y(q)\delta^{c(p,q)}','lean':['KnotLab.MatchingAlgebra.compose']},
+ {'id':'matching-algebra-single','title':'只留下非零的一个指标对','text':r'取 $x=a[p]$、$y=b[q]$。双重和中左指标不是 $p$ 或右指标不是 $q$ 时，至少有一个系数为零。唯一可能非零的一项是 $ab\delta^{c(p,q)}[p\circ q]$。即使这个环有零因子或 $\delta=0$，结论仍成立，因为只用了加法与乘法，没有除法。令 $a=b=1$ 即得所述基底乘法。形式证明先在有限支撑系数函数上应用这条单项计算，再通过系数映射的单射性得到代数元素相等。','formula':r'[p][q]=\delta^{c(p,q)}[p\circ q]','lean':['KnotLab.MatchingAlgebra.compose_single','KnotLab.MatchingAlgebra.basis_mul_basis']},
+ {'id':'matching-algebra-application','title':'回接平方是一个直接应用','text':r'对同一对相邻股的回接 $E$，两层粘合有一个内部圈，外露配对仍是 $E$。因此 $[E]^2=\delta[E]$；贯通层与任一配对拼接没有新增圈，故给乘法单位。结合律还要使用三层拼接的配对一致与累计圈数恒等式；它由独立的拼接结合律定理提供，不是由“系数相乘可结合”单独推出。','basis':'braid-turnback-square'}]
+weight_steps=[
+ {'id':'seam-bracket-open-components','title':'固定开放接线与两类连通分支','text':r'设两层配对粘合后得到有限接线图 $G$，外露端点集合为 $B\ne\varnothing$。接缝处为二度点；外露端点为一度点。记完全不含 $B$ 的连通分支数为 $m$。这些分支已是封闭圆环，后来添加的外部配对只能接在 $B$ 上，所以它们既不会彼此合并，也不会与其余分支合并。记其余闭包分支的数目为 $k$。'},
+ {'id':'seam-bracket-compression','title':'压缩路径给出可逆的连通关系对应','text':r'在 $B$ 上定义 $i\sim j$ 当且仅当它们在 $G$ 中连通。添加外部配对后，一条接线道路可逐段分解成 $G$ 内部道路和外部匹配边；把每段内部道路缩成一个 $\sim$ 关系，就得到 $B$ 上由 $\sim$ 和外部边生成的关系链。反过来，每个 $\sim$ 步骤都有一条实际内部道路可选，把这些道路与外部边连接即可恢复一条闭包道路。因此两个外露端点在完整闭包中连通，当且仅当在这个压缩关系中连通。每个非内部闭包分支都接触 $B$，故这个对应在连通分支层面既满射又单射。','basis':'seam-component-count'},
+ {'id':'seam-bracket-computed-matching','title':'把压缩关系换成实际计算出的平面配对','text':r'垂直拼接定理给出配对 $P$，并逐对证明 $i\sim j$ 等价于 $i=j$ 或 $P$ 把 $i$ 与 $j$ 配对。给 $P$ 接上同一个外部匹配后，生成的关系与上一步完全相同。所以 $k$ 正是该边界配对的闭包圈数，完整闭包圈数是 $m+k$。由于 $B$ 非空，选一个外露端点所在的闭包分支即知 $k\ge1$；这一步正是不能删掉非空边界假设的原因。','basis':'seam-planarity','lean':['KnotLab.Gluing.verticalMatching_represents']},
+ {'id':'seam-bracket-power','title':'只减去一次基准圆环并拆分乘方','text':r'按单圈值 $1$ 的规则，完整闭包权是 $\delta^{m+k-1}$。由 $k\ge1$，自然数减法满足 $m+k-1=m+(k-1)$，故幺半群乘方律给 $\delta^{m+k-1}=\delta^m\delta^{k-1}$。右边第一项记录先闭合的内部圈，第二项才是剩余边界闭包的归一化权。这只使用乘方律，既不要求 $\delta$ 可逆，也不把 $\delta=0$ 排除；正式库因此可在任意幺半群证明此结论。','formula':r'\delta^{m+k-1}=\delta^{m+(k-1)}=\delta^m\delta^{k-1}\qquad(k\ge1)','lean':['KnotLab.Gluing.verticalClosedWeight_eq']},
+ {'id':'seam-bracket-example','title':'检查回接两层的权','text':r'两股回接叠合得到一个内部圈；外露回接再作同列闭包有一个圈。此时 $m=k=1$，完整图共两圈，权为 $\delta^{2-1}=\delta$；分层计算则为 $\delta^1\delta^{1-1}=\delta$。若误把每层都归一化一次，就会少记内部的这个因子。'}]
+for id,steps in [('matching-algebra',matching_steps),('seam-bracket-weight',weight_steps)]:
+ teaching[id]['steps']=[{k:v for k,v in s.items() if k in ['title','text','formula','basis','references']} for s in steps]
+ teaching[id]['proofScope']='完整自然语言证明：对象、有限连通关系和代数运算逐步说明；正式结论与所列 Lean 定理同范围。'
+ rv=review['reviews'][id];rv.update(naturalComplete=True,leanCoverage='complete',proofSteps=steps,obligations=[])
+
+local=lessons['local-moves']
+local['body']='一次 Reidemeister 变换必须发生在一个小圆盘内：两幅图在盘外完全相同，盘边的端点与方向一致，盘内没有无关曲线。RI 增删卷曲；RII 增删局部可拉开的两个交叉；RIII 把一股移过另外两股的交叉。保留的闭辫工作台提供有实际 Lean 回执的受限 RII；自由绘图现在可在经过几何检查的空圆盘内插入 RI 卷曲，并消去当前保存见证的卷曲。任意拖点、自由图的一般 RII/RIII、完整环境同痕的形式化均不由这些按钮给出。'
+local['evidence']['scope']='经典 Reidemeister 完备性仍为文献证明路线。自由图 RI 提供数值几何检查、实际控制点和组合对应；已有 Lean 证明卷曲补偿的代数步骤，没有证明整段鼠标几何的可靠性。受限闭辫 RII 的旧实时证书继续保留。'
+add_sections('local-moves',[
+ section('iteration05-ri-empty-disk','在真实弧上选一块可检查的空圆盘',r'进入绘图工作台，先保证当前图闭合、交叉上下穿已确认；选择“RI 局部变换”，在一条实际线段附近点击。圆心取这条线段上的点，圆盘只允许截出该线段中间的一条直弧。两端控制点必须在盘外；任何无关线段、无关控制点或既有交叉进入圆盘，都使本次窗口不合法。\n\n半径不是装饰参数：放大它可能纳入另一条弧，缩小它也可能低于数值分辨率。界面应指出实际失败原因。只有窗口检查通过，才允许把所选直弧替换成完全位于该盘内的卷曲折线。检查先于多项式比较；两个结果恰好相等不能使一个坏窗口变合法。'),
+ section('iteration05-ri-object-witness','新控制点、交叉选择与盘外对应一起保存',r'合法插入会生成真实新控制点及一个新交叉，按所选正负号设置其上下穿；随后重新提取完整 Diagram，确认交叉数只增加 $1$、新符号为指定的 $\varepsilon\in\{1,-1\}$，其余交叉与方向、上下穿都能对应。两幅图沿盘边具有相同的两个有向端点，所以局部模型可接回原图。\n\n“消去本次卷曲”使用保存的插入见证，重新检查当前对象、盘内局部形状与盘外数据，再恢复原来的控制点及确认信息。它不是任意一个单交叉小环的通用识别器。编辑改变了见证所依赖的对象时，旧见证不能继续使用；撤销则恢复完整前一帧，不能只把显示的多项式改回去。'),
+ section('iteration05-ri-three-ledgers','一次操作核对三本账：几何、bracket 与 Jones',r'先记录旧图的 $w$、$\langle D\rangle$、$V(t)$ 和 $\Delta(t)$。插入正卷曲，预言新 writhe 为 $w+1$、新 bracket 为 $-A^3\langle D\rangle$；插入负卷曲则分别为 $w-1$ 与 $-A^{-3}\langle D\rangle$。真正重新计算两幅图后，检查 Jones 归一化及单结 Fox–Alexander 的规范值是否保持。\n\n这三本账各有用途：圆盘与端点检查支持此次局部几何操作；组合对应记录实际改变；精确多项式是独立的回归检查。Lean 中正负卷曲因子与归一化定理解释代数补偿，但不会把浮点圆盘检查自动变成拓扑形式化。',theoremId='curl-normalization')])
+exercise('local-moves','圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？','先判断局部变换的输入条件；再判断不变量相等的逻辑方向。','不能。需要满足安全间距的空圆盘与固定边界条件；边缘接触或无法可靠区分时应拒绝并调整圆盘。Jones 相等是计算结果，不能补足缺失的几何条件。')
+exercise('local-moves','在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？',r'分别写出 $\Delta w$ 与 bracket 乘子，再看两种规范不变量。',r'两次插入分别有 $\Delta w=1,-1$，bracket 乘子分别为 $-A^3,-A^{-3}$；Jones 及单结对称规范 Alexander 应保持。撤销应恢复原控制点、方向和上下穿，而不是另造一张“等价”图。')
+lessons['curl-correction']['evidence']['scope']='自然推导给出正负卷曲因子与 writhe 补偿；对应 Lean 在明确可逆参数下证明这些一般代数恒等式。自由绘图 RI 的圆盘检查与控制点操作另有实际算法见证，尚无完整几何 Lean 证明。'
+add_sections('curl-correction',[section('iteration05-curl-fox-check','同一 RI 图的 Fox 账本为什么仍须重算',r'无交叉圆的呈示是一个生成元、无关系，删掉唯一列后取空行列式 $1$。给这个圆添一个 RI 卷曲后，一个下穿仍只切出一个最大生成弧，三个局部角色重合：$o=u=v=x$。于是正负交叉的 Fox 行都化为 $(1-t^\varepsilon)+t^\varepsilon-1=0$；删去唯一行与列，余子式仍为空矩阵，规范 Alexander 仍为 $1$。\n\n对较复杂的单结，RI 会改变追踪标签、矩阵大小和可能的单位，因此不要复用旧矩阵。实际工作台对修改后的 Diagram 重建关系字与矩阵；若本机 Lean 检查器可用，新的 Fox 回执还须绑定这次输入。这个单圈算例只是一般路径中的一个可完整手算的边界例。',kind='example')])
+
+add_sections('fox-calculus',[section('iteration05-fox-word-certificate','把微分规则变成可执行核验的承诺',r'给出一个有符号关系字 $w=a_1\cdots a_m$，令第 $k$ 个字母之前的总指数为 $p_k$。若 $a_k=x_j$，本列贡献是 $t^{p_k}$；若 $a_k=x_j^{-1}$，贡献是 $-t^{p_k-1}$。把所有属于同一个生成元的贡献相加，才得到这一格导数。字母可以重复、前缀指数可以为负；空字的贡献列表和导数都为空和 $0$。\n\n浏览器提交的证书同时携带实际 Diagram、弧与关系字、逐项贡献、完整矩阵、规范删除的行列、原始行列式、单位和规范值。本机 Lean 可执行程序必须重新核对这些有限数据，不能把浏览器先前的“已验证”标签当证据。可靠性定理则把接受结果连接到 Mathlib 自由群上的交换化 Fox 导数。前者是一次实际执行，后者是关于所有被接受输入的数学命题。'),
+ section('iteration05-fox-counterfeit','一次拒绝实验比复制绿色标签更有信息',r'载入三叶并计算，先提交正确证书。另存导出的原数据，在副本中将一个贡献的系数 $1$ 改成 $2$，或者翻转一个关系字母的正负，再通过真实 CLI 或本机接口提交；检查器应拒绝。恢复原数据后可再次接受。\n\n随后移动一个控制点或切换交叉：旧回执应立即撤下，不能等到新计算结束后才清除；若旧请求较晚返回，也不能显示在新图上。普通静态站没有本机 Lean 接口时，应显示不可用；课程中的已编译定理与这次输入是否实际获得回执是两件事。')])
+add_sections('fox-alexander-matrix',[
+ section('iteration05-fox-certificate-boundary','第一版实时证书究竟证明到哪一步',r'现行实时证书限定最多 6 个交叉的一分支、已验证的非空图，并采用最后一个关系行与最后一个生成元列作为规范余子式；无交叉单圈保留一个生成元、零关系及空行列式 $1$。数学内核可以另算其他合法余子式作单位比较，但它们不是这一版 checker 的可选删除参数。\n\nLean 可靠性结论覆盖：被提交的有符号自由群关系字确实给出被提交的 Fox 矩阵；规范删末行列得到的矩阵值与所列余子式一致；原始 Laurent 值等于 Mathlib 的矩阵行列式；规范值由明确的 $\pm t^k$ 单位相乘得到。生成弧的可执行重新追踪、输入键检查、反演对称和在 $1$ 取值的检查是另外列明的执行条件。\n\n这个结论没有证明鼠标折线检测出的 Diagram 就是某个空间嵌入，也没有完成 Wirtinger 几何识别、无限循环覆盖和 Alexander 余子式的整条拓扑定理。因而回执应称为“当前 Fox 代数证书已接受”，并给出这些边界。'),
+ section('iteration05-fox-empty-minor','空矩阵与负指数都属于精确算法',r'行列式在整数 Laurent 环 $\Lambda=\mathbb Z[t,t^{-1}]$ 中求值。空矩阵行列式定义为 $1$；零行列式保持为零，不可为了得到规范单结多项式改写系数。第一版计算用有限精确加乘重建行列式，故不要求在 $\Lambda$ 中把任意非零元素当作可除元。负指数项、重复生成元导致的抵消、零主元和置换符号都应由同一数学定义处理。\n\n若一个提交的 $Q(t)$ 确实等于所选余子式行列式，但 $u(t)Q(t)$ 没有通过当前单结规范条件，证书依然应拒绝；不能只核对最后显示的多项式是否“像三叶结”。单位、删行列和输入键都是证书的一部分。')])
+exercise('fox-alexander-matrix','核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？','区分数学上可选的余子式与一个版本化证书格式固定的规范。','余子式定理允许合法删行列的单位比较，但这版证书规定删末行、末列。改变该字段违反输入合同，必须拒绝，不能把任意参数默默解释成另一个被证明的对象。若未来扩大格式，应同时扩大检查器和可靠性定理。')
+
+collins={'sourceId':'collins-seifert-2007','locator':'2013 更正本 §2.1，pp.3–5，Theorem 2.3、Lemma 2.6、Corollary 2.7；Definition 2.10','supports':'有向 Seifert 平滑、圈盘扭带、构造曲面的 Euler 特征与亏格；矩阵还需要基和正推离链接数。'}
+seifert_statement=r'设一个有效有向链环图按标准 Seifert 圈盘扭带构造得到可定向曲面 $F$。对一个连通块，若有 $s$ 个盘、$c$ 条带及 $b$ 条边界分支，则 $\chi(F)=s-c$；其亏格 $g$ 满足 $2g=2-b-s+c$。圈带关联图的循环秩为 $c-s+1=2g+b-1$。此 $g$ 是这一构造曲面的亏格。'
+seifert_steps=[
+ {'id':'seifert-circle-band-disks','title':'逐个盘开始计 Euler 特征','text':r'每个平滑圈张一张圆盘，圆盘可以取一个顶点、一个边界边和一个二维胞腔的有限胞腔结构，故 Euler 特征为 $1-1+1=1$。$s$ 个不交圆盘的胞腔数逐维相加，所以初始 Euler 特征为 $s$。这里的 $s$ 是实际有向平滑追踪得到的圈数，不能改用 Kauffman 某个随意的 A/B 状态圈数。'},
+ {'id':'seifert-circle-band-handles','title':'每接一条带恰好减去一','text':r'一条带拓扑上是矩形，Euler 特征为 $1$；它通过两条互不相交的闭区间接到已有边界，两条区间的 Euler 特征合计为 $2$。在与接合区间相容的有限胞腔细分下，粘合后的各维胞腔数等于两部分之和减去公共部分，因此 Euler 特征增加 $1-2=-1$。这个计数与带的正负扭转无关，也适用于两端接到同一盘或同一已连接块的情形。依次接 $c$ 条带，得到 $\chi(F)=s-c$。','formula':r'\chi(F)=s+\sum_{j=1}^{c}(1-2)=s-c'},
+ {'id':'seifert-circle-band-genus','title':'保留边界数才能从 Euler 特征读亏格','text':r'紧致连通可定向曲面的亏格为 $g$、边界数为 $b$ 时，标准带柄多边形的胞腔计数给 $\chi=2-2g-b$：闭合 genus-$g$ 标准型有一个顶点、$2g$ 条边和一个面；挖去每个开圆盘使 Euler 特征减少 $1$。代入上一步并移项即得 $2g=2-b-s+c$。对单结的连通曲面 $b=1$，于是 $g=(1-s+c)/2$。对多分支不能把 $b$ 强行设为 $1$，不连通时须逐块分别计算。','formula':r'2-2g-b=s-c\quad\Longrightarrow\quad g=\frac{2-b-s+c}{2}'},
+ {'id':'seifert-circle-band-cycle-rank','title':'图循环秩给出另一个组合核对','text':r'把每张盘记为一个顶点、每条带记为一条边，得到可能有自环与重边的连通关联图。取一棵生成树：它有 $s-1$ 条边；剩下 $c-(s-1)=c-s+1$ 条边各自与树中唯一的端点路径组成一个基本循环。它们线性无关，因为每个循环包含自己独有的一条非树边。任一整数循环减去这些基本循环的适当倍数后支撑在树上；从树的叶端开始，零边界条件迫使叶边系数为零，逐叶删除得到全部系数为零。因此它们构成整数循环空间的基，秩为 $c-s+1$。代入亏格公式得 $c-s+1=2g+b-1$。','formula':r'\operatorname{rank}H_1(\text{圈带图};\mathbb Z)=c-s+1=2g+b-1'},
+ {'id':'seifert-circle-band-boundary','title':'构造曲面的亏格没有自动成为纽结最小亏格','text':r'以上只计当前图产生的曲面。标准两股三叶图给 $s=2,c=3,b=1$，所以 $g=1$；一交叉卷曲平凡结给 $s=2,c=1,b=1$，所以 $g=0$。同样表示平凡结的两股词 $[1,-1,1]$ 可有 $s=2,c=3,b=1$，此构造曲面便有 $g=1$。这些数不矛盾：纽结亏格要在所有 Seifert 曲面中取最小值，当前算法没有执行这个全局最优化。'}]
+supplemental({'id':'seifert-circle-band-euler','name':'Seifert 圈带曲面的 Euler 特征与构造亏格','english':'Euler characteristic and genus of a Seifert circle-band surface','domain':'Seifert 构造与组合拓扑','statement':seifert_statement,'formula':r'\chi=s-c,\qquad 2g=2-b-s+c,\qquad \beta_1=c-s+1',
+ 'hypotheses':['图的方向、端口与交叉数据有效；有向平滑在每一交叉将入射端与相邻出射端配对。','已按标准 Seifert 方法得到紧致可定向的圈盘扭带曲面；公式逐个连通块使用。',r'$s,c,b$ 分别来自同一块的盘、带与原链环边界分支，$b\ge1$。'],
+ 'proofSteps':seifert_steps,'naturalComplete':True,'leanCoverage':'none','leanNames':[], 'dependencies':[],'learningPrerequisites':['smoothing','seifert-trefoil'],'references':[collins], 'lessonIds':['alex-unit'],'nodeIds':[],'obligations':['尚需形式化实际有向平滑与圈带关联、有限胞腔粘合的 Euler 计数及图循环基；现行 UI 计算不构成几何 Lean 证书。'],'example':r'三叶：$s=2,c=3,b=1$，构造亏格 $g=1$；同一个图的 Fox 规范值为 $t^{-1}-1+t$。循环基存在并不提供正推离链接数，因此不能由此直接显示通用 Seifert 矩阵。','origin':'iteration-05-course-claim'})
+add_sections('alex-unit',[
+ section('iteration05-seifert-oriented','先从实际方向生成 Seifert 圈',r'有向 Seifert 平滑与任意 bracket 状态有不同目的。在每个交叉保留两个入射端和两个出射端，将每个入射端接到相邻的出射端，选择那一组不相交且保持方向的局部连接。跨越盘外弧继续追踪，直到回到起点，就得到一条有向 Seifert 圈；重复直到每个半边恰好属于一圈，另计原有无交叉分支。\n\n上下穿交换会改变带的扭转符号，却不改变这里由方向决定的平滑。工作台显示的是当前 Diagram 真正生成的这些圈，点击交叉可定位对应带及其两端圈，而不是把三叶的两盘示意图套给任意输入。',references=[collins]),
+ section('iteration05-seifert-circle-band-theorem','圈、带、边界与构造曲面亏格',seifert_statement,kind='theorem',theoremId='seifert-circle-band-euler',proofStatus='complete',formula=r'\chi=s-c,\qquad g=\frac{2-b-s+c}{2}',references=[collins]),
+ *[section(s['id'],s['title'],s['text'],kind='proof',theoremId='seifert-circle-band-euler',proofStatus='complete',**({'formula':s['formula']} if 'formula' in s else {}),references=[collins] if i==0 else []) for i,s in enumerate(seifert_steps[:4])],
+ section('iteration05-seifert-current-experiment','在同一图上核对圈带、图循环基与 Fox',r'在自由绘图中确认当前图并打开 Seifert 面板。记录每条圈经过哪些弧，每条交叉带连接哪两圈，再按关联图的连通块分别核对 $s,c,b,\chi,g$。选择一棵生成森林后，非树边与树路径给出可检查的图基本循环。然后打开 Alexander 面板，比较同一输入的 Fox 关系与多项式。\n\n图循环基描述的是组合关联图；要变成 Seifert 矩阵，仍须指定曲面上的具体基环、方向、正推离以及每对环的链接数。当前未实现这些步骤，所以面板不输出通用矩阵。下方保留的固定三叶矩阵来自已核读的指定基；只能用它复算该固定例。',references=[collins]),
+ section('iteration05-seifert-genus-warning','用平凡结检验“构造亏格”与“最小亏格”的差别',seifert_steps[-1]['text'],kind='example',references=[collins])])
+exercise('alex-unit','某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。',r'先求 $s-c$，再使用边界数 $b=1$；图循环秩等于非树边数。',r'$\chi=3-4=-1$；$2g=2-1-3+4=2$，所以 $g=1$；循环秩 $4-3+1=2$。这给当前构造曲面的数据，没有证明它实现纽结的最小亏格。')
+exercise('alex-unit','为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？','矩阵条目定义为链接数；问一问输入里有没有能计算这些链接数的空间曲线。',r'还缺曲面内基环的实际嵌入、统一取向、正法向推离和两环链接数。抽象图循环只提供组合线性独立与生成的信息，不能凭一个邻接矩阵就声称得到 $S_{ij}=\operatorname{lk}(\alpha_i,\alpha_j^+)$。')
+
+# Update the three-depth guide without changing any lesson or navigation ID.
+studies=read('data/knowledge/course-study.json')
+for id,l in lessons.items():
+ st=studies['lessons'][id];st['completion']['sectionCount']=len(l['sections'])
+for id,target,goal in [('local-moves','iteration05-ri-empty-disk','先检查实际圆盘，再操作正负 RI，最后分别解释几何见证与多项式核对。'),('curl-correction','iteration05-curl-fox-check',r'在真实卷曲图上同时检查 $\Delta w$、bracket 乘子、Jones 补偿和 Fox 空余子式。'),('fox-calculus','iteration05-fox-word-certificate','从每个字母的前缀贡献进入实际 Fox 证书，理解接受、拒绝及输入失效。'),('fox-alexander-matrix','iteration05-fox-certificate-boundary','辨认实时证书的规范删行列、完整代数结论与尚缺的拓扑桥接。'),('alex-unit','iteration05-seifert-current-experiment','跟踪当前图的有向平滑圈、交叉带和图循环基；计算构造亏格并识别 Seifert 矩阵的缺口。')]:
+ st=studies['lessons'][id];st['experimentHref']='#draw';st['depths'][-1].update(targetSection=target,goal=goal)
+ if id=='alex-unit' and 'seifert-circle-band-euler' not in st['theoremIds']:st['theoremIds'].append('seifert-circle-band-euler')
+
+sources=read('data/knowledge/sources.json')
+for s in sources:
+ if s['id']=='collins-seifert-2007':
+  extra=' Iteration05 重新核读同一2013更正本 §2.1 pp.3–5（Theorem 2.3、Lemma 2.6、Corollary 2.7、Definition 2.10），支持有向平滑、圈盘扭带及构造曲面亏格；不据此声称任意输入的正推离和链接数已实现。'
+  if 'Iteration05 重新核读' not in s['readNote']:s['readNote']+=extra
+write('data/knowledge/curriculum.json',chapters);write('data/knowledge/teaching.json',teaching);write('data/knowledge/iteration-05/theorem-review.json',review);write('data/knowledge/course-study.json',studies);write('data/knowledge/sources.json',sources)
+print('Updated five existing lessons, two complete natural proofs, and one honest Seifert C theorem; all historical IDs retained.')

@@ -1,0 +1,98 @@
+[
+  {
+    "source": "evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+    "saved": "evidence/iteration-07/release/screenshots/motion-safe-before-confirmation.png",
+    "sha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+    "originalMtimeNs": 1796445544920985365
+  },
+  {
+    "source": "evidence/iteration-07/screenshots/motion-mobile-390.png",
+    "saved": "evidence/iteration-07/release/screenshots/motion-mobile-390.png",
+    "sha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+    "originalMtimeNs": 1796445564080773377
+  },
+  {
+    "source": "evidence/iteration-07/screenshots/motion-near-degenerate.png",
+    "saved": "evidence/iteration-07/release/screenshots/motion-near-degenerate.png",
+    "sha256": "2975f763c47969743e0fef31af2e5305d61bd73baf5c593ada5a7fe6a3416c7b",
+    "originalMtimeNs": 1796445556868853155
+  },
+  {
+    "source": "evidence/iteration-07/screenshots/projection-complete-evidence.png",
+    "saved": "evidence/iteration-07/release/screenshots/projection-complete-evidence.png",
+    "sha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+    "originalMtimeNs": 1796445560828809349
+  },
+  {
+    "source": "evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+    "saved": "evidence/iteration-07/release/screenshots/motion-intermediate-collision.png",
+    "sha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+    "originalMtimeNs": 1796445551156916359
+  },
+  {
+    "source": "evidence/iteration-07/screenshots/projection-mobile-390.png",
+    "saved": "evidence/iteration-07/release/screenshots/projection-mobile-390.png",
+    "sha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+    "originalMtimeNs": 1796445564648767094
+  },
+  {
+    "source": "evidence/iteration-07/firefox/fallback-and-real-jones.png",
+    "saved": "evidence/iteration-07/release/firefox/fallback-and-real-jones.png",
+    "sha256": "3fbc669b781be2c26df96908a2c4c5591c6b34ac39fcb95eb30d703579d4db6f",
+    "originalMtimeNs": 1796445753218663523
+  },
+  {
+    "source": "evidence/iteration-07/firefox/course-mobile-dark.png",
+    "saved": "evidence/iteration-07/release/firefox/course-mobile-dark.png",
+    "sha256": "8bb4ded15e8c58f6878c5c475383bbb94db0d164cbac0a38e3ff53653deddad9",
+    "originalMtimeNs": 1796445761402571772
+  },
+  {
+    "source": "evidence/iteration-07/firefox/runtime.json",
+    "saved": "evidence/iteration-07/release/firefox/runtime.json",
+    "sha256": "00a8270be4a364b26d8fa1e475bea9daec68b1f3d4746990a9f702325217ce10",
+    "originalMtimeNs": 1796445751922677968
+  },
+  {
+    "source": "evidence/iteration-07/firefox/evidence-mobile-dark.png",
+    "saved": "evidence/iteration-07/release/firefox/evidence-mobile-dark.png",
+    "sha256": "e3d0b524b265aa05160a20cda7b0fac2ecb09978263580f52c346c6b02910c5e",
+    "originalMtimeNs": 1796445762358560994
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/motion-safe-before-confirmation.png",
+    "sha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+    "originalMtimeNs": 1796446177221935345
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-mobile-390.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/motion-mobile-390.png",
+    "sha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+    "originalMtimeNs": 1796446195921728129
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-near-degenerate.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/motion-near-degenerate.png",
+    "sha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+    "originalMtimeNs": 1796446189069803781
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/projection-complete-evidence.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/projection-complete-evidence.png",
+    "sha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+    "originalMtimeNs": 1796446192805762464
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/motion-intermediate-collision.png",
+    "sha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+    "originalMtimeNs": 1796446183509865441
+  },
+  {
+    "source": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/evidence/iteration-07/screenshots/projection-mobile-390.png",
+    "saved": "evidence/iteration-07/independent-browser/screenshots/projection-mobile-390.png",
+    "sha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+    "originalMtimeNs": 1796446196557721062
+  }
+]

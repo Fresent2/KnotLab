@@ -1,0 +1,29 @@
+.proof-trace-definitions dl,.proof-contract dl{display:grid;gap:14px;margin:18px 0}
+.proof-trace-definitions dl>div,.proof-contract dl>div{display:grid;grid-template-columns:minmax(7em,1fr) minmax(0,4fr);gap:16px}
+.proof-contract dd,.proof-trace-definitions dd{margin:0;line-height:1.8;overflow-wrap:anywhere}
+.proof-contract dt,.proof-trace-definitions dt{font-weight:650;color:var(--muted)}
+.proof-contract{padding:22px 0;border-bottom:1px solid var(--border)}
+.proof-contract h3,.formal-dependency-graph h4{overflow-wrap:anywhere}
+.proof-contract pre{max-width:100%;overflow-x:auto;white-space:pre;font-size:12px}
+.proof-covered-steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.proof-covered-steps button{font-size:12px;text-align:left}
+.proof-demo-link{display:block;padding:14px 16px;border:1px solid var(--border-strong);border-radius:8px;font-weight:650}
+.proof-trace-definitions aside,.proof-further-gaps{padding:16px;border-left:3px solid var(--violet);background:var(--violet-wash);margin:18px 0}
+.proof-step-references{font-size:13px;margin:14px 0}
+.proof-step-references h4{font-size:13px;margin:0}
+.proof-step-references ul{padding-left:18px}
+.proof-step-references li{margin:8px 0;line-height:1.7;overflow-wrap:anywhere}
+.proof-step-references small{color:var(--muted)}
+.formal-dependency-graph{margin-top:20px;border:1px solid var(--border);padding:14px;border-radius:8px}
+.formal-dependency-graph summary{font-weight:650;cursor:pointer}
+.formal-library-filter{display:flex;align-items:center;gap:8px;font-size:13px}
+.formal-edge-list{list-style:none;padding:0;max-height:32rem;overflow:auto;border-top:1px solid var(--border)}
+.formal-edge-list li{font-size:12px;overflow-wrap:anywhere;padding:10px 4px;border-bottom:1px solid var(--border)}
+.formal-edge-list small{display:block;color:var(--muted);margin-top:5px}
+.formal-edge-kind{display:block;color:var(--violet);font-size:11px;font-weight:650;margin-bottom:5px}
+.proof-origin-return{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;border-bottom:1px solid var(--border);background:var(--panel);font-size:13px}
+.proof-origin-return span{color:var(--muted)}
+.proof-further-gaps li{padding:8px 0;overflow-wrap:anywhere}
+.proof-gap-status{font-size:12px;color:var(--muted)}
+.proof-one-sentence{font-size:18px;line-height:1.8;color:var(--ink);border-left:3px solid var(--violet);padding-left:16px}
+@media(max-width:600px){.proof-trace-definitions dl>div,.proof-contract dl>div{grid-template-columns:minmax(0,1fr);gap:5px}.proof-one-sentence{font-size:16px}.proof-contract{padding:15px 0}.proof-origin-return{padding:10px 12px}.proof-origin-return a{overflow-wrap:anywhere}.proof-contract pre{font-size:11px}}

@@ -1,0 +1,12 @@
+{
+  "observedAtUtc": "2026-12-05T07:13:07.094783+00:00",
+  "scope": "Owned textbook and reading tests only; no claim of full release gates",
+  "command": "npx vitest run tests/unit/textbook.test.ts tests/unit/textbook-iteration07.test.ts tests/unit/textbook-iteration08.test.ts tests/unit/reading-math.test.ts",
+  "exitCode": 0,
+  "testFilesPassed": 4,
+  "testsPassed": 27,
+  "testsSkipped": 0,
+  "durationReportedSeconds": 1.06,
+  "historicalEvidenceModified": false,
+  "humanParticipants": 0
+}

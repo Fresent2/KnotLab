@@ -1,0 +1,20 @@
+{
+  "verified_utc": "2026-12-03T15:51:25.944700+00:00",
+  "command": "npm run formal:verify",
+  "exit_code": 0,
+  "build_jobs": 2874,
+  "declarations": 227,
+  "theorems": 142,
+  "r2_cases": 8,
+  "smoothing_accepted": 9,
+  "smoothing_rejected": 12,
+  "sourceHash": "caa9e9a2921dfbdfac594f4ab7e26ba99c8644eb2c8c90812b2275adc7d0fe3a",
+  "source_hash_matches_input": true,
+  "axiom_allowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "all_declarations_within_allowlist": true,
+  "audit_json_equal_to_input": true
+}

@@ -1,0 +1,98 @@
+{
+  "timeUTC": "2026-12-05T04:12:30.723Z",
+  "kind": "independent-development-usability-review",
+  "browser": "159.0.8154.6",
+  "humanParticipants": 0,
+  "observations": [
+    {
+      "check": "actual download",
+      "filename": "KnotLab-projection-evidence.json",
+      "bytes": 27596,
+      "sha256": "a024e2d9d030d5139868dc9d72d89281d33fc3d6d6a0219b0dc1f729c366d3ad"
+    },
+    {
+      "check": "selected crossing data",
+      "firstCrossing": "c0:c0p1>c0p2|c0:c0p22>c0p23",
+      "overEdge": 1,
+      "underEdge": 22,
+      "totalPairs": 630
+    },
+    {
+      "check": "actual file chooser",
+      "inputLabel": "导入投影证据文件"
+    },
+    {
+      "check": "course round trip",
+      "readingPosition": 6481,
+      "restoredPosition": 6481,
+      "selectedPoint": 3,
+      "disclosureRestored": true,
+      "editedModelPreserved": true,
+      "evidenceSelectionPreserved": true
+    },
+    {
+      "check": "actual download",
+      "filename": "projection-evidence-ports.svg",
+      "bytes": 2758,
+      "sha256": "6130bcfe7ddbd2785f6320a865b576fe2f42b46beda9801c1f8eacbdb80817f1"
+    },
+    {
+      "check": "history after reading",
+      "undoRestoresOriginal": true,
+      "redoRestoresEdited": true
+    },
+    {
+      "check": "mobile exact fraction local scroll",
+      "theme": "light",
+      "viewport": 390,
+      "body": 390,
+      "width": 235,
+      "content": 235,
+      "offset": 0,
+      "foreground": "rgb(32, 34, 55)",
+      "panel": "rgb(255, 255, 255)"
+    },
+    {
+      "check": "mobile exact fraction local scroll",
+      "theme": "dark",
+      "viewport": 390,
+      "body": 390,
+      "width": 235,
+      "content": 235,
+      "offset": 0,
+      "foreground": "rgb(238, 238, 250)",
+      "panel": "rgb(32, 33, 49)"
+    },
+    {
+      "check": "mobile locate crossing",
+      "panelStillOpen": true
+    },
+    {
+      "check": "actual file chooser",
+      "inputLabel": "导入空间纽结文件"
+    },
+    {
+      "check": "actual download",
+      "filename": "KnotLab-spatial-knot.json",
+      "bytes": 5889,
+      "sha256": "332788c23a9c3871a52159c4f9977e3f3dd138a6041c009e6019df2718c4c557"
+    },
+    {
+      "check": "actual download",
+      "filename": "KnotLab-vertex-motion-witness.json",
+      "bytes": 3890,
+      "sha256": "4c4765190fcd4361aa2efb415574d24d42ca6c09ad58befb7e3e4bcf7fe27c31"
+    },
+    {
+      "check": "actual file chooser",
+      "inputLabel": "导入运动见证文件"
+    }
+  ],
+  "pageErrors": [],
+  "findings": [
+    "The light mobile exact fraction wraps at arbitrary digits instead of providing a local horizontal scroll area.",
+    "The dark mobile exact fraction wraps at arbitrary digits instead of providing a local horizontal scroll area.",
+    "The mobile locate-crossing button keeps the full evidence panel open over the space canvas."
+  ],
+  "passed": false
+}

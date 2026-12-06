@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "readAtUtc": "2026-12-05T06:56:32.396868+00:00",
+  "method": "真实检索原论文；下载副本在项目外临时缓存供OCR/逐页阅读。发布包只保留短摘录、精确定位、链接、哈希和原创解释，不附第三方全文或原图。",
+  "humanParticipants": 0,
+  "sources": [
+    {
+      "url": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+      "doi": "10.1090/S0002-9947-1928-1501429-1",
+      "publication": "Transactions of the American Mathematical Society 30(2), 275–306 (1928)",
+      "pages": [
+        {
+          "printed": "275",
+          "pdf": [
+            2
+          ],
+          "scope": "§1动机、平凡结与三叶值；未声称完整分类。"
+        },
+        {
+          "printed": "278–281",
+          "pdf": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "scope": "§3区域方程(3.3)–(3.4)、§4删区域列的单位歧义、(4.7)三叶矩阵与未编号不变性命题。"
+        }
+      ],
+      "quote": "The polynomial Δ(x) is a knot invariant.",
+      "quoteLocator": "印刷p281/PDF8，§4未编号命题",
+      "originalPdfSha256": "9eb93db052bc6d0e857f46de91186dd5d6579f8e338d7e700d3700360d8e562e",
+      "quoteWordCount": 7,
+      "sourceId": "alexander-invariants-1928"
+    },
+    {
+      "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+      "doi": "10.1090/S0273-0979-1985-15304-2",
+      "publication": "Bulletin of the American Mathematical Society (N.S.) 12(1), 103–111 (January 1985)",
+      "pages": [
+        {
+          "printed": "103–105",
+          "pdf": [
+            1,
+            2,
+            3
+          ],
+          "scope": "引言、辫表示与迹构造；Theorems1–3。"
+        },
+        {
+          "printed": "106–107",
+          "pdf": [
+            4,
+            5
+          ],
+          "scope": "Figure2原交叉标签、Theorem12原递推与Theorem15。项目t规范另外绑定1987 Theorem2.8。"
+        }
+      ],
+      "quote": "depends only on the isotopy class of the closed braid",
+      "quoteLocator": "印刷p105/PDF3，Theorem1短摘录",
+      "originalPdfSha256": "bcae6367fee9babd50989066ebe22af3ac776c26eba38061fdd5799390ff9408",
+      "quoteWordCount": 10,
+      "sourceId": "jones-original-1985"
+    },
+    {
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/kauffmanjones.pdf",
+      "doi": "10.1016/0040-9383(87)90009-7",
+      "publication": "Topology 26(3), 395–407 (1987)",
+      "pages": [
+        {
+          "printed": "395–400",
+          "pdf": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "§1动机；§2 Def2.1、Prop2.2、Lemmas2.3–2.4、Prop2.5、Thm2.6、Prop2.7、Thm2.8及Figure4三叶。"
+        }
+      ],
+      "quote": "The Jones polynomial is an ambient isotopy invariant of oriented knots and links.",
+      "quoteLocator": "印刷p399/PDF5，Jones定义段",
+      "originalPdfSha256": "dfbbafce008a5368967849b82609ccfa8eaa610db9b9ee3822dbb5da8e12aa77",
+      "quoteWordCount": 13,
+      "sourceId": "kauffman-state-models-1987"
+    },
+    {
+      "url": "https://homepages.math.uic.edu/~kauffman/Bracket.pdf",
+      "doi": "10.2307/2323625",
+      "publication": "American Mathematical Monthly 95(3), 195–242 (March 1988)",
+      "pages": [
+        {
+          "printed": "220–223",
+          "pdf": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "scope": "§V历史叙述、Conway/HOMFLY与Kauffman两条不同推广、原始和式L、F归一化与Jones精确代换。"
+        }
+      ],
+      "quote": "Both of the two-variable generalized polynomials have the Jones polynomial as a special case.",
+      "quoteLocator": "印刷p222/PDF29，最后一段",
+      "originalPdfSha256": "011c0b86b2f6f28f371f15692c1a8c28269102ca9816625822eac47a6d75d5f2",
+      "quoteWordCount": 14,
+      "sourceId": "kauffman-new-invariants-1988"
+    },
+    {
+      "url": "https://homepages.math.uic.edu/~kauffman/IRH.pdf",
+      "doi": "10.1090/S0002-9947-1990-0958895-7",
+      "publication": "Transactions of the American Mathematical Society 318(2), 417–471 (April 1990); received July13,1988",
+      "pages": [
+        {
+          "printed": "417–418",
+          "pdf": [
+            2,
+            3
+          ],
+          "scope": "摘要、规则与文章结构；收稿年不等于刊年。"
+        },
+        {
+          "printed": "420–423",
+          "pdf": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "scope": "Lemma2.1、Def2.2、Thm2.3、Def2.4、Prop2.5、Lemma2.6、Figure4圈因子和三叶。"
+        },
+        {
+          "printed": "429–432",
+          "pdf": [
+            14,
+            15,
+            16,
+            17
+          ],
+          "scope": "§III，Prop3.1与Prop3.2。"
+        },
+        {
+          "printed": "452–465",
+          "pdf": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "scope": "§VI定义与证明：Def6.4–6.5、Lemmas6.6–6.11，基点/开关归纳、卷曲与RII/RIII相容；OCR辅助逐段阅读，关键规则页另目视，不声称独立重建全部几何论证。"
+        },
+        {
+          "printed": "466",
+          "pdf": [
+            51
+          ],
+          "scope": "§VII Dubrovnik规则、Lickorish转换命题（原文省略证明）、双圆核对。"
+        }
+      ],
+      "quote": "The axioms of Definition 2.2 describe uniquely a well-defined Laurent polynomial invariant of regular isotopy",
+      "quoteLocator": "印刷p421/PDF6，Theorem2.3短摘录",
+      "originalPdfSha256": "010e66f628bf5c91ebca1b778bd3398983f4ae378ff0714d207d91c08e99ecbe",
+      "quoteWordCount": 15,
+      "sourceId": "kauffman-regular-isotopy-1990"
+    }
+  ],
+  "accessNotes": [
+    "AMS Jones原站PDF本次web open失败；已读现有ETH原排印稿镜像，不建立重复来源。",
+    "IRH、Monthly及Alexander为扫描PDF；使用OCR辅助并目视核查所引用的关键公式。",
+    "Monthly的作者网页目录标签曾写1987，但原期刊封面为1988；使用正式刊年。",
+    "Astérisque163–164(1988),137–219有一篇同名不同作品，本次不把它当作Monthly，也不新增该来源记录。"
+  ],
+  "observedErrata": [
+    {
+      "sourceId": "kauffman-regular-isotopy-1990",
+      "locator": "p422末段与p423 Figure4(1)",
+      "observation": "p422把双圆因子写成+(1)，p423明示−1。四图卷曲代数独立推出减1。",
+      "adopted": "delta=(a+a^-1)/z-1"
+    },
+    {
+      "sourceId": "kauffman-state-models-1987",
+      "locator": "p398",
+      "observation": "原文2.4是Lemma，不是Proposition；将现有引用定位中的残余称谓改正。"
+    }
+  ],
+  "supplementaryReading": [
+    {
+      "sourceId": "uzh-fox-calculus-2018",
+      "url": "https://user.math.uzh.ch/vorlesungen/mat723/fs19/web/1.Lecture%20notes/9.Fox%20calculus.pdf",
+      "readAtUtc": "2026-12-05T07:18:23.173784+00:00",
+      "method": "官方大学PDF经搜索工具直接打开，实际阅读提取正文；不是新来源作品。",
+      "locator": "PDF pp.1–3，Definitions4.4、4.9、Proposition4.6；PDF pp.8–9，Observation4.17",
+      "scope": "为当前关系字→Fox矩阵路径提供适当来源；没有据此把项目一般余子式定理D改成完整。"
+    }
+  ]
+}

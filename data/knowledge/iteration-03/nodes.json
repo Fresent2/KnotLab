@@ -1,0 +1,453 @@
+[
+  {
+    "id": "based-loops",
+    "name": "基点闭路、同伦与结的同痕",
+    "english": "Based loops, homotopy and isotopy",
+    "kind": "definition",
+    "topic": "代数拓扑预备",
+    "statement": "基本群用固定基点的连续闭路及端点固定同伦；结的同痕则要求每个中间圆仍为嵌入，二者不是同一个等价关系。",
+    "intuition": "先确定闭路允许经过哪些点，才能判断一条经线是否可缩；这也是研究补空间而非只研究绳子本身的起点。",
+    "formula": "\\pi_1(X,x_0)=\\Omega(X,x_0)/\\simeq",
+    "prerequisites": [],
+    "related": [
+      "van-kampen",
+      "knot-exterior"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "van-kampen",
+    "name": "van Kampen 粘合定理",
+    "english": "Seifert–van Kampen theorem",
+    "kind": "theorem",
+    "topic": "代数拓扑预备",
+    "statement": "若 X=U∪V，U、V、U∩V 道路连通且 U、V 为含共同基点的开集，则 π₁(X) 是两部分群的自由积对交集两像差异的正规闭包取商。",
+    "intuition": "边界上的同一条闭路从两边看必须相同；这个原则把拓扑粘合转为精确群关系。",
+    "formula": "\\pi_1(U\\cup V)\\cong(\\pi_1(U)*\\pi_1(V))/N",
+    "prerequisites": [
+      "based-loops"
+    ],
+    "related": [
+      "torus-boundary",
+      "wirtinger-presentation",
+      "surgery-group"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "abelianization-h-one",
+    "name": "第一同调与基本群的交换化",
+    "english": "First homology and abelianization",
+    "kind": "theorem",
+    "topic": "代数拓扑预备",
+    "statement": "对道路连通空间 X，把闭路看成奇异一维循环得到满射 π₁(X)→H₁(X;ℤ)，其核为交换子子群；因此 H₁(X;ℤ)≅π₁(X)ᵃᵇ。",
+    "intuition": "群关系在交换化后变成整数指数关系；这一过程保留环绕次数，却会丢失非交换的路径次序。",
+    "formula": "H_1(X;\\mathbb Z)\\cong\\pi_1(X)^{\\mathrm{ab}}",
+    "prerequisites": [
+      "based-loops"
+    ],
+    "related": [
+      "trefoil-abelianization",
+      "surgery-homology",
+      "linking-matrix"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "torus-boundary",
+    "name": "环面与实心环面的两个方向",
+    "english": "Torus boundary and solid torus",
+    "kind": "definition",
+    "topic": "代数拓扑预备",
+    "statement": "边界环面 T²=S¹×S¹ 有基本群与第一同调 ℤ²；进入 D²×S¹ 后，经线方向界定圆盘而变为零，纬向方向生成 ℤ。",
+    "intuition": "Dehn 填充的全部参数都记录在二维边界上；必须区别边界的两方向和内部只剩的一方向。",
+    "formula": "H_1(T^2)=\\mathbb Z^2\\longrightarrow H_1(D^2\\times S^1)=\\mathbb Z",
+    "prerequisites": [
+      "van-kampen"
+    ],
+    "related": [
+      "meridian-longitude",
+      "primitive-slope",
+      "dehn-filling"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "knot-exterior",
+    "name": "紧纽结外部与补空间",
+    "english": "Knot exterior and complement",
+    "kind": "definition",
+    "topic": "纽结群与外围结构",
+    "statement": "对 S³ 中的驯结 K，取闭管状邻域 N(K)≅S¹×D²，定义 E(K)=S³∖int N(K)。它是边界为 T² 的紧三维流形，并与 S³∖K 同伦等价。",
+    "intuition": "保留一个真正可粘合的边界环面，才能把研究补空间的群与 Dehn 填充接起来。",
+    "formula": "E(K)=S^3\\setminus\\operatorname{int}N(K),\\quad\\partial E(K)=T^2",
+    "prerequisites": [
+      "based-loops",
+      "torus-boundary"
+    ],
+    "related": [
+      "meridian-longitude",
+      "wirtinger-presentation",
+      "dehn-filling"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "meridian-longitude",
+    "name": "经线、首选纬线与外部同调",
+    "english": "Meridian and preferred longitude",
+    "kind": "proposition",
+    "topic": "纽结群与外围结构",
+    "statement": "S³ 中定向单结的外部 H₁=ℤ，由正经线 μ 生成；首选纬线 λ 是零链接的纬线，边界包含映射的核为 ℤ[λ]。",
+    "intuition": "边界的二维整数坐标进入外部后只保留经向坐标，正是单结手术同调只看分子 p 的原因。",
+    "formula": "i_*(a[\\mu]+b[\\lambda])=a[\\mu]",
+    "prerequisites": [
+      "knot-exterior",
+      "abelianization-h-one"
+    ],
+    "related": [
+      "primitive-slope",
+      "surgery-homology",
+      "seifert-matrix-check"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": null,
+    "experiment": "peripheral"
+  },
+  {
+    "id": "wirtinger-presentation",
+    "name": "从弧与交叉构造 Wirtinger 表示",
+    "english": "Wirtinger presentation",
+    "kind": "theorem",
+    "topic": "纽结群与外围结构",
+    "statement": "定向结图的每条最大下穿间弧给出一个经线生成元，每个交叉给出受方向约束的共轭关系；这些关系给出补空间基本群的表示。",
+    "intuition": "点击一条弧就定位一个群生成元，点击交叉就定位相应关系，让结图与代数表示可以双向核对。",
+    "formula": "g_{\\mathrm{out}}=g_{\\mathrm{over}}^{\\varepsilon}g_{\\mathrm{in}}g_{\\mathrm{over}}^{-\\varepsilon}",
+    "prerequisites": [
+      "van-kampen",
+      "knot-exterior",
+      "meridian-longitude"
+    ],
+    "related": [
+      "trefoil-group",
+      "trefoil-abelianization"
+    ],
+    "sources": [
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "trefoil-group",
+    "name": "三叶群表示的可逆消元",
+    "english": "Trefoil presentation elimination",
+    "kind": "proposition",
+    "topic": "纽结群与外围结构",
+    "statement": "在任意群中，代入 z=xyx⁻¹ 后，关系 x=yzy⁻¹ 等价于 xyx=yxy；该辫关系还推出 y=zxz⁻¹。因此指定三叶 Wirtinger 表示可消去 z。",
+    "intuition": "这里的 Lean 定理只证明一般群中的可逆代数变换；把原三条关系识别为纽结群仍使用 Wirtinger 的拓扑论证。",
+    "formula": "x=y(xyx^{-1})y^{-1}\\iff xyx=yxy",
+    "prerequisites": [
+      "wirtinger-presentation"
+    ],
+    "related": [
+      "trefoil-abelianization",
+      "surgery-group"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.trefoil_wirtinger_iff",
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "trefoil-abelianization",
+    "name": "三叶交换化的无限循环商",
+    "english": "Trefoil additive presentation quotient",
+    "kind": "theorem",
+    "topic": "纽结群与外围结构",
+    "statement": "整数群 ℤ² 对由 (1,−1) 生成的子群取商，与 ℤ 加法同构；总指数 (a,b)↦a+b 的核恰是该关系子群。",
+    "intuition": "这一步补足“所有经线都相等”之后仍需排除有限阶关系的证明，是三叶 H₁ 计算的完整代数核心。",
+    "formula": "\\mathbb Z^2/\\langle(1,-1)\\rangle\\cong\\mathbb Z",
+    "prerequisites": [
+      "abelianization-h-one",
+      "trefoil-group"
+    ],
+    "related": [
+      "surgery-homology"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://mathweb.ucsd.edu/~justin/Papers/knotes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.trefoilAbelianEquiv",
+    "experiment": "wirtinger"
+  },
+  {
+    "id": "primitive-slope",
+    "name": "本原斜率与 Bézout 补基",
+    "english": "Primitive slopes and integral basis completion",
+    "kind": "proposition",
+    "topic": "Dehn 手术",
+    "statement": "若整数 p、q 满足 gcd(|p|,|q|)=1，则存在整数 r、s 使 ps−qr=1；因此 (p,q) 可补成 ℤ² 的定向基。共同变号保持本原性。",
+    "intuition": "简单边界经线需要一个本原整数向量；补成整数基说明为什么它能成为环面粘合矩阵的一列。",
+    "formula": "\\gcd(|p|,|q|)=1\\Longrightarrow\\exists r,s\\in\\mathbb Z,\\ ps-qr=1",
+    "prerequisites": [
+      "torus-boundary",
+      "meridian-longitude"
+    ],
+    "related": [
+      "dehn-filling",
+      "surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.bezout_completion",
+    "experiment": "dehn"
+  },
+  {
+    "id": "dehn-filling",
+    "name": "Dehn 填充与有理手术",
+    "english": "Dehn filling and rational surgery",
+    "kind": "construction",
+    "topic": "Dehn 手术",
+    "statement": "向带环面边界的外部 E 粘入 D²×S¹，使新经线的像为本原斜率 pμ+qλ，得到 E(p/q)；用于纽结外部时即 p/q Dehn 手术。",
+    "intuition": "同一个外部配上不同被填平的边界曲线，会产生不同的闭三维流形。",
+    "formula": "M_{p/q}(K)=E(K)\\cup_\\varphi(D^2\\times S^1)",
+    "prerequisites": [
+      "knot-exterior",
+      "primitive-slope"
+    ],
+    "related": [
+      "surgery-group",
+      "surgery-homology",
+      "surgery-trace"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf"
+    ],
+    "lean": null,
+    "experiment": "dehn"
+  },
+  {
+    "id": "surgery-group",
+    "name": "填充群的正规商公式",
+    "english": "Fundamental group of a filling",
+    "kind": "theorem",
+    "topic": "Dehn 手术",
+    "statement": "设 G=π₁(E(K))，固定边界经纬线的像与基点路径。沿本原斜率 pμ+qλ 填充后，基本群为 G/⟪μᵖλᑫ⟫；不要求外围映射单射。",
+    "intuition": "新实心环面的经线界定圆盘；其核心通过另一条边界关系与原群元素识别，因此只剩一条正规关系。",
+    "formula": "\\pi_1(M_{p/q}(K))\\cong G/\\langle\\!\\langle\\mu^p\\lambda^q\\rangle\\!\\rangle",
+    "prerequisites": [
+      "van-kampen",
+      "dehn-filling",
+      "meridian-longitude"
+    ],
+    "related": [
+      "surgery-homology",
+      "trefoil-group"
+    ],
+    "sources": [
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf"
+    ],
+    "lean": null,
+    "experiment": "dehn"
+  },
+  {
+    "id": "surgery-homology",
+    "name": "单结手术同调的循环商",
+    "english": "Cyclic quotient in surgery homology",
+    "kind": "theorem",
+    "topic": "Dehn 手术",
+    "statement": "在已识别 H₁(E)=ℤ[μ] 且 [λ]=0 的前提下，填充关系为 p[μ]=0。其代数商 ℤ/pℤ 与 ZMod |p| 同构，p=0 时为 ℤ。",
+    "intuition": "先确认拓扑前提，再由精确整数商得到自由或有限循环群；q 在这个不变量中消失但仍影响手术斜率。",
+    "formula": "\\mathbb Z/p\\mathbb Z\\cong\\begin{cases}\\mathbb Z/|p|\\mathbb Z,&p\\ne0,\\\\\\mathbb Z,&p=0.\\end{cases}",
+    "prerequisites": [
+      "meridian-longitude",
+      "abelianization-h-one",
+      "surgery-group"
+    ],
+    "related": [
+      "linking-matrix",
+      "primitive-slope"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html"
+    ],
+    "lean": "KnotLab.Surgery.fillingQuotientEquiv",
+    "experiment": "dehn"
+  },
+  {
+    "id": "linking-matrix",
+    "name": "整数标架链接矩阵与边界同调",
+    "english": "Integral linking matrix and boundary homology",
+    "kind": "theorem",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 S³ 中的整数标架链环 L，矩阵的对角为标架、非对角为两两链接数；手术边界的 H₁ 是该整数矩阵的余核 ℤⁿ/Aℤⁿ。",
+    "intuition": "每一次填充都贡献一条经线的线性关系；多条分支的纬线相互链接，产生非对角条目。",
+    "formula": "A_{ii}=f_i,\\quad A_{ij}=\\operatorname{lk}(K_i,K_j),\\quad H_1(M_L)=\\operatorname{coker}A",
+    "prerequisites": [
+      "meridian-longitude",
+      "surgery-homology"
+    ],
+    "related": [
+      "smith-normal-form",
+      "hopf-surgery-homology",
+      "surgery-trace"
+    ],
+    "sources": [
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "smith-normal-form",
+    "name": "Smith 标准形与自由、挠部分",
+    "english": "Smith normal form and cokernel",
+    "kind": "algorithm",
+    "topic": "Kirby 与四维入门",
+    "statement": "整数可逆 U、V 若满足 UAV=D=diag(d₁,…,dᵣ,0,…)，dᵢ>0 且逐项整除，则 coker A≅ℤⁿ⁻ʳ⊕⊕ℤ/dᵢ；不能仅由 det A 得到全部结构。",
+    "intuition": "可逆整数行列变换分别更换目标基和关系基，既显示自由部分，也显示有限循环因子。",
+    "formula": "UAV=D,\\qquad\\operatorname{coker}A\\cong\\mathbb Z^{n-r}\\oplus\\bigoplus_i\\mathbb Z/d_i",
+    "prerequisites": [
+      "abelianization-h-one",
+      "linking-matrix"
+    ],
+    "related": [
+      "hopf-surgery-homology",
+      "singular-surgery-homology"
+    ],
+    "sources": [
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "hopf-surgery-homology",
+    "name": "Hopf 标架 (2,2) 的完整余核证明",
+    "english": "Framed Hopf cokernel is Z/3",
+    "kind": "example",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 A=[[2,1],[1,2]]，存在行列式为 1 的整数 U、V 使 UAV=diag(1,3)；其列像商群 ℤ²/im A 与 ℤ/3 同构。",
+    "intuition": "本例既显示整数 Smith 变换，也构造完整加法商群同构，是三维手术第一同调的可核对代数案例。",
+    "formula": "\\mathbb Z^2/\\operatorname{im}\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}\\cong\\mathbb Z/3",
+    "prerequisites": [
+      "linking-matrix",
+      "smith-normal-form"
+    ],
+    "related": [
+      "singular-surgery-homology",
+      "handle-slide"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": "KnotLab.Surgery.hopfCokernelEquiv",
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "singular-surgery-homology",
+    "name": "奇异 Hopf 矩阵仍留下无限循环群",
+    "english": "Singular Hopf cokernel is Z",
+    "kind": "example",
+    "topic": "Kirby 与四维入门",
+    "statement": "A=[[1,1],[1,1]] 的像为对角子群 {(n,n)}；差坐标 (a,b)↦a−b 的核正是该像，故 ℤ²/im A≅ℤ。",
+    "intuition": "零行列式不是计算失败；它告诉我们至少有一个自由方向，Smith 形把这个方向准确保留下来。",
+    "formula": "\\operatorname{coker}\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix}\\cong\\mathbb Z",
+    "prerequisites": [
+      "linking-matrix",
+      "smith-normal-form"
+    ],
+    "related": [
+      "hopf-surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form"
+    ],
+    "lean": "KnotLab.Surgery.singularHopfCokernelEquiv",
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "surgery-trace",
+    "name": "二柄附加与交叉形式",
+    "english": "Two-handle trace and intersection form",
+    "kind": "theorem",
+    "topic": "Kirby 与四维入门",
+    "statement": "从 B⁴ 沿 n 分支整数标架链环附加二柄得到 $W_L$，其边界为手术流形 $M_L$，$H_2(W_L)$=ℤⁿ，在自然核心曲面基下交叉形式矩阵为链接矩阵 A。",
+    "intuition": "同一张带整数的链环图，同时描述一个三维边界与一个四维二柄体；这解释了 Kirby 图的双重角色。",
+    "formula": "\\partial W_L=M_L,\\qquad Q_{W_L}=A",
+    "prerequisites": [
+      "linking-matrix",
+      "dehn-filling"
+    ],
+    "related": [
+      "handle-slide"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+      "https://people.dm.unipi.it/martelli/Geometric_topology.pdf"
+    ],
+    "lean": null,
+    "experiment": "surgery-matrix"
+  },
+  {
+    "id": "handle-slide",
+    "name": "受限柄滑动的矩阵合同",
+    "english": "Algebraic congruence for a handle slide",
+    "kind": "proposition",
+    "topic": "Kirby 与四维入门",
+    "statement": "对 A=[[a,b],[b,c]] 与 P=[[1,k],[0,1]]，整数矩阵恒等式 PᵀAP=[[a,ak+b],[ak+b,ak²+2bk+c]] 成立，且 P 的逆为把 k 改为 −k。",
+    "intuition": "这个精确恒等式描述 e₂↦ke₁+e₂ 的基变换；几何柄滑动若合法，会产生相应代数效果。",
+    "formula": "P^TAP=\\begin{pmatrix}a&ak+b\\\\ak+b&ak^2+2bk+c\\end{pmatrix}",
+    "prerequisites": [
+      "linking-matrix",
+      "surgery-trace"
+    ],
+    "related": [
+      "hopf-surgery-homology"
+    ],
+    "sources": [
+      "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf"
+    ],
+    "lean": "KnotLab.Surgery.slide_congruence",
+    "experiment": "surgery-matrix"
+  }
+]

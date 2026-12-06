@@ -1,0 +1,96 @@
+{
+  "timeUTC": "2026-12-05T04:04:59.478Z",
+  "kind": "development-review",
+  "browser": "159.0.8154.6",
+  "figures": [
+    {
+      "sheet": "figures-1.png",
+      "bounds": [
+        {
+          "id": "motion-swept-safe-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "motion-intermediate-collision-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "motion-boundary-uncertain-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "projection-evidence-ports-title",
+          "outOfBounds": []
+        }
+      ]
+    },
+    {
+      "sheet": "figures-2.png",
+      "bounds": [
+        {
+          "id": "projection-pair-completeness-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "meridian-handle-change-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "lifted-cell-boundary-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "fox-prefix-lift-title",
+          "outOfBounds": []
+        }
+      ]
+    },
+    {
+      "sheet": "figures-3.png",
+      "bounds": [
+        {
+          "id": "alexander-kernel-basis-title",
+          "outOfBounds": []
+        },
+        {
+          "id": "seifert-normal-push-off-title",
+          "outOfBounds": []
+        }
+      ]
+    }
+  ],
+  "readings": [
+    {
+      "course": "local-moves",
+      "theme": "light",
+      "width": 1440,
+      "katexErrors": 0,
+      "body": 1440,
+      "viewport": 1440
+    },
+    {
+      "course": "diagram-wirtinger",
+      "theme": "light",
+      "width": 1440,
+      "katexErrors": 0,
+      "body": 1440,
+      "viewport": 1440
+    },
+    {
+      "course": "alexander-module",
+      "theme": "light",
+      "width": 1440,
+      "katexErrors": 0,
+      "body": 1440,
+      "viewport": 1440
+    },
+    {
+      "course": "fox-calculus",
+      "theme": "dark",
+      "width": 390,
+      "katexErrors": 0,
+      "body": 390,
+      "viewport": 390
+    }
+  ]
+}

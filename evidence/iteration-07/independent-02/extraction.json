@@ -1,0 +1,13 @@
+{
+  "archive": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-07-candidate-02.zip",
+  "archiveSha256": "189adb5f3b6fdbe135007d30d46f4e1e59349bce8ba72dae0cf8138110ea0d32",
+  "target": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02",
+  "startedUtc": "2026-12-05T04:55:52.765186+00:00",
+  "archiveSafetyVerifiedBeforeExtraction": true,
+  "endedUtc": "2026-12-05T04:55:53.707997+00:00",
+  "seconds": 0.943,
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+  "nodeModulesAbsent": true,
+  "projectLakeBuildAbsent": true,
+  "packagesAbsent": true
+}

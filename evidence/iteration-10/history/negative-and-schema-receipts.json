@@ -1,0 +1,38 @@
+{
+  "schema": {
+    "command": [
+      "node",
+      "scripts/validate-knot-history.mjs"
+    ],
+    "recordedUtc": "2026-12-06T06:11:35.432869+00:00",
+    "exitCode": 0
+  },
+  "intentionalNegativeCases": [
+    {
+      "case": "missing-crossing",
+      "command": [
+        "python3",
+        "scripts/check-knot-history-figures.py"
+      ],
+      "isolatedTemporaryCopy": true,
+      "recordedUtc": "2026-12-06T06:11:35.344919+00:00",
+      "exitCode": 1,
+      "expectedRejection": true,
+      "rejected": true,
+      "log": "evidence/iteration-10/history/intentional-missing-crossing.log"
+    },
+    {
+      "case": "altered-state-coefficient",
+      "command": [
+        "python3",
+        "scripts/check-knot-history-figures.py"
+      ],
+      "isolatedTemporaryCopy": true,
+      "recordedUtc": "2026-12-06T06:11:35.402077+00:00",
+      "exitCode": 1,
+      "expectedRejection": true,
+      "rejected": true,
+      "log": "evidence/iteration-10/history/intentional-altered-state-coefficient.log"
+    }
+  ]
+}

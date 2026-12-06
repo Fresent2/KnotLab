@@ -1,0 +1,59 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 <PROJECT_ROOT>
+
+ ❯ tests/unit/learning-paths.test.ts (8 tests | 2 failed) 233ms
+   ❯ six-stage course contracts and actual case ledgers (8)
+     × uses canonical theorem records and actually read source-to-section mappings 27ms
+     × the trefoil text, current algorithm and formal fixed example use the same actual minor 7ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/learning-paths.test.ts > six-stage course contracts and actual case ledgers > uses canonical theorem records and actually read source-to-section mappings
+AssertionError: alex-unit/seifert-circle-band-handles: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/unit/learning-paths.test.ts:106:101
+    104|       for (const id of [...map.definitionSections, ...map.theoremSecti…
+    105|         const section = lesson.sections!.find(s => s.id === id)!;
+    106|         expect(section.references?.some(r => r.sourceId === map.source…
+       |                                                                                                     ^
+    107|       }
+    108|       for (const title of map.workedExampleSteps) expect(lesson.worked…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/learning-paths.test.ts > six-stage course contracts and actual case ledgers > the trefoil text, current algorithm and formal fixed example use the same actual minor
+AssertionError: expected '删除实际矩阵的第三行和第三列，$Q=\begin{pmatrix}-1&t…' to contain 'Q=[[-1,t],[1−t,−1]]'
+
+Expected: "Q=[[-1,t],[1−t,−1]]"
+Received: "删除实际矩阵的第三行和第三列，$Q=\begin{pmatrix}-1&t\\1-t&-1\end{pmatrix}$。按$ad-bc$得到$1-t(1-t)=1-t+t^{2}$。最低指数0、最高指数2，中心为1；乘$t^{-1}$得到$t^{-1}-1+t$，已经在1处取值1。反演交换两个端项、中项不动，所以规范条件逐项成立。每次变化只乘单位，没有更改原始系数。统一实例trefoil-fox-cofactor及其Lean代码核对的就是这一个实际$2\times 2$矩阵。"
+
+ ❯ tests/unit/learning-paths.test.ts:143:26
+    141|     expect(trefoil.fox.raw).toEqual([[0, '1'], [1, '-1'], [2, '1']]);
+    142|     const section = byLesson.get('fox-alexander-matrix')!.sections!.fi…
+    143|     expect(section.body).toContain('Q=[[-1,t],[1−t,−1]]');
+       |                          ^
+    144|     expect(section.theoremId).toBe('trefoil-fox-cofactor');
+    145|     const source = readFileSync(new URL('../../formalization/KnotLab/F…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 17 passed (18)
+      Tests  2 failed | 270 passed (272)
+   Start at  22:32:32
+   Duration  3.48s (tests 60%, transform 22%, import 17%, worker 1%)
+
+    Isolate  18 workers spawned · ~343ms startup each (spawn + environment, per file)
+             at least ~429ms faster with isolate: false — reuses workers across files instead of one per file
+

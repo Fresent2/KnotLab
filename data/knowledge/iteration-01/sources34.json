@@ -1,0 +1,456 @@
+[
+  {
+    "id": "jones-original-1985",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "A Polynomial Invariant for Knots via von Neumann Algebras",
+    "year": 1985,
+    "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/files/Jones_original_1985.pdf",
+    "readStatus": "read",
+    "locators": [
+      "pp. 103–105, Theorems 1–3",
+      "p. 107, Theorem 15"
+    ],
+    "supports": [
+      "Jones 的经典不变性、链环指数奇偶与镜像变量反演",
+      "V_L(1)=(-2)^(分支数-1)的检查值"
+    ],
+    "lessonIds": [
+      "jones-variable",
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读大学公开镜像 pp.103–105 的定义及定理1–3，另核对p.107定理15；原文猜想4是历史猜想，不能当作现行定理。AMS原站本次无法抓取，使用ETH相同作品镜像，不重复计数.",
+    "doi": "10.1090/S0273-0979-1985-15304-2"
+  },
+  {
+    "id": "jones-hecke-1987",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "Hecke Algebra Representations of Braid Groups and Link Polynomials",
+    "year": 1987,
+    "url": "https://ymsc.tsinghua.edu.cn/__local/3/3F/62/1293A0A1D1BE2BC710A48385251_F41A5764_34E7A6.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§5, Theorem 5.1, pp. 343–344",
+      "§6, Definition 6.1 and Proposition 6.2, p. 348"
+    ],
+    "supports": [
+      "辫代数构造需要满足闭包条件的特定迹与归一化，不能用任意矩阵的普通迹替代"
+    ],
+    "lessonIds": [
+      "jones-normalize",
+      "cut-braid"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读Ocneanu迹的三个性质、归纳证明开头和链接不变量定义；只用于解释算法选择边界，不声称本项目实现Hecke迹算法。",
+    "doi": "10.2307/1971403"
+  },
+  {
+    "id": "jones-survey-2005",
+    "authors": [
+      "Vaughan F. R. Jones"
+    ],
+    "title": "The Jones Polynomial",
+    "year": 2005,
+    "url": "https://math.berkeley.edu/~vfr/jones.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 1–4",
+      "§2, pp. 5–6"
+    ],
+    "supports": [
+      "三叶结和八字结的Jones值",
+      "bracket、writhe校正、镜像关系与辫表示背景"
+    ],
+    "lessonIds": [
+      "jones-normalize",
+      "jones-variable"
+    ],
+    "nodeIds": [
+      "jones-term-trace"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读2005-08-18作者稿§1及§2 pp.5–6，实际渲染查看pp.1–6；最终三叶和八字t式作比较。bracket的单圈基准、A变量与交叉画法须依本项目conventions.md固定，中间A式不从本稿直接抄入；不把稿中2005年的开放问题描述当作2026年最新结论。"
+  },
+  {
+    "id": "bnv-polynomial-time-2019",
+    "authors": [
+      "Dror Bar-Natan",
+      "Roland van der Veen"
+    ],
+    "title": "A Polynomial Time Knot Polynomial",
+    "year": 2019,
+    "url": "https://arxiv.org/pdf/1708.04853",
+    "readStatus": "read",
+    "locators": [
+      "arXiv v3 (18 March 2018), §4.2, pp. 8–9"
+    ],
+    "supports": [
+      "未约化Burau正块[[1-t,t],[1,0]]",
+      "I-B删第一行第一列的Alexander余子式公式及单位歧义"
+    ],
+    "lessonIds": [
+      "generator-block",
+      "row-column",
+      "burau-product",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "burau-inverse-block",
+      "alexander-fixed-vector",
+      "alexander-unit-normalization"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§4.2中生成元矩阵、det₁(I−βₜ(b))及Theorem4。题录年取Proc. AMS147(2019),377–397；本次实际读取arXiv v3 2018，不把2017首次预印本年混成发表年。",
+    "doi": "10.1090/proc/14166"
+  },
+  {
+    "id": "birman-brendle-braids-2005",
+    "authors": [
+      "Joan S. Birman",
+      "Tara E. Brendle"
+    ],
+    "title": "Braids: A Survey",
+    "year": 2005,
+    "url": "https://arxiv.org/pdf/math/0409205",
+    "readStatus": "read",
+    "locators": [
+      "§1.1–1.2, pp. 3–5",
+      "§2.1, pp. 12–13",
+      "§4.2, pp. 46–47"
+    ],
+    "supports": [
+      "闭辫、辫乘积与闭包",
+      "未约化/约化Burau须区分；约化行列式附有分母因子"
+    ],
+    "lessonIds": [
+      "cut-braid",
+      "generator-block",
+      "burau-product",
+      "alex-minor"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读作者提交v2的闭辫段和§4.2公式(15)。前两章代理也核读§1.1/§2.1；同一作品在来源总表只计一次。",
+    "doi": "10.1016/B978-044451452-3/50003-4"
+  },
+  {
+    "id": "morton-alexander-1998",
+    "authors": [
+      "H. R. Morton"
+    ],
+    "title": "The Multivariable Alexander Polynomial for a Closed Braid",
+    "year": 1998,
+    "url": "https://arxiv.org/pdf/math/9803138",
+    "readStatus": "read",
+    "locators": [
+      "§1, p. 1",
+      "§2 and §2.1, pp. 2–3, Theorem 1"
+    ],
+    "supports": [
+      "约化Burau的闭包公式含(1-t)/(1-t^n)",
+      "多变量需给各分支记录颜色变量，单变量计算不自动提供完整多变量信息"
+    ],
+    "lessonIds": [
+      "alex-minor"
+    ],
+    "nodeIds": [
+      "alexander-fixed-vector"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读1998作者预印本，特别区分带辫轴的链接与单独闭辫、约化矩阵与项目未约化矩阵。未把约化公式的分母套入项目主余子式。"
+  },
+  {
+    "id": "rolfsen-braids-2010",
+    "authors": [
+      "Dale Rolfsen"
+    ],
+    "title": "Tutorial on the Braid Groups",
+    "year": 2010,
+    "url": "https://arxiv.org/pdf/1010.4051",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 4–6",
+      "The Burau representation, pp. 20–21, Exercise 3.11"
+    ],
+    "supports": [
+      "Burau矩阵由穿孔圆盘覆盖的同调作用得到",
+      "同一块可按行向量右乘解释；交叉约定必须固定"
+    ],
+    "lessonIds": [
+      "cut-braid",
+      "generator-block",
+      "row-column",
+      "burau-product"
+    ],
+    "nodeIds": [
+      "burau-inverse-block"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读作者预印本2010（讲授于2007）pp.20–21的覆盖同调解释、公式和练习3.11；仅将这些内容作为几何来源和块公式依据。"
+  },
+  {
+    "id": "collins-seifert-2007",
+    "authors": [
+      "Julia Collins"
+    ],
+    "title": "An Algorithm for Computing the Seifert Matrix of a Link from a Braid Representation",
+    "year": 2007,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/julia/SeifertMatrix.pdf",
+    "readStatus": "read",
+    "locators": [
+      "2013-07-30 corrected version, §2.1, pp. 3–5",
+      "§2.2, pp. 6–7",
+      "§3.1–3.3, pp. 8–11"
+    ],
+    "supports": [
+      "Seifert曲面、正推离和链接数矩阵",
+      "从三叶辫[1,1,1]得到两个基环和S=[[-1,0],[1,-1]]",
+      "det(S-tSᵀ)与单变量Alexander单位类"
+    ],
+    "lessonIds": [
+      "oriented-sign",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "crossing-sign-reversal",
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读2007稿的2013更正本，按§3.2正交叉对给对角−1、§3.3共享正交叉给s12=0,s21=1，独立手推三叶矩阵；记录的是矩阵取值推导，不将示意曲面图单独当作链接数证明。"
+  },
+  {
+    "id": "akveld-eth-2019",
+    "authors": [
+      "Meike Akveld",
+      "Tommaso Goldhirsch"
+    ],
+    "title": "Introduction to Knot Theory, Spring 2019 — Lecture Summaries and Exercises",
+    "year": 2019,
+    "url": "https://metaphor.ethz.ch/x/2019/fs/401-3574-61L/",
+    "readStatus": "read",
+    "locators": [
+      "Weeks 5–6: Jones polynomial",
+      "Weeks 12–14: Seifert matrices and Alexander",
+      "Example_Seifertmatrix.pdf p. 1",
+      "Knot_Examples.pdf pp. 1–3"
+    ],
+    "supports": [
+      "由bracket到Jones再到镜像比较的教学顺序",
+      "用Seifert矩阵核对Alexander，比较不变量相同与不同的例子"
+    ],
+    "lessonIds": [
+      "curl-correction",
+      "mirror-jones"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读课程各周说明，并将Seifert矩阵示例及Knot_Examples三页PDF本地渲染查看：例页展示非平凡结的Alexander为1、相同Jones却不同Alexander，以及两种多项式都相同仍不同结的边界。全部课程材料作为一份作品，不把每页单独增加作品数。"
+  },
+  {
+    "id": "watson-ubc-2023",
+    "authors": [
+      "Liam Watson"
+    ],
+    "title": "Math 309: Topics in Geometry — Introduction to Knot Theory (Winter 2023)",
+    "year": 2023,
+    "url": "https://personal.math.ubc.ca/~liam/Courses/2022/Math309/",
+    "readStatus": "read",
+    "locators": [
+      "Lectures 17–20",
+      "Lectures 27–30",
+      "Assignment 4, problems 1–2",
+      "Assignment 6, problems 1–3"
+    ],
+    "supports": [
+      "正负卷曲校正和三叶镜像的计算任务",
+      "Seifert曲面到矩阵的次序，分裂链环Alexander为零"
+    ],
+    "lessonIds": [
+      "writhe-sum",
+      "mirror-jones",
+      "alex-unit"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "页面明确Winter2023，虽然URL含2022。核读课程讲述及Assignment4/6，习题采用原创变式，不转录原题图片；同课程合并计数。"
+  },
+  {
+    "id": "gardner-seifert-notes",
+    "authors": [
+      "Robert (Bob) Gardner"
+    ],
+    "title": "Introduction to Knot Theory Class Notes — Sections 6.1 and 6.2 (after Livingston)",
+    "year": 2021,
+    "url": "https://faculty.etsu.edu/gardnerr/Knot-Theory/Notes-Livingston.htm",
+    "readStatus": "read",
+    "locators": [
+      "§6.1, pp. 3–4: positive push-off and matrix",
+      "§6.2, Theorem 6.2.1 and Corollaries 6.2.2, 6.2.4, pp. 1, 5"
+    ],
+    "supports": [
+      "Seifert矩阵定义依赖曲面、基和正法向",
+      "det(V-tVᵀ)给Alexander单位类，S等价导致±t^k歧义"
+    ],
+    "lessonIds": [
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization",
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读两份同一课程PDF；§6.2页末修订日期为2021-04-11。讲义明确完整几何定理不在该节证明，本项目同样区分经典输入与本节完成的行列式核算。"
+  },
+  {
+    "id": "sage-knots-reference",
+    "authors": [
+      "SageMath developers",
+      "Miguel Angel Marco Buzunariz",
+      "Amit Jamadagni",
+      "Sebastian Oehms"
+    ],
+    "title": "SageMath Reference Manual: Links — Knot Theory",
+    "year": null,
+    "url": "https://doc.sagemath.org/html/en/reference/knots/sage/knots/link.html",
+    "readStatus": "read",
+    "locators": [
+      "Version 10.10, alexander_polynomial examples",
+      "jones_polynomial examples and conventions",
+      "Link construction: unused braid strands warning"
+    ],
+    "supports": [
+      "同辫词[1,-2,1,-2]的Alexander为−t⁻¹+3−t",
+      "单位归一化及独立实现核对的边界",
+      "不能忽略Sage Link构造删除闲置股的行为"
+    ],
+    "lessonIds": [
+      "jones-variable",
+      "row-column",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "2026-12-03核读在线10.10文档中的实际示例；本轮未声称运行Sage。用其公开示例核对值，并单列A展示约定及闲置股差异。"
+  },
+  {
+    "id": "spherogram-reference",
+    "authors": [
+      "Spherogram and SnapPy developers"
+    ],
+    "title": "SnapPy Documentation: Links — Planar Diagrams and Invariants",
+    "year": null,
+    "url": "https://snappy.computop.org/spherogram.html",
+    "readStatus": "read",
+    "locators": [
+      "SnapPy 3.3.2, Tutorial: figure-eight braid",
+      "alexander_polynomial example for 4_1",
+      "seifert_matrix and sage_link examples"
+    ],
+    "supports": [
+      "八字结辫[1,-2,1,-2]",
+      "独立算法给4_1的Alexander代表t²−3t+1；单位变换后与项目一致",
+      "Seifert矩阵可提供另一条验证链"
+    ],
+    "lessonIds": [
+      "cut-braid",
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "seifert-matrix-check"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "2026-12-03核读官方文档。只引用已发布示例而未声称本地安装并执行SnapPy；文档展示单变量单位不同和用Seifert矩阵独立核对的API。"
+  },
+  {
+    "id": "alexander-invariants-1928",
+    "authors": [
+      "J. W. Alexander"
+    ],
+    "title": "Topological Invariants of Knots and Links",
+    "year": 1928,
+    "url": "https://homepages.math.uic.edu/~kauffman/Alex.pdf",
+    "readStatus": "read",
+    "locators": [
+      "p. 275, introduction and trefoil value",
+      "§3–4, pp. 278–281: region equations, deleted-column determinant and trefoil calculation"
+    ],
+    "supports": [
+      "Alexander原始图式矩阵构造与三叶结1−t+t²",
+      "不同图式矩阵和Burau实现可以给同一单位类"
+    ],
+    "lessonIds": [
+      "alex-minor",
+      "alex-unit"
+    ],
+    "nodeIds": [],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读大学公开扫描的PDF第2、5–8页（印刷pp.275,278–281）图像。§3给区域方程，§4从矩阵删相邻指数的两列并说明±xᵏ歧义，p.281完成三叶计算。只使用这些指定段落，不宣称本轮通读全文。",
+    "doi": "10.1090/S0002-9947-1928-1501429-1"
+  },
+  {
+    "id": "ramadevi-chirality-1994",
+    "authors": [
+      "P. Ramadevi",
+      "T. R. Govindarajan",
+      "R. K. Kaul"
+    ],
+    "title": "Chirality of Knots 9₄₂ and 10₇₁ and Chern–Simons Theory",
+    "year": 1994,
+    "url": "https://arxiv.org/pdf/hep-th/9401095",
+    "readStatus": "read",
+    "locators": [
+      "§1, pp. 1–2",
+      "§2, p. 3, equation (1)"
+    ],
+    "supports": [
+      "Jones变量反演判据只有一个方向",
+      "9₄₂有手性却有对称Jones，是不可逆推的具体反例"
+    ],
+    "lessonIds": [
+      "mirror-jones"
+    ],
+    "nodeIds": [
+      "jones-chirality-test"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§1逻辑说明和§2式(1)：V_9₄₂=q⁻³−q⁻²+q⁻¹−1+q−q²+q³，逐项检验反演对称。只取固定反例，不复述论文当年“known”多项式范围为现行综述结论。"
+  },
+  {
+    "id": "cimasoni-seifert-2004",
+    "authors": [
+      "David Cimasoni"
+    ],
+    "title": "Studying the Multivariable Alexander Polynomial by Means of Seifert Surfaces",
+    "year": 2004,
+    "url": "https://arxiv.org/pdf/math/0406150",
+    "readStatus": "read",
+    "locators": [
+      "§2, pp. 1–3, Proposition 2.1"
+    ],
+    "supports": [
+      "多分支的一元Alexander与多变量等值代换相差额外(t−1)因子",
+      "单变量计算不能仅凭改变量标签就升级成多变量不变量"
+    ],
+    "lessonIds": [
+      "alex-unit"
+    ],
+    "nodeIds": [
+      "alexander-unit-normalization"
+    ],
+    "licenseNote": "原文公开可访问；本轮未核实允许第三方再分发全文或原图的开放许可证。项目仅保留来源链接、题录与原创中文解释，不打包第三方全文、原图或长段摘录。",
+    "readNote": "核读§2的模块单位类和命题2.1及证明。对所有分支权重m_i=1的多分支情形，项目的一元对象与多变量对角特化相差t−1（单位意义），解释Hopf一元1−t与多变量单位代表1的区别。"
+  }
+]

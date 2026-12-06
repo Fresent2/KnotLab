@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "registryRecords": 107,
+    "independentTeachingTheorems": 101,
+    "instanceRecords": 6,
+    "naturalComplete": 96,
+    "leanComplete": 49,
+    "dualComplete": 49,
+    "partialFormalization": 13,
+    "awaitingFormalization": 34,
+    "proofIncomplete": 5,
+    "byStatus": {
+      "A": 49,
+      "B": 13,
+      "C": 34,
+      "D": 5,
+      "E": 6
+    },
+    "dualCoveragePercent": 48.51,
+    "naturalProofsWithOpenDependencies": 3
+  },
+  "baseline": {
+    "reviewScope": "Iteration10以核对指纹的不可变Iteration09注册表为直接基线；课程和历史扩写不改变教学命题分母或证明状态。",
+    "iteration08": {
+      "registryRecords": 107,
+      "independentTeachingTheorems": 101,
+      "instanceRecords": 6,
+      "naturalComplete": 95,
+      "leanComplete": 49,
+      "dualComplete": 49,
+      "partialFormalization": 13,
+      "awaitingFormalization": 33,
+      "proofIncomplete": 6,
+      "byStatus": {
+        "A": 49,
+        "B": 13,
+        "C": 33,
+        "D": 6,
+        "E": 6
+      },
+      "dualCoveragePercent": 48.51,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "iteration08Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "ba23453e372f6e7672ebb05f0731537232801afaee1800d210f9aff6f7f77bc1",
+      "declarations": 479,
+      "theorems": 293,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-08/lean/formal-verify.log"
+    },
+    "iteration07": {
+      "registryRecords": 106,
+      "independentTeachingTheorems": 100,
+      "instanceRecords": 6,
+      "naturalComplete": 94,
+      "leanComplete": 48,
+      "dualComplete": 48,
+      "partialFormalization": 13,
+      "awaitingFormalization": 33,
+      "proofIncomplete": 6,
+      "byStatus": {
+        "A": 48,
+        "B": 13,
+        "C": 33,
+        "D": 6,
+        "E": 6
+      },
+      "dualCoveragePercent": 48,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "iteration07Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "91e10a0a958b825aa3d8986e899080f1ff7667850b51f3a3f6eca35ff043536d",
+      "declarations": 470,
+      "theorems": 287,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-07/lean/formal-verify-layers-development.log"
+    },
+    "iteration06": {
+      "registryRecords": 106,
+      "independentTeachingTheorems": 100,
+      "instanceRecords": 6,
+      "naturalComplete": 90,
+      "leanComplete": 48,
+      "dualComplete": 48,
+      "partialFormalization": 13,
+      "awaitingFormalization": 29,
+      "proofIncomplete": 10,
+      "byStatus": {
+        "A": 48,
+        "B": 13,
+        "C": 29,
+        "D": 10,
+        "E": 6
+      },
+      "dualCoveragePercent": 48,
+      "naturalProofsWithOpenDependencies": 4
+    },
+    "iteration06Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "e658d3ce00e7cff1b1343ef4b2f293c66413b67019279b5525e9bc46965ba0d6",
+      "declarations": 416,
+      "theorems": 251,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-06/lean/formal-verify-release.log"
+    },
+    "iteration05": {
+      "registryRecords": 106,
+      "independentTeachingTheorems": 100,
+      "instanceRecords": 6,
+      "naturalComplete": 75,
+      "leanComplete": 48,
+      "dualComplete": 39,
+      "partialFormalization": 11,
+      "awaitingFormalization": 25,
+      "proofIncomplete": 25,
+      "byStatus": {
+        "A": 39,
+        "B": 11,
+        "C": 25,
+        "D": 25,
+        "E": 6
+      },
+      "dualCoveragePercent": 39
+    },
+    "iteration05Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "a1c12541cd5cf01a525da7df246fd2d39f8e70d1c53adebaca3ea51d946833ce",
+      "declarations": 410,
+      "theorems": 246,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-05/lean/formal-verify-release.log"
+    },
+    "originalTeachingNodeCount": 49,
+    "originalExplicitCourseClaims": 12,
+    "originalLeanDeclarations": 288,
+    "originalLeanTheorems": 182,
+    "oldNodeReview": {
+      "registryRecords": 49,
+      "independentTeachingTheorems": 49,
+      "instanceRecords": 0,
+      "naturalComplete": 48,
+      "leanComplete": 28,
+      "dualComplete": 28,
+      "partialFormalization": 5,
+      "awaitingFormalization": 15,
+      "proofIncomplete": 1,
+      "byStatus": {
+        "A": 28,
+        "B": 5,
+        "C": 15,
+        "D": 1,
+        "E": 0
+      },
+      "dualCoveragePercent": 57.14,
+      "naturalProofsWithOpenDependencies": 2
+    },
+    "expandedInheritedReview": {
+      "registryRecords": 79,
+      "independentTeachingTheorems": 75,
+      "instanceRecords": 4,
+      "naturalComplete": 70,
+      "leanComplete": 34,
+      "dualComplete": 34,
+      "partialFormalization": 9,
+      "awaitingFormalization": 27,
+      "proofIncomplete": 5,
+      "byStatus": {
+        "A": 34,
+        "B": 9,
+        "C": 27,
+        "D": 5,
+        "E": 4
+      },
+      "dualCoveragePercent": 45.33,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "iteration09": {
+      "registryRecords": 107,
+      "independentTeachingTheorems": 101,
+      "instanceRecords": 6,
+      "naturalComplete": 96,
+      "leanComplete": 49,
+      "dualComplete": 49,
+      "partialFormalization": 13,
+      "awaitingFormalization": 34,
+      "proofIncomplete": 5,
+      "byStatus": {
+        "A": 49,
+        "B": 13,
+        "C": 34,
+        "D": 5,
+        "E": 6
+      },
+      "dualCoveragePercent": 48.51,
+      "naturalProofsWithOpenDependencies": 3
+    },
+    "iteration09Audit": {
+      "leanVersion": "4.24.0",
+      "mathlibVersion": "4.24.0",
+      "sourceHash": "ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896",
+      "declarations": 497,
+      "theorems": 299,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "currentSourceVerified": true,
+      "evidencePath": "evidence/iteration-09/lean/formal-verify.log"
+    }
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 0,
+    "newDualProofs": 0,
+    "naturalCompletionsWithExistingLean": [],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 0,
+    "newLeanTheorems": 0
+  },
+  "courseClaimCount": 150,
+  "sourceHash": "ba5289f28d06532f78e8a3682d35b3aad39bcf723a30b965d3b999c142d32896"
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Only fixed third-party .lake/packages hardlinked after baseline prepare; no project compiled module or knotcheck copied.",
+  "packages": [
+    {
+      "name": "mathlib",
+      "lockedCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "actualCommit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+    },
+    {
+      "name": "plausible",
+      "lockedCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "actualCommit": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805"
+    },
+    {
+      "name": "LeanSearchClient",
+      "lockedCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "actualCommit": "99657ad92e23804e279f77ea6dbdeebaa1317b98"
+    },
+    {
+      "name": "importGraph",
+      "lockedCommit": "d768126816be17600904726ca7976b185786e6b9",
+      "actualCommit": "d768126816be17600904726ca7976b185786e6b9"
+    },
+    {
+      "name": "proofwidgets",
+      "lockedCommit": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "actualCommit": "556caed0eadb7901e068131d1be208dd907d07a2"
+    },
+    {
+      "name": "aesop",
+      "lockedCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "actualCommit": "725ac8cd67acd70a7beaf47c3725e23484c1ef50"
+    },
+    {
+      "name": "Qq",
+      "lockedCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "actualCommit": "dea6a3361fa36d5a13f87333dc506ada582e025c"
+    },
+    {
+      "name": "batteries",
+      "lockedCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "actualCommit": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee"
+    },
+    {
+      "name": "Cli",
+      "lockedCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "actualCommit": "91c18fa62838ad0ab7384c03c9684d99d306e1da"
+    }
+  ],
+  "projectBuildAbsent": true,
+  "lockUnchanged": true
+}

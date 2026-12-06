@@ -1,0 +1,8 @@
+{
+  "authoritativeUtc": "2026-12-04 17:23:13 UTC",
+  "nodeIso": "2026-12-04T17:23:13.586Z",
+  "nodeLocal": "Sat Dec 05 2026 01:23:13 GMT+0800",
+  "nodeOffsetMinutes": -480,
+  "pythonUtc": "2026-12-04T17:23:13.627143+00:00",
+  "conclusion": "Same instant; local display timezone offset, not a clock drift."
+}

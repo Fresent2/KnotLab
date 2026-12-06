@@ -1,0 +1,150 @@
+{
+  "root": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+  "startedUtc": "2026-12-05T05:00:09.714070+00:00",
+  "scope": "Actual bundled CLI reruns in independently extracted and rebuilt candidate-02. Faithful blocked/uncertain reports are not positive motion authorization.",
+  "cases": [
+    {
+      "input": "data/spatial/iteration-07/motion-safe.json",
+      "inputSHA256": "2ef66886f5b338c40d55834e8803b2d14bfa248525abf983faf589cd57b80498",
+      "argv": [
+        "node",
+        "scripts/check-spatial-evidence.mjs",
+        "data/spatial/iteration-07/motion-safe.json"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "expectedExit": 0,
+      "log": "cli-motion-safe.log",
+      "startedUtc": "2026-12-05T05:00:09.714302+00:00",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 3.89,
+      "endedUtc": "2026-12-05T05:00:13.605038+00:00",
+      "resultSummary": {
+        "status": "certified",
+        "accepted": true,
+        "positive": true,
+        "issues": []
+      }
+    },
+    {
+      "input": "data/spatial/iteration-07/motion-blocked.json",
+      "inputSHA256": "1734a5305a4f28b28341341f4316911bec3f495dd2b192d0a49b1d01377431e8",
+      "argv": [
+        "node",
+        "scripts/check-spatial-evidence.mjs",
+        "data/spatial/iteration-07/motion-blocked.json"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "expectedExit": 0,
+      "log": "cli-motion-blocked.log",
+      "startedUtc": "2026-12-05T05:00:13.605815+00:00",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 2.985,
+      "endedUtc": "2026-12-05T05:00:16.591771+00:00",
+      "resultSummary": {
+        "status": "blocked",
+        "accepted": true,
+        "positive": false,
+        "issues": [],
+        "collision": {
+          "kind": "swept-edge-contact",
+          "firstEdge": 0,
+          "secondEdge": 5,
+          "time": 0.5,
+          "timeExact": "1/2",
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "pointExact": [
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "input": "data/spatial/iteration-07/motion-uncertain.json",
+      "inputSHA256": "1dc4eaa8ddee111ff9f30e13f358f3f246e964c85808b808425c9606c08bf1b2",
+      "argv": [
+        "node",
+        "scripts/check-spatial-evidence.mjs",
+        "data/spatial/iteration-07/motion-uncertain.json"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "expectedExit": 0,
+      "log": "cli-motion-uncertain.log",
+      "startedUtc": "2026-12-05T05:00:16.592512+00:00",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 3.08,
+      "endedUtc": "2026-12-05T05:00:19.672732+00:00",
+      "resultSummary": {
+        "status": "uncertain",
+        "accepted": true,
+        "positive": false,
+        "issues": []
+      }
+    },
+    {
+      "input": "data/spatial/iteration-07/projection-trefoil.json",
+      "inputSHA256": "831f22b47189227509d4633596edd5ad53b961a27338551cc636106e409d7efc",
+      "argv": [
+        "node",
+        "scripts/check-spatial-evidence.mjs",
+        "data/spatial/iteration-07/projection-trefoil.json"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "expectedExit": 0,
+      "log": "cli-projection-trefoil.log",
+      "startedUtc": "2026-12-05T05:00:19.673169+00:00",
+      "exitCode": 0,
+      "passed": true,
+      "seconds": 3.091,
+      "endedUtc": "2026-12-05T05:00:22.764248+00:00",
+      "resultSummary": {
+        "status": "verified",
+        "accepted": true,
+        "positive": true,
+        "issues": [],
+        "enumeration": {
+          "totalPairs": 630,
+          "adjacentPairs": 36,
+          "disjointPairs": 591,
+          "crossingPairs": 3
+        }
+      }
+    },
+    {
+      "input": "data/spatial/iteration-07/projection-omission.invalid.json",
+      "inputSHA256": "482d9283d57796a68f353b48b84984d567b6d55f4a55166f364b6330a7cd5fba",
+      "argv": [
+        "node",
+        "scripts/check-spatial-evidence.mjs",
+        "data/spatial/iteration-07/projection-omission.invalid.json"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07",
+      "expectedExit": 1,
+      "log": "cli-projection-omission.invalid.log",
+      "startedUtc": "2026-12-05T05:00:22.765114+00:00",
+      "exitCode": 1,
+      "passed": true,
+      "seconds": 3.077,
+      "endedUtc": "2026-12-05T05:00:25.842087+00:00",
+      "resultSummary": {
+        "status": "invalid",
+        "accepted": false,
+        "positive": false,
+        "issues": [
+          "交叉枚举、参数、深度、端口或身份与独立完整重算不一致。"
+        ]
+      }
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-05T05:00:25.842497+00:00",
+  "resultFieldsChecked": true
+}

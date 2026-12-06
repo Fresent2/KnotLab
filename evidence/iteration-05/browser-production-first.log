@@ -1,0 +1,203 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test --output=test-results/production05-release
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+[WebServer]   - JSON import "../../../data/schemas/fox-certificate.schema.json" without import attributes (server/lean-bridge.ts:10:34). Add `with { type: 'json' }`
+[WebServer]   - import "../geometry-engine/drawing" without a file extension (../../packages/certificate-engine/fox.ts:1:81). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/certificate-engine/fox.ts:2:34). Add the file extension
+[WebServer]   - import "../polynomial-engine/fox-alexander" without a file extension (../../packages/certificate-engine/fox.ts:5:111). Add the file extension
+[WebServer]   - import "../math-core/laurent" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:1:43). Add the file extension
+[WebServer]   - import "../math-core/disjoint-set" without a file extension (../../packages/diagram-engine/diagram.ts:1:29). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:3:31). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/diagram-engine/diagram.ts:2:52). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/geometry-engine/drawing.ts:2:95). Add the file extension
+[WebServer]   - import "../surgery-engine/diagram-wirtinger" without a file extension (../../packages/polynomial-engine/fox-alexander.ts:4:104). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/diagram-engine/diagram.ts:4:51). Add the file extension
+[WebServer]   - import "../diagram-engine/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:1:69). Add the file extension
+[WebServer]   - import "../knot-model/diagram" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:2:44). Add the file extension
+[WebServer]   - import "../knot-model/braid" without a file extension (../../packages/surgery-engine/diagram-wirtinger.ts:3:31). Add the file extension
+[WebServer] Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+Running 121 tests using 1 worker
+
+(node:84) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓    1 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson free-groups, its exercises, original visual and exact Lean excerpts (3.3s)
+  ✓    2 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson group-presentations, its exercises, original visual and exact Lean excerpts (4.1s)
+  ✓    3 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson loops-and-gluing, its exercises, original visual and exact Lean excerpts (2.6s)
+  ✓    4 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson abelianization-homology, its exercises, original visual and exact Lean excerpts (3.3s)
+  ✓    5 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson exterior-peripheral, its exercises, original visual and exact Lean excerpts (2.8s)
+  ✓    6 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson diagram-wirtinger, its exercises, original visual and exact Lean excerpts (2.3s)
+  ✓    7 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson wirtinger-trefoil, its exercises, original visual and exact Lean excerpts (4.0s)
+  ✓    8 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson primitive-slopes, its exercises, original visual and exact Lean excerpts (2.8s)
+  ✓    9 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson dehn-filling-group, its exercises, original visual and exact Lean excerpts (3.5s)
+  ✓   10 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson dehn-homology-examples, its exercises, original visual and exact Lean excerpts (3.4s)
+  ✓   11 tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson framed-link-homology, its exercises, original visual and exact Lean excerpts (5.0s)
+  ✓   12 tests/e2e/academy.spec.ts:57:1 › persists explicit reading marks and bookmarks, then resumes the last opened lesson (4.4s)
+  ✓   13 tests/e2e/academy.spec.ts:76:1 › downloads the complete compilable Lean module and returns from an exact declaration to the course position (2.1s)
+  ✓   14 tests/e2e/academy.spec.ts:101:1 › shows typed local proof dependencies with source attribution and a keyboard-operable graph (2.3s)
+  ✓   15 tests/e2e/academy.spec.ts:117:1 › keeps an expanded source-to-course mapping and its reading position after following the lesson (1.7s)
+  ✓   16 tests/e2e/course.spec.ts:45:114 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources (8.2s)
+  ✓   17 tests/e2e/course.spec.ts:45:114 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources (10.5s)
+  ✓   18 tests/e2e/course.spec.ts:45:114 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources (9.8s)
+  ✓   19 tests/e2e/course.spec.ts:45:114 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources (11.4s)
+  ✓   20 tests/e2e/course.spec.ts:90:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces (6.2s)
+  ✓   21 tests/e2e/course.spec.ts:135:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return (3.7s)
+  ✓   22 tests/e2e/course.spec.ts:167:1 › follows a research node back to its course and opens the selected RII window on the same knot (3.4s)
+  ✓   23 tests/e2e/course.spec.ts:186:1 › returns to the exact external Jones step and Burau cell that opened a lesson (3.4s)
+  ✓   24 tests/e2e/course.spec.ts:212:1 › uses the current projection and distinguishes independent links and the empty braid on mobile (5.9s)
+  ✓   25 tests/e2e/course.spec.ts:245:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt (3.5s)
+  ✓   26 tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state (4.6s)
+  ✓   27 tests/e2e/drawing-navigation.spec.ts:4:1 › returns to an edited example URL without reloading the original knot (1.8s)
+  ✓   28 tests/e2e/drawing-navigation.spec.ts:25:1 › proof navigation keeps the original drawing as the return destination (1.8s)
+  ✓   29 tests/e2e/drawing-reliability.spec.ts:20:1 › reverses a real mouse-drawn open polyline without changing its undirected geometric edges (1.1s)
+  ✓   30 tests/e2e/drawing-reliability.spec.ts:35:1 › keeps tiny crossing glyphs inside their geometric neighborhoods and explains the display-resolution limit (2.2s)
+  ✓   31 tests/e2e/drawing-reliability.spec.ts:69:1 › computes a twelve-crossing drawing in the real Worker and opens the paged state/Fox ledgers (6.6s)
+  ✓   32 tests/e2e/drawing-ri.spec.ts:13:1 › performs a real positive RI insertion, exact Worker comparison and witnessed elimination on a mouse-drawn unknot (2.2s)
+  ✓   33 tests/e2e/drawing-ri.spec.ts:39:1 › rejects an occupied RI disk and validates a negative curl on an actual mouse-drawn trefoil (2.7s)
+  ✓   34 tests/e2e/drawing-worker.spec.ts:50:1 › binds real Worker results to the current crossing choices and ignores a late older trefoil reply (1.7s)
+  ✓   35 tests/e2e/drawing-worker.spec.ts:80:1 › cancels a held real calculation and only accepts a later explicit recomputation (2.0s)
+  ✓   36 tests/e2e/drawing-worker.spec.ts:102:1 › reports Worker startup failure without fabricating either polynomial (829ms)
+  ✓   37 tests/e2e/drawing.spec.ts:7:1 › draws an unknot from a blank canvas with real mouse clicks, closes it and computes both invariants (3.1s)
+  ✓   38 tests/e2e/drawing.spec.ts:31:1 › constructs a twelve-point trefoil from blank, confirms crossing signs and inspects Jones and Fox ledgers (3.3s)
+  ✓   39 tests/e2e/drawing.spec.ts:72:1 › exports and reimports a mouse-drawn knot, persists it across reload and recomputes rather than trusting saved values (2.9s)
+  ✓   40 tests/e2e/drawing.spec.ts:106:1 › changes an actual crossing, undoes/redoes it and invalidates results while dragging a control point (3.4s)
+  ✓   41 tests/e2e/drawing.spec.ts:140:1 › supports real point insertion/deletion, undo/redo, zoom/pan and rejects degenerate drawing inputs (2.4s)
+  ✓   42 tests/e2e/drawing.spec.ts:181:1 › keeps the drawing and confirmed crossings when opening courses and returning through browser history (2.5s)
+  ✓   43 tests/e2e/fox-certificate-lifecycle.spec.ts:9:3 › Fox receipt lifecycle with controlled transport only › never accepts a response carrying another complete input key (960ms)
+  ✓   44 tests/e2e/fox-certificate-lifecycle.spec.ts:22:3 › Fox receipt lifecycle with controlled transport only › cancels an in-flight request and ignores its delayed acceptance-shaped response (1.1s)
+  ✓   45 tests/e2e/fox-certificate-lifecycle.spec.ts:42:3 › Fox receipt lifecycle with controlled transport only › withdraws the claim during an actual crossing edit and cannot write a late receipt into the next calculation (1.2s)
+  ✓   46 tests/e2e/kernel.spec.ts:44:1 › reuses an idle math worker across projections and recalculates the current diagram (2.2s)
+  ✓   47 tests/e2e/kernel.spec.ts:72:1 › ignores a queued old worker message after cancellation and then resumes on the current input (9.8s)
+  ✓   48 tests/e2e/kernel.spec.ts:92:1 › aborts an obsolete RII verification request and never restores its old receipt (3.5s)
+  ✓   49 tests/e2e/knowledge-workbench.spec.ts:9:1 › searches the local knot library by name, notation, family and mirror mark without loading on input (2.8s)
+  ✓   50 tests/e2e/knowledge-workbench.spec.ts:35:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source (3.6s)
+  ✓   51 tests/e2e/knowledge-workbench.spec.ts:76:1 › gives every published knowledge node a figure, reasoning and application (19.5s)
+  ✓   52 tests/e2e/knowledge-workbench.spec.ts:101:1 › traces the current knot through a state-row selection, Jones terms and a checked Burau layer (4.2s)
+  ✓   53 tests/e2e/lab.spec.ts:10:1 › rotates actual Three.js geometry, selects a numerical crossing and inspects state contributions (2.2s)
+  ✓   54 tests/e2e/lab.spec.ts:48:1 › follows C2 smoothing through all eight bracket sums and computes Jones beside the original diagram (4.2s)
+  ✓   55 tests/e2e/lab.spec.ts:160:1 › keeps the original diagram and smoothing controls in view on a narrow screen (1.1s)
+  ✓   56 tests/e2e/lab.spec.ts:185:1 › keeps every trefoil curve and crossing label inside its plot through all five lessons (3.0s)
+  ✓   57 tests/e2e/lab.spec.ts:248:1 › drags the actual RII window, verifies its certificate in place and replays the move (10.1s)
+  ✓   58 tests/e2e/lab.spec.ts:321:1 › shows each Burau layer and distinguishes knot normalization from the Hopf unit class (2.0s)
+  ✓   59 tests/e2e/lab.spec.ts:359:1 › applies, undoes and redoes RII, exports the certificate and navigates to audited math (8.2s)
+  ✓   60 tests/e2e/lab.spec.ts:417:1 › handles valid and invalid import, a corrupted certificate and a degenerate projection (4.6s)
+  ✓   61 tests/e2e/lab.spec.ts:474:1 › fits a narrow viewport and preserves independent view and theme controls (1.1s)
+  ✓   62 tests/e2e/learning-paths.spec.ts:10:1 › opens the real six-stage academy and follows every stage into its lesson (2.8s)
+  ✓   63 tests/e2e/learning-paths.spec.ts:26:1 › all 38 continuous course pages render their actual definitions, examples and marked proof limits (13.5s)
+  ✓   64 tests/e2e/learning-paths.spec.ts:44:1 › expands fixed case ledgers on demand and traces an actual Fox matrix entry (2.0s)
+  ✓   65 tests/e2e/learning-paths.spec.ts:70:1 › uses the three learning depths, current audited group proof, and a working drawing experiment link (2.3s)
+  ✓   66 tests/e2e/learning-paths.spec.ts:86:1 › routes a worked trefoil case to the editable confirmed diagram and continues into surgery courses (1.4s)
+  ✓   67 tests/e2e/learning-paths.spec.ts:100:1 › keeps the academy and wide case matrix usable in a dark mobile viewport (1.2s)
+  ✓   68 tests/e2e/math-reading.spec.ts:27:1 › renders LaTeX throughout all 85 knowledge bodies without raw authored formula delimiters (10.1s)
+  ✘   69 tests/e2e/math-reading.spec.ts:42:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline (7.8s)
+(node:1466) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   70 tests/e2e/math-reading.spec.ts:56:1 › keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation (9.2s)
+  ✓   71 tests/e2e/math-reading.spec.ts:69:31 › preserves native reading and horizontally scrollable long mathematics at 1440px (3.2s)
+  ✓   72 tests/e2e/math-reading.spec.ts:69:31 › preserves native reading and horizontally scrollable long mathematics at 390px (2.5s)
+  ✓   73 tests/e2e/proof-registry.spec.ts:5:1 › filters proof coverage honestly and opens a missing topology theorem (1.3s)
+  ✓   74 tests/e2e/proof-registry.spec.ts:20:1 › shows exact free-group Fox statement and downloads the real complete audited module (912ms)
+  ✓   75 tests/e2e/proof-registry.spec.ts:42:1 › distinguishes the full noncommutative theorem from its formalized specialization (819ms)
+  ✓   76 tests/e2e/proof-registry.spec.ts:56:1 › supports native reading scroll, long code, mobile layout and the existing dark theme (996ms)
+  ✓   77 tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the knowledge entry with a real wheel while the application header stays visible (1.8s)
+  ✓   78 tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the course lesson with a real wheel while the application header stays visible (1.7s)
+  ✓   79 tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the source catalog with a real wheel while the application header stays visible (1.1s)
+  ✓   80 tests/e2e/reader-scroll.spec.ts:106:1 › lets vertical wheel input over long Lean source continue through the main reader (986ms)
+  ✓   81 tests/e2e/reader-scroll.spec.ts:122:1 › jumps to the same proof again after the reader has scrolled back to its paragraph links (1.3s)
+History focus: source-back {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+  ✓   82 tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit (1.5s)
+History focus: knowledge-back {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+History focus: course-forward {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+  ✓   83 tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation (2.6s)
+  ✓   84 tests/e2e/reader-scroll.spec.ts:202:1 › supports native PageDown when the main reading area has keyboard focus (1.6s)
+  ✓   85 tests/e2e/reader-scroll.spec.ts:216:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader (1.7s)
+  ✓   86 tests/e2e/reader-scroll.spec.ts:252:1 › keeps the 390px directory open while typing a theorem search and closes it after Enter selects the result (2.9s)
+  ✓   87 tests/e2e/reader-scroll.spec.ts:282:1 › returns to the latest workbench and its actual scroll position after reading a proof or lesson (3.0s)
+  ✓   88 tests/e2e/reading-release.spec.ts:10:25 › reads the complete read-diagram example, checks an exercise, loads its input and returns from practice (2.1s)
+  ✓   89 tests/e2e/reading-release.spec.ts:10:25 › reads the complete state-sum example, checks an exercise, loads its input and returns from practice (2.6s)
+  ✓   90 tests/e2e/reading-release.spec.ts:10:25 › reads the complete jones-normalize example, checks an exercise, loads its input and returns from practice (2.8s)
+  ✓   91 tests/e2e/reading-release.spec.ts:10:25 › reads the complete alex-minor example, checks an exercise, loads its input and returns from practice (2.7s)
+  ✓   92 tests/e2e/reading-release.spec.ts:38:1 › preserves source filters through page history and returns to the real geometry home (2.3s)
+  ✓   93 tests/e2e/reading-release.spec.ts:65:1 › resets another lesson’s exercise disclosures and scrolls its title into view (1.2s)
+  ✓   94 tests/e2e/reading-release.spec.ts:78:1 › moves keyboard focus with the mobile library and inspector instead of losing it to the page body (1.1s)
+  ✓   95 tests/e2e/reading-release.spec.ts:98:3 › touch input at 390 CSS pixels › selects C2, changes its smoothing and loads another knot using touch events (1.0s)
+Actual Fox HTTP: 9 accepted, 19 rejected by Lean, 14 rejected at the input boundary; production true; no mocks.
+  ✓   96 tests/e2e/real-fox.spec.ts:35:3 › actual compiled Lean Fox certificates › accepts real diagrams and rejects all altered Fox fields over HTTP (2.2s)
+  ✓   97 tests/e2e/real-fox.spec.ts:68:3 › actual compiled Lean Fox certificates › draws an unknot with the mouse and actually certifies the empty determinant (2.3s)
+  ✓   98 tests/e2e/real-fox.spec.ts:87:3 › actual compiled Lean Fox certificates › certifies a mouse trefoil, exports the exact claim, and withdraws it after a crossing edit and undo (3.5s)
+  ✓   99 tests/e2e/real-fox.spec.ts:128:3 › actual compiled Lean Fox certificates › actually certifies the repeated-generator Fox row of a newly inserted geometric RI curl and its elimination (2.1s)
+  ✓  100 tests/e2e/real-fox.spec.ts:169:3 › actual compiled Lean Fox certificates › opens the current receipt proof, downloads its exact Lean module and returns to the unchanged drawing (2.0s)
+Actual Lean HTTP: 11 accepted, 9 rejected; production preview: true; no mocks.
+  ✓  101 tests/e2e/real-lean.spec.ts:24:3 › actual local Lean bridge › accepts and rejects actual RII and smoothing claims over HTTP (4.2s)
+  ✓  102 tests/e2e/real-lean.spec.ts:72:3 › actual local Lean bridge › shows an RII receipt only after the real local checker accepts this operation (3.5s)
+  ✓  103 tests/e2e/real-lean.spec.ts:93:3 › actual local Lean bridge › binds real AAA and ABA receipts to the selected state and withdraws the option on a tilted projection (2.3s)
+  ✓  104 tests/e2e/seifert.spec.ts:4:1 › traces actual oriented circles and bands from a mouse-drawn trefoil and exposes a graph cycle basis (2.8s)
+  ✓  105 tests/e2e/seifert.spec.ts:26:1 › handles a real blank-canvas circle and a split link with separate surface components (2.3s)
+  ✓  106 tests/e2e/seifert.spec.ts:41:1 › keeps the current Seifert input and readable formulas at 390 pixels in dark mode (1.6s)
+  ✓  107 tests/e2e/surgery-worker.spec.ts:56:1 › slope Worker replies remain exact, cancel obsolete work and cannot restore a stale result after an input change (2.0s)
+  ✓  108 tests/e2e/surgery-worker.spec.ts:93:1 › Smith Worker transports BigInt matrices and a late Hopf reply cannot replace a newer singular computation (1.5s)
+  ✓  109 tests/e2e/surgery-worker.spec.ts:113:1 › a surgery Worker startup failure is reported without retaining a mathematical result (1.4s)
+  ✓  110 tests/e2e/surgery.spec.ts:33:1 › Dehn presets preserve their exact coefficients, reject nonprimitive slopes and identify simultaneous reversal (3.7s)
+  ✓  111 tests/e2e/surgery.spec.ts:70:1 › Dehn invalid drafts clear prior results, while drawing limits preserve valid exact algebra (2.0s)
+  ✓  112 tests/e2e/surgery.spec.ts:88:1 › Dehn drawing progress changes the lifted curve without changing H1 and exposes compiled proofs (1.5s)
+  ✓  113 tests/e2e/surgery.spec.ts:112:1 › framed-link presets distinguish torsion structure and free rank, and reject inexact drafts (2.4s)
+  ✓  114 tests/e2e/surgery.spec.ts:134:1 › a one-component framing link supplies and persists the second framing, with exact numeric boundaries and invalid figure labels (2.8s)
+  ✓  115 tests/e2e/surgery.spec.ts:167:1 › Hopf Smith trace displays actual integer operations and source-backed Lean quotient proofs (1.6s)
+  ✓  116 tests/e2e/surgery.spec.ts:193:1 › a Dehn course transfers edited parameters to the laboratory and restores its reading position (2.3s)
+  ✓  117 tests/e2e/surgery.spec.ts:218:1 › a framed-link course carries the actual framing and returns to its saved document (3.4s)
+  ✓  118 tests/e2e/surgery.spec.ts:240:1 › Dehn and framed-link proof panels remain readable without page overflow on mobile (774ms)
+  ✓  119 tests/e2e/wirtinger.spec.ts:17:1 › Wirtinger colors actual arcs and links arc/crossing choices to group relations (1.7s)
+  ✓  120 tests/e2e/wirtinger.spec.ts:43:1 › Wirtinger supports keyboard arc navigation and the crossing-free unknot (1.1s)
+  ✓  121 tests/e2e/wirtinger.spec.ts:63:1 › Wirtinger formulas and controls remain usable at a 390px viewport (1.2s)
+
+
+  1) tests/e2e/math-reading.spec.ts:42:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "alexander-cover-chain-model",
+    +     "text": "为何呈示复形足以计算这一个 H₁",
+    +   },
+    + ]
+
+      51 |   expect(rows).toHaveLength(registry.records.length);
+      52 |   expect(rows.flatMap(r=>r.katexErrors?[r.id]:[])).toEqual([]);
+    > 53 |   expect(rows.flatMap(r=>r.raw.map(text=>({id:r.id,text})))).toEqual([]);
+         |                                                              ^
+      54 | });
+      55 |
+      56 | test('keeps all continuous courses and exercises free of exposed TeX and unsupported superscript notation',async({page})=>{
+        at <PROJECT_ROOT>/tests/e2e/math-reading.spec.ts:53:62
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/production05-release/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/production05-release/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/production05-release/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/production05-release/math-reading-renders-every-ccd5f-ugh-the-same-LaTeX-pipeline/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    tests/e2e/math-reading.spec.ts:42:1 › renders every registered statement, hypothesis and proof step through the same LaTeX pipeline 
+  120 passed (6.7m)

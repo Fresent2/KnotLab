@@ -1,0 +1,1564 @@
+{
+  "format": "KnotLab-independent-cofactor-check",
+  "version": 1,
+  "checkedAt": "2026-12-05T16:25:49.251613+00:00",
+  "input": "data/knowledge/iteration-09/cofactor-cases.json",
+  "inputSha256": "364b6a2040414882d8f136fea2df70a4c43b643ac97354bd6bd20a60586e1929",
+  "result": "passed",
+  "caseCount": 5,
+  "cofactorCount": 52,
+  "cases": [
+    {
+      "id": "trefoil",
+      "pointCount": 12,
+      "crossings": 3,
+      "checkedCofactors": 9,
+      "underArcCycle": [
+        0,
+        2,
+        1
+      ],
+      "unitClassWithMinimumExponentZero": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ],
+        [
+          2,
+          "1"
+        ]
+      ],
+      "cofactors": [
+        {
+          "deletedRow": 0,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 0,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 1,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 2,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        }
+      ],
+      "checks": [
+        "Diagram under-arc completeness and signs",
+        "relations and independent closed Fox row",
+        "all labeled minors and Leibniz determinant",
+        "at-one cycle/nonzero check",
+        "all unit classes and claimed normalization"
+      ]
+    },
+    {
+      "id": "figure-eight",
+      "pointCount": 384,
+      "crossings": 4,
+      "checkedCofactors": 16,
+      "underArcCycle": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "unitClassWithMinimumExponentZero": [
+        [
+          0,
+          "-1"
+        ],
+        [
+          1,
+          "3"
+        ],
+        [
+          2,
+          "-1"
+        ]
+      ],
+      "cofactors": [
+        {
+          "deletedRow": 0,
+          "deletedColumn": 0,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 1,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 2,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 3,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              -2,
+              "-1"
+            ],
+            [
+              -1,
+              "3"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              -2,
+              "1"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              -2,
+              "-1"
+            ],
+            [
+              -1,
+              "3"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 3,
+          "atOne": -1,
+          "raw": [
+            [
+              -2,
+              "1"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 0,
+          "atOne": -1,
+          "raw": [
+            [
+              -2,
+              "1"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 1,
+          "atOne": 1,
+          "raw": [
+            [
+              -2,
+              "-1"
+            ],
+            [
+              -1,
+              "3"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 2,
+          "atOne": -1,
+          "raw": [
+            [
+              -2,
+              "1"
+            ],
+            [
+              -1,
+              "-3"
+            ],
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 3,
+          "atOne": 1,
+          "raw": [
+            [
+              -2,
+              "-1"
+            ],
+            [
+              -1,
+              "3"
+            ],
+            [
+              0,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 2
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "3"
+            ],
+            [
+              2,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 3,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-3"
+            ],
+            [
+              2,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        }
+      ],
+      "checks": [
+        "Diagram under-arc completeness and signs",
+        "relations and independent closed Fox row",
+        "all labeled minors and Leibniz determinant",
+        "at-one cycle/nonzero check",
+        "all unit classes and claimed normalization"
+      ]
+    },
+    {
+      "id": "cinquefoil",
+      "pointCount": 318,
+      "crossings": 5,
+      "checkedCofactors": 25,
+      "underArcCycle": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "unitClassWithMinimumExponentZero": [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ],
+        [
+          2,
+          "1"
+        ],
+        [
+          3,
+          "-1"
+        ],
+        [
+          4,
+          "1"
+        ]
+      ],
+      "cofactors": [
+        {
+          "deletedRow": 0,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 3,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 0,
+          "deletedColumn": 4,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 0,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 1,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 2,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 3,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 1,
+          "deletedColumn": 4,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 3,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 2,
+          "deletedColumn": 4,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 0,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 1,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 2,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 3,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 3,
+          "deletedColumn": 4,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 4,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 4,
+          "deletedColumn": 1,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 4,
+          "deletedColumn": 2,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 4,
+          "deletedColumn": 3,
+          "atOne": -1,
+          "raw": [
+            [
+              0,
+              "-1"
+            ],
+            [
+              1,
+              "1"
+            ],
+            [
+              2,
+              "-1"
+            ],
+            [
+              3,
+              "1"
+            ],
+            [
+              4,
+              "-1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": -1,
+            "shift": 0
+          }
+        },
+        {
+          "deletedRow": 4,
+          "deletedColumn": 4,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ],
+            [
+              2,
+              "1"
+            ],
+            [
+              3,
+              "-1"
+            ],
+            [
+              4,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        }
+      ],
+      "checks": [
+        "Diagram under-arc completeness and signs",
+        "relations and independent closed Fox row",
+        "all labeled minors and Leibniz determinant",
+        "at-one cycle/nonzero check",
+        "all unit classes and claimed normalization"
+      ]
+    },
+    {
+      "id": "unknot",
+      "pointCount": 16,
+      "crossings": 0,
+      "checkedCofactors": 1,
+      "underArcCycle": [],
+      "unitClassWithMinimumExponentZero": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "cofactors": [
+        {
+          "deletedRow": null,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        }
+      ],
+      "checks": [
+        "Diagram under-arc completeness and signs",
+        "relations and independent closed Fox row",
+        "all labeled minors and Leibniz determinant",
+        "at-one cycle/nonzero check",
+        "all unit classes and claimed normalization"
+      ]
+    },
+    {
+      "id": "ri-unknot",
+      "pointCount": 70,
+      "crossings": 1,
+      "checkedCofactors": 1,
+      "underArcCycle": [
+        0
+      ],
+      "unitClassWithMinimumExponentZero": [
+        [
+          0,
+          "1"
+        ]
+      ],
+      "cofactors": [
+        {
+          "deletedRow": 0,
+          "deletedColumn": 0,
+          "atOne": 1,
+          "raw": [
+            [
+              0,
+              "1"
+            ]
+          ],
+          "unitToMinimumExponentZero": {
+            "sign": 1,
+            "shift": 0
+          }
+        }
+      ],
+      "checks": [
+        "Diagram under-arc completeness and signs",
+        "relations and independent closed Fox row",
+        "all labeled minors and Leibniz determinant",
+        "at-one cycle/nonzero check",
+        "all unit classes and claimed normalization"
+      ]
+    }
+  ],
+  "mutationExperiments": [
+    {
+      "status": "rejected",
+      "changed": "first matrix coefficient -1 -> 2",
+      "reason": "Fox matrix does not equal the independent local row formula"
+    },
+    {
+      "status": "rejected",
+      "changed": "one cofactor choice omitted",
+      "reason": "Cofactor list must be complete and unique"
+    }
+  ],
+  "limits": "Independent finite algebra and Diagram connectivity checks, not general proof, numerical projection proof, or a Lean acceptance receipt."
+}

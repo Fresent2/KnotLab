@@ -1,0 +1,14 @@
+{
+  "recordedUtc": "2026-12-06T06:28:02.542792+00:00",
+  "test": "tests/e2e/cofactor-proof-iteration09.spec.ts",
+  "failureKind": "strict locator matched two citations to the same source with distinct page ranges",
+  "observedMatches": [
+    "Fox II §1 pp.197–198; §2 pp.199–202; §4 pp.204–205",
+    "Fox II §1–2与§4；此前核读"
+  ],
+  "fix": "Require the original pp.199–202 summary locator and explicitly assert exactly one match. Retain the source URL, read scope, proof steps, C status, lack of full Lean, and return-path assertions. No production content removed.",
+  "modifiedTestSha256": "5fc4c5a089b2d7588d0fbbcebbdffc5150e10ac2f7b3c1b67d042e6c4f4915b1",
+  "originalFailureTrace": "evidence/iteration-10/pre-freeze/logs/browser-artifacts/e2e/cofactor-proof-iteration09-c5021-er-lemma-with-a-return-path/trace.zip",
+  "retestStatus": "Both original cofactor browser tests passed after exact page locator fix; final independent full production suite still to follow.",
+  "retestReceipt": "evidence/iteration-10/pre-freeze-repair/logs/repair-gates.json"
+}

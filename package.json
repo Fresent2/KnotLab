@@ -1,0 +1,59 @@
+{
+  "name": "knotlab",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "npm@11.13.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "vite apps/web --host 127.0.0.1",
+    "preview": "vite preview apps/web --host 127.0.0.1",
+    "build": "npm run data:validate && npm run typecheck && vite build apps/web",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test",
+    "test:static": "playwright test --config playwright.static.config.ts",
+    "formal:prepare": "node scripts/formalize.mjs prepare",
+    "formal:verify": "node scripts/formalize.mjs verify",
+    "data:validate": "node scripts/apply-course-enrichment.mjs --check && node scripts/export-iteration10-learning.mjs --check && node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check && node scripts/export-textbook-figures-07.mjs --check && node scripts/export-spatial-witnesses.mjs --check && node scripts/validate-proof-traces.mjs && node scripts/export-invariant-reference.mjs --check && node scripts/export-invariant-figures.mjs --check && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs --check && node scripts/export-alexander-cofactor-cases.mjs --check && python3 scripts/export-cofactor-figures.py --check && node scripts/validate-knot-history.mjs && python3 scripts/check-course-enrichment.py && node scripts/export-course-history-experiments.mjs --check && python3 scripts/export-course-figures-10.py --check && node scripts/export-knot-history-figures.mjs --check && python3 scripts/check-course-figures-10.py && python3 scripts/check-knot-history-figures.py",
+    "data:export": "node scripts/export-course-history-experiments.mjs && python3 scripts/export-course-figures-10.py && node scripts/export-knot-history-figures.mjs && node scripts/apply-course-enrichment.mjs && node scripts/export-iteration10-learning.mjs && node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs && node scripts/validate-proof-traces.mjs --write && node scripts/export-invariant-reference.mjs && node scripts/export-invariant-figures.mjs && node scripts/validate-invariant-history.mjs && node scripts/export-r3-fixtures.mjs && node scripts/export-alexander-cofactor-cases.mjs",
+    "drawings:export": "node scripts/export-drawing-examples.mjs && node scripts/export-drawing-casebook.mjs",
+    "course:cases": "node scripts/export-course-cases.mjs",
+    "spatial:export": "node scripts/export-spatial-casebook.mjs && node scripts/export-spatial-learning-cases.mjs",
+    "figures:export": "node scripts/export-textbook-figures.mjs && node scripts/export-textbook-figures-07.mjs && node scripts/export-invariant-figures.mjs && python3 scripts/export-cofactor-figures.py && node scripts/export-course-history-experiments.mjs && python3 scripts/export-course-figures-10.py && node scripts/export-knot-history-figures.mjs && node scripts/export-iteration10-learning.mjs",
+    "proofs:export": "node scripts/build-theorem-registry.mjs",
+    "serve:static": "node scripts/serve-static.mjs",
+    "evidence:capture": "node scripts/capture-evidence.mjs",
+    "test:firefox": "playwright test --config playwright.firefox.config.ts",
+    "history:export": "node scripts/export-knot-history-figures.mjs",
+    "history:validate": "node scripts/validate-knot-history.mjs && python3 scripts/check-knot-history-figures.py",
+    "course:enrich": "node scripts/apply-course-enrichment.mjs",
+    "learning:export": "node scripts/export-iteration10-learning.mjs"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "lucide-react": "0.553.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.181.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/katex": "0.16.7",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.181.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "ajv": "8.17.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}

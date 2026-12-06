@@ -1,0 +1,1293 @@
+{
+  "config": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/node_modules/.bin/playwright",
+      "test",
+      "--config",
+      "playwright.static.config.ts",
+      "--reporter=list,json",
+      "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static"
+    ],
+    "configFile": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/playwright.static.config.ts",
+    "rootDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "static-root",
+        "name": "static-root",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "static-subpath",
+        "name": "static-subpath",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "static-root",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "snapshotDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "baseURL": "http://127.0.0.1:4187/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "static-root"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "static-subpath",
+        "testDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "snapshotDir": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/tests/static",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "browserName": "chromium",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "launchOptions": {
+            "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+            "args": [
+              "--use-angle=swiftshader",
+              "--enable-unsafe-swiftshader"
+            ]
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "baseURL": "http://127.0.0.1:4188/knotlab/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "static-subpath"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "academy-proofs.spec.ts",
+      "file": "academy-proofs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "serves the seven-unit academy and audited proof module from an ordinary static subpath",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3059,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:38.489Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2882,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:16.396Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "554e8e8a0ff39f8f2c3a-10bd1b1082aa39321877",
+          "file": "academy-proofs.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "drawing.spec.ts",
+      "file": "drawing.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "refreshes the drawing deep link and computes real Fox/Jones with relative static Worker assets",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2165,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:41.649Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2679,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:19.351Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2f359c293bec9d174e4e-ee9096c1f1042b6bfc2a",
+          "file": "drawing.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "keeps the mobile canvas and long Fox matrix inside the viewport with independent panel scrolling",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1746,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:43.824Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1869,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:22.039Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2f359c293bec9d174e4e-3d925b8f3eb9d181c3ca",
+          "file": "drawing.spec.ts",
+          "line": 26,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "editable-invariant-routes.spec.ts",
+      "file": "editable-invariant-routes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary static roots and subpaths compute a current drawing and report its native Fox checker unavailable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3033,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:45.586Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2970,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:23.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e15ad9fdffbf569d624-c2a4d5be49aff0726a51",
+          "file": "editable-invariant-routes.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "fox-certificate.spec.ts",
+      "file": "fox-certificate.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary static deployment computes Fox but honestly reports that the local Lean checker is unavailable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1356,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:48.641Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:26.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8a3132a70394d2ecf8e0-5a6dfe9eb328c9f23c91",
+          "file": "fox-certificate.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "invariant-proof-traces.spec.ts",
+      "file": "invariant-proof-traces.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "static teaching build computes the common diagram but reports live Fox verification unavailable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1413,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:50.013Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1847,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:28.744Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "633d0d2e83b661ba46da-3d5e7cb4840aa1ca5cb2",
+          "file": "invariant-proof-traces.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "static source chunks provide the actual new Kauffman proof module and return path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1563,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:51.434Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1428,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:30.599Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "633d0d2e83b661ba46da-d1f415a437e7349291f8",
+          "file": "invariant-proof-traces.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "all six exported original SVG files are served byte-for-byte at the configured static base",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:53.009Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 126,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:32.037Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "633d0d2e83b661ba46da-9294fdbfe54a19f2a90f",
+          "file": "invariant-proof-traces.spec.ts",
+          "line": 41,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "knot-history-iteration10.spec.ts",
+      "file": "knot-history-iteration10.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary static root and subpath serve the history/course loop and exact new diagrams",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2458,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:53.157Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Static history assets",
+                      "contentType": "application/json",
+                      "body": "ewogICJjaGVja2VkQXQiOiAiMjAyNi0xMi0wNlQwNjozODo1NS40NThaIiwKICAiYmFzZVVSTCI6ICJodHRwOi8vMTI3LjAuMC4xOjQxODcvIiwKICAib2JzZXJ2YXRpb25zIjogWwogICAgewogICAgICAiaWQiOiAidHJlZm9pbC1taXJyb3ItaW5mb3JtYXRpb24iLAogICAgICAic2hhMjU2IjogImE2MzA1M2EyOTYwYjM1OTZkM2Q5YzUzN2QwNTQ3OTBmZmNhNWZjNTMwMDFmMGMwYmY1MWNmZGFhNzQyNjlkN2QiLAogICAgICAidXJsIjogImh0dHA6Ly8xMjcuMC4wLjE6NDE4Ny9maWd1cmVzL2l0ZXJhdGlvbi0xMC90cmVmb2lsLW1pcnJvci1pbmZvcm1hdGlvbi5zdmciLAogICAgICAiaGlzdG9yaWNhbEVudHJ5IjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImNvdmVyLXByZWZpeC1jeWNsZSIsCiAgICAgICJzaGEyNTYiOiAiM2Y4ZjdlNjRmNGVkMWFkZmEyY2MxZmNjMDdjNGUxYmVhM2UxNzMwYzA2YjdjOGVlM2ZlZDE4N2ZlM2Y2Zjk3OCIsCiAgICAgICJ1cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTg3L2ZpZ3VyZXMvaXRlcmF0aW9uLTEwL2NvdmVyLXByZWZpeC1jeWNsZS5zdmciLAogICAgICAiaGlzdG9yaWNhbEVudHJ5IjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImhpc3Rvcnktc2hhZG93LXN3aXRjaCIsCiAgICAgICJzaGEyNTYiOiAiMTg2ZjEwMDQxNWJjOTI5ZTkzYWExY2JhNWM5MjQzOGYyYWNhMTlmNDMzZjdlZjFmZWRhMzBjNDAyNjgxZmM2YSIsCiAgICAgICJ1cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTg3L2ZpZ3VyZXMvaXRlcmF0aW9uLTEwL2hpc3Rvcnktc2hhZG93LXN3aXRjaC5zdmciLAogICAgICAiaGlzdG9yaWNhbEVudHJ5IjogImhpc3RvcnktdGFibGVzLTE4NzciCiAgICB9LAogICAgewogICAgICAiaWQiOiAiaGlzdG9yeS1icmFja2V0LXNwYW4iLAogICAgICAic2hhMjU2IjogIjU0OWU2YWQxMTkyYThjYWRhNzcyYmY2MDc1MDZkODY0YWQ5YTg2ODk4MWJiMDBmMmIyMzJmYzU4YTg5ZTBmMTAiLAogICAgICAidXJsIjogImh0dHA6Ly8xMjcuMC4wLjE6NDE4Ny9maWd1cmVzL2l0ZXJhdGlvbi0xMC9oaXN0b3J5LWJyYWNrZXQtc3Bhbi5zdmciLAogICAgICAiaGlzdG9yaWNhbEVudHJ5IjogImhpc3RvcnktdGFpdC1taW5pbWFsaXR5LTE5ODciCiAgICB9CiAgXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2386,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:32.177Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Static history assets",
+                      "contentType": "application/json",
+                      "body": "ewogICJjaGVja2VkQXQiOiAiMjAyNi0xMi0wNlQwNjozOTozNC40MDlaIiwKICAiYmFzZVVSTCI6ICJodHRwOi8vMTI3LjAuMC4xOjQxODgva25vdGxhYi8iLAogICJvYnNlcnZhdGlvbnMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJ0cmVmb2lsLW1pcnJvci1pbmZvcm1hdGlvbiIsCiAgICAgICJzaGEyNTYiOiAiYTYzMDUzYTI5NjBiMzU5NmQzZDljNTM3ZDA1NDc5MGZmY2E1ZmM1MzAwMWYwYzBiZjUxY2ZkYWE3NDI2OWQ3ZCIsCiAgICAgICJ1cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTg4L2tub3RsYWIvZmlndXJlcy9pdGVyYXRpb24tMTAvdHJlZm9pbC1taXJyb3ItaW5mb3JtYXRpb24uc3ZnIiwKICAgICAgImhpc3RvcmljYWxFbnRyeSI6IG51bGwKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJjb3Zlci1wcmVmaXgtY3ljbGUiLAogICAgICAic2hhMjU2IjogIjNmOGY3ZTY0ZjRlZDFhZGZhMmNjMWZjYzA3YzRlMWJlYTNlMTczMGMwNmI3YzhlZTNmZWQxODdmZTNmNmY5NzgiLAogICAgICAidXJsIjogImh0dHA6Ly8xMjcuMC4wLjE6NDE4OC9rbm90bGFiL2ZpZ3VyZXMvaXRlcmF0aW9uLTEwL2NvdmVyLXByZWZpeC1jeWNsZS5zdmciLAogICAgICAiaGlzdG9yaWNhbEVudHJ5IjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImhpc3Rvcnktc2hhZG93LXN3aXRjaCIsCiAgICAgICJzaGEyNTYiOiAiMTg2ZjEwMDQxNWJjOTI5ZTkzYWExY2JhNWM5MjQzOGYyYWNhMTlmNDMzZjdlZjFmZWRhMzBjNDAyNjgxZmM2YSIsCiAgICAgICJ1cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTg4L2tub3RsYWIvZmlndXJlcy9pdGVyYXRpb24tMTAvaGlzdG9yeS1zaGFkb3ctc3dpdGNoLnN2ZyIsCiAgICAgICJoaXN0b3JpY2FsRW50cnkiOiAiaGlzdG9yeS10YWJsZXMtMTg3NyIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJoaXN0b3J5LWJyYWNrZXQtc3BhbiIsCiAgICAgICJzaGEyNTYiOiAiNTQ5ZTZhZDExOTJhOGNhZGE3NzJiZjYwNzUwNmQ4NjRhZDlhODY4OTgxYmIwMGYyYjIzMmZjNThhODllMGYxMCIsCiAgICAgICJ1cmwiOiAiaHR0cDovLzEyNy4wLjAuMTo0MTg4L2tub3RsYWIvZmlndXJlcy9pdGVyYXRpb24tMTAvaGlzdG9yeS1icmFja2V0LXNwYW4uc3ZnIiwKICAgICAgImhpc3RvcmljYWxFbnRyeSI6ICJoaXN0b3J5LXRhaXQtbWluaW1hbGl0eS0xOTg3IgogICAgfQogIF0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91a55d6573f7fe9b322e-72719df7b64ca83c88a3",
+          "file": "knot-history-iteration10.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "r3.spec.ts",
+      "file": "r3.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary root/subpath RIII computes the current object, reports native unavailability and scrolls locally at 390px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3681,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:55.631Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2955,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:34.577Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e7dd8440d3c0b635460a-bb07170e75adac26673d",
+          "file": "r3.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "site.spec.ts",
+      "file": "site.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "loads local Worker and fonts, computes AAA/ABA and traces the final Jones term",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2109,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:38:59.325Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2059,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:37.550Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5c02723ad68c2a0d50c5-4b3bae9d31b7e49f3d4c",
+          "file": "site.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "refreshes old and new deep links, reads a proof and follows its named source into the catalog",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4222,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:01.445Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4601,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:39.618Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5c02723ad68c2a0d50c5-0897d3e518d2414fbbff",
+          "file": "site.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "honestly reports offline Lean and preserves browser calculations",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1417,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:05.676Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1521,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:44.229Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5c02723ad68c2a0d50c5-7949ba961587bef198d0",
+          "file": "site.spec.ts",
+          "line": 73,
+          "column": 1
+        },
+        {
+          "title": "works without WebGL and keeps the mobile plane and keyboard selection visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 729,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:07.100Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:45.761Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5c02723ad68c2a0d50c5-1c10370246fb2b0a4f69",
+          "file": "site.spec.ts",
+          "line": 87,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "spatial-evidence.spec.ts",
+      "file": "spatial-evidence.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary static root and subpath serve the exact motion/projection Workers without claiming Lean verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2002,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:07.840Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1893,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:46.546Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75eb412e334b011bf2dc-ce35f3c4dd800a6a0b94",
+          "file": "spatial-evidence.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "spatial.spec.ts",
+      "file": "spatial.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ordinary static root and subpath run xyz projections and exact Workers with honest Lean unavailability",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2325,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:09.861Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2176,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:48.467Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "eb8a6728e228379df245-499e20757f1383d2a852",
+          "file": "spatial.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "static deployment round-trips all xyz components without accepting a saved result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:12.194Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1690,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:50.652Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "eb8a6728e228379df245-afcbc730833c60da1549",
+          "file": "spatial.spec.ts",
+          "line": 24,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "surgery.spec.ts",
+      "file": "surgery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "serves the surgery route, new course, actual Lean module and source-to-course map under the configured base path",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-root",
+              "projectName": "static-root",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2370,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:13.660Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "static-subpath",
+              "projectName": "static-subpath",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2573,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T06:39:52.360Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2939b27f5551f4f1c0c8-45b7a0feb7a4e2b71252",
+          "file": "surgery.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-06T06:38:37.609Z",
+    "duration": 77392.23,
+    "expected": 36,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

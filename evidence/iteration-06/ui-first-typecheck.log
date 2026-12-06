@@ -1,0 +1,8 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 typecheck
+> tsc --noEmit
+
+tests/unit/spatial.test.ts(94,43): error TS2352: Conversion of type 'number[][]' to type 'Vec3[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'number[]' is not comparable to type 'Vec3'.
+    Target requires 3 element(s) but source may have fewer.

@@ -1,0 +1,14 @@
+{
+  "scope": "current candidate formal gate, before independent ZIP extraction",
+  "sameAsSecondVerification": true,
+  "actual": {
+    "source": "a1c12541cd5cf01a525da7df246fd2d39f8e70d1c53adebaca3ea51d946833ce",
+    "binary": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "audit": "4dea3fd835eb5300231867258457ec8b019335b7008eacf984c3b9b7054af3c2"
+  },
+  "expected": {
+    "source": "a1c12541cd5cf01a525da7df246fd2d39f8e70d1c53adebaca3ea51d946833ce",
+    "binary": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f",
+    "audit": "4dea3fd835eb5300231867258457ec8b019335b7008eacf984c3b9b7054af3c2"
+  }
+}

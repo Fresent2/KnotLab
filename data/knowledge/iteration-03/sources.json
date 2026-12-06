@@ -1,0 +1,185 @@
+[
+  {
+    "id": "hatcher-algebraic-topology-2002",
+    "authors": [
+      "Allen Hatcher"
+    ],
+    "title": "Algebraic Topology — Chapters 1 and 2",
+    "year": 2002,
+    "url": "https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html",
+    "readStatus": "read",
+    "locators": [
+      "§1.1，pp.25–28、34；§1.2，pp.43–46、50",
+      "§2.2，Mayer–Vietoris，pp.149–152",
+      "§2.A，Theorem 2A.1 及证明，pp.166–168"
+    ],
+    "supports": [
+      "基点闭路、van Kampen 与胞腔附加",
+      "环面与实心环面群的桥接计算",
+      "第一同调、交换化及 Mayer–Vietoris"
+    ],
+    "lessonIds": [
+      "loops-and-gluing",
+      "abelianization-homology",
+      "exterior-peripheral",
+      "wirtinger-trefoil",
+      "dehn-filling-group",
+      "dehn-homology-examples"
+    ],
+    "nodeIds": [
+      "based-loops",
+      "van-kampen",
+      "abelianization-h-one",
+      "torus-boundary",
+      "meridian-longitude",
+      "trefoil-abelianization",
+      "surgery-group",
+      "surgery-homology"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读 Cornell 作者站独立 Chapter1/2 PDF 的所列段落，尤其实际检查 Theorem2A.1 的满射与核证明；不是通读整书。章节 PDF 未给本次修订日期，按原书2002年记录。"
+  },
+  {
+    "id": "calegari-three-manifolds-ch0-2024",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "3-Manifolds — Chapter 0: Constructions and Examples",
+    "year": 2024,
+    "url": "https://math.uchicago.edu/~dannyc/books/3manifolds/3_manifolds_chapter_0.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§2.3–2.4，pp.16–20",
+      "§2.5，pp.21–22，Figures20–21 与 Example2.11"
+    ],
+    "supports": [
+      "链接数、经纬坐标与 p/q 手术",
+      "平凡结手术和透镜空间命名",
+      "Wirtinger 三叶例及外围曲线"
+    ],
+    "lessonIds": [
+      "exterior-peripheral",
+      "wirtinger-trefoil",
+      "primitive-slopes",
+      "dehn-filling-group",
+      "dehn-homology-examples"
+    ],
+    "nodeIds": [
+      "torus-boundary",
+      "knot-exterior",
+      "wirtinger-presentation",
+      "trefoil-group",
+      "primitive-slope",
+      "dehn-filling",
+      "surgery-group"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读作者当前下载的 Chapter0，首页版本2024-11-19。实际读取所列正文及三叶关系；课程把其 a,c,b 重标为本项目 x,y,z。未沿用不同版本的页码。"
+  },
+  {
+    "id": "calegari-floer-2023",
+    "authors": [
+      "Danny Calegari"
+    ],
+    "title": "3-Manifolds — Chapter 6: Floer Theories (classical preliminaries)",
+    "year": 2023,
+    "url": "https://math.uchicago.edu/~dannyc/courses/heegaard_2020/floer_theory_notes.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§1.1.1–1.1.3，pp.1–3",
+      "§1.1.4，Lemma1.5 及证明，pp.3–4",
+      "§1.1.5，p.4"
+    ],
+    "supports": [
+      "纽结外部与边界同调",
+      "手术的循环同调及同调球边界例",
+      "整数标架、二柄、交叉形式与柄滑动"
+    ],
+    "lessonIds": [
+      "exterior-peripheral",
+      "primitive-slopes",
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "framed-link-homology"
+    ],
+    "nodeIds": [
+      "knot-exterior",
+      "meridian-longitude",
+      "primitive-slope",
+      "surgery-group",
+      "surgery-homology",
+      "linking-matrix",
+      "hopf-surgery-homology",
+      "singular-surgery-homology",
+      "surgery-trace",
+      "handle-slide"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 实际核读 UChicago 作者链接下载的42页 PDF pp.1–4；PDF首页日期为2023-11-08。课程目录网页仍显示旧版本日期2020-02-25，故这里按下载文件实际日期记录，不声称核读 Floer 理论其余章节。"
+  },
+  {
+    "id": "martelli-geometric-topology-2025",
+    "authors": [
+      "Bruno Martelli"
+    ],
+    "title": "An Introduction to Geometric Topology — Version 4",
+    "year": 2025,
+    "url": "https://people.dm.unipi.it/martelli/Geometric_topology.pdf",
+    "readStatus": "read",
+    "locators": [
+      "§10.1.1，pp.305–306",
+      "§11.2.3，pp.348–349",
+      "§11.3.1–11.3.3，pp.355–358",
+      "§11.3.5–11.3.6，pp.359–360"
+    ],
+    "supports": [
+      "外部同调与首选纬线",
+      "Dehn 填充、零与无穷斜率",
+      "手术同调与 Lickorish–Wallace 证明路线"
+    ],
+    "lessonIds": [
+      "alex-unit",
+      "exterior-peripheral",
+      "dehn-filling-group",
+      "dehn-homology-examples",
+      "framed-link-homology"
+    ],
+    "nodeIds": [
+      "knot-exterior",
+      "meridian-longitude",
+      "dehn-filling",
+      "surgery-group",
+      "surgery-homology",
+      "linking-matrix",
+      "surgery-trace"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读 Pisa 作者 PDF，版权页标 Version4 of September2025；496个PDF页，印刷正文488页。实际读取本记录列出的段落，不把主页旧页数当作版本证据。课程只内化低维构造部分，不声称覆盖全书几何化。"
+  },
+  {
+    "id": "sage-matrices-smith-reference",
+    "authors": [
+      "SageMath Developers"
+    ],
+    "title": "SageMath Reference Manual — Integer matrices: smith_form",
+    "year": "10.10",
+    "url": "https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix_integer_dense.html#sage.matrix.matrix_integer_dense.Matrix_integer_dense.smith_form",
+    "readStatus": "read",
+    "locators": [
+      "Matrix_integer_dense.smith_form()：接口、UAV=D 与3×3示例"
+    ],
+    "supports": [
+      "整数 Smith 输出约定与独立标准形算例"
+    ],
+    "lessonIds": [
+      "framed-link-homology"
+    ],
+    "nodeIds": [
+      "smith-normal-form",
+      "hopf-surgery-homology",
+      "singular-surgery-homology"
+    ],
+    "licenseNote": "仅链接作者/机构原文；课程、证明组织与图解为本项目原创，不随包再分发第三方 PDF、扫描页或原图。",
+    "readNote": "2026-12-03 核读官方在线矩阵文档的 smith_form 方法及 range(9) 的3×3示例；本项目另给出奇异情形的自由部分证明，不照搬文档中对“finite”一词的泛化表述。"
+  }
+]

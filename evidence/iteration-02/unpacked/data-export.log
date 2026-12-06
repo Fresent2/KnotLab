@@ -1,0 +1,8 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write
+
+Validated 56 knowledge nodes, 145 edges, 227 Lean declarations, 5 experiments and 7 braid presets.
+Validated 4 course chapters and 24 lessons with computation targets and explicit evidence scopes.
+Sources: 32 read works; 32 cited in lesson/entry text; 0 metadata-only.

@@ -1,0 +1,62 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:32) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:45) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 38 tests using 1 worker
+
+(node:83) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson loops-and-gluing, its exercises, original visual and exact Lean excerpts
+[2/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson abelianization-homology, its exercises, original visual and exact Lean excerpts
+[3/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson exterior-peripheral, its exercises, original visual and exact Lean excerpts
+[4/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson wirtinger-trefoil, its exercises, original visual and exact Lean excerpts
+[5/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson primitive-slopes, its exercises, original visual and exact Lean excerpts
+[6/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson dehn-filling-group, its exercises, original visual and exact Lean excerpts
+[7/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson dehn-homology-examples, its exercises, original visual and exact Lean excerpts
+[8/38] tests/e2e/academy.spec.ts:9:33 › reads the complete new lesson framed-link-homology, its exercises, original visual and exact Lean excerpts
+[9/38] tests/e2e/academy.spec.ts:50:1 › persists explicit reading marks and bookmarks, then resumes the last opened lesson
+[10/38] tests/e2e/academy.spec.ts:67:1 › downloads the complete compilable Lean module and returns from an exact declaration to the course position
+[11/38] tests/e2e/academy.spec.ts:92:1 › shows typed local proof dependencies with source attribution and a keyboard-operable graph
+[12/38] tests/e2e/academy.spec.ts:108:1 › keeps an expanded source-to-course mapping and its reading position after following the lesson
+[13/38] tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the knowledge entry with a real wheel while the application header stays visible
+[14/38] tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the course lesson with a real wheel while the application header stays visible
+[15/38] tests/e2e/reader-scroll.spec.ts:88:35 › scrolls the source catalog with a real wheel while the application header stays visible
+[16/38] tests/e2e/reader-scroll.spec.ts:106:1 › lets vertical wheel input over long Lean source continue through the main reader
+[17/38] tests/e2e/reader-scroll.spec.ts:122:1 › jumps to the same proof again after the reader has scrolled back to its paragraph links
+[18/38] tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit
+tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit
+History focus: source-back {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+
+[19/38] tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation
+tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation
+History focus: knowledge-back {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+
+History focus: course-forward {"tag":"DIV","role":"region","label":"知识正文","className":"reader-scroll","inReader":true}
+
+[20/38] tests/e2e/reader-scroll.spec.ts:202:1 › supports native PageDown when the main reading area has keyboard focus
+[21/38] tests/e2e/reader-scroll.spec.ts:216:1 › returns focus when the 390px directory closes and keeps wide formulas inside the reader
+[22/38] tests/e2e/reader-scroll.spec.ts:252:1 › keeps the 390px directory open while typing a theorem search and closes it after Enter selects the result
+[23/38] tests/e2e/reader-scroll.spec.ts:282:1 › returns to the latest workbench and its actual scroll position after reading a proof or lesson
+[24/38] tests/e2e/surgery-worker.spec.ts:56:1 › slope Worker replies remain exact, cancel obsolete work and cannot restore a stale result after an input change
+[25/38] tests/e2e/surgery-worker.spec.ts:93:1 › Smith Worker transports BigInt matrices and a late Hopf reply cannot replace a newer singular computation
+[26/38] tests/e2e/surgery-worker.spec.ts:113:1 › a surgery Worker startup failure is reported without retaining a mathematical result
+[27/38] tests/e2e/surgery.spec.ts:33:1 › Dehn presets preserve their exact coefficients, reject nonprimitive slopes and identify simultaneous reversal
+[28/38] tests/e2e/surgery.spec.ts:70:1 › Dehn invalid drafts clear prior results, while drawing limits preserve valid exact algebra
+[29/38] tests/e2e/surgery.spec.ts:88:1 › Dehn drawing progress changes the lifted curve without changing H1 and exposes compiled proofs
+[30/38] tests/e2e/surgery.spec.ts:112:1 › framed-link presets distinguish torsion structure and free rank, and reject inexact drafts
+[31/38] tests/e2e/surgery.spec.ts:134:1 › a one-component framing link supplies and persists the second framing, with exact numeric boundaries and invalid figure labels
+[32/38] tests/e2e/surgery.spec.ts:167:1 › Hopf Smith trace displays actual integer operations and source-backed Lean quotient proofs
+[33/38] tests/e2e/surgery.spec.ts:193:1 › a Dehn course transfers edited parameters to the laboratory and restores its reading position
+[34/38] tests/e2e/surgery.spec.ts:218:1 › a framed-link course carries the actual framing and returns to its saved document
+[35/38] tests/e2e/surgery.spec.ts:240:1 › Dehn and framed-link proof panels remain readable without page overflow on mobile
+[36/38] tests/e2e/wirtinger.spec.ts:17:1 › Wirtinger colors actual arcs and links arc/crossing choices to group relations
+[37/38] tests/e2e/wirtinger.spec.ts:43:1 › Wirtinger supports keyboard arc navigation and the crossing-free unknot
+[38/38] tests/e2e/wirtinger.spec.ts:63:1 › Wirtinger formulas and controls remain usable at a 390px viewport
+  38 passed (1.3m)

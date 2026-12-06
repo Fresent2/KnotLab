@@ -1,0 +1,73 @@
+{
+  "recordedUtc": "2026-12-06T06:33:51.399202+00:00",
+  "baseline": "Immutable09 ZIP theorem records",
+  "recordCount": 107,
+  "fieldChanges": [
+    {
+      "id": "annular-state-sum",
+      "field": "lessonIds"
+    },
+    {
+      "id": "annular-state-sum",
+      "field": "occurrences"
+    },
+    {
+      "id": "annular-state-sum",
+      "field": "references"
+    },
+    {
+      "id": "jones-chirality-test",
+      "field": "lessonIds"
+    },
+    {
+      "id": "jones-chirality-test",
+      "field": "occurrences"
+    },
+    {
+      "id": "jones-chirality-test",
+      "field": "references"
+    },
+    {
+      "id": "wirtinger-presentation",
+      "field": "occurrences"
+    },
+    {
+      "id": "wirtinger-presentation",
+      "field": "references"
+    },
+    {
+      "id": "alexander-cofactor-theorem",
+      "field": "occurrences"
+    },
+    {
+      "id": "alexander-cofactor-theorem",
+      "field": "references"
+    },
+    {
+      "id": "reidemeister-theorem",
+      "field": "occurrences"
+    },
+    {
+      "id": "reidemeister-theorem",
+      "field": "references"
+    },
+    {
+      "id": "bracket-r3-invariance",
+      "field": "lessonIds"
+    },
+    {
+      "id": "bracket-r3-invariance",
+      "field": "occurrences"
+    },
+    {
+      "id": "bracket-r3-invariance",
+      "field": "references"
+    }
+  ],
+  "changedFieldCounts": {
+    "lessonIds": 3,
+    "occurrences": 6,
+    "references": 6
+  },
+  "changedProofStatuses": []
+}

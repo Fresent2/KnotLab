@@ -1,0 +1,20 @@
+KnotLab/FoxDerivative.lean:55:46: error: unexpected token 'omit'; expected 'lemma'
+KnotLab/FoxDerivative.lean:72:66: error: unexpected token 'omit'; expected 'lemma'
+KnotLab/FoxDerivative.lean:80:0: error: automatically included section variable(s) unused in theorem `KnotLab.FoxDerivative.value_cancel`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+KnotLab/FoxDerivative.lean:159:6: error: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+KnotLab/FoxDerivative.lean:160:6: error: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+KnotLab/FoxDerivative.lean:160:31: error: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+KnotLab/FoxDerivative.lean:171:31: error: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

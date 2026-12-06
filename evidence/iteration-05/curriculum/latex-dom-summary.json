@@ -1,0 +1,32 @@
+{
+  "candidate": "Current source directory, production build",
+  "audits": [
+    {
+      "scope": "knowledge",
+      "pages": 85,
+      "mathFragments": 1933,
+      "katexErrors": 0,
+      "raw": 0
+    },
+    {
+      "scope": "theorem",
+      "pages": 106,
+      "mathFragments": 1853,
+      "katexErrors": 0,
+      "raw": 0
+    },
+    {
+      "scope": "course",
+      "pages": 38,
+      "mathFragments": 3228,
+      "katexErrors": 0,
+      "raw": 0
+    }
+  ],
+  "layoutChecks": [
+    "1440px native scroll and long formula containment",
+    "390px native scroll, dark theme and long formula containment"
+  ],
+  "browserLog": "evidence/iteration-05/browser-production-release.log",
+  "independentExtractionResult": "Not counted here; see final VALIDATION.md"
+}

@@ -1,0 +1,154 @@
+{
+  "format": "knotlab-spatial-witness-fixtures",
+  "version": 1,
+  "humanParticipants": 0,
+  "motion": [
+    {
+      "id": "safe",
+      "name": "完整扫掠安全",
+      "expectedStatus": "certified",
+      "status": "certified",
+      "geometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,0],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "blocked",
+      "name": "端点合法，中途穿越",
+      "expectedStatus": "blocked",
+      "status": "blocked",
+      "geometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,0,-1],[\"p0_2\",2,0,0],[\"p0_3\",2,-3,0],[\"p0_4\",-2,-3,0]]],[\"c1\",true,1,[[\"p1_0\",0,-1,0],[\"p1_1\",0,1,0],[\"p1_2\",0,1,2],[\"p1_3\",0,-1,2]]]]]",
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0,
+          0,
+          1
+        ]
+      },
+      "collision": {
+        "kind": "swept-edge-contact",
+        "firstEdge": 0,
+        "secondEdge": 5,
+        "time": 0.5,
+        "timeExact": "1/2",
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "pointExact": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "id": "uncertain",
+      "name": "边界保守不确定",
+      "expectedStatus": "uncertain",
+      "status": "uncertain",
+      "geometryKey": "[1,[[\"c0\",true,1,[[\"p0_0\",-2,0,0],[\"p0_1\",0,2,0],[\"p0_2\",2,0,0],[\"p0_3\",2,-2,0],[\"p0_4\",-2,-2,0]]]]]",
+      "request": {
+        "componentId": "c0",
+        "pointId": "p0_1",
+        "to": [
+          0.5,
+          2.5,
+          1e-12
+        ]
+      }
+    }
+  ],
+  "projection": {
+    "id": "trefoil",
+    "status": "verified",
+    "crossings": 3,
+    "enumeration": {
+      "totalPairs": 630,
+      "adjacentPairs": 36,
+      "disjointPairs": 591,
+      "crossingPairs": 3
+    }
+  },
+  "rejectedOmission": {
+    "file": "projection-omission.invalid.json",
+    "accepted": false,
+    "issues": [
+      "交叉枚举、参数、深度、端口或身份与独立完整重算不一致。"
+    ]
+  },
+  "perturbations": {
+    "count": 9,
+    "allVerified": true,
+    "normalizedInvariantsAgree": true,
+    "neighbourhoodCertified": false
+  },
+  "fixedDirectionGeometryPerturbations": {
+    "count": 6,
+    "motionStatuses": [
+      "certified",
+      "certified",
+      "certified",
+      "certified",
+      "certified",
+      "certified"
+    ],
+    "projectionStatuses": [
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified",
+      "verified"
+    ],
+    "allMeasuredInvariantsAgree": true,
+    "neighbourhoodCertified": false
+  },
+  "files": [
+    {
+      "name": "motion-safe.json",
+      "bytes": 6669,
+      "sha256": "2ef66886f5b338c40d55834e8803b2d14bfa248525abf983faf589cd57b80498"
+    },
+    {
+      "name": "motion-blocked.json",
+      "bytes": 11401,
+      "sha256": "1734a5305a4f28b28341341f4316911bec3f495dd2b192d0a49b1d01377431e8"
+    },
+    {
+      "name": "motion-uncertain.json",
+      "bytes": 7359,
+      "sha256": "1dc4eaa8ddee111ff9f30e13f358f3f246e964c85808b808425c9606c08bf1b2"
+    },
+    {
+      "name": "projection-trefoil.json",
+      "bytes": 39175,
+      "sha256": "831f22b47189227509d4633596edd5ad53b961a27338551cc636106e409d7efc"
+    },
+    {
+      "name": "projection-omission.invalid.json",
+      "bytes": 34680,
+      "sha256": "482d9283d57796a68f353b48b84984d567b6d55f4a55166f364b6330a7cd5fba"
+    },
+    {
+      "name": "projection-stability.json",
+      "bytes": 68365,
+      "sha256": "95cf8174393c3a87a5bd092edfed7572a722e8dc7213bc4fa3ed304c0bd62d87"
+    },
+    {
+      "name": "fixed-direction-geometry-perturbations.json",
+      "bytes": 1539312,
+      "sha256": "0e1c138acf6d463f093c800d92829a819737e67fdd059989deea54aa3d1578f4"
+    }
+  ]
+}

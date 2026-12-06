@@ -1,0 +1,104 @@
+{
+  "scope": "Development runs only. All exit codes were collected from actual command sessions; the final production release gates are owned by the root release report.",
+  "records": [
+    {
+      "session": 8669,
+      "label": "old-reference/full-Chrome startup",
+      "log": "old-reference.log",
+      "actualExitCode": 1,
+      "output": ""
+    },
+    {
+      "session": 61059,
+      "label": "new-input/full-Chrome startup",
+      "log": "current-input-v1.log",
+      "actualExitCode": 1,
+      "output": ""
+    },
+    {
+      "session": 31409,
+      "label": "separate-session server connection",
+      "log": "current-input-v2.log",
+      "actualExitCode": 1,
+      "output": ""
+    },
+    {
+      "session": 33151,
+      "label": "new input corrected page selection",
+      "log": "current-input-v4.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 99563,
+      "label": "old and current routes, actual Fox, old Worker",
+      "log": "current-input-v5.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 1342,
+      "label": "current routes, import cancel, actual Fox",
+      "log": "current-input-v6.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 91345,
+      "label": "Firefox current input first",
+      "log": "firefox-v1.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 30982,
+      "label": "Firefox current input persisted receipts",
+      "log": "firefox-v2.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 67731,
+      "label": "version 1 actual exported ledger",
+      "log": "ledger-v1-final.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 29266,
+      "label": "typecheck first logged",
+      "log": "typecheck.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 60539,
+      "label": "typecheck second logged",
+      "log": "typecheck-v2.log",
+      "actualExitCode": 2,
+      "output": "",
+      "reason": "TS2352 in tests/unit/textbook-iteration08.test.ts:28; later typecheck-v3/v4 exit 0. Raw intermediate failure retained."
+    },
+    {
+      "session": 45960,
+      "label": "typecheck third logged",
+      "log": "typecheck-v3.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 84317,
+      "label": "typecheck fourth logged",
+      "log": "typecheck-v4.log",
+      "actualExitCode": 0,
+      "output": ""
+    },
+    {
+      "session": 84410,
+      "label": "unit 13 targeted",
+      "log": "unit-v2.log",
+      "actualExitCode": 0,
+      "output": ""
+    }
+  ]
+}

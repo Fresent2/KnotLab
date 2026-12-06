@@ -1,0 +1,84 @@
+{
+  "phase": "baseline",
+  "capturedAt": "2026-12-04T05:27:26.270Z",
+  "humanParticipants": 0,
+  "cases": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "name": "course",
+      "hash": "#course/read-diagram",
+      "errors": [],
+      "viewportWidth": 1440,
+      "pageWidth": 1440,
+      "readerWidth": 1161,
+      "readerContentWidth": 1161,
+      "heading": "怎样读一张结图"
+    },
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "name": "knowledge",
+      "hash": "#knowledge/trefoil-eight-states",
+      "errors": [],
+      "viewportWidth": 1440,
+      "pageWidth": 1440,
+      "readerWidth": 1161,
+      "readerContentWidth": 1161,
+      "heading": "正三叶结的八态账本"
+    },
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "name": "geometry",
+      "hash": "#geometry",
+      "errors": [],
+      "viewportWidth": 1440,
+      "pageWidth": 1425,
+      "readerWidth": 0,
+      "readerContentWidth": 0
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "name": "course",
+      "hash": "#course/read-diagram",
+      "errors": [],
+      "viewportWidth": 390,
+      "pageWidth": 390,
+      "readerWidth": 375,
+      "readerContentWidth": 375,
+      "heading": "怎样读一张结图"
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "name": "knowledge",
+      "hash": "#knowledge/trefoil-eight-states",
+      "errors": [],
+      "viewportWidth": 390,
+      "pageWidth": 390,
+      "readerWidth": 375,
+      "readerContentWidth": 375,
+      "heading": "正三叶结的八态账本"
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "name": "geometry",
+      "hash": "#geometry",
+      "errors": [],
+      "viewportWidth": 390,
+      "pageWidth": 375,
+      "readerWidth": 0,
+      "readerContentWidth": 0
+    }
+  ],
+  "browserVersion": "158.0.8127.0"
+}

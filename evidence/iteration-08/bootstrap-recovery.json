@@ -1,0 +1,11 @@
+{
+  "reason": "Disk exhausted while copying a new third-party Lean cache; no project source or delivered archive deleted. First data/unit bootstrap command also ran before npm dependencies were present and is rerun after installation.",
+  "removedReproducibleCaches": [
+    "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/formalization/.lake",
+    "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-01/KnotLab-Iteration-07/node_modules",
+    "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07/formalization/.lake",
+    "/workspace/scratch/5b2ca3ecb71a/iteration07-independent-02/KnotLab-Iteration-07/node_modules",
+    "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08/formalization/.lake/packages"
+  ],
+  "retained": "All source files, historical evidence, final ZIPs, original complete pinned cache, compiler and browsers."
+}

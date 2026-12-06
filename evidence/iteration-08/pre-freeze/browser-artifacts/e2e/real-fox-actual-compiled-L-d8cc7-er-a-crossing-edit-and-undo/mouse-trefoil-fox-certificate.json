@@ -1,0 +1,686 @@
+{
+  "kind": "fox.alexander",
+  "version": 1,
+  "inputKey": "[[[\"c0\",true,[[\"pmxa3d38n_1\",0.493403,-0.809481],[\"pmxa3d3a0_2\",2.137233,0.196012],[\"pmxa3d3eh_3\",2.015731,1.504369],[\"pmxa3d3fy_4\",0.450009,1.554446],[\"pmxa3d3hd_5\",-0.947732,-0.022559],[\"pmxa3d3jq_6\",-0.898865,-1.948905],[\"pmxa3d3l4_7\",0.294956,-2.497858],[\"pmxa3d3na_8\",1.121186,-1.166942],[\"pmxa3d3p0_9\",0.454329,0.83204],[\"pmxa3d3r9_10\",-1.238368,1.752893],[\"pmxa3d3u1_11\",-2.310687,0.99349],[\"pmxa3d3wq_12\",-1.571194,-0.387504]]]],[[\"c0:pmxa3d38n_1>pmxa3d3a0_2|c0:pmxa3d3na_8>pmxa3d3p0_9\",\"c0:pmxa3d38n_1>pmxa3d3a0_2\"],[\"c0:pmxa3d3fy_4>pmxa3d3hd_5|c0:pmxa3d3p0_9>pmxa3d3r9_10\",\"c0:pmxa3d3p0_9>pmxa3d3r9_10\"],[\"c0:pmxa3d3hd_5>pmxa3d3jq_6|c0:pmxa3d3wq_12>pmxa3d38n_1\",\"c0:pmxa3d3hd_5>pmxa3d3jq_6\"]],[[0,[true,true,false,false]],[1,[false,true,true,false]],[0,[false,false,true,true]]],[[2,6],[4,10],[8,1],[3,5],[7,11],[9,0]],0]",
+  "drawing": {
+    "format": "knotlab-drawing",
+    "version": 1,
+    "name": "我的纽结",
+    "components": [
+      {
+        "id": "c0",
+        "closed": true,
+        "points": [
+          {
+            "id": "pmxa3d38n_1",
+            "x": 0.493403,
+            "y": -0.809481
+          },
+          {
+            "id": "pmxa3d3a0_2",
+            "x": 2.137233,
+            "y": 0.196012
+          },
+          {
+            "id": "pmxa3d3eh_3",
+            "x": 2.015731,
+            "y": 1.504369
+          },
+          {
+            "id": "pmxa3d3fy_4",
+            "x": 0.450009,
+            "y": 1.554446
+          },
+          {
+            "id": "pmxa3d3hd_5",
+            "x": -0.947732,
+            "y": -0.022559
+          },
+          {
+            "id": "pmxa3d3jq_6",
+            "x": -0.898865,
+            "y": -1.948905
+          },
+          {
+            "id": "pmxa3d3l4_7",
+            "x": 0.294956,
+            "y": -2.497858
+          },
+          {
+            "id": "pmxa3d3na_8",
+            "x": 1.121186,
+            "y": -1.166942
+          },
+          {
+            "id": "pmxa3d3p0_9",
+            "x": 0.454329,
+            "y": 0.83204
+          },
+          {
+            "id": "pmxa3d3r9_10",
+            "x": -1.238368,
+            "y": 1.752893
+          },
+          {
+            "id": "pmxa3d3u1_11",
+            "x": -2.310687,
+            "y": 0.99349
+          },
+          {
+            "id": "pmxa3d3wq_12",
+            "x": -1.571194,
+            "y": -0.387504
+          }
+        ]
+      }
+    ],
+    "choices": {
+      "c0:pmxa3d38n_1>pmxa3d3a0_2|c0:pmxa3d3na_8>pmxa3d3p0_9": "c0:pmxa3d38n_1>pmxa3d3a0_2",
+      "c0:pmxa3d3fy_4>pmxa3d3hd_5|c0:pmxa3d3p0_9>pmxa3d3r9_10": "c0:pmxa3d3p0_9>pmxa3d3r9_10",
+      "c0:pmxa3d3hd_5>pmxa3d3jq_6|c0:pmxa3d3wq_12>pmxa3d38n_1": "c0:pmxa3d3hd_5>pmxa3d3jq_6"
+    }
+  },
+  "diagram": {
+    "crossings": [
+      {
+        "over": 0,
+        "incoming": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "over": 1,
+        "incoming": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "over": 0,
+        "incoming": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "arcs": [
+      {
+        "from": 2,
+        "to": 6
+      },
+      {
+        "from": 4,
+        "to": 10
+      },
+      {
+        "from": 8,
+        "to": 1
+      },
+      {
+        "from": 3,
+        "to": 5
+      },
+      {
+        "from": 7,
+        "to": 11
+      },
+      {
+        "from": 9,
+        "to": 0
+      }
+    ],
+    "isolatedCircles": 0
+  },
+  "presentation": {
+    "generators": [
+      {
+        "index": 0,
+        "id": "x_{1}",
+        "arcIndices": [
+          3,
+          4
+        ],
+        "ports": [
+          3,
+          5,
+          7,
+          11
+        ],
+        "startCrossing": 0,
+        "endCrossing": 2
+      },
+      {
+        "index": 1,
+        "id": "x_{2}",
+        "arcIndices": [
+          1,
+          2
+        ],
+        "ports": [
+          4,
+          10,
+          8,
+          1
+        ],
+        "startCrossing": 1,
+        "endCrossing": 0
+      },
+      {
+        "index": 2,
+        "id": "x_{3}",
+        "arcIndices": [
+          5,
+          0
+        ],
+        "ports": [
+          9,
+          0,
+          2,
+          6
+        ],
+        "startCrossing": 2,
+        "endCrossing": 1
+      }
+    ],
+    "relations": [
+      {
+        "crossing": 0,
+        "over": 2,
+        "underIn": 1,
+        "underOut": 0,
+        "exponent": 1,
+        "word": [
+          {
+            "generator": 2,
+            "exponent": 1
+          },
+          {
+            "generator": 1,
+            "exponent": 1
+          },
+          {
+            "generator": 2,
+            "exponent": -1
+          },
+          {
+            "generator": 0,
+            "exponent": -1
+          }
+        ]
+      },
+      {
+        "crossing": 1,
+        "over": 0,
+        "underIn": 2,
+        "underOut": 1,
+        "exponent": 1,
+        "word": [
+          {
+            "generator": 0,
+            "exponent": 1
+          },
+          {
+            "generator": 2,
+            "exponent": 1
+          },
+          {
+            "generator": 0,
+            "exponent": -1
+          },
+          {
+            "generator": 1,
+            "exponent": -1
+          }
+        ]
+      },
+      {
+        "crossing": 2,
+        "over": 1,
+        "underIn": 0,
+        "underOut": 2,
+        "exponent": 1,
+        "word": [
+          {
+            "generator": 1,
+            "exponent": 1
+          },
+          {
+            "generator": 0,
+            "exponent": 1
+          },
+          {
+            "generator": 1,
+            "exponent": -1
+          },
+          {
+            "generator": 2,
+            "exponent": -1
+          }
+        ]
+      }
+    ],
+    "generatorOfArc": [
+      2,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    "generatorOfPort": [
+      2,
+      1,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  "fox": {
+    "derivatives": [
+      {
+        "derivatives": [
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ]
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "generator": 2,
+            "letterExponent": 1,
+            "prefixExponent": 0,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                0,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 1,
+            "generator": 1,
+            "letterExponent": 1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 2,
+            "contribution": [
+              [
+                1,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "generator": 2,
+            "letterExponent": -1,
+            "prefixExponent": 2,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                1,
+                "-1"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "generator": 0,
+            "letterExponent": -1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 0,
+            "contribution": [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          }
+        ],
+        "exponentSum": 0
+      },
+      {
+        "derivatives": [
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ],
+          [
+            [
+              1,
+              "1"
+            ]
+          ]
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "generator": 0,
+            "letterExponent": 1,
+            "prefixExponent": 0,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                0,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 1,
+            "generator": 2,
+            "letterExponent": 1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 2,
+            "contribution": [
+              [
+                1,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "generator": 0,
+            "letterExponent": -1,
+            "prefixExponent": 2,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                1,
+                "-1"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "generator": 1,
+            "letterExponent": -1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 0,
+            "contribution": [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          }
+        ],
+        "exponentSum": 0
+      },
+      {
+        "derivatives": [
+          [
+            [
+              1,
+              "1"
+            ]
+          ],
+          [
+            [
+              0,
+              "1"
+            ],
+            [
+              1,
+              "-1"
+            ]
+          ],
+          [
+            [
+              0,
+              "-1"
+            ]
+          ]
+        ],
+        "steps": [
+          {
+            "position": 0,
+            "generator": 1,
+            "letterExponent": 1,
+            "prefixExponent": 0,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                0,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 1,
+            "generator": 0,
+            "letterExponent": 1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 2,
+            "contribution": [
+              [
+                1,
+                "1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "generator": 1,
+            "letterExponent": -1,
+            "prefixExponent": 2,
+            "nextPrefixExponent": 1,
+            "contribution": [
+              [
+                1,
+                "-1"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "generator": 2,
+            "letterExponent": -1,
+            "prefixExponent": 1,
+            "nextPrefixExponent": 0,
+            "contribution": [
+              [
+                0,
+                "-1"
+              ]
+            ]
+          }
+        ],
+        "exponentSum": 0
+      }
+    ],
+    "rowSums": [
+      [],
+      [],
+      []
+    ]
+  },
+  "matrix": [
+    [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ],
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ],
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          1,
+          "1"
+        ]
+      ],
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ],
+      [
+        [
+          0,
+          "-1"
+        ]
+      ]
+    ]
+  ],
+  "deletedRow": 2,
+  "deletedColumn": 2,
+  "minor": [
+    [
+      [
+        [
+          0,
+          "-1"
+        ]
+      ],
+      [
+        [
+          1,
+          "1"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          "1"
+        ],
+        [
+          1,
+          "-1"
+        ]
+      ],
+      [
+        [
+          0,
+          "-1"
+        ]
+      ]
+    ]
+  ],
+  "raw": [
+    [
+      0,
+      "1"
+    ],
+    [
+      1,
+      "-1"
+    ],
+    [
+      2,
+      "1"
+    ]
+  ],
+  "unit": {
+    "shift": -1,
+    "sign": 1
+  },
+  "normalized": [
+    [
+      -1,
+      "1"
+    ],
+    [
+      0,
+      "-1"
+    ],
+    [
+      1,
+      "1"
+    ]
+  ]
+}

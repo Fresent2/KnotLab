@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "relationKind": "experiment-navigation",
+  "scope": "实验入口只连接可操作对象；不替代人工学习先修、数学证明依赖或 Lean 实际依赖。保留所有原节点 experiment 和图边。",
+  "groups": [
+    { "nodeIds": ["projection", "projection-degeneracy", "knot-link-components", "based-loops"], "links": [
+      { "href": "#spatial", "title": "从空白空间画一条曲线", "purpose": "编辑真实三维坐标，检查闭合、嵌入与正则投影。" },
+      { "href": "#spatial?example=trefoil", "title": "固定三叶，比较观察方向", "purpose": "保持空间控制点不变，逐次重新提取投影。" }
+    ] },
+    { "nodeIds": ["pd", "pd-relabeling", "crossing-sign-reversal", "writhe"], "links": [
+      { "href": "#spatial?example=trefoil", "title": "从真实深度读交叉与 PD", "purpose": "点击交叉定位空间两段，分别核对上下穿、方向和符号。" },
+      { "href": "#spatial?example=mirror-trefoil", "title": "对照真正的空间镜像", "purpose": "区分空间定向反转与从不同方向观察同一对象。" }
+    ] },
+    { "nodeIds": ["smoothing", "bracket", "jones", "state-expansion-order", "trefoil-eight-states", "smoothing-circle-change", "jones-term-trace", "extra-loop-normalization"], "links": [
+      { "href": "#spatial?example=trefoil", "title": "从空间三叶进入精确计算", "purpose": "从当前三维投影生成 Diagram，再查看当前态和与规范值。" },
+      { "href": "#draw?example=trefoil", "title": "逐态追踪三叶的八个平滑", "purpose": "在二维账本沿真实闭环走一圈，核对每一项。" }
+    ] },
+    { "nodeIds": ["mirror", "jones-chirality-test", "curl-normalization"], "links": [
+      { "href": "#spatial?example=trefoil", "title": "观察正三叶与不同投影", "purpose": "分别记录 bracket、writhe 和本次归一化结果。" },
+      { "href": "#spatial?example=mirror-trefoil", "title": "计算镜像三叶", "purpose": "核对 Jones 变量反演与单结 Alexander 对称性。" }
+    ] },
+    { "nodeIds": ["knot-exterior", "meridian-longitude", "torus-boundary", "van-kampen"], "links": [
+      { "href": "#spatial?example=unknot", "title": "观察空间单圆", "purpose": "先确定结，再在讲义中区分管状邻域、外部和边界环面。" },
+      { "href": "#surgery/dehn?p=0&q=1&preset=unknot", "title": "检查边界斜率与填充关系", "purpose": "外围结构在固定手术案例中使用，不从任意空间图自动猜测纬线。" }
+    ] },
+    { "nodeIds": ["free-group", "group-presentation", "group-ring", "wirtinger-presentation", "trefoil-group", "trefoil-abelianization", "abelianization-h-one"], "links": [
+      { "href": "#spatial?example=trefoil", "title": "由当前空间投影提取群关系", "purpose": "经线生成元来自最大下穿弧；关系跟随当前 Diagram。" },
+      { "href": "#draw?example=trefoil", "title": "双向定位弧与 Wirtinger 关系", "purpose": "用二维群面板检查每处上股、下入和下出。" }
+    ] },
+    { "nodeIds": ["fox-derivative", "fox-product-rule", "fox-fundamental-identity", "fox-wirtinger-row", "alexander-module", "alexander-matrix", "alexander-cofactor-theorem", "alexander-unit-normalization"], "links": [
+      { "href": "#spatial?example=trefoil", "title": "从三维三叶计算 Fox–Alexander", "purpose": "仅对通过检查的单结投影运行适用算法。" },
+      { "href": "#draw?example=figure-eight", "title": "逐格读八字 Fox 矩阵", "purpose": "查看前缀、删行列和行列式，区分有限计算与一般覆盖理论。" }
+    ] },
+    { "nodeIds": ["alexander", "burau-inverse-block", "alexander-fixed-vector", "seifert-matrix-check"], "links": [
+      { "href": "#spatial?example=figure-eight", "title": "观察空间八字并计算不变量", "purpose": "与课程中的已识别标准闭辫和固定 Seifert 矩阵相互核对。" },
+      { "href": "#draw?example=trefoil", "title": "运行 Seifert 圈带与循环基", "purpose": "图循环基可计算；通用空间推离配对与 Seifert 矩阵尚未实现。" }
+    ] },
+    { "nodeIds": ["primitive-slope", "dehn-filling", "surgery-group", "surgery-homology"], "links": [
+      { "href": "#surgery/dehn?p=5&q=2&preset=unknot", "title": "检查本原 (5,2) 斜率", "purpose": "从边界曲线、正规商到第一同调逐步比较。" },
+      { "href": "#spatial?example=unknot", "title": "回到被取外部的空间单圆", "purpose": "空间对象用于建立几何直觉，填充在固定外围模型中进行。" }
+    ] },
+    { "nodeIds": ["linking-matrix", "smith-normal-form", "hopf-surgery-homology", "singular-surgery-homology", "surgery-trace", "handle-slide"], "links": [
+      { "href": "#spatial?example=hopf", "title": "观察真实 Hopf 空间套接", "purpose": "核对两个分支、混合交叉与链接数。" },
+      { "href": "#surgery/surgery-matrix?preset=hopf&f=2,2", "title": "计算 Hopf (2,2) 的 Smith 余核", "purpose": "固定链接矩阵的同调计算不承担一般三维流形分类。" }
+    ] }
+  ]
+}

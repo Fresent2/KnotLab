@@ -1,0 +1,15 @@
+{
+  "freshPackages": "<WORKSPACE>/verify-iteration-04/KnotLab-Iteration-04/formalization/.lake/packages",
+  "regularFiles": 23864,
+  "hardlinksToOriginal": [],
+  "hardlinksToCopiedCache": [],
+  "symlinks": [
+    {
+      "path": "batteries/docs/README.md",
+      "target": "../README.md",
+      "insideFreshPackages": true
+    }
+  ],
+  "projectModulesInDependencyCache": [],
+  "passed": true
+}

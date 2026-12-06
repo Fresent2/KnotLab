@@ -1,0 +1,145 @@
+import { loadPreset, openInspector } from './support';
+import { readFileSync } from 'node:fs';
+import { expect, test } from '@playwright/test';
+
+const declarationCount = JSON.parse(readFileSync(new URL('../../data/knowledge/lean-audit.json', import.meta.url), 'utf8')).declarations.length;
+const nodes = JSON.parse(readFileSync(new URL('../../data/knowledge/nodes.json', import.meta.url), 'utf8')) as { id: string; name: string }[];
+const teaching = JSON.parse(readFileSync(new URL('../../data/knowledge/teaching.json', import.meta.url), 'utf8')) as Record<string, { steps: unknown[] }>;
+
+test('searches the local knot library by name, notation, family and mirror mark without loading on input', async ({ page }) => {
+  await page.goto('/');
+  await openInspector(page);
+  const library = page.getByRole('navigation', { name: '标准纽结' });
+  const search = page.getByRole('searchbox', { name: '搜索纽结库' });
+  for (const alias of ['三叶', 'TREFOIL', '3_1', '3₁', 'T(2,3)']) {
+    await search.fill(alias);
+    await expect(library.getByRole('button').first()).toHaveAccessibleName('载入三叶结');
+  }
+  await search.fill('3₁*');
+  await expect(library.getByRole('button')).toHaveCount(1);
+  await expect(page.getByRole('heading', { name: '三叶结', exact: true })).toBeVisible();
+  await library.getByRole('button', { name: '载入镜像三叶结' }).press('Enter');
+  await expect(page.getByRole('heading', { name: '镜像三叶结', exact: true })).toBeVisible();
+  await search.fill('L2a1');
+  await expect(library.getByRole('button')).toHaveAccessibleName('载入Hopf 链环');
+  await search.fill('无匹配的编号');
+  await expect(library.getByRole('button')).toHaveCount(0);
+  await page.getByRole('button', { name: '清空搜索纽结库' }).click();
+  await expect(library.getByRole('button')).toHaveCount(7);
+  await page.getByText('筛选纽结库', { exact: true }).click();
+  await page.getByLabel('最小交叉数', { exact: true }).selectOption('5');
+  await library.getByRole('button', { name: '载入五交叉扭结' }).click();
+  await expect(page.getByTestId('crossing-count')).toHaveText('6');
+});
+
+test('combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: '知识图谱', exact: true }).click();
+  await page.getByRole('button', { name: '查定理', exact: true }).click();
+  const search = page.getByRole('searchbox', { name: '搜索知识条目' });
+  const index = page.getByRole('navigation', { name: '知识节点' });
+  await search.fill('RⅡ');
+  await expect(index.getByRole('button', { name: '有向 RII 局部变换', exact: true })).toBeVisible();
+  await page.getByLabel('类型', { exact: true }).selectOption('theorem');
+  await expect(index.getByRole('button', { name: '有向 RII 局部变换', exact: true })).toHaveCount(0);
+  await search.fill('消去逆交叉');
+  await expect(index.getByRole('button', { name: 'RII 的局部 Laurent 恒等式' })).toBeVisible();
+  await search.fill('KnotLab.TL.r2_laurent');
+  await search.press('Enter');
+  const article = page.getByRole('article');
+  await expect(article.getByRole('heading', { name: 'RII 的局部 Laurent 恒等式' })).toBeVisible();
+  await article.getByRole('button', { name: 'BA · E 接 E', exact: true }).click();
+  await expect(article.getByRole('figure')).toContainText('独立圈留下 δE');
+  const proof = article.getByRole('region', { name: '详细证明' });
+  await expect(proof.locator('li')).toHaveCount(3);
+  await expect(article.getByRole('region', { name: '具体用途' })).toContainText('32 个状态');
+  await article.getByRole('button', { name: '定位到此 Lean 声明' }).click();
+  await expect(article.locator('.lean-source pre')).toContainText('theorem r2_laurent');
+  await expect(page).toHaveURL(/#lean\/KnotLab\.TL\.r2_laurent\/source$/);
+  await page.getByRole('button', { name: '返回检索结果' }).click();
+  await expect(search).toHaveValue('KnotLab.TL.r2_laurent');
+  await expect(article.getByRole('heading', { name: 'RII 的局部 Laurent 恒等式' })).toBeVisible();
+  await search.fill('内容全无匹配');
+  await expect(article).toHaveCount(0);
+  await page.getByRole('button', { name: '清除搜索与筛选' }).click();
+  await expect(index.getByRole('button')).toHaveCount(nodes.length);
+  await page.getByLabel(`Lean 声明（${declarationCount}）`).check();
+  await expect(index.getByRole('button')).toHaveCount(declarationCount);
+  await search.fill('splice_noncrossing');
+  await search.press('Enter');
+  await expect(article.locator('.lean-source pre')).toContainText('theorem splice_noncrossing');
+  await page.reload();
+  await expect(article.getByRole('heading', { name: 'KnotLab.MatchingSurgery.splice_noncrossing' })).toBeVisible();
+  await expect(article.locator('.lean-source pre')).toContainText('theorem splice_noncrossing');
+});
+
+test('gives every published knowledge node a figure, reasoning and application', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto('/#knowledge/projection');
+  const article = page.getByRole('article');
+  const index = page.getByRole('navigation', { name: '知识节点' });
+  const guide = article.getByRole('figure', { name: '数学图解' });
+  const follow = guide.getByRole('button', { name: '跟踪上穿边 α' });
+  await follow.click();
+  await expect(follow).toHaveAttribute('aria-pressed', 'true');
+  await expect(guide.locator('.teaching-panel').filter({ has: page.locator('.beta.faded') })).toHaveCount(2);
+  for (const node of nodes) {
+    await index.getByRole('button', { name: node.name, exact: true }).click();
+    await expect(article.getByRole('heading', { name: node.name, exact: true })).toBeVisible();
+    await expect(guide.locator('.teaching-panel').first()).toBeVisible();
+    await expect(article.locator('.teaching-steps > li')).toHaveCount(teaching[node.id].steps.length);
+    await expect(article.locator('.katex-error')).toHaveCount(0);
+    await expect(article.getByRole('region', { name: '具体用途' })).toBeVisible();
+  }
+  await index.getByRole('button', { name: '平面图编码' }).click();
+  const tuple = article.getByRole('group', { name: '逆时针读取 PD 四元组' });
+  await expect(tuple.getByRole('button')).toHaveText(['1', '5', '2', '4']);
+  await tuple.getByRole('button', { name: '第 2 个端口，弧 5' }).click();
+  await expect(tuple.getByRole('button', { name: '第 2 个端口，弧 5' })).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('traces the current knot through a state-row selection, Jones terms and a checked Burau layer', async ({ page }, info) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: '多项式', exact: true }).click();
+  const original = page.getByRole('region', { name: '多项式的原结图' });
+  const region = page.getByRole('region', { name: '逐步推导' });
+  const circles = page.getByRole('region', { name: '平滑图与圈数' });
+  const c2 = original.getByRole('button', { name: /^交叉点 C2，/ });
+  await c2.press('Enter');
+  await expect(circles.getByTestId('smoothed-loop')).toHaveCount(2);
+  await region.getByRole('button', { name: 'B 平滑', exact: true }).click();
+  await expect(circles.getByTestId('smoothed-loop')).toHaveCount(1);
+  await expect(region.getByTestId('smoothing-contribution').locator('annotation')).toHaveText('A');
+  await page.getByRole('button', { name: '绘制状态 AAA', exact: true }).click();
+  await expect(circles.getByTestId('smoothed-loop')).toHaveCount(2);
+  const screenshot = info.outputPath('polynomial-diagrams.png');
+  await original.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: screenshot });
+  await info.attach('多项式页的原图与完整平滑图', { path: screenshot, contentType: 'image/png' });
+  await page.getByRole('button', { name: 'Jones 多项式', exact: true }).click();
+  await region.getByRole('button', { name: 'C2 +1', exact: true }).click();
+  await expect(c2).toHaveAttribute('aria-pressed', 'true');
+  await region.getByRole('button', { name: '下一步' }).click();
+  await region.getByRole('button', { name: '下一步' }).click();
+  await region.getByRole('group', { name: '逐项换元' }).getByRole('button').filter({ has: page.locator('annotation', { hasText: '-t^{4}' }) }).click();
+  await expect(region.getByTestId('jones-term-trace').locator('annotation')).toHaveText(['A^{-7}', '-A^{-9}', '-A^{-16}', '-t^{4}']);
+  await page.getByRole('button', { name: '查阅本方法的图解与依据' }).click();
+  await expect(page.getByRole('heading', { name: 'Jones 多项式归一化' })).toBeVisible();
+  await page.getByRole('button', { name: '返回刚才的推导' }).click();
+  await expect(region.getByTestId('jones-term-trace')).toBeVisible();
+  await page.getByRole('button', { name: 'Alexander 矩阵', exact: true }).click();
+  const matrix = page.getByRole('region', { name: 'Alexander 矩阵', exact: true });
+  await expect(matrix.getByRole('button', { name: '第 2 层', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await matrix.locator('.braid-layer-hit').first().click();
+  await expect(original.getByRole('button', { name: /^交叉点 C1，/ })).toHaveAttribute('aria-pressed', 'true');
+  await original.getByLabel('数学投影').selectOption('tilt');
+  await matrix.getByRole('button', { name: '第 3 层', exact: true }).click();
+  await expect(original.locator('.crossing-handle[aria-pressed="true"]')).toHaveCount(0);
+  await loadPreset(page, '载入平凡纽结');
+  await original.getByLabel('数学投影').selectOption('edge');
+  await expect(original.getByRole('status')).toContainText('投影退化');
+  await matrix.getByRole('button', { name: '划去首行首列' }).click();
+  await expect(matrix.getByTestId('alexander-determinant').locator('annotation')).toHaveText('1');
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});

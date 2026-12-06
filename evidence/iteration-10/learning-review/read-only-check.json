@@ -1,0 +1,399 @@
+{
+  "recordedUtc": "2026-12-06T06:27:44.169845+00:00",
+  "phase": "pre-freeze read-only learning review",
+  "candidateIdentity": null,
+  "inputs": [
+    {
+      "path": "evidence/iteration-10/curriculum/baseline-curriculum.json",
+      "bytes": 746432,
+      "sha256": "90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80"
+    },
+    {
+      "path": "data/knowledge/curriculum.json",
+      "bytes": 793234,
+      "sha256": "4701dfc1b99ffadd743821fc559319c42040644f824ed12cfa2eb432ff49e640"
+    },
+    {
+      "path": "data/knowledge/iteration-10/course-enrichment.json",
+      "bytes": 50024,
+      "sha256": "1a3683bd04f839a566c84a61a8673e306b46dd6554a2a5bae10681209fdb3ed8"
+    },
+    {
+      "path": "data/knowledge/iteration-10/knot-history.json",
+      "bytes": 52326,
+      "sha256": "6a15040ec8894924651c1ede5062292030c9a4e93fb7a45aaa27bfa907adeb48"
+    },
+    {
+      "path": "data/knowledge/iteration-10/course-figure-catalogue.json",
+      "bytes": 3360,
+      "sha256": "991b0124bda7676dc78c27786aa92a5080a272bc455e8e533c79b0dececddc9a"
+    },
+    {
+      "path": "data/knowledge/iteration-10/history-figure-catalogue.json",
+      "bytes": 3100,
+      "sha256": "2f0d9e2f2233fa58e95c0f83a6ecce02299c7c8e5380b870ef283858ef545623"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 71244,
+      "sha256": "aeec377f650712c478fc3e026f2453d717a4a30b029b2bd879572ac88bbe2f35"
+    },
+    {
+      "path": "apps/web/src/components/DrawingWorkbench.tsx",
+      "bytes": 33653,
+      "sha256": "201074b2d6f1e13963eab1ebd0f13f87e215d9b6b37e4d498bddefdffc3d6069"
+    },
+    {
+      "path": "apps/web/src/components/InvariantRoutes.tsx",
+      "bytes": 53455,
+      "sha256": "884416e796cfd51aa82c93164f0c5902fae4c4bf47cac43c77f900b823f84b5d"
+    },
+    {
+      "path": "apps/web/src/components/RiiiCertificatePanel.tsx",
+      "bytes": 11310,
+      "sha256": "2d53c3c59943da3a6696741e14b94f6b8f795919e748ad0c95e82b54be9c92df"
+    },
+    {
+      "path": "apps/web/src/components/DrawingFoxCertificate.tsx",
+      "bytes": 4816,
+      "sha256": "d3c4bbbb0ee13e23673c628db27d72b7b6643d7406cf8a7e0d8eeff210c2b788"
+    },
+    {
+      "path": "apps/web/src/components/KnotHistory.tsx",
+      "bytes": 14559,
+      "sha256": "1a910b62f4c091852b1e4841608cb158591ad7601780b5d1b5b8bd2f60f84da8"
+    }
+  ],
+  "preservation": {
+    "chapters": 8,
+    "lessons": 38,
+    "originalSections": 410,
+    "originalExercises": 191,
+    "allLessonMetadataEqual": true,
+    "sectionObjectsAndOrderEqual": true,
+    "exerciseObjectsAndOrderEqual": true,
+    "originalSectionObjectsSha256": "1f598327547ab3ee6f28efefce97c3b98883f3946cfccf87556d505646a0c6f0",
+    "currentInheritedSectionObjectsSha256": "1f598327547ab3ee6f28efefce97c3b98883f3946cfccf87556d505646a0c6f0",
+    "originalExerciseObjectsSha256": "5f940c0a36e014a4fce1c07b4c1ae649817c01ced93fbf13bcfd044fd19b2423",
+    "currentInheritedExerciseObjectsSha256": "5f940c0a36e014a4fce1c07b4c1ae649817c01ced93fbf13bcfd044fd19b2423"
+  },
+  "currentCounts": {
+    "sections": 434,
+    "exercises": 207,
+    "enrichedLessons": 8,
+    "newSections": 24,
+    "newExercises": 16,
+    "historyMilestones": 13,
+    "historyActivities": 13,
+    "comparisonQuestions": 4
+  },
+  "lessons": [
+    {
+      "lessonId": "read-diagram",
+      "motivation": "一张十九世纪的结图既可能服务于物理猜想，也可能只是分类记录。先区分研究动机、数学对象和证明证据，后面的不变量才有明确的用途。",
+      "historyMilestones": [
+        "history-vortex-1867",
+        "history-tables-1877"
+      ],
+      "sectionIds": [
+        "iteration10-diagram-physical-question",
+        "iteration10-diagram-crossing-number",
+        "iteration10-diagram-reproducible-record"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "local-moves",
+      "motivation": "从结图目录走向可验证推导，需要把“看起来能拉开”写成规则。有限规则、具体变换证书和全局完备性分别解决什么问题？",
+      "historyMilestones": [
+        "history-moves-1927",
+        "history-tait-minimality-1987"
+      ],
+      "sectionIds": [
+        "iteration10-moves-finite-rules",
+        "iteration10-moves-current-r3-context",
+        "iteration10-moves-height-counterexample"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "invariant-test",
+      "motivation": "历史上增加新不变量，不意味着旧理论作废。把每个不变量看成一种信息保留方式，才能解释为何同一对结需要多条理论路线。",
+      "historyMilestones": [
+        "history-alexander-1928",
+        "history-jones-1985",
+        "history-invariant-limits-2003"
+      ],
+      "sectionIds": [
+        "iteration10-invariant-information-partitions",
+        "iteration10-invariant-mirror-information",
+        "iteration10-invariant-evaluation-loses-information"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "diagram-wirtinger",
+      "motivation": "结群把问题从线条移到外部空间，但写出群呈示后仍要选择可理解的观察方式。一个很小的非交换商，能解释为何只看普通同调会太粗。",
+      "historyMilestones": [
+        "history-complement-group-1927",
+        "history-fox-1954"
+      ],
+      "sectionIds": [
+        "iteration10-wirtinger-small-quotient",
+        "iteration10-wirtinger-group-versus-representation",
+        "iteration10-wirtinger-why-cover-next"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "alexander-module",
+      "motivation": "普通交换化为什么太粗，覆盖又怎样保存额外信息？用一条具体闭字的提升和一次真实换基，把“层号”和“单位自由度”变成可以手算的对象。",
+      "historyMilestones": [
+        "history-fox-1954",
+        "history-alexander-1928"
+      ],
+      "sectionIds": [
+        "iteration10-cover-order-of-operations",
+        "iteration10-cover-prefix-chain",
+        "iteration10-cover-lift-basis-change"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "alex-minor",
+      "motivation": "Alexander的图式矩阵和现代Fox矩阵有不同出发点。真正把余子式称为结不变量，需要说明它呈示哪个模，以及为什么不同选择属于同一个单位类。",
+      "historyMilestones": [
+        "history-alexander-1928",
+        "history-fox-1954"
+      ],
+      "sectionIds": [
+        "iteration10-minor-historical-matrix-dictionary",
+        "iteration10-minor-row-sum-counterexample",
+        "iteration10-minor-review-a-current-claim"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "state-sum",
+      "motivation": "Jones最初的构造与Kauffman的图式态和不是同一段发现史。理解新的图式语言怎样让计算变得可追踪，也要理解“完整状态”和“完整证明”的不同含义。",
+      "historyMilestones": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-tait-minimality-1987"
+      ],
+      "sectionIds": [
+        "iteration10-states-historical-route",
+        "iteration10-states-compression-keeps-boundary",
+        "iteration10-states-ledger-completeness"
+      ],
+      "newExerciseCount": 2
+    },
+    {
+      "lessonId": "jones-normalize",
+      "motivation": "同一个“卷曲校正”想法贯穿两条Kauffman路线，但对象、变量和前提不同。学会在同一张图上分别陈述它们，才能安全地使用历史上的特化关系。",
+      "historyMilestones": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-kauffman-1988",
+        "history-kauffman-existence-1990"
+      ],
+      "sectionIds": [
+        "iteration10-jones-three-kauffman-objects",
+        "iteration10-jones-substitution-ring",
+        "iteration10-jones-common-diagram-capstone"
+      ],
+      "newExerciseCount": 2
+    }
+  ],
+  "historyActivities": [
+    {
+      "milestoneId": "history-vortex-1867",
+      "activityEntry": "#course/read-diagram",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-tables-1877",
+      "activityEntry": "#invariants",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-moves-1927",
+      "activityEntry": "#course/local-moves",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-complement-group-1927",
+      "activityEntry": "#course/diagram-wirtinger",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-alexander-1928",
+      "activityEntry": "#theorem/alexander-cofactor-theorem",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-seifert-1935",
+      "activityEntry": "#course/alexander-module",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-fox-1954",
+      "activityEntry": "#theorem/fox-certificate-soundness",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-jones-1985",
+      "activityEntry": "#invariants",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-bracket-1987",
+      "activityEntry": "#course/state-sum",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-tait-minimality-1987",
+      "activityEntry": "#history/history-tables-1877",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-kauffman-1988",
+      "activityEntry": "#invariants",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-kauffman-existence-1990",
+      "activityEntry": "#theorem/kauffman-ri-normalization",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    },
+    {
+      "milestoneId": "history-invariant-limits-2003",
+      "activityEntry": "#course/invariant-test",
+      "hasQuestionHintAnswer": true,
+      "validPublishedTarget": true
+    }
+  ],
+  "visibleInstructionLabels": [
+    {
+      "label": "送入同图推导",
+      "sourceFiles": [
+        "apps/web/src/components/DrawingWorkbench.tsx",
+        "apps/web/src/components/InvariantRoutes.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "固定 12 点三叶参考",
+      "sourceFiles": [
+        "apps/web/src/components/InvariantRoutes.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "自由绘图当前输入",
+      "sourceFiles": [
+        "apps/web/src/components/InvariantRoutes.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "返回编辑当前绘图",
+      "sourceFiles": [
+        "apps/web/src/components/InvariantRoutes.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "镜像",
+      "sourceFiles": [
+        "apps/web/src/App.tsx",
+        "apps/web/src/components/DrawingWorkbench.tsx",
+        "apps/web/src/components/InvariantRoutes.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "载入三股 RIII 示例",
+      "sourceFiles": [
+        "apps/web/src/App.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "用 Lean 核验当前 RIII 证书",
+      "sourceFiles": [
+        "apps/web/src/components/RiiiCertificatePanel.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "改动前态系数",
+      "sourceFiles": [
+        "apps/web/src/components/RiiiCertificatePanel.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "恢复真实态账本",
+      "sourceFiles": [
+        "apps/web/src/components/RiiiCertificatePanel.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "应用已核验 RIII",
+      "sourceFiles": [
+        "apps/web/src/components/RiiiCertificatePanel.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "查看答案与理由",
+      "sourceFiles": [
+        "apps/web/src/components/KnotHistory.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    },
+    {
+      "label": "跨时代比较",
+      "sourceFiles": [
+        "apps/web/src/components/KnotHistory.tsx"
+      ],
+      "sourcePresence": true,
+      "scope": "Source presence only; actual execution is reported from the separate browser logs."
+    }
+  ],
+  "evidenceDistinction": {
+    "structuralChecks": "Exact object/order, target and source-label checks in this record.",
+    "semanticReview": "Agent reading in docs/iteration-10/LEARNING-EXPERIENCE-REVIEW.md; not machine proof of Chinese equivalence.",
+    "browserEvidence": "Existing actual production development runs; no additional browser process was started for this read-only review.",
+    "humanTeachers": 0,
+    "humanStudents": 0,
+    "humanReviewers": 0,
+    "humanSessions": 0
+  },
+  "passed": true
+}

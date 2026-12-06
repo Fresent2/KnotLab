@@ -1,0 +1,21 @@
+[
+  {
+    "command": [
+      "node",
+      "scripts/export-knot-history-figures.mjs",
+      "--check"
+    ],
+    "recordedUtc": "2026-12-06T06:10:05.068846+00:00",
+    "exitCode": 0,
+    "log": "evidence/iteration-10/history/export-figures-accessibility-fix.log"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/check-knot-history-figures.py"
+    ],
+    "recordedUtc": "2026-12-06T06:10:05.514935+00:00",
+    "exitCode": 0,
+    "log": "evidence/iteration-10/history/independent-figures-accessibility-fix.log"
+  }
+]

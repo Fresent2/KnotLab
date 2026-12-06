@@ -1,0 +1,35 @@
+[
+  {
+    "label": "unit-second",
+    "command": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "test"
+    ],
+    "startedUtc": "2026-12-05T15:25:03.826410+00:00",
+    "exitCode": 0,
+    "seconds": 14.717,
+    "endedUtc": "2026-12-05T15:25:18.543259+00:00"
+  },
+  {
+    "label": "build-second",
+    "command": [
+      "npm",
+      "exec",
+      "--yes",
+      "--package=npm@11.13.0",
+      "--",
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedUtc": "2026-12-05T15:25:18.543950+00:00",
+    "exitCode": 0,
+    "seconds": 67.253,
+    "endedUtc": "2026-12-05T15:26:25.797531+00:00"
+  }
+]

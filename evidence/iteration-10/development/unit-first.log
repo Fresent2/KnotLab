@@ -1,0 +1,61 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test
+> vitest run tests/unit
+
+
+ RUN  v5.1.2 /workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10
+
+ ❯ tests/unit/textbook-iteration08.test.ts (4 tests | 1 failed) 19ms
+   ❯ Iteration08 original-source and same-Diagram textbook increment (4)
+     × accounts for every actual new section and distinct hinted exercise and keeps study counts current 6ms
+ ❯ tests/unit/textbook.test.ts (9 tests | 1 failed) 125ms
+   ❯ textbook content, exact figures and navigable mathematical goals (9)
+     × all original SVGs have current hashes, actual captions, valid teaching references and a rendered course use 36ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/textbook-iteration08.test.ts > Iteration08 original-source and same-Diagram textbook increment > accounts for every actual new section and distinct hinted exercise and keeps study counts current
+AssertionError: expected 8 to be 11 // Object.is equality
+
+- Expected
++ Received
+
+- 11
++ 8
+
+ ❯ tests/unit/textbook-iteration08.test.ts:54:52
+     52|       const currentStudy = study.lessons[prior.id as keyof typeof stud…
+     53|       expect(currentStudy.experimentHref).toBe('#invariants');
+     54|       expect(currentStudy.completion.sectionCount).toBe(lesson.section…
+       |                                                    ^
+     55|       expect(currentStudy.completion.lectureCharacters).toBe(lesson.se…
+     56|       actualNewIds.push(...sections.map(section => section.id));
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/unit/textbook.test.ts > textbook content, exact figures and navigable mathematical goals > all original SVGs have current hashes, actual captions, valid teaching references and a rendered course use
+AssertionError: trefoil-mirror-information: expected 'a63053a2960b3596d3d9c537d054790ffca5f…' to be '12b20a65dd95821f3ec4ebba7e395c580a50a…' // Object.is equality
+
+Expected: "12b20a65dd95821f3ec4ebba7e395c580a50ae0764b1cf5356f480d96a2894f9"
+Received: "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d"
+
+ ❯ tests/unit/textbook.test.ts:88:36
+     86|     for (const figure of catalogue.figures) {
+     87|       const text = readFileSync(`apps/web/public/${figure.path}`, 'utf…
+     88|       expect(sha(text), figure.id).toBe(figure.sha256);
+       |                                    ^
+     89|       expect(text).toContain(`viewBox="0 0 ${figure.width} ${figure.he…
+     90|       expect(text).toContain(`<title id="${figure.id}-title">`);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 31 passed (33)
+      Tests  2 failed | 403 passed (405)
+   Start at  14:05:36
+   Duration  4.70s (tests 45%, transform 41%, import 14%, worker 1%)
+
+    Isolate  33 workers spawned · ~210ms startup each (spawn + environment, per file)
+             at least ~655ms faster with isolate: false — reuses workers across files instead of one per file
+

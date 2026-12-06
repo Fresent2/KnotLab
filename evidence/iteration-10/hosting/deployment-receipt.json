@@ -1,0 +1,38 @@
+{
+  "iteration": 10,
+  "projectId": "appgprj_6b13b75d08a081919802535197bf4724",
+  "commitSha": "2e771073484c236735482a1852bbdf1c4e81b8ef",
+  "deployment": {
+    "id": "appgdep_6b1508555d688191bf3a45f81a747f17",
+    "project_id": "appgprj_6b13b75d08a081919802535197bf4724",
+    "title": "KnotLab · 证明追溯与不变量脉络",
+    "version_id": "appgprj_6b13b75d08a081919802535197bf4724~appgver_8d6e7e9283f48191b4c67ce912c41b68",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---6b13c0ed13548191a6a1a5656bcfbc61",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-06T07:01:47.835497+00:00"
+  },
+  "title": "KnotLab Iteration10 · 课程与结理论历史",
+  "platformVersion": 4,
+  "access": {
+    "mode": "custom",
+    "ownerOnly": true,
+    "allowedUserRoles": [
+      "owner"
+    ],
+    "groupCount": 0,
+    "externalVisitorCount": 0,
+    "unchanged": true
+  },
+  "candidateSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "deploymentArchiveSha256": "e6b23cffcd80e7fdd84f698957652482c355fea1c25fe9a82058b5e12715ea3e",
+  "evidenceScope": "Native Sites deployment succeeded. All 194 deployed application files match the independently tested frozen dist; Sites adds only its hosting manifest. Hosted authenticated UI was not separately browser-tested. Full local production/static/Firefox runs are recorded in independent logs.",
+  "staticLeanStatus": "Native Lean verification unavailable on static hosting; current browser algebra and downloadable proof modules remain available.",
+  "publicPublication": false
+}

@@ -1,0 +1,19 @@
+{
+  "recordedUtc": "2026-12-06T06:59:42.457252+00:00",
+  "projectId": "appgprj_6b13b75d08a081919802535197bf4724",
+  "commitSha": "2e771073484c236735482a1852bbdf1c4e81b8ef",
+  "archivePath": "/workspace/scratch/5b2ca3ecb71a/release-candidates/KnotLab-Iteration-10-site.tar.gz",
+  "archiveBytes": 2401787,
+  "archiveSha256": "e6b23cffcd80e7fdd84f698957652482c355fea1c25fe9a82058b5e12715ea3e",
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "distFileCount": 194,
+  "distBytes": 7978023,
+  "missing": [],
+  "extra": [
+    "dist/.openai/hosting.json"
+  ],
+  "different": [],
+  "passed": true,
+  "publicationClaimed": false,
+  "extraExplanation": "Sites packager adds normalized hosting manifest; all 194 frozen production files match byte for byte."
+}

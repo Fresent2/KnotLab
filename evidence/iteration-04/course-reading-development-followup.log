@@ -1,0 +1,90 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 dev
+> vite apps/web --host 127.0.0.1 --port 4186 --strictPort
+
+
+  VITE v8.4.1  ready in 307 ms
+
+  ➜  Local:   http://127.0.0.1:4186/
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 19 tests using 1 worker
+
+(node:93) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/19] tests/e2e/course.spec.ts:45:114 › opens all six 纽结基础 lessons on the selected mirror trefoil and resolves their exact Lean sources
+8:14:45 PM [vite] (client) hmr update /src/App.tsx, /src/components/BracketDerivation.tsx, /src/components/CourseLab.tsx, /src/components/RiiCertificatePanel.tsx, /src/components/SourceCatalog.tsx, /src/components/CourseLecture.tsx, /src/components/KnowledgeLab.tsx, /src/components/CourseReading.tsx, /src/components/LeanSource.tsx, /src/components/FormalProofPanel.tsx, /src/components/WirtingerExperiment.tsx, /src/components/LocalKnowledgeGraph.tsx
+8:14:45 PM [vite] (client) hmr update /src/App.tsx, /src/components/BracketDerivation.tsx, /src/components/CourseLab.tsx, /src/components/RiiCertificatePanel.tsx, /src/components/SourceCatalog.tsx, /src/components/CourseLecture.tsx, /src/components/KnowledgeLab.tsx, /src/components/CourseReading.tsx, /src/components/LeanSource.tsx, /src/components/FormalProofPanel.tsx, /src/components/WirtingerExperiment.tsx, /src/components/LocalKnowledgeGraph.tsx
+8:14:45 PM [vite] (client) hmr invalidate /src/components/BracketDerivation.tsx Could not Fast Refresh ("initialDerivation" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+8:14:45 PM [vite] (client) hmr update /src/App.tsx, /src/components/AlgebraLab.tsx, /src/components/CourseLab.tsx
+8:14:45 PM [vite] (client) hmr invalidate /src/components/CourseLecture.tsx Could not Fast Refresh ("readLearningRecord" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+8:14:45 PM [vite] (client) hmr update /src/App.tsx, /src/components/CourseLab.tsx
+8:14:46 PM [vite] (client) hmr update /src/App.tsx, /src/components/KnowledgeLab.tsx, /src/components/LessonStudyGuide.tsx
+8:14:46 PM [vite] (client) hmr invalidate /src/components/LessonStudyGuide.tsx Could not Fast Refresh ("studyExperimentHref" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+8:14:46 PM [vite] (client) hmr update /src/components/CourseLab.tsx
+[2/19] tests/e2e/course.spec.ts:45:114 › opens all six Kauffman bracket lessons on the selected mirror trefoil and resolves their exact Lean sources
+[3/19] tests/e2e/course.spec.ts:45:114 › opens all six Jones 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+[4/19] tests/e2e/course.spec.ts:45:114 › opens all six Alexander 多项式 lessons on the selected mirror trefoil and resolves their exact Lean sources
+[5/19] tests/e2e/course.spec.ts:90:1 › keeps C2, the smoothed contour, a running sum and an open proof across lessons, index and workspaces
+[6/19] tests/e2e/course.spec.ts:135:1 › links figure-eight crossings and Burau layers in XY and restores the selected cell on return
+[7/19] tests/e2e/course.spec.ts:167:1 › follows a research node back to its course and opens the selected RII window on the same knot
+[8/19] tests/e2e/course.spec.ts:186:1 › returns to the exact external Jones step and Burau cell that opened a lesson
+[9/19] tests/e2e/course.spec.ts:212:1 › uses the current projection and distinguishes independent links and the empty braid on mobile
+[10/19] tests/e2e/course.spec.ts:245:1 › continues from the braid after a degenerate projection and has no fabricated layer link on a tilt
+[11/19] tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state
+  1) tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByRole('region', { name: '纽结入门课程' }).getByLabel('当前平滑态', { exact: true }).getByTestId('smoothed-loop').nth(1)
+    Expected: ".12"
+    Received: "0.12"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('region', { name: '纽结入门课程' }).getByLabel('当前平滑态', { exact: true }).getByTestId('smoothed-loop').nth(1) with timeout 5000ms
+      - waiting for getByRole('region', { name: '纽结入门课程' }).getByLabel('当前平滑态', { exact: true }).getByTestId('smoothed-loop').nth(1)
+        14 × locator resolved to <path fill="none" stroke="#07877c" stroke-width="0.12" stroke-linecap="round" stroke-linejoin="round" data-testid="smoothed-loop" d="M-1.3010082449740819,0.9750853419818438L-1.277214542692425,0.9779178923085109L-1.156714019776559,0.9849979066259738L-1.0428395285111594,0.9858885366080067L-0.9366181746303779,0.9824466756907241L-0.8387219639571495,0.9766202783861813L-0.7494558449000108,0.9703824242227544L-0.6687575998311658,0.9656645789051341L-0.5962095523108425,0.9642911640344954L-0.5310616846400611,0…></path>
+           - unexpected value "0.12"
+
+
+      277 |   await expect(circle).toHaveAttribute('aria-pressed', 'true');
+      278 |   await expect(loops.nth(0)).toHaveAttribute('opacity', '0.23');
+    > 279 |   await expect(loops.nth(1)).toHaveAttribute('stroke-width', '.12');
+          |                              ^
+      280 |   await circle.locator('circle').click();
+      281 |   await expect(circle).toHaveAttribute('aria-pressed', 'false');
+      282 |
+        at <PROJECT_ROOT>/tests/e2e/course.spec.ts:279:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/course-followup/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:376) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[12/19] tests/e2e/reading-release.spec.ts:10:25 › reads the complete read-diagram example, checks an exercise, loads its input and returns from practice
+[13/19] tests/e2e/reading-release.spec.ts:10:25 › reads the complete state-sum example, checks an exercise, loads its input and returns from practice
+[14/19] tests/e2e/reading-release.spec.ts:10:25 › reads the complete jones-normalize example, checks an exercise, loads its input and returns from practice
+[15/19] tests/e2e/reading-release.spec.ts:10:25 › reads the complete alex-minor example, checks an exercise, loads its input and returns from practice
+[16/19] tests/e2e/reading-release.spec.ts:38:1 › preserves source filters through page history and returns to the real geometry home
+[17/19] tests/e2e/reading-release.spec.ts:65:1 › resets another lesson’s exercise disclosures and scrolls its title into view
+[18/19] tests/e2e/reading-release.spec.ts:78:1 › moves keyboard focus with the mobile library and inspector instead of losing it to the page body
+[19/19] tests/e2e/reading-release.spec.ts:98:3 › touch input at 390 CSS pixels › selects C2, changes its smoothing and loads another knot using touch events
+  1 failed
+    tests/e2e/course.spec.ts:267:1 › highlights a real loop and binds the Lean receipt to one exact bracket state 
+  18 passed (1.9m)

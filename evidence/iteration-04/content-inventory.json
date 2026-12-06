@@ -1,0 +1,85 @@
+{
+  "chapters": 8,
+  "lessons": 38,
+  "sections": 266,
+  "workedExamples": 38,
+  "exercises": 89,
+  "nodes": 85,
+  "relations": 229,
+  "sources": 41,
+  "readSources": 40,
+  "metadataSources": 1,
+  "registry": {
+    "registryRecords": 103,
+    "independentTeachingTheorems": 97,
+    "instanceRecords": 6,
+    "naturalComplete": 70,
+    "leanComplete": 46,
+    "dualComplete": 35,
+    "partialFormalization": 11,
+    "awaitingFormalization": 24,
+    "proofIncomplete": 27,
+    "byStatus": {
+      "A": 35,
+      "B": 11,
+      "C": 24,
+      "D": 27,
+      "E": 6
+    },
+    "dualCoveragePercent": 36.08
+  },
+  "increment": {
+    "newRegistrations": 24,
+    "newFormalCoreTheorems": 12,
+    "newLeanDeclarations": 39,
+    "newLeanTheorems": 29
+  },
+  "lean": {
+    "leanVersion": "4.24.0",
+    "mathlibVersion": "4.24.0",
+    "sourceHash": "f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975",
+    "declarations": 327,
+    "theorems": 211,
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "currentSourceVerified": true,
+    "evidencePath": "evidence/iteration-04/lean/formal-verify-release.log"
+  },
+  "learningStages": [
+    {
+      "number": 1,
+      "title": "数学对象与几何直觉",
+      "lessons": 3
+    },
+    {
+      "number": 2,
+      "title": "纽结图与组合结构",
+      "lessons": 6
+    },
+    {
+      "number": 3,
+      "title": "组合不变量与 Jones",
+      "lessons": 9
+    },
+    {
+      "number": 4,
+      "title": "代数拓扑与纽结群",
+      "lessons": 7
+    },
+    {
+      "number": 5,
+      "title": "Alexander 理论",
+      "lessons": 9
+    },
+    {
+      "number": 6,
+      "title": "从纽结到低维流形",
+      "lessons": 4
+    }
+  ],
+  "manualRelationRecords": 44,
+  "sourceMappings": 137
+}

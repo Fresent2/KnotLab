@@ -1,0 +1,43 @@
+{
+  "mode": "development-figure-review",
+  "candidate": false,
+  "command": "PLAYWRIGHT_EXECUTABLE_PATH=<actual Chromium binary> node scripts/capture-course-figure-review.mjs",
+  "records": [
+    {
+      "file": "cover-prefix-cycle.svg",
+      "sourceSha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978",
+      "screenshot": "evidence/iteration-10/curriculum/figure-review/cover-prefix-cycle.png",
+      "browser": "159.0.8154.6",
+      "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+      "recordedUtc": "2026-12-06T06:07:18.069Z",
+      "width": 1040
+    },
+    {
+      "file": "history-bracket-span.svg",
+      "sourceSha256": "ef3c6254ff128fa9761b7291503323951722acec646252ae3175466492845d5a",
+      "screenshot": "evidence/iteration-10/curriculum/figure-review/history-bracket-span.png",
+      "browser": "159.0.8154.6",
+      "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+      "recordedUtc": "2026-12-06T06:07:18.220Z",
+      "width": 1000
+    },
+    {
+      "file": "history-shadow-switch.svg",
+      "sourceSha256": "e2f79e5ec0256683568c1ca07e67f6f53717d07dcd3da0ac275be575d9a8ca5c",
+      "screenshot": "evidence/iteration-10/curriculum/figure-review/history-shadow-switch.png",
+      "browser": "159.0.8154.6",
+      "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+      "recordedUtc": "2026-12-06T06:07:18.339Z",
+      "width": 1000
+    },
+    {
+      "file": "trefoil-mirror-information.svg",
+      "sourceSha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d",
+      "screenshot": "evidence/iteration-10/curriculum/figure-review/trefoil-mirror-information.png",
+      "browser": "159.0.8154.6",
+      "executablePath": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+      "recordedUtc": "2026-12-06T06:07:18.471Z",
+      "width": 1040
+    }
+  ]
+}

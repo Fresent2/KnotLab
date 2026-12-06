@@ -1,0 +1,96 @@
+{
+  "iteration": "08",
+  "sourceBaseline": "KnotLab-Iteration-07.zip",
+  "sourceBaselineBytes": 120282915,
+  "sourceBaselineSha256": "427932084411aa34418621e185de0f24e990ed65530bf5dd7ecb8624b6d8b9af",
+  "workStartedUtc": "2026-12-05T06:40:40+00:00",
+  "releasePhaseStartedUtc": "2026-12-05T07:40:53+00:00",
+  "runtimeFrozenUtc": "2026-12-05T07:41:46+00:00",
+  "preArchiveReviewCompletedUtc": "2026-12-05T08:02:01.617480+00:00",
+  "workElapsedSecondsThroughReview": 4881.617,
+  "releasePhaseSecondsThroughReview": 1268.617,
+  "frozenSecondsThroughReview": 1215.617,
+  "minimumFinalReleaseMinutesSatisfied": true,
+  "runtimeFreezeSha256": "03c55f0877df28d52a280f8718961b8ab44f2e694d2892a931d855da8ff637a5",
+  "frozenRuntimeFiles": 518,
+  "rebuiltDistFiles": 185,
+  "distBytes": 7541724,
+  "independentBuildPassed": true,
+  "independentBrowserPassed": true,
+  "unit": {
+    "passed": 384,
+    "files": 29
+  },
+  "productionBrowser": {
+    "passed": 184,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 567.61
+  },
+  "staticBrowser": {
+    "passed": 30,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 59.395
+  },
+  "firefox": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 19.387,
+    "version": "159.0",
+    "webgl2": false
+  },
+  "lean": {
+    "version": "4.24.0",
+    "mathlibVersion": "4.24.0",
+    "declarations": 479,
+    "theorems": 293,
+    "newDeclarations": 9,
+    "newTheorems": 6,
+    "sourceHash": "ba23453e372f6e7672ebb05f0731537232801afaee1800d210f9aff6f7f77bc1",
+    "rebuiltChecker": {
+      "bytes": 222123296,
+      "sha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f"
+    },
+    "riiCasesPassed": 8,
+    "smoothingAccepted": 9,
+    "smoothingRejected": 12,
+    "foxAccepted": 9,
+    "foxRejected": 33
+  },
+  "teaching": {
+    "registryRecords": 107,
+    "independentTeachingTheorems": 101,
+    "instanceRecords": 6,
+    "naturalComplete": 95,
+    "leanComplete": 49,
+    "dualComplete": 49,
+    "partialFormalization": 13,
+    "awaitingFormalization": 33,
+    "proofIncomplete": 6,
+    "byStatus": {
+      "A": 49,
+      "B": 13,
+      "C": 33,
+      "D": 6,
+      "E": 6
+    },
+    "dualCoveragePercent": 48.51,
+    "naturalProofsWithOpenDependencies": 3
+  },
+  "finiteIndependentChecks": {
+    "localGeometryAndCoefficients": 13,
+    "sameDiagramLedger": 11,
+    "literatureAlgebra": 12
+  },
+  "humanParticipants": 0,
+  "site": {
+    "url": "https://knotlab-proof-routes-iteration08.wiry-chair-0826.chatgpt.site",
+    "deploymentStatus": "succeeded",
+    "access": "owner-only",
+    "cloudBrowser": "login gate observed; authenticated app UI unverified"
+  },
+  "finalArchiveIdentity": "Stored separately outside the final ZIP to avoid self-reference.",
+  "scope": "Pre-archive review receipt; final archive manifest and fresh final-unpack checks are in the external release receipt."
+}

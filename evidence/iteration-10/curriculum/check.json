@@ -1,0 +1,1251 @@
+{
+  "recordedUtc": "2026-12-06T06:21:16.917636+00:00",
+  "mode": "applied-course",
+  "baselineSha256": "90ce7c6c94f29137116f0d846354102c4ec6f875c7e4d9bc17076c817378db80",
+  "overlaySha256": "1a3683bd04f839a566c84a61a8673e306b46dd6554a2a5bae10681209fdb3ed8",
+  "counts": {
+    "chapters": 8,
+    "lessons": 38,
+    "inheritedSections": 410,
+    "inheritedExercises": 191,
+    "inheritedWorkedExamples": 38,
+    "enrichedLessons": 8,
+    "addedSections": 24,
+    "addedExercises": 16,
+    "expectedSections": 434,
+    "expectedExercises": 207
+  },
+  "checks": [
+    {
+      "check": "all 8 chapters and 38 lesson IDs/order remain",
+      "passed": true
+    },
+    {
+      "check": "immutable snapshot counts",
+      "passed": true
+    },
+    {
+      "check": "exactly eight distinct existing lessons",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields free-groups",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order free-groups",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order free-groups",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions free-groups",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields group-presentations",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order group-presentations",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order group-presentations",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions group-presentations",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields loops-and-gluing",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order loops-and-gluing",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order loops-and-gluing",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions loops-and-gluing",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields abelianization-homology",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order abelianization-homology",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order abelianization-homology",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions abelianization-homology",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields read-diagram",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order read-diagram",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order read-diagram",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions read-diagram",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields follow-components",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order follow-components",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order follow-components",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions follow-components",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields crossing-arrows",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order crossing-arrows",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order crossing-arrows",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions crossing-arrows",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields local-moves",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order local-moves",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order local-moves",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions local-moves",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields braid-ports",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order braid-ports",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order braid-ports",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions braid-ports",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields invariant-test",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order invariant-test",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order invariant-test",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions invariant-test",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields four-ports",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order four-ports",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order four-ports",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions four-ports",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields ab-smoothing",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order ab-smoothing",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order ab-smoothing",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions ab-smoothing",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields whole-state",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order whole-state",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order whole-state",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions whole-state",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields loop-weight",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order loop-weight",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order loop-weight",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions loop-weight",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields state-sum",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order state-sum",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order state-sum",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions state-sum",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields regular-isotopy",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order regular-isotopy",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order regular-isotopy",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions regular-isotopy",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields oriented-sign",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order oriented-sign",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order oriented-sign",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions oriented-sign",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields writhe-sum",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order writhe-sum",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order writhe-sum",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions writhe-sum",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields curl-correction",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order curl-correction",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order curl-correction",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions curl-correction",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields jones-variable",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order jones-variable",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order jones-variable",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions jones-variable",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields mirror-jones",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order mirror-jones",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order mirror-jones",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions mirror-jones",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields fox-calculus",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order fox-calculus",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order fox-calculus",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions fox-calculus",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields alexander-module",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order alexander-module",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order alexander-module",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions alexander-module",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields fox-alexander-matrix",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order fox-alexander-matrix",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order fox-alexander-matrix",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions fox-alexander-matrix",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields cut-braid",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order cut-braid",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order cut-braid",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions cut-braid",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields generator-block",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order generator-block",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order generator-block",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions generator-block",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields row-column",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order row-column",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order row-column",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions row-column",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields burau-product",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order burau-product",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order burau-product",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions burau-product",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields alex-minor",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order alex-minor",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order alex-minor",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions alex-minor",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields alex-unit",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order alex-unit",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order alex-unit",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions alex-unit",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields exterior-peripheral",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order exterior-peripheral",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order exterior-peripheral",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions exterior-peripheral",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields wirtinger-trefoil",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order wirtinger-trefoil",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order wirtinger-trefoil",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions wirtinger-trefoil",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields primitive-slopes",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order primitive-slopes",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order primitive-slopes",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions primitive-slopes",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields dehn-filling-group",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order dehn-filling-group",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order dehn-filling-group",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions dehn-filling-group",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields dehn-homology-examples",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order dehn-homology-examples",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order dehn-homology-examples",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions dehn-homology-examples",
+      "passed": true
+    },
+    {
+      "check": "inherited lesson fields framed-link-homology",
+      "passed": true
+    },
+    {
+      "check": "full inherited sections and order framed-link-homology",
+      "passed": true
+    },
+    {
+      "check": "full inherited exercise objects and order framed-link-homology",
+      "passed": true
+    },
+    {
+      "check": "exact declared additions framed-link-homology",
+      "passed": true
+    },
+    {
+      "check": "three substantive sections and two answered tasks read-diagram",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links read-diagram",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-diagram-physical-question",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-diagram-physical-question",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-diagram-physical-question",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-diagram-physical-question",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-diagram-crossing-number",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-diagram-crossing-number",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-diagram-crossing-number",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-diagram-crossing-number",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-diagram-reproducible-record",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-diagram-reproducible-record",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-diagram-reproducible-record",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-diagram-reproducible-record",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task read-diagram",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task read-diagram",
+      "passed": true
+    },
+    {
+      "check": "existing history targets read-diagram",
+      "passed": true,
+      "detail": [
+        "history-vortex-1867",
+        "history-tables-1877"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks local-moves",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links local-moves",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-moves-finite-rules",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-moves-finite-rules",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-moves-finite-rules",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-moves-finite-rules",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-moves-current-r3-context",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-moves-current-r3-context",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-moves-current-r3-context",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-moves-current-r3-context",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-moves-height-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-moves-height-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-moves-height-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-moves-height-counterexample",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task local-moves",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task local-moves",
+      "passed": true
+    },
+    {
+      "check": "existing history targets local-moves",
+      "passed": true,
+      "detail": [
+        "history-moves-1927",
+        "history-tait-minimality-1987"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks invariant-test",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links invariant-test",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-invariant-information-partitions",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-invariant-information-partitions",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-invariant-information-partitions",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-invariant-information-partitions",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-invariant-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-invariant-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-invariant-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-invariant-mirror-information",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-invariant-evaluation-loses-information",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-invariant-evaluation-loses-information",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-invariant-evaluation-loses-information",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-invariant-evaluation-loses-information",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task invariant-test",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task invariant-test",
+      "passed": true
+    },
+    {
+      "check": "existing history targets invariant-test",
+      "passed": true,
+      "detail": [
+        "history-alexander-1928",
+        "history-jones-1985",
+        "history-invariant-limits-2003"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-wirtinger-small-quotient",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-wirtinger-small-quotient",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-wirtinger-small-quotient",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-wirtinger-small-quotient",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-wirtinger-group-versus-representation",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-wirtinger-group-versus-representation",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-wirtinger-group-versus-representation",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-wirtinger-group-versus-representation",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-wirtinger-why-cover-next",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-wirtinger-why-cover-next",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-wirtinger-why-cover-next",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-wirtinger-why-cover-next",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task diagram-wirtinger",
+      "passed": true
+    },
+    {
+      "check": "existing history targets diagram-wirtinger",
+      "passed": true,
+      "detail": [
+        "history-complement-group-1927",
+        "history-fox-1954"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks alexander-module",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links alexander-module",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-cover-order-of-operations",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-cover-order-of-operations",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-cover-order-of-operations",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-cover-order-of-operations",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-cover-prefix-chain",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-cover-prefix-chain",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-cover-prefix-chain",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-cover-prefix-chain",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-cover-lift-basis-change",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-cover-lift-basis-change",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-cover-lift-basis-change",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-cover-lift-basis-change",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task alexander-module",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task alexander-module",
+      "passed": true
+    },
+    {
+      "check": "existing history targets alexander-module",
+      "passed": true,
+      "detail": [
+        "history-fox-1954",
+        "history-alexander-1928"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks alex-minor",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links alex-minor",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-minor-historical-matrix-dictionary",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-minor-historical-matrix-dictionary",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-minor-historical-matrix-dictionary",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-minor-historical-matrix-dictionary",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-minor-row-sum-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-minor-row-sum-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-minor-row-sum-counterexample",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-minor-row-sum-counterexample",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-minor-review-a-current-claim",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-minor-review-a-current-claim",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-minor-review-a-current-claim",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-minor-review-a-current-claim",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task alex-minor",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task alex-minor",
+      "passed": true
+    },
+    {
+      "check": "existing history targets alex-minor",
+      "passed": true,
+      "detail": [
+        "history-alexander-1928",
+        "history-fox-1954"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks state-sum",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links state-sum",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-states-historical-route",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-states-historical-route",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-states-historical-route",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-states-historical-route",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-states-compression-keeps-boundary",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-states-compression-keeps-boundary",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-states-compression-keeps-boundary",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-states-compression-keeps-boundary",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-states-ledger-completeness",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-states-ledger-completeness",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-states-ledger-completeness",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-states-ledger-completeness",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task state-sum",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task state-sum",
+      "passed": true
+    },
+    {
+      "check": "existing history targets state-sum",
+      "passed": true,
+      "detail": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-tait-minimality-1987"
+      ]
+    },
+    {
+      "check": "three substantive sections and two answered tasks jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "motivation and historical links jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-jones-three-kauffman-objects",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-jones-three-kauffman-objects",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-jones-three-kauffman-objects",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-jones-three-kauffman-objects",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-jones-substitution-ring",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-jones-substitution-ring",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-jones-substitution-ring",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-jones-substitution-ring",
+      "passed": true
+    },
+    {
+      "check": "section length and new ID iteration10-jones-common-diagram-capstone",
+      "passed": true
+    },
+    {
+      "check": "existing section references iteration10-jones-common-diagram-capstone",
+      "passed": true
+    },
+    {
+      "check": "existing figure references iteration10-jones-common-diagram-capstone",
+      "passed": true
+    },
+    {
+      "check": "existing theorem reference iteration10-jones-common-diagram-capstone",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "distinct answered task jones-normalize",
+      "passed": true
+    },
+    {
+      "check": "existing history targets jones-normalize",
+      "passed": true,
+      "detail": [
+        "history-jones-1985",
+        "history-bracket-1987",
+        "history-kauffman-1988",
+        "history-kauffman-existence-1990"
+      ]
+    },
+    {
+      "check": "unique new section IDs and question text",
+      "passed": true
+    },
+    {
+      "check": "S3 relation and noncommutativity",
+      "passed": true
+    },
+    {
+      "check": "Jones evaluations retain fractions",
+      "passed": true
+    },
+    {
+      "check": "row-zero counterexample has nonunit-related minors",
+      "passed": true
+    },
+    {
+      "check": "complete state pagination",
+      "passed": true
+    },
+    {
+      "check": "no accidental control characters",
+      "passed": true
+    },
+    {
+      "check": "balanced inline math delimiters",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Exact inherited-object preservation, actual references/targets after merge, and specific finite hand calculations. Not a proof of all Chinese claims or human learning effectiveness.",
+  "humanParticipants": 0
+}

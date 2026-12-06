@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-03T16:04:05.796Z",
+  "case": "open exercise answer in first lesson, then next lesson",
+  "first": {
+    "url": "http://127.0.0.1:4192/#course/read-diagram",
+    "openDetails": 1,
+    "visibleAnswer": "读原结走对面端口；在标准三叶C₂的PD (1,5,2,4) 中，沿下穿从弧1接到弧2。"
+  },
+  "next": {
+    "url": "http://127.0.0.1:4192/#course/follow-components",
+    "openDetails": 1,
+    "visibleAnswer": "(1 2)^4是恒等置换，有(1)、(2)两个循环，所以是两分支链环。"
+  }
+}

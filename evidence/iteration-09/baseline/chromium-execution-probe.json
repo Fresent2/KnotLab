@@ -1,0 +1,7 @@
+{
+  "engine": "chromium",
+  "build": "official Chrome Headless Shell",
+  "version": "159.0.8154.6",
+  "title": "Chromium execution probe",
+  "webgl2": true
+}

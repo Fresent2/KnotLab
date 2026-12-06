@@ -1,0 +1,138 @@
+{
+  "recordedUtc": "2026-12-06T06:12:19.973544+00:00",
+  "scope": "Independent pre-freeze release-selection inspection and actual package smoke test; not a final candidate freeze.",
+  "freezeGroups": {
+    "runtime": 612,
+    "dist": 194
+  },
+  "requiredNewDataFiles": [
+    "data/knowledge/iteration-10/course-enrichment.json",
+    "data/knowledge/iteration-10/course-experiments.json",
+    "data/knowledge/iteration-10/course-figure-catalogue.json",
+    "data/knowledge/iteration-10/course-figure-fixtures.json",
+    "data/knowledge/iteration-10/history-figure-catalogue.json",
+    "data/knowledge/iteration-10/history-figure-fixtures.json",
+    "data/knowledge/iteration-10/history-source-additions.json",
+    "data/knowledge/iteration-10/knot-history.json"
+  ],
+  "requiredNewTests": [
+    "tests/e2e/knot-history-iteration10.spec.ts",
+    "tests/firefox/knot-history-iteration10.spec.ts",
+    "tests/static/knot-history-iteration10.spec.ts",
+    "tests/unit/iteration10-learning.test.ts"
+  ],
+  "requiredNewScripts": [
+    "scripts/apply-course-enrichment.mjs",
+    "scripts/export-iteration10-learning.mjs",
+    "scripts/export-course-history-experiments.mjs",
+    "scripts/export-course-figures-10.py",
+    "scripts/export-knot-history-figures.mjs",
+    "scripts/validate-knot-history.mjs",
+    "scripts/check-course-enrichment.py",
+    "scripts/check-course-figures-10.py",
+    "scripts/check-knot-history-figures.py"
+  ],
+  "requiredNewViews": [
+    "apps/web/src/components/KnotHistory.tsx"
+  ],
+  "allRequiredPathsSelected": true,
+  "selectedMathematicalLeanModules": 45,
+  "noToolchainBrowserDependencyCacheSelected": true,
+  "toolsActuallyOutsideProject": {
+    "lean": "/workspace/scratch/5b2ca3ecb71a/toolchains/lean-4.24.0-linux/bin",
+    "chromium": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+    "firefox": "/home/agent/.cache/ms-playwright/firefox-1572/firefox/firefox"
+  },
+  "verificationInputs": [
+    "evidence/iteration-04/lean/baseline-inventory.json",
+    "evidence/iteration-05/curriculum/baseline.json",
+    "evidence/iteration-06/curriculum/baseline-theorems.json",
+    "evidence/iteration-06/lean/baseline-audit.json",
+    "evidence/iteration-07/curriculum/baseline-theorems.json",
+    "evidence/iteration-07/lean/baseline-audit.json",
+    "evidence/iteration-08/curriculum/baseline-theorems.json",
+    "evidence/iteration-08/lean/baseline-audit.json",
+    "evidence/iteration-08/research/curriculum-audit.json",
+    "evidence/iteration-08/proof-contracts.json",
+    "evidence/iteration-08/invariant-reference.json",
+    "evidence/iteration-08/input-identity.json",
+    "evidence/iteration-08/research/reading-ledger.json",
+    "evidence/iteration-08/lean/check-route-math.py",
+    "evidence/iteration-08/research/independent-reference.py",
+    "evidence/iteration-08/research/independent-algebra.py",
+    "evidence/iteration-09/curriculum/baseline-theorems.json",
+    "evidence/iteration-09/curriculum/baseline-curriculum.json",
+    "evidence/iteration-09/curriculum/baseline-sources.json",
+    "evidence/iteration-09/lean/baseline-audit.json",
+    "evidence/iteration-09/proof-contracts.json",
+    "evidence/iteration-09/invariant-reference.json",
+    "evidence/iteration-09/input-identity.json",
+    "evidence/iteration-09/research/root-cofactor-review.json",
+    "evidence/iteration-09/research/cofactor-source-reading.json",
+    "docs/iteration-09/ALEXANDER-COFACTOR-PROOF.md",
+    "docs/iteration-09/ALEXANDER-COFACTOR-SECOND-REVIEW.md",
+    "docs/iteration-09/EDITABLE-INDEPENDENT-REVIEW.md",
+    "evidence/iteration-10/input-identity.json",
+    "evidence/iteration-10/curriculum/baseline-curriculum.json",
+    "evidence/iteration-10/curriculum/baseline-theorems.json",
+    "evidence/iteration-10/curriculum/baseline-sources.json",
+    "evidence/iteration-10/curriculum/baseline-textbook-figures.json",
+    "evidence/iteration-10/curriculum/baseline-course-study.json",
+    "evidence/iteration-10/lean/baseline-audit.json",
+    "evidence/iteration-10/baseline/snapshot-provenance.json",
+    "evidence/iteration-10/proof-contracts.json",
+    "evidence/iteration-10/invariant-reference.json",
+    "evidence/iteration-10/review/baseline-independent-review.json",
+    "docs/iteration-10/CURRICULUM-REVIEW.md",
+    "docs/iteration-10/MATHEMATICAL-REVIEW.md",
+    "docs/iteration-10/HISTORY-INDEPENDENT-REVIEW.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "python",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/package-release.py",
+        "--source",
+        "/tmp/knotlab10-package-selection-ci3fnjrf/project",
+        "--output",
+        "/tmp/knotlab10-package-selection-ci3fnjrf/release.zip"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "python",
+        "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/scripts/verify-archive.py",
+        "/tmp/knotlab10-package-selection-ci3fnjrf/release.zip"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "actualPackageFixture": {
+    "requiredPayloadFiles": [
+      "README.md",
+      "HANDOFF.md",
+      "package-lock.json",
+      "formalization/lean-toolchain",
+      "formalization/KnotLab/Retained.lean",
+      "apps/web/dist/index.html",
+      "apps/web/src/view.tsx",
+      "data/knowledge/iteration-10/history.json",
+      "tests/e2e/new-feature.spec.ts",
+      "scripts/export-new.mjs",
+      "evidence/iteration-09/raw/trace.zip",
+      "evidence/iteration-10/raw/trace.zip"
+    ],
+    "excludedCaches": [
+      "node_modules/cache.bin",
+      "apps/web/node_modules/cache.bin",
+      "formalization/.lake/build/retained.olean",
+      "formalization/.lake/packages/mathlib/source.lean",
+      "test-results/cache.bin",
+      "playwright-report/index.html"
+    ],
+    "requiredFilesPresent": true,
+    "cachesAbsent": true
+  },
+  "passed": true
+}

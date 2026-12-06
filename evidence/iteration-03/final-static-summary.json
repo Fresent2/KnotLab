@@ -1,0 +1,35 @@
+{
+  "iteration": "03",
+  "phase": "frozen final release after scoped Wirtinger caption fix; production static root and subpath",
+  "startedAt": "2026-12-04T06:30:31.431Z",
+  "node": "v24.22.3",
+  "npm": "11.13.0",
+  "chromium": "<BROWSER_EXECUTABLE>",
+  "command": "npm run test:static -- --reporter=line,json",
+  "distIndexSha256": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033",
+  "ports": [
+    4187,
+    4188
+  ],
+  "endedAt": "2026-12-04T06:31:11.387Z",
+  "exitCode": 0,
+  "distIndexSha256After": "a1d9b47e11603940767ff2635495b0631fe447e9bbc19fc89dfecdc755fda033",
+  "stats": {
+    "startTime": "2026-12-04T06:30:32.882Z",
+    "duration": 38452.828,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "portsAfterTeardown": [
+    {
+      "port": 4187,
+      "free": true
+    },
+    {
+      "port": 4188,
+      "free": true
+    }
+  ]
+}

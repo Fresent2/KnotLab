@@ -1,0 +1,43 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:export
+> node scripts/validate-data.mjs --write && node scripts/build-theorem-registry.mjs
+
+Validated 85 knowledge nodes, 229 edges, 444 Lean declarations, 9 experiments and 7 braid presets.
+Validated 8 course chapters and 38 lessons with computation targets and explicit evidence scopes.
+Sources: 41 read works; 41 cited in lesson/entry text; 1 metadata-only.
+{
+  "summary": {
+    "registryRecords": 106,
+    "independentTeachingTheorems": 100,
+    "instanceRecords": 6,
+    "naturalComplete": 94,
+    "leanComplete": 48,
+    "dualComplete": 48,
+    "partialFormalization": 13,
+    "awaitingFormalization": 33,
+    "proofIncomplete": 6,
+    "byStatus": {
+      "A": 48,
+      "B": 13,
+      "C": 33,
+      "D": 6,
+      "E": 6
+    },
+    "dualCoveragePercent": 48,
+    "naturalProofsWithOpenDependencies": 3
+  },
+  "increment": {
+    "newRegistrations": 0,
+    "newFormalCoreTheorems": 0,
+    "newNaturalProofs": 4,
+    "newDualProofs": 0,
+    "naturalCompletionsWithExistingLean": [],
+    "newTeachingTheorems": 0,
+    "newLeanDeclarations": 28,
+    "newLeanTheorems": 20
+  },
+  "courseClaims": 131
+}
+Iteration07: 100 teaching; 94 natural; 48 dual.
+Recorded 100 assessments, 4 natural completions, 28 technical Lean declarations.

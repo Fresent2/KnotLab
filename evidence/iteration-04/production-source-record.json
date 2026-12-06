@@ -1,0 +1,14 @@
+{
+  "workingDirectoryProductionTests": 103,
+  "passed": 103,
+  "duration": "6.5m",
+  "builtIndexSha256": "3c1725ddc0d31249fd8f6377407ea7312d37b20a926a44f692ad2b198af0a09b",
+  "subsequentContentChange": "Three first-lesson source attributions corrected and exported; no algorithm or UI implementation change. Final frozen build receives a separate complete independent unpacked production run.",
+  "sourceCorrection": "Hatcher van Kampen attribution replaced with already-read Roberts definition background; complement restriction proof marked original.",
+  "finalFrozenIndexSha256": "60c56a739df45835cd2af6d3da7cd258bf50cd906f36633ca9c7cd8933a1b256",
+  "finalFrozenProductionRun": {
+    "passed": 103,
+    "report": "independent/INDEPENDENT-UNPACK.json",
+    "log": "independent/fresh-production.log"
+  }
+}

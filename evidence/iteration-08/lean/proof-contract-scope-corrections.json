@@ -1,0 +1,55 @@
+{
+  "reviewer": "Iteration08 proof execution agent",
+  "method": "Read actual elaborated types and source; only trace prose and matching author strings changed.",
+  "original106StatementsChanged": false,
+  "corrections": [
+    {
+      "before": "人工逐项核对中文的量词、假设、定义域和结论；Lean类型、位置、公理及直接依赖由实际构建导出。结构校验不冒称自动语义等价证明。",
+      "after": "项目代理逐项核对中文的量词、假设、定义域和结论；Lean类型、位置、公理及直接依赖由实际构建导出。结构校验不冒称自动语义等价证明。"
+    },
+    {
+      "before": "∀ c : KnotLab.FoxCheck.Claim；对象是已解码的有限证书，系数为 ℤ[t,t⁻¹]。",
+      "after": "∀ c : KnotLab.FoxCheck.Claim；形式定理量化Lean中的有限结构体，不要求先提供其JSON解码来源；系数为 ℤ[t,t⁻¹]。"
+    },
+    {
+      "before": "唯一逻辑前提是 KnotLab.FoxCheck.check c = true；有效性、追踪和有限预算位于 check 的定义中，不能删掉这个前提。",
+      "after": "唯一逻辑前提是 KnotLab.FoxCheck.check c = true。check包含版本、最多6交叉的组合图检查、重新追踪、删行列及代数/规范比较；JSON语法、256 KiB和HTTP几何绑定属于外层，不能混写成同一个形式前提。"
+    },
+    {
+      "before": "∀ c : Claim 及满足范围约束的实际弧地址。",
+      "after": "∀ c : Claim，∀ a : ℕ；a是实际弧列表的自然数地址。"
+    },
+    {
+      "before": "check c = true 与地址小于实际弧数。",
+      "after": "check c = true 且 a < c.diagram.arcs.length。"
+    },
+    {
+      "before": "该弧地址在提交归属表中有且仅有一个归属生成元。",
+      "after": "∃! g : ℕ，(a,g) ∈ KnotLab.FoxDiagram.arcAssignments c.presentation；唯一性针对归属表中的自然数标号，不把类型偷换为Fin。"
+    },
+    {
+      "before": "∀ c : Claim 及满足范围约束的交叉端口地址。",
+      "after": "∀ c : Claim，∀ a : ℕ；a是编码后的交叉端口自然数地址。"
+    },
+    {
+      "before": "check c = true 与地址小于四倍交叉数。",
+      "after": "check c = true 且 a < 4 * c.diagram.crossings.length。"
+    },
+    {
+      "before": "该端口地址在提交归属表中有且仅有一个归属生成元。",
+      "after": "∃! g : ℕ，(a,g) ∈ KnotLab.FoxDiagram.portAssignments c.presentation；结论是实际成员关系中的标号存在唯一。"
+    },
+    {
+      "before": "对 [(o,true),(a,true),(o,false),(b,false)] 的第j列导数给出三个指标函数的和。",
+      "after": "对 [(o,true),(a,true),(o,false),(b,false)] 的第j列导数等于 (1−t)·[o=j]+t·[a=j]−[b=j]；方括号为R中的0/1指标，同名标签贡献相加。"
+    },
+    {
+      "before": "∀ d : KnotLab.Braid.Diagram；不是任意空间模型或自由绘图的 Diagram。",
+      "after": "∀ d : KnotLab.Braid.Diagram；对象为闭辫股数与有限字，不是任意空间模型或自由绘图的Diagram。实际类型没有6股或12交叉的软件预算前提。"
+    },
+    {
+      "before": "完整匹配环带闭辫的两种态和；同12点自由图的实际计算另有其组合接口，不能自动借用此定理。",
+      "after": "完整匹配合法非空环带闭辫的两种态和。任意自由绘图或xyz模型须另证其Diagram与该闭辫接线的表示对应，不能由一次计算相等直接借用此定理。"
+    }
+  ]
+}

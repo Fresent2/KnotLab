@@ -1,0 +1,112 @@
+{
+  "releaseCandidate": {
+    "archive": "KnotLab-Iteration-04-candidate.zip",
+    "bytes": 55066253,
+    "sha256": "5ea73f935008762f5929676456ffa13538431e88a752318856d7ce93b54052de",
+    "payloadFiles": 1225,
+    "normalizedTextFiles": [
+      "evidence/iteration-04/academy-e2e-development.log",
+      "evidence/iteration-04/baseline-unit.log",
+      "evidence/iteration-04/browser-environment.json",
+      "evidence/iteration-04/course-followup-server-isolation.log",
+      "evidence/iteration-04/course-reading-development-followup.log",
+      "evidence/iteration-04/drawing-calculation-unit.log",
+      "evidence/iteration-04/fox-and-drawing-unit.log",
+      "evidence/iteration-04/production-e2e-first.log",
+      "evidence/iteration-04/unit-integration-first.log",
+      "evidence/iteration-04/unit-release.log",
+      "evidence/iteration-04/lean/baseline-build.log",
+      "evidence/iteration-04/lean/formal-verify-first.log",
+      "evidence/iteration-04/lean/formal-verify-second.log",
+      "evidence/iteration-04/lean/prepare.log"
+    ]
+  },
+  "unit": {
+    "passed": 193,
+    "files": 15,
+    "log": "unit-release.log"
+  },
+  "productionWorkingDirectory": {
+    "passed": 103,
+    "total": 103,
+    "durationMinutes": 6.5,
+    "log": "production-e2e.log",
+    "finalSourceCitationCorrectionRequiresIndependentRun": false,
+    "finalSourceCitationCorrectionVerifiedByIndependentRun": true
+  },
+  "staticFinalBuild": {
+    "passed": 16,
+    "total": 16,
+    "log": "static-release.log"
+  },
+  "captureFinalBuild": {
+    "passed": 16,
+    "report": "release/ui-report.json"
+  },
+  "formal": {
+    "checkedAt": "2026-12-04",
+    "leanVersion": "4.24.0",
+    "mathlibRevision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "sourceHash": "f3debf856c1605e3ee589b16f38521be0b335e960e80580200ec66893fe43975",
+    "declarations": 327,
+    "theorems": 211,
+    "allAxiomsWithinWhitelist": true,
+    "buildLog": "evidence/iteration-04/lean/formal-verify-release.log",
+    "checkerSha256": "9f323bc12373b02a29e0b5f02353a1c0a3fc86a2a24b1feed9ddcefd20903f53",
+    "checkerCases": {
+      "riiPositiveAndNegative": 8,
+      "smoothingAccepted": 9,
+      "smoothingRejectedTampering": 12
+    },
+    "standaloneModules": [
+      {
+        "module": "FoxDerivative",
+        "command": "lake env lean -DwarningAsError=true KnotLab/FoxDerivative.lean",
+        "exitCode": 0,
+        "warningsAsErrors": true
+      },
+      {
+        "module": "GroupCourse",
+        "command": "lake env lean -DwarningAsError=true KnotLab/GroupCourse.lean",
+        "exitCode": 0,
+        "warningsAsErrors": true
+      },
+      {
+        "module": "FoxAlexanderExamples",
+        "command": "lake env lean -DwarningAsError=true KnotLab/FoxAlexanderExamples.lean",
+        "exitCode": 0,
+        "warningsAsErrors": true
+      }
+    ],
+    "preservedOriginalFiles": 37,
+    "unchangedOriginalFiles": 35,
+    "productionHttp": {
+      "testsPassed": 3,
+      "accepted": 11,
+      "rejected": 9,
+      "mocked": false,
+      "productionPreview": true,
+      "verifiedAt": "2026-12-04T12:10:46.143Z",
+      "evidence": "evidence/iteration-04/real-lean/http-receipts.json",
+      "scope": "Three actual Lean bridge tests, separately from the overall browser release suite."
+    }
+  },
+  "humanParticipants": 0,
+  "independentUnpackStatus": "passed",
+  "independentUnpack": {
+    "report": "independent/INDEPENDENT-UNPACK.json",
+    "candidatePayloadsVerified": 1225,
+    "unitPassed": 193,
+    "unitFiles": 15,
+    "staticPassed": 16,
+    "productionPassed": 103,
+    "productionSeconds": 380.84,
+    "runtimeFrozenFiles": 285,
+    "distFrozenFiles": 108,
+    "allFrozenFilesByteIdenticalAfterRebuild": true,
+    "freshLeanProjectBuild": true,
+    "freshAuditByteIdentical": true,
+    "freshCheckerByteIdentical": true,
+    "dependencyCacheScope": "Only pinned external Lean packages; no KnotLab module or checker cache was reused."
+  }
+}

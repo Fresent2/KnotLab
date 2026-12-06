@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-04T15:04:38.128867+00:00",
+  "groups": {
+    "runtime": {
+      "checkedFiles": 322
+    },
+    "dist": {
+      "checkedFiles": 115
+    }
+  },
+  "failures": [],
+  "passed": true
+}

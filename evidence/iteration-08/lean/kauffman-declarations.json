@@ -1,0 +1,2721 @@
+{
+  "reviewedAt": "2026-12-05",
+  "sourceHash": "ba23453e372f6e7672ebb05f0731537232801afaee1800d210f9aff6f7f77bc1",
+  "moduleSha256": "107f463ab05897afd840bd1f8fb373997ba14277b8ec011b0b1d2c1b2a7a75ee",
+  "baselineDeclarations": 470,
+  "baselineTheorems": 287,
+  "currentDeclarations": 479,
+  "currentTheorems": 293,
+  "addedDeclarations": 9,
+  "addedTheorems": 6,
+  "oldAuditRowsUnchanged": true,
+  "scope": "Conditional coefficient normalization, with explicit raw curl laws; no geometric diagram construction, regular-isotopy invariance or current-input Kauffman checker.",
+  "declarations": [
+    {
+      "axioms": [],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.SumSkein",
+      "theorem": false,
+      "type": "{R : Type u_1} → [CommRing R] → R → R → R → R → R → Prop",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 31,
+      "endLine": 32,
+      "source": "def SumSkein (z positive negative zero infinity : R) : Prop :=\n  positive + negative = z * (zero + infinity)"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.normalize",
+      "theorem": false,
+      "type": "{R : Type u_1} → [inst : CommRing R] → Rˣ → ℤ → R → R",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toZPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HPow.hPow"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instNegInt"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instDivInvMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHPow"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 36,
+      "endLine": 37,
+      "source": "def normalize (a : Rˣ) (w : ℤ) (lambda : R) : R :=\n  (↑(a ^ (-w)) : R) * lambda"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.positive_curl_normalization",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) (w : ℤ) (base curled : R),\n  curled = ↑a * base → KnotLab.Kauffman.normalize a (w + 1) curled = KnotLab.Kauffman.normalize a w base",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instAdd"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddCommMonoidWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toZPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mpr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.symm"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Group.toDivInvMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HPow.hPow"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instCommSemiring"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instNegInt"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instRing"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.negOfNat"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Int.rawCast"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_isNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_raw_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.to_isInt"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_add"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isNat_ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_gt"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_overlap_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.atom_pf"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.cast_pos"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.instCommSemiringNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_add"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_one_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.of_eq"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toMulOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toNatPow"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroClass.toZero"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Nat.rawCast"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocRing.toNonUnitalNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toAddCommMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommSemiring.toNonUnitalSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toMulZeroClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalSemiring.toSemigroupWithZero"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Semigroup.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "SemigroupWithZero.toSemigroup"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instDivInvMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instGroup"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val_mul"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHPow"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "mul_assoc"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Basic",
+          "name": "zpow_add_one"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 41,
+      "endLine": 48,
+      "source": "theorem positive_curl_normalization (a : Rˣ) (w : ℤ) (base curled : R)\n    (curl : curled = (a : R) * base) :\n    normalize a (w + 1) curled = normalize a w base := by\n  rw [curl]\n  unfold normalize\n  rw [← mul_assoc, ← Units.val_mul, ← zpow_add_one]\n  have exponent : -(w + 1) + 1 = -w := by ring\n  rw [exponent]"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.negative_curl_normalization",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ) (w : ℤ) (base curled : R),\n  curled = ↑a⁻¹ * base → KnotLab.Kauffman.normalize a (w - 1) curled = KnotLab.Kauffman.normalize a w base",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HSub.hSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddCommMonoidWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toZPow"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvOneMonoid.toInvOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Basic",
+          "name": "DivisionMonoid.toDivInvOneMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mpr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.symm"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Group.toDivInvMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Group.toDivisionMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HPow.hPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HSub.hSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instCommSemiring"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instNegInt"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Int.Defs",
+          "name": "Int.instRing"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.negOfNat"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Int.rawCast"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "InvOneClass.toInv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_isNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_raw_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.to_isInt"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.to_raw_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.instAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_add"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isNat_ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_gt"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_overlap_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.atom_pf"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.cast_pos"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.instCommSemiringNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_add"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_one_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.of_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.sub_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.sub_pf"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toMulOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toNatPow"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroClass.toZero"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Nat.rawCast"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocRing.toNonUnitalNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toAddCommMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommSemiring.toNonUnitalSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toMulZeroClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalSemiring.toSemigroupWithZero"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Semigroup.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "SemigroupWithZero.toSemigroup"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instDivInvMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instGroup"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val_mul"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "mul_assoc"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Basic",
+          "name": "zpow_sub_one"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 52,
+      "endLine": 59,
+      "source": "theorem negative_curl_normalization (a : Rˣ) (w : ℤ) (base curled : R)\n    (curl : curled = (↑(a⁻¹) : R) * base) :\n    normalize a (w - 1) curled = normalize a w base := by\n  rw [curl]\n  unfold normalize\n  rw [← mul_assoc, ← Units.val_mul, ← zpow_sub_one]\n  have exponent : -(w - 1) - 1 = -w := by ring\n  rw [exponent]"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.circle_normalization",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ), KnotLab.Kauffman.normalize a 0 1 = 1",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddCommGroup.toDivisionAddCommMonoid"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "DivInvMonoid.toZPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.trans"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HPow.hPow"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Int.Defs",
+          "name": "Int.instAddCommGroup"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toMulOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroOneClass.toMulOneClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "NegZeroClass.toNeg"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "NegZeroClass.toZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toMulZeroOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegZeroMonoid.toNegZeroClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubtractionCommMonoid.toSubtractionMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Basic",
+          "name": "SubtractionMonoid.toSubNegZeroMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "True"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instDivInvMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "eq_self"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHPow"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "mul_one"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "neg_zero"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "of_eq_true"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "zpow_zero"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 62,
+      "endLine": 63,
+      "source": "theorem circle_normalization (a : Rˣ) : normalize a 0 (1 : R) = 1 := by\n  simp [normalize]"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.positive_curled_circle",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ), KnotLab.Kauffman.normalize a 1 ↑a = 1",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddMonoid.toAddZeroClass"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddZero.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddZero.toZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddZeroClass.toAddZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mp"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.trans"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Int.Defs",
+          "name": "Int.instAddMonoid"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.circle_normalization"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.positive_curl_normalization"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroOneClass.toMulOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toMulZeroOneClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "True"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "eq_self"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "mul_one"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "of_eq_true"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "zero_add"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 67,
+      "endLine": 69,
+      "source": "theorem positive_curled_circle (a : Rˣ) : normalize a 1 (a : R) = 1 := by\n  simpa only [zero_add, circle_normalization] using\n    positive_curl_normalization a 0 (1 : R) (a : R) (by simp)"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.negative_curled_circle",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a : Rˣ), KnotLab.Kauffman.normalize a (-1) ↑a⁻¹ = 1",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instNegInt"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddGroup.toSubNegMonoid"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddMonoid.toAddZeroClass"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddZero.toZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddZeroClass.toAddZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mp"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.trans"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HSub.hSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Int.Defs",
+          "name": "Int.instAddGroup"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.instSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.circle_normalization"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.negative_curl_normalization"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.normalize"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroOneClass.toMulOneClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Neg.neg"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toMulZeroOneClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegMonoid.toAddMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegMonoid.toNeg"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegMonoid.toSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "True"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "eq_self"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "instOfNat"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "mul_one"
+        },
+        {
+          "module": "Init.SimpLemmas",
+          "name": "of_eq_true"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "zero_sub"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 72,
+      "endLine": 74,
+      "source": "theorem negative_curled_circle (a : Rˣ) : normalize a (-1) (↑(a⁻¹) : R) = 1 := by\n  simpa only [zero_sub, circle_normalization] using\n    negative_curl_normalization a 0 (1 : R) (↑(a⁻¹) : R) (by simp)"
+    },
+    {
+      "axioms": [],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.loopFactor",
+      "theorem": false,
+      "type": "{R : Type u_1} → [inst : CommRing R] → Rˣ → Rˣ → R",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddGroup.toSubNegMonoid"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddGroup"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HSub.hSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegMonoid.toSub"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHSub"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 79,
+      "endLine": 80,
+      "source": "def loopFactor (a z : Rˣ) : R :=\n  (↑(z⁻¹) : R) * ((a : R) + (↑(a⁻¹) : R)) - 1"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "module": "KnotLab.Kauffman",
+      "name": "KnotLab.Kauffman.circle_sum_skein",
+      "theorem": true,
+      "type": "∀ {R : Type u_1} [inst : CommRing R] (a z : Rˣ),\n  KnotLab.Kauffman.SumSkein (↑z) (↑a) (↑a⁻¹) 1 (KnotLab.Kauffman.loopFactor a z)",
+      "typeDependencies": [
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.SumSkein"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.loopFactor"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        }
+      ],
+      "valueDependencies": [
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddCommMonoidWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "AddGroup.toSubNegMonoid"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddGroup"
+        },
+        {
+          "module": "Mathlib.Data.Int.Cast.Defs",
+          "name": "AddGroupWithOne.toAddMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "AddMonoidWithOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toNonUnitalCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommRing.toRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "CommSemiring.toSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toAdd"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Distrib.toMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq"
+        },
+        {
+          "module": "Init.Core",
+          "name": "Eq.mpr"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Eq.refl"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HAdd.hAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HMul.hMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HPow.hPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "HSub.hSub"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.negOfNat"
+        },
+        {
+          "module": "Init.Data.Int.Basic",
+          "name": "Int.ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Int.rawCast"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Inv.inv"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.SumSkein"
+        },
+        {
+          "module": "KnotLab.Kauffman",
+          "name": "KnotLab.Kauffman.loopFactor"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_isNat"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsInt.to_raw_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.of_raw"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Mathlib.Meta.NormNum.IsNat.to_isInt"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_add"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isInt_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Basic",
+          "name": "Mathlib.Meta.NormNum.isNat_ofNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_gt"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_lt"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_overlap_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_add_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.add_pf_zero_add"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.atom_pf"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.cast_pos"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.instCommSemiringNat"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.mul_add"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.mul_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.mul_pf_left"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.mul_pf_right"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.mul_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_add"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_one_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.neg_zero"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.of_eq"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.one_mul"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.sub_congr"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.sub_pf"
+        },
+        {
+          "module": "Mathlib.Tactic.Ring.Basic",
+          "name": "Mathlib.Tactic.Ring.zero_mul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toMulOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "Monoid.toNatPow"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MonoidWithZero.toMonoid"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toMul"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOne.toOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "MulOneClass.toMulOne"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroClass.toZero"
+        },
+        {
+          "module": "Mathlib.Algebra.GroupWithZero.Defs",
+          "name": "MulZeroOneClass.toMulOneClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Nat"
+        },
+        {
+          "module": "Mathlib.Data.Nat.Cast.Defs",
+          "name": "Nat.cast_one"
+        },
+        {
+          "module": "Mathlib.Tactic.NormNum.Result",
+          "name": "Nat.rawCast"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocRing.toNonUnitalNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toAddCommMonoidWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toMulZeroOneClass"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonAssocSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocCommSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocCommSemiring.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toDistrib"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "NonUnitalNonAssocSemiring.toMulZeroClass"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "OfNat.ofNat"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "One.toOfNat1"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toAddGroupWithOne"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Ring.toNonAssocRing"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toMonoidWithZero"
+        },
+        {
+          "module": "Mathlib.Algebra.Ring.Defs",
+          "name": "Semiring.toNonAssocSemiring"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "SubNegMonoid.toSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "Trans.trans"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.instInv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.mul_inv"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Units.Defs",
+          "name": "Units.val"
+        },
+        {
+          "module": "Init.Data.Zero",
+          "name": "Zero.toOfNat0"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "congrArg"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "id"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHAdd"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHMul"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHPow"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instHSub"
+        },
+        {
+          "module": "Init.Prelude",
+          "name": "instTransEq"
+        },
+        {
+          "module": "Mathlib.Algebra.Group.Defs",
+          "name": "one_mul"
+        }
+      ],
+      "file": "formalization/KnotLab/Kauffman.lean",
+      "line": 84,
+      "endLine": 91,
+      "source": "theorem circle_sum_skein (a z : Rˣ) :\n    SumSkein (z : R) (a : R) (↑(a⁻¹) : R) (1 : R) (loopFactor a z) := by\n  unfold SumSkein loopFactor\n  calc\n    (a : R) + (↑(a⁻¹) : R) =\n        ((z : R) * (↑(z⁻¹) : R)) * ((a : R) + (↑(a⁻¹) : R)) := by\n      rw [Units.mul_inv, one_mul]\n    _ = _ := by ring"
+    }
+  ]
+}

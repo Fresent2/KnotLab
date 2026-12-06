@@ -1,0 +1,199 @@
+{
+  "phase": "Pre-freeze precise selector repair and remaining full browser engines",
+  "startedUtc": "2026-12-06T06:37:46.896068+00:00",
+  "initialProductionResult": "201 passed, 1 strict source locator failure; original raw trace retained.",
+  "modifiedTestSha256": "5fc4c5a089b2d7588d0fbbcebbdffc5150e10ac2f7b3c1b67d042e6c4f4915b1",
+  "commands": [
+    {
+      "label": "typecheck",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:37:46.896377+00:00",
+      "environmentOverrides": {
+        "PLAYWRIGHT_NODEJS_PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/math-browser",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/spatial-fox",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-report-typecheck.json"
+      },
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/typecheck.log",
+      "endedUtc": "2026-12-06T06:38:06.934181+00:00",
+      "exitCode": 0,
+      "seconds": 20.038
+    },
+    {
+      "label": "cofactor-source-targeted",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "tests/e2e/cofactor-proof-iteration09.spec.ts",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/cofactor"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:38:06.934807+00:00",
+      "environmentOverrides": {
+        "PLAYWRIGHT_NODEJS_PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/math-browser",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/spatial-fox",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-report-cofactor-source-targeted.json"
+      },
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/cofactor-source-targeted.log",
+      "endedUtc": "2026-12-06T06:38:33.148603+00:00",
+      "exitCode": 0,
+      "seconds": 26.213
+    },
+    {
+      "label": "static",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/static"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:38:33.149160+00:00",
+      "environmentOverrides": {
+        "PLAYWRIGHT_NODEJS_PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/math-browser",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/spatial-fox",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-report-static.json"
+      },
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/static.log",
+      "endedUtc": "2026-12-06T06:39:55.100972+00:00",
+      "exitCode": 0,
+      "seconds": 81.952
+    },
+    {
+      "label": "firefox",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:firefox",
+        "--",
+        "--reporter=list,json",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-artifacts/firefox"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10",
+      "startedUtc": "2026-12-06T06:39:55.133960+00:00",
+      "environmentOverrides": {
+        "PLAYWRIGHT_NODEJS_PATH": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/math-browser",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/spatial-fox",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/r3-browser",
+        "PLAYWRIGHT_JSON_OUTPUT_FILE": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/browser-report-firefox.json"
+      },
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/logs/firefox.log",
+      "endedUtc": "2026-12-06T06:40:23.273605+00:00",
+      "exitCode": 0,
+      "seconds": 28.127
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-06T06:40:25.567585+00:00",
+  "historicalEvidence": {
+    "inheritedFiles": 4913,
+    "changedOutputs": [
+      {
+        "path": "evidence/iteration-07/firefox/course-mobile-dark.png",
+        "inheritedSha256": "8bb4ded15e8c58f6878c5c475383bbb94db0d164cbac0a38e3ff53653deddad9",
+        "currentRunSha256": "e0b07fd89cd8647af963badf570309986c1dc0fab266f7a0408b65449c7790ef",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/evidence-mobile-dark.png",
+        "inheritedSha256": "e3d0b524b265aa05160a20cda7b0fac2ecb09978263580f52c346c6b02910c5e",
+        "currentRunSha256": "a0ec1f38606549595001f8d724723c56455e773b5c9fe3f101595c9c51ad8869",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/fallback-and-real-jones.png",
+        "inheritedSha256": "3fbc669b781be2c26df96908a2c4c5591c6b34ac39fcb95eb30d703579d4db6f",
+        "currentRunSha256": "0aa258aef1f8b958c8ca87271eb1f699dcffd9a067b1e7e75d9daa3c9b50f0a4",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/firefox/kauffman-390.png",
+        "inheritedSha256": "b0bf94084a0955b6fe368187d4016e5808e222011a11ea5c53acbe99003190a3",
+        "currentRunSha256": "a57e09436c01eb5792a6a01dbcdd52f2771c330e96ae65f6ed40650b3551a5f5",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-root-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "1fc267f42c91e95760ef7dcd734f1649b5a6dd3f70021280943d197a01be714f",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-subpath-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "1fc267f42c91e95760ef7dcd734f1649b5a6dd3f70021280943d197a01be714f",
+        "currentOutputSaved": true
+      }
+    ],
+    "protectedIterations": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "currentOutputDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-10/evidence/iteration-10/pre-freeze-repair/current-evidence",
+    "restorationFailures": [],
+    "originalBytesRestored": true
+  }
+}

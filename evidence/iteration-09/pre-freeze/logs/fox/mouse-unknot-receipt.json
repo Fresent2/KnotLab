@@ -1,0 +1,132 @@
+{
+  "mocked": false,
+  "inputMethod": "real mouse events from blank canvas",
+  "submitted": {
+    "kind": "fox.alexander",
+    "version": 1,
+    "inputKey": "[[[\"c0\",true,[[\"pmxaktii7_1\",2,0],[\"pmxaktipr_2\",1.732051,1],[\"pmxaktisf_3\",1,1.732051],[\"pmxaktiuh_4\",0,2],[\"pmxaktixh_5\",-1,1.732051],[\"pmxaktizk_6\",-1.732051,1],[\"pmxaktj27_7\",-2,0],[\"pmxaktj4o_8\",-1.732051,-1],[\"pmxaktj7y_9\",-1,-1.732051],[\"pmxaktjb1_10\",0,-2],[\"pmxaktje7_11\",1,-1.732051],[\"pmxaktjgv_12\",1.732051,-1]]]],[],[],[],1]",
+    "drawing": {
+      "format": "knotlab-drawing",
+      "version": 1,
+      "name": "我的纽结",
+      "components": [
+        {
+          "id": "c0",
+          "closed": true,
+          "points": [
+            {
+              "id": "pmxaktii7_1",
+              "x": 2,
+              "y": 0
+            },
+            {
+              "id": "pmxaktipr_2",
+              "x": 1.732051,
+              "y": 1
+            },
+            {
+              "id": "pmxaktisf_3",
+              "x": 1,
+              "y": 1.732051
+            },
+            {
+              "id": "pmxaktiuh_4",
+              "x": 0,
+              "y": 2
+            },
+            {
+              "id": "pmxaktixh_5",
+              "x": -1,
+              "y": 1.732051
+            },
+            {
+              "id": "pmxaktizk_6",
+              "x": -1.732051,
+              "y": 1
+            },
+            {
+              "id": "pmxaktj27_7",
+              "x": -2,
+              "y": 0
+            },
+            {
+              "id": "pmxaktj4o_8",
+              "x": -1.732051,
+              "y": -1
+            },
+            {
+              "id": "pmxaktj7y_9",
+              "x": -1,
+              "y": -1.732051
+            },
+            {
+              "id": "pmxaktjb1_10",
+              "x": 0,
+              "y": -2
+            },
+            {
+              "id": "pmxaktje7_11",
+              "x": 1,
+              "y": -1.732051
+            },
+            {
+              "id": "pmxaktjgv_12",
+              "x": 1.732051,
+              "y": -1
+            }
+          ]
+        }
+      ],
+      "choices": {}
+    },
+    "diagram": {
+      "crossings": [],
+      "arcs": [],
+      "isolatedCircles": 1
+    },
+    "presentation": {
+      "generators": [
+        {
+          "index": 0,
+          "id": "x_{1}",
+          "arcIndices": [],
+          "ports": [],
+          "startCrossing": null,
+          "endCrossing": null
+        }
+      ],
+      "relations": [],
+      "generatorOfArc": [],
+      "generatorOfPort": []
+    },
+    "fox": {
+      "derivatives": [],
+      "rowSums": []
+    },
+    "matrix": [],
+    "deletedRow": null,
+    "deletedColumn": 0,
+    "minor": [],
+    "raw": [
+      [
+        0,
+        "1"
+      ]
+    ],
+    "unit": {
+      "shift": 0,
+      "sign": 1
+    },
+    "normalized": [
+      [
+        0,
+        "1"
+      ]
+    ]
+  },
+  "reply": {
+    "status": "accepted",
+    "theorem": "KnotLab.FoxCheck.check_sound",
+    "inputKey": "[[[\"c0\",true,[[\"pmxaktii7_1\",2,0],[\"pmxaktipr_2\",1.732051,1],[\"pmxaktisf_3\",1,1.732051],[\"pmxaktiuh_4\",0,2],[\"pmxaktixh_5\",-1,1.732051],[\"pmxaktizk_6\",-1.732051,1],[\"pmxaktj27_7\",-2,0],[\"pmxaktj4o_8\",-1.732051,-1],[\"pmxaktj7y_9\",-1,-1.732051],[\"pmxaktjb1_10\",0,-2],[\"pmxaktje7_11\",1,-1.732051],[\"pmxaktjgv_12\",1.732051,-1]]]],[],[],[],1]"
+  }
+}

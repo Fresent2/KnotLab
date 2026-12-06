@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 figures:export
+> node scripts/export-textbook-figures.mjs && node scripts/export-textbook-figures-07.mjs && node scripts/export-invariant-figures.mjs && python3 scripts/export-cofactor-figures.py && node scripts/export-course-history-experiments.mjs && python3 scripts/export-course-figures-10.py && node scripts/export-knot-history-figures.mjs && node scripts/export-iteration10-learning.mjs
+
+2:46:10 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","figures":35,"computed":12,"schematic":23,"ids":["geometry-projection","crossing-versus-collision","spatial-workplanes","regular-projection-degeneracies","mirror-trefoil","link-comparison","crossing-signs","oriented-ports","pd-encoding","reidemeister-moves","empty-local-disk","smoothing-ab","extra-loop-factor","smoothing-states-trefoil","writhe-compensation","temperley-lieb-composition","basepoint-loops","path-homotopy","meridian-loop","wirtinger-conjugation","van-kampen-cover","trefoil-generators","cyclic-cover","deck-action","fox-prefix","alexander-boundary","seifert-smoothing","seifert-bands","seifert-cycle-basis","push-off-pairing","torus-cell","peripheral-torus","primitive-slope","dehn-filling","framed-link"]}
+2:46:12 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","newFigures":10,"computed":8,"schematic":2,"totalFigures":51,"ids":["motion-swept-safe","motion-intermediate-collision","motion-boundary-uncertain","projection-evidence-ports","projection-pair-completeness","meridian-handle-change","lifted-cell-boundary","fox-prefix-lift","alexander-kernel-basis","seifert-normal-push-off"]}
+{"mode":"export","figures":6,"unoriented":4,"oriented":2,"catalog":"data/knowledge/iteration-08/figure-catalog.json","identicalOutsideWiring":true,"exactByteComparison":false}
+{"mode": "export", "newFigures": 2, "totalTextbookFigures": 51, "computedNew": 2, "ids": ["alexander-underarc-cycle", "fitting-generator-stabilization"], "sha256": ["b90ed2f0232410e87cd25103ee8bd6ad749cba85e92fca7e87bbc82e51c16b83", "6d167d1399fcb5598d44860a097c7801d63c5845df6a25efbf549ac90f0383cb"]}
+2:46:17 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"export","destination":"data/knowledge/iteration-10/course-experiments.json","cases":[{"id":"reference-trefoil","points":12,"crossings":3,"states":8,"writhe":3,"jonesT":[[1,"1"],[3,"1"],[4,"-1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]]},{"id":"full-mirror-trefoil","points":12,"crossings":3,"states":8,"writhe":-3,"jonesT":[[-4,"-1"],[-3,"1"],[-1,"1"]],"alexander":[[-1,"1"],[0,"-1"],[1,"1"]]}],"coverFinalLayer":0,"coverChain":{"x":[[0,"1"],[1,"-1"]],"y":[[0,"-1"],[1,"1"]]}}
+{"mode": "export", "newFigures": 2, "figures": [{"id": "trefoil-mirror-information", "number": 48, "sha256": "a63053a2960b3596d3d9c537d054790ffca5fc53001f0c0bf51cfdaa74269d7d"}, {"id": "cover-prefix-cycle", "number": 49, "sha256": "3f8f7e64f4ed1adfa2cc1fcc07c4e1bea3e1730c06b7c8ee3fed187fe3f6f978"}]}
+{"mode":"export","figures":2,"inputs":2,"changedCrossings":1,"statesPerInput":[8,8],"span":12,"catalogue":"data/knowledge/iteration-10/history-figure-catalogue.json"}
+{"mode":"export","sources":48,"newSources":4,"figures":51,"newFigures":4}

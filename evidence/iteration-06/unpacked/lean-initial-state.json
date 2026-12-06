@@ -1,0 +1,13 @@
+{
+  "observedAtUtc": "2026-12-04T17:26:12.657224+00:00",
+  "hostLocalTime": "2026-12-05T01:26:12.657236+08:00",
+  "timezoneExplanation": "Host local time is GMT+8; UTC and local time represent the same instant, not clock drift.",
+  "projectRoot": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06",
+  "projectLakeDirectoryExists": false,
+  "projectBuildDirectoryExists": false,
+  "projectOleanFilesBeforeCopy": [],
+  "dependencySource": "<PROJECT_ROOT>/formalization/.lake/packages",
+  "dependencyDestination": "<WORKSPACE>/independent-iteration-06-v2/KnotLab-Iteration-06/formalization/.lake/packages",
+  "reuseScope": "Only .lake/packages dependencies, including their own compiled caches; no project .lake/build copied.",
+  "formalLeanFileCount": 44
+}

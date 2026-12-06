@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "leanprover/lean4",
+    "version": "v4.24.0",
+    "name": "lean-4.24.0-linux.tar.zst",
+    "size": 459625674,
+    "sha256": "b14f5e5159219dd1a1956c3b806813319f5e94ccd5bdfd56f54520609a5bb5ec",
+    "seconds": 44.325,
+    "officialUrl": "https://github.com/leanprover/lean4/releases/download/v4.24.0/lean-4.24.0-linux.tar.zst"
+  },
+  {
+    "repository": "leanprover/elan",
+    "version": "v4.5.0",
+    "name": "elan-x86_64-unknown-linux-gnu.tar.gz",
+    "size": 5350019,
+    "sha256": "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4",
+    "seconds": 9.862,
+    "officialUrl": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz"
+  }
+]

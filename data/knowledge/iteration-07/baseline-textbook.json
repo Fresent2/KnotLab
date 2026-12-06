@@ -1,0 +1,1802 @@
+{
+  "iteration": 6,
+  "chapters": [
+    "topology-bridge",
+    "basics",
+    "bracket",
+    "jones",
+    "alexander",
+    "knot-exteriors",
+    "dehn-surgery",
+    "framed-surgery"
+  ],
+  "curriculumSha256": "5b039933b4e87f2dfd73e3b153731b1108ebbe08c9797dcfb2c96e3e781279f4",
+  "lessons": [
+    {
+      "id": "free-groups",
+      "sectionIds": [
+        "free-geometric",
+        "free-word-definition",
+        "free-normal-form",
+        "free-normal-form-proof",
+        "free-group-operation",
+        "free-universal-property",
+        "free-universal-proof",
+        "free-to-geometry"
+      ],
+      "exerciseQuestions": [
+        "基础题：约化 $x y^{-1} y x^{-1} z^{-1} z$。",
+        "证明题：为什么非空约化交换子不能表示单位？",
+        "计算题：求 $(x y^{-1} z)^{-1}$。"
+      ]
+    },
+    {
+      "id": "group-presentations",
+      "sectionIds": [
+        "presentation-question",
+        "presentation-definition",
+        "presentation-universal",
+        "presentation-universal-proof",
+        "presentation-word",
+        "presentation-elimination",
+        "presentation-abelianization",
+        "presentation-experiment",
+        "iteration05-trefoil-presented-theorem",
+        "trefoil-equivalence-quotients",
+        "trefoil-equivalence-forward",
+        "trefoil-equivalence-backward",
+        "trefoil-equivalence-inverses"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么 $\\langle x,y\\mid x=1\\rangle$ 中 $yxy^{-1}$ 也为1？",
+        "证明题：仅把一个生成元从屏幕上删掉是否足以证明群不变？",
+        "综合题：$o=u=v$ 时，$r_{+}$ 的 Fox 导数一定为零吗？"
+      ]
+    },
+    {
+      "id": "loops-and-gluing",
+      "sectionIds": [
+        "iteration06-fundamental-question",
+        "iteration06-fundamental-operation",
+        "three-equivalences",
+        "pi-one",
+        "iteration06-vankampen-use",
+        "van-kampen-statement",
+        "van-kampen-proof",
+        "torus-from-square",
+        "solid-torus",
+        "iteration06-fundamental-lab",
+        "iteration06-fundamental-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：在两圆楔和中能否把 $\\mu \\lambda \\mu ^{-1}\\lambda ^{-1}$ 消成空字？",
+        "基础题：一条闭路在 $S^{3}$ 中可缩，为什么它在 $S^{3}\\setminus K$ 中可能不可缩？",
+        "计算题：$\\pi _{1}$ 的同伦是否要求每条中间闭路都是嵌入？",
+        "基础题：结本身是一条圆，为什么我们不直接用它自身的基本群区分结型？",
+        "计算题：自由群与环面群中，字 $a^2ba^{-1}b^3$ 分别能化简到什么？",
+        "证明题：换一条接柄为什么会使经线生成元发生共轭？",
+        "综合题：把一个空间拆成 U、V 时，仅知道两个基本群是否足够应用 van Kampen？"
+      ]
+    },
+    {
+      "id": "abelianization-homology",
+      "sectionIds": [
+        "abelianization-definition",
+        "hurewicz-one",
+        "hurewicz-mechanism",
+        "exponent-matrix",
+        "trefoil-abelian-proof",
+        "information-loss"
+      ],
+      "exerciseQuestions": [
+        "基础题：交换化以后，关系 $z=xyx^{-1}$ 变成什么？",
+        "计算题：求 $\\langle a,b|a^{2}=1,b^{4}=1\\rangle$ 的交换化。",
+        "证明题：三叶结和平凡结 $H_{1}$ 都为 $\\mathbb{Z}$，这能证明它们相同吗？"
+      ]
+    },
+    {
+      "id": "read-diagram",
+      "sectionIds": [
+        "iteration06-space-question",
+        "iteration06-space-three-objects",
+        "iteration04-topological-object",
+        "iteration04-ambient-isotopy",
+        "iteration04-projection-definition",
+        "iteration06-space-coordinate-example",
+        "iteration04-reidemeister-statement",
+        "iteration04-reidemeister-proof-scope",
+        "iteration04-first-drawing",
+        "iteration04-exterior-homeomorphism",
+        "iteration04-exterior-proof",
+        "iteration06-space-lab",
+        "iteration06-space-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：在$C_{2}$遇到入射下穿端口时，应该接到对面的端口还是邻居？",
+        "基础题：一条没有交叉的闭圆是否也叫纽结？",
+        "基础题：空的PD交叉列表是否代表空链环？",
+        "证明题：为什么闭路可缩不能推出这个嵌入圆是平凡结？",
+        "综合题：把一条空间线段从另一条线段上方拖到下方，首尾两幅图都通过嵌入检查，能否认定结型不变？",
+        "基础题：一个连续闭路、一个嵌入圆和一个结图分别保存什么信息？",
+        "计算题：两段的投影都经过原点，怎样算出它们是否在空间相交？",
+        "证明题：为什么空间同胚把一个嵌入圆仍送到嵌入圆？",
+        "综合题：怎样记录一次“曲线不变、投影改变”的可复查实验？"
+      ]
+    },
+    {
+      "id": "follow-components",
+      "sectionIds": [
+        "iteration04-components-geometric",
+        "iteration04-components-successor",
+        "iteration04-components-braid-theorem",
+        "iteration04-components-braid-proof",
+        "iteration04-components-signs",
+        "iteration04-components-experiment"
+      ],
+      "exerciseQuestions": [
+        "计算题：两股正辫$[1,1,1,1]$的闭包有几个分支？",
+        "计算题：三股辫$[1]$有几条分支？",
+        "证明题：在三股辫中加入一股完全不参与交叉的新股，分支数如何变化？"
+      ]
+    },
+    {
+      "id": "crossing-arrows",
+      "sectionIds": [
+        "iteration06-projection-basis",
+        "iteration06-projection-four-facts",
+        "iteration04-arrows-local-data",
+        "iteration04-arrows-sign-definition",
+        "iteration04-arrows-reversal",
+        "iteration04-arrows-reversal-proof",
+        "iteration04-arrows-numeric",
+        "iteration06-projection-two-calculations",
+        "iteration04-arrows-pd",
+        "iteration06-projection-lab",
+        "iteration06-projection-next"
+      ],
+      "exerciseQuestions": [
+        "计算题：取上穿向量(1,0)、下穿向量(0,1)，交叉符号是多少？",
+        "基础题：同时反转一个结全部箭头，每个自交叉的符号会变吗？",
+        "基础题：为什么一张没有箭头的上下穿图还不足以确定每个交叉的符号？",
+        "计算题：上股切向量 $(2,1)$、下股切向量 $(-1,3)$ 的交叉，分别做镜像和整体反向后是什么符号？",
+        "证明题：定向保持的平面线性坐标变换为什么保留交叉符号？",
+        "综合题：两个图的 PD 都为空，能否判定它们都是平凡单结？"
+      ]
+    },
+    {
+      "id": "local-moves",
+      "sectionIds": [
+        "iteration06-moves-three-layers",
+        "iteration03-move-hypotheses",
+        "iteration06-moves-read-each",
+        "iteration06-moves-implication",
+        "iteration03-sign-algebra",
+        "iteration03-certificate-proof",
+        "iteration03-invariant-logic",
+        "iteration03-group-bridge",
+        "iteration05-ri-empty-disk",
+        "iteration05-ri-object-witness",
+        "iteration05-ri-three-ledgers",
+        "iteration06-moves-lab",
+        "iteration06-moves-next"
+      ],
+      "exerciseQuestions": [
+        "计算题：三叶结先插入一对逆交叉，交叉数和writhe各变多少？",
+        "证明题：两个交叉符号相反且前后Jones相等，足以证明是合法RII吗？",
+        "圆盘内只有一个新卷曲，但一条无关弧擦过圆盘边缘。可以因为 Jones 相等而接受 RI 插入吗？",
+        "在同一个合法窗口依次插入正卷曲、撤销、插入负卷曲。你应比较哪些变化？",
+        "基础题：一对看起来可以消掉的交叉为什么还需要检查盘外曲线？",
+        "计算题：先在一个合法窗口加正卷曲，再在另一个合法窗口加负卷曲，哪些数值恢复？",
+        "证明题：已证明每次合法局部变换保持 I，怎样严格推出有限串变换保持 I？",
+        "综合题：一段动画、一份局部模板证书和一个多项式比较，分别能回答什么问题？"
+      ]
+    },
+    {
+      "id": "braid-ports",
+      "sectionIds": [
+        "iteration04-braid-definition",
+        "iteration04-braid-disks",
+        "iteration04-braid-pd-definition",
+        "iteration04-braid-relabel",
+        "iteration04-braid-small-example",
+        "iteration04-braid-validator"
+      ],
+      "exerciseQuestions": [
+        "基础题：把标准$C_{2}$的PD (1,5,2,4)按弧号置换1↔6重标，应得到什么？",
+        "基础题：两股空辫的PD为空，是否说明没有任何结？"
+      ]
+    },
+    {
+      "id": "invariant-test",
+      "sectionIds": [
+        "iteration04-invariant-definition",
+        "iteration04-invariant-separation",
+        "iteration04-invariant-counterexample",
+        "iteration04-invariant-certificates",
+        "iteration04-invariant-worked"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶结与Hopf有相同的某一个多项式值，分支数还能区分它们吗？",
+        "证明题：作者证明了一族两分支链环与双平凡链环Jones相同，是否解决“非平凡单结Jones$=1$”？"
+      ]
+    },
+    {
+      "id": "four-ports",
+      "sectionIds": [
+        "iteration04-ports-data",
+        "iteration04-opposite-involution",
+        "iteration04-opposite-proof",
+        "iteration04-ports-smoothing",
+        "iteration04-port-relabeling",
+        "iteration04-port-relabel-proof",
+        "iteration04-pd-start"
+      ],
+      "exerciseQuestions": [
+        "基础题：端口0已与3相连，其余两个端口如何配？",
+        "基础题：配对(02)(13)能否作为盘内无交叉平滑？"
+      ]
+    },
+    {
+      "id": "ab-smoothing",
+      "sectionIds": [
+        "iteration04-smoothing-two-pairings",
+        "iteration04-smoothing-a-b",
+        "iteration04-smoothing-expansion",
+        "iteration04-smoothing-order",
+        "iteration04-smoothing-two-contexts",
+        "iteration04-smoothing-lab"
+      ],
+      "exerciseQuestions": [
+        "计算题：正三叶结保持$C_{1}$、$C_{3}$为$A$，$C_{2}$由$A$改$B$后，$a-b$是多少？",
+        "基础题：如果把交叉上下穿翻转，$A$按钮还一定是原来的几何配对吗？"
+      ]
+    },
+    {
+      "id": "whole-state",
+      "sectionIds": [
+        "iteration04-state-definition",
+        "iteration04-state-count-proof",
+        "iteration04-state-loop-graph",
+        "iteration04-state-switch-proof",
+        "iteration04-state-independent-labels",
+        "iteration04-state-budget"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶结AAB、ABA、BAA各有一圈且各贡献$A$，可以只留一行吗？",
+        "基础题：三股闭辫$[1]$的$A$态有几圈？"
+      ]
+    },
+    {
+      "id": "loop-weight",
+      "sectionIds": [
+        "iteration04-loop-ring",
+        "iteration04-loop-normalization",
+        "iteration04-loop-power-proof",
+        "iteration04-loop-disjoint-proof",
+        "iteration04-loop-two-normalizations",
+        "iteration04-loop-compute"
+      ],
+      "exerciseQuestions": [
+        "计算题：三股空辫没有交叉。按本项目约定bracket是多少？",
+        "基础题：某文献把一个圆记为$\\delta$，你能直接把它的三叶态和当成本项目的bracket吗？"
+      ]
+    },
+    {
+      "id": "state-sum",
+      "sectionIds": [
+        "iteration06-states-question",
+        "iteration06-states-recursion",
+        "iteration03-state-set",
+        "iteration03-order-proof",
+        "iteration03-r2-proof",
+        "iteration03-curl-factor",
+        "iteration03-trefoil-proof",
+        "iteration04-state-count",
+        "iteration04-state-count-proof",
+        "iteration06-states-eight-diagrams",
+        "iteration04-state-polynomial-expansion",
+        "iteration04-state-term-ledger",
+        "iteration04-state-invariance-scope",
+        "iteration06-states-lab",
+        "iteration06-states-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：三叶八态中，$A^{1}$的总系数是怎样抵消的？",
+        "基础题：三叶八态中，$A^{-3}$的最终系数为什么是$-1$？",
+        "基础题：为什么三交叉图恰有八个状态，却不一定只有八个 Laurent 单项式？",
+        "计算题：用本课真实三叶八态的圈数，完整合并 bracket。",
+        "证明题：改变展开交叉的先后次序为什么不会改变完整态和？",
+        "综合题：额外添一个分离圆后，八个状态是否变成十六个？bracket 如何变化？"
+      ]
+    },
+    {
+      "id": "regular-isotopy",
+      "sectionIds": [
+        "iteration04-regular-definition",
+        "iteration04-regular-tl",
+        "iteration04-regular-r2",
+        "iteration04-regular-r3-local",
+        "iteration04-regular-r1-failure",
+        "iteration04-regular-proof-boundary"
+      ],
+      "exerciseQuestions": [
+        "基础题：正层后接负层的四态中，哪一态产生额外圈？",
+        "基础题：把$\\delta$误设为$+A^{2}+A^{-2}$，RII还能抵消吗？"
+      ]
+    },
+    {
+      "id": "oriented-sign",
+      "sectionIds": [
+        "iteration04-sign-oriented-geometric",
+        "iteration04-sign-transform-proof",
+        "iteration04-sign-knot-reversal",
+        "iteration04-sign-mirror",
+        "iteration04-sign-checks"
+      ],
+      "exerciseQuestions": [
+        "基础题：如果把整条有向纽结的方向反过来，所有交叉符号怎样变？"
+      ]
+    },
+    {
+      "id": "writhe-sum",
+      "sectionIds": [
+        "iteration04-writhe-definition",
+        "iteration04-writhe-r1",
+        "iteration04-writhe-r3",
+        "iteration04-writhe-zeros",
+        "iteration04-writhe-bookkeeping"
+      ],
+      "exerciseQuestions": [
+        "计算题：辫词 $[1,1,1,-1,1]$ 的交叉数和 writhe 各是多少？"
+      ]
+    },
+    {
+      "id": "curl-correction",
+      "sectionIds": [
+        "iteration04-curl-target",
+        "iteration04-curl-positive",
+        "iteration04-curl-negative",
+        "iteration04-curl-cancel",
+        "iteration04-curl-redundant",
+        "iteration05-curl-fox-check"
+      ],
+      "exerciseQuestions": [
+        "基础题：一个圆上有两个正卷曲和一个负卷曲。它的 bracket 和归一化 Jones 是什么？"
+      ]
+    },
+    {
+      "id": "jones-normalize",
+      "sectionIds": [
+        "iteration06-jones-why",
+        "iteration06-jones-proof-map",
+        "iteration03-jones-definition",
+        "iteration03-ri-proof",
+        "iteration03-trefoil-normalize",
+        "iteration03-mirror-proof",
+        "iteration04-jones-well-defined",
+        "iteration04-jones-ri-detailed",
+        "iteration06-jones-two-projections",
+        "iteration04-jones-r2-r3",
+        "iteration04-jones-mirror-bijection",
+        "iteration04-jones-information",
+        "iteration06-jones-lab",
+        "iteration06-jones-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：不看答案，把三叶 bracket 的中间项$-A^{-3}$沿整条链算到$t$变量。",
+        "基础题：若把归一化因子错写为$-A^{9}$，哪一步能立即发现错误？",
+        "基础题：为什么一张新投影不能继续使用上一张投影的 writhe 来归一化？",
+        "计算题：由三叶 bracket 和 writhe 3，一项不跳地得到 Jones。",
+        "证明题：负 RI 为什么也被同一个归一化公式抵消？",
+        "综合题：十个空间投影的 Jones 全相同，数学上还缺什么才能推出一般不变性？"
+      ]
+    },
+    {
+      "id": "jones-variable",
+      "sectionIds": [
+        "iteration04-variable-formal",
+        "iteration04-variable-mod-four",
+        "iteration04-variable-oriented-state",
+        "iteration04-variable-exponents",
+        "iteration04-variable-standard"
+      ],
+      "exerciseQuestions": [
+        "基础题：$cA^{m}$中$m=-10$、$c=-3$时换元结果是什么？"
+      ]
+    },
+    {
+      "id": "mirror-jones",
+      "sectionIds": [
+        "iteration04-mirror-definition",
+        "iteration04-mirror-state-proof",
+        "iteration04-mirror-normalized-proof",
+        "iteration04-mirror-chirality",
+        "iteration04-mirror-alexander",
+        "iteration04-mirror-drawing-experiment"
+      ],
+      "exerciseQuestions": [
+        "证明题：八字的Jones是$t^{-2}-t^{-1}+1-t+t^{2}$。变量反演后会怎样？能否仅据此证明它无手性？",
+        "基础题：核对文献反例$9_{42}$的Jones：$t^{-3}-t^{-2}+t^{-1}-1+t-t^{2}+t^{3}$。为何它反驳“Jones对称就无手性”？"
+      ]
+    },
+    {
+      "id": "fox-calculus",
+      "sectionIds": [
+        "iteration06-fox-need-prefix",
+        "fox-geometric",
+        "fox-group-ring",
+        "fox-rules",
+        "fox-inverse",
+        "fox-cancellation",
+        "fox-fundamental",
+        "fox-fundamental-proof",
+        "fox-prefix",
+        "iteration06-fox-prefix-worked",
+        "iteration06-fox-cancellation-intuition",
+        "fox-abelianized-product",
+        "fox-abelianized-fundamental",
+        "fox-positive-row",
+        "fox-negative-row",
+        "fox-row-sum",
+        "fox-live-experiment",
+        "iteration05-fox-word-certificate",
+        "iteration05-fox-counterfeit",
+        "iteration06-fox-lab",
+        "iteration06-fox-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：计算 $D_{x}(x^{-2})$ 并交换化。",
+        "计算题：对 $w=x y x^{-1}$，计算交换化后的两列并验证基本公式。",
+        "证明题：为何群环元素 $a,b$ 的乘积规则必须有 $\\varepsilon (b)$？",
+        "综合题：取 $o=u\\ne v$ 的正交叉，局部矩阵行剩什么？",
+        "基础题：Fox 导数与普通交换变量的偏导数有哪些关键区别？",
+        "计算题：逐字求 $x_3x_2x_3^{-1}x_1^{-1}$ 的交换化 Fox 行。",
+        "证明题：相邻字母 $xx^{-1}$ 的 Fox 贡献为何精确抵消？",
+        "综合题：每一条 Fox 行的和都为零，是否已经证明所得矩阵给出结的 Alexander 模？"
+      ]
+    },
+    {
+      "id": "alexander-module",
+      "sectionIds": [
+        "iteration06-cover-why",
+        "iteration06-cover-t-action",
+        "module-geometric",
+        "module-definition",
+        "module-chain-complex",
+        "iteration06-cover-chain-reading",
+        "iteration06-cover-why-delete",
+        "module-homology",
+        "module-kernel",
+        "module-kernel-proof",
+        "module-relative",
+        "module-order",
+        "module-unknot",
+        "module-live",
+        "iteration04-module-seifert-gluing",
+        "iteration06-cover-lab",
+        "iteration06-cover-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么所有生成边的边界都是 $t-1$？",
+        "证明题：为什么不能把相对模 $\\operatorname{coker} J^{T}$ 直接叫作绝对 Alexander 模？",
+        "综合题：若 $n=1$，差基公式给出什么？",
+        "基础题：覆盖空间中的 t 究竟在做什么？",
+        "计算题：把循环向量 $(-1,t,1-t)$ 改写为核基 $e_1-e_3,e_2-e_3$ 的坐标。",
+        "证明题：在 $\\Lambda=\\mathbb Z[t,t^{-1}]$ 上，为什么 $\\ker\\partial_1$ 正好由差基生成？",
+        "综合题：先把 t 代成1，再求边界核，与先求核再代入是否必然相同？"
+      ]
+    },
+    {
+      "id": "fox-alexander-matrix",
+      "sectionIds": [
+        "iteration06-matrix-roadmap",
+        "matrix-data",
+        "matrix-cofactor-theorem",
+        "matrix-delete-row-proof",
+        "matrix-delete-column-proof",
+        "iteration06-matrix-row-column-distinction",
+        "iteration06-matrix-determinant-work",
+        "matrix-determinant",
+        "matrix-trefoil",
+        "matrix-trefoil-determinant",
+        "matrix-unit-normalization",
+        "matrix-three-methods",
+        "matrix-live",
+        "general-tracer-labels",
+        "iteration05-fox-certificate-boundary",
+        "iteration05-fox-empty-minor",
+        "iteration05-fox-checker-theorem",
+        "iteration06-matrix-unit-why",
+        "iteration06-matrix-lab"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么空矩阵的行列式为1而不是0？",
+        "计算题：归一化 $-t^{2}+t-1$。",
+        "证明题：一行的系数和为零，是否足够证明任意一行可删除？",
+        "综合题：一般群表示 $\\langle a,b\\mid a^{2}=b^{3}\\rangle$ 能直接令$a,b$都映到$t$吗？",
+        "核心算法能算三叶的不同余子式，为什么第一版实时 checker 可以拒绝改成另一组删行列的证书？",
+        "基础题：删除一列和删除一行在数学上分别依赖什么？",
+        "计算题：对三叶余子式 $Q=\\begin{pmatrix}-1&t\\\\1-t&-1\\end{pmatrix}$，同时核对行列式与规范化。",
+        "证明题：为什么在方阵两侧作可逆基变换只改变行列式的单位因子？",
+        "综合题：一个4×4矩阵的所有行和都为0，可以无条件任选3×3余子式作为结不变量吗？"
+      ]
+    },
+    {
+      "id": "cut-braid",
+      "sectionIds": [
+        "iteration04-cut-disk",
+        "iteration04-cut-data",
+        "iteration04-cut-free-action",
+        "iteration04-cut-cover",
+        "iteration04-cut-closure",
+        "iteration04-cut-fixed-vector-preview",
+        "iteration04-cut-component-proof"
+      ],
+      "exerciseQuestions": [
+        "计算题：空的三股辫与空的一股辫，输入矩阵和闭包各是什么？"
+      ]
+    },
+    {
+      "id": "generator-block",
+      "sectionIds": [
+        "iteration04-block-definition",
+        "iteration04-block-positive-negative",
+        "iteration04-block-negative-positive",
+        "iteration04-block-fox-negative",
+        "iteration04-block-determinant"
+      ],
+      "exerciseQuestions": [
+        "基础题：把$t$暂取2，只做有理数检查，$G_{+}$与$G_{-}$分别是什么？"
+      ]
+    },
+    {
+      "id": "row-column",
+      "sectionIds": [
+        "iteration04-cell-matrix-definition",
+        "iteration04-cell-positive-update",
+        "iteration04-cell-negative-update",
+        "iteration04-cell-inverse-trace",
+        "iteration04-cell-eight-context"
+      ],
+      "exerciseQuestions": [
+        "基础题：同一负层中，若乘前相邻两格是$(t,1)$，乘后是什么？"
+      ]
+    },
+    {
+      "id": "burau-product",
+      "sectionIds": [
+        "iteration04-product-definition",
+        "iteration04-product-fixed-theorem",
+        "iteration04-product-fixed-proof",
+        "iteration04-product-no-reordering",
+        "iteration04-product-trefoil-row",
+        "iteration04-product-comparison-boundary"
+      ],
+      "exerciseQuestions": [
+        "证明题：为何不能将八字的$G_{1}G_{2}^{-1}G_{1}G_{2}^{-1}$改成$G_{1}^{2}G_{2}^{-2}$？"
+      ]
+    },
+    {
+      "id": "alex-minor",
+      "sectionIds": [
+        "iteration04-burau-fixed",
+        "iteration04-burau-closure-theorem",
+        "iteration04-burau-cofactor-scope",
+        "iteration04-burau-division",
+        "iteration04-burau-figure-eight-compare",
+        "iteration04-burau-empty",
+        "iteration04-seifert-eight",
+        "iteration04-burau-zero-proof"
+      ],
+      "exerciseQuestions": [
+        "计算题：八字例中为什么副对角项对行列式贡献的是$+t^{-1}-1$？",
+        "计算题：一股空辫删除唯一行列后，留下$0\\times 0$矩阵。它的行列式为什么取1？"
+      ]
+    },
+    {
+      "id": "alex-unit",
+      "sectionIds": [
+        "iteration06-seifert-question",
+        "iteration06-seifert-chi-example",
+        "iteration06-seifert-cycles",
+        "iteration03-unit-definition",
+        "iteration03-unique-proof",
+        "iteration03-seifert-reciprocity",
+        "iteration03-seifert-proof",
+        "iteration03-burau-comparison",
+        "iteration03-burau-braid",
+        "iteration03-longitude-bridge",
+        "iteration04-unit-support",
+        "iteration04-unit-unique-detailed",
+        "iteration04-unit-invalid",
+        "iteration04-unit-seifert-burau-link",
+        "iteration05-seifert-oriented",
+        "iteration05-seifert-circle-band-theorem",
+        "seifert-circle-band-disks",
+        "seifert-circle-band-handles",
+        "seifert-circle-band-genus",
+        "seifert-circle-band-cycle-rank",
+        "iteration05-seifert-current-experiment",
+        "iteration05-seifert-genus-warning",
+        "iteration06-seifert-lab",
+        "iteration06-seifert-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：八字的三个代表$-t^{-2}+3t^{-1}-1$、$-t^{-1}+3-t$、$t^{2}-3t+1$，分别如何变成中间式？",
+        "证明题：Hopf的一元代表$1-t$为什么不能使用$\\Delta (1)=1$的单结规则？",
+        "基础题：空的两股辫的Alexander余子式是什么？",
+        "某个连通有向圈带曲面有 3 个盘、4 条带和 1 条边界。求 Euler 特征、构造亏格与图循环秩。",
+        "为什么有了圈带图的一组基本循环，还不能为任意手绘结直接填出 Seifert 矩阵？",
+        "基础题：Seifert 圈数、原链环分支数和圈带曲面连通分支数为什么是三件事？",
+        "计算题：一个连通圈带曲面有4个盘、6条带、2条边界，求 Euler 特征、亏格和第一同调秩。",
+        "证明题：同一单位类中，反演对称且在1处等于1的 Laurent 代表为什么至多一个？",
+        "综合题：圈带图有两条循环，为什么仍不能自动写出一个2×2 Seifert 矩阵？"
+      ]
+    },
+    {
+      "id": "exterior-peripheral",
+      "sectionIds": [
+        "exterior-definition",
+        "peripheral-definition",
+        "exterior-h-one",
+        "mv-proof",
+        "integer-peripheral-proof",
+        "surface-proof",
+        "unknot-exterior"
+      ],
+      "exerciseQuestions": [
+        "基础题：$\\partial E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}^{2}$，$E(K)$ 的 $H_{1}$ 是 $\\mathbb{Z}$。失去哪一个方向？",
+        "基础题：在任意三维流形中，一条结都能无条件选出整数零标架吗？",
+        "基础题：为什么 $\\lambda$ 同调为零不意味着 $\\lambda$ 可缩？"
+      ]
+    },
+    {
+      "id": "diagram-wirtinger",
+      "sectionIds": [
+        "iteration06-wirtinger-meridians",
+        "iteration06-wirtinger-why-conjugation",
+        "wirtinger-arc-definition",
+        "wirtinger-tracing",
+        "wirtinger-local",
+        "iteration06-wirtinger-global-bridge",
+        "iteration06-wirtinger-trace-example",
+        "wirtinger-theorem",
+        "wirtinger-proof-route",
+        "wirtinger-trefoil-labelled",
+        "wirtinger-abelian-circle",
+        "wirtinger-boundaries",
+        "general-tracer-labels",
+        "iteration06-wirtinger-lab",
+        "iteration06-wirtinger-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：为什么沿上穿点不结束一个 Wirtinger 弧？",
+        "计算题：$C_{1}=(o,u,v)=(y,z,x)$ 的 $\\varepsilon$ 改为$-1$，关系字是什么？",
+        "证明题：所有弧在交换化中相同，为什么还要构造到 $\\mathbb{Z}$ 的映射？",
+        "基础题：最大 Wirtinger 弧为何在下穿处切开，而经过上穿处继续？",
+        "计算题：当前三叶 C1 的上股是 x3、下入 x2、下出 x1，写出关系字并交换化。",
+        "证明题：沿单个结分支的 Wirtinger 关系为什么把所有经线交换化为同一个类？",
+        "综合题：重排弧号后，关系字和 Fox 矩阵不同，怎样判断这是否是错误？"
+      ]
+    },
+    {
+      "id": "wirtinger-trefoil",
+      "sectionIds": [
+        "wirtinger-arcs",
+        "wirtinger-theorem",
+        "geometric-proof",
+        "trefoil-elimination",
+        "trefoil-abelianization",
+        "noncommuting-example",
+        "iteration05-trefoil-presented-theorem"
+      ],
+      "exerciseQuestions": [
+        "基础题：在 $C_{1}$，哪条弧承担共轭生成元？",
+        "基础题：为什么原来的六个 PD 短弧只对应三个 Wirtinger 生成元？",
+        "基础题：不使用交换律，验证第三条关系如何由前两条得到。"
+      ]
+    },
+    {
+      "id": "primitive-slopes",
+      "sectionIds": [
+        "slope-definition",
+        "primitive-theorem",
+        "bezout-proof",
+        "completion",
+        "parameter-cases"
+      ],
+      "exerciseQuestions": [
+        "基础题：给 (3,2) 找一组 $r$、$s$，使 $ps-qr=1$。",
+        "基础题：在 (2,4) 曲线中首次返回起点是什么时刻？",
+        "基础题：为什么 (0,0) 不是零手术？"
+      ]
+    },
+    {
+      "id": "dehn-filling-group",
+      "sectionIds": [
+        "iteration06-filling-why-boundary",
+        "iteration06-filling-vankampen",
+        "filling-definition",
+        "iteration06-filling-unknot-example",
+        "surgery-group-theorem",
+        "group-proof",
+        "slope-orientation",
+        "infinity-proof",
+        "zero-versus-general",
+        "iteration06-filling-lab",
+        "iteration06-filling-next"
+      ],
+      "exerciseQuestions": [
+        "基础题：整数 $-2$ 手术杀死哪个群元素？",
+        "基础题：为什么 $\\lambda$ 在同调为零仍要出现在群公式中？",
+        "基础题：若换一条通往基点的路径，斜率字变为 $g\\gamma g^{-1}$，结果是否改变？",
+        "基础题：为什么填充斜率要求整数对 (p,q) 本原？",
+        "计算题：平凡结的 (0,1)、(1,0)、(5,2) 填充基本群分别是什么？",
+        "证明题：用 van Kampen 消去新实心环面的核心生成元，推导填充正规商。",
+        "综合题：正 Hopf 的标架 (2,2) 为什么给第一同调 Z/3，而这个答案不等于完整流形分类？"
+      ]
+    },
+    {
+      "id": "dehn-homology-examples",
+      "sectionIds": [
+        "hypotheses",
+        "homology-theorem",
+        "homology-proof",
+        "unknot-zero",
+        "unknot-unit-lens",
+        "same-homology"
+      ],
+      "exerciseQuestions": [
+        "基础题：$-7/3$ 手术的 $H_{1}$ 是什么？",
+        "基础题：5/2 与 5/3 的 $H_{1}$ 是否相同？能否只据此判断同胚？",
+        "基础题：为什么 $p=0$ 时 $q$ 只能是 $\\pm 1$？"
+      ]
+    },
+    {
+      "id": "framed-link-homology",
+      "sectionIds": [
+        "framing-definition",
+        "linking-matrix-theorem",
+        "cokernel-proof",
+        "smith-theorem",
+        "hopf-proof",
+        "trace-intersection",
+        "intersection-proof",
+        "handle-slide",
+        "kirby-perspective"
+      ],
+      "exerciseQuestions": [
+        "计算题：整数标架为0的单个平凡结，其矩阵与 $H_{1}$ 是什么？",
+        "基础题：$A=\\operatorname{diag}(2,2)$ 与 $\\operatorname{diag}(1,4)$ 的余核是否同构？",
+        "基础题：对 $\\begin{pmatrix}a&b\\\\b&c\\end{pmatrix}$ 做 $e_{2}\\mapsto e_{1}+e_{2}$，为什么第二个新自交数是 $a+2b+c$？",
+        "基础题：两个 Kirby 图有相同 Smith 因子，能否直接判它们表示同一三维流形？"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "geometry-projection",
+      "number": 1,
+      "title": "一条空间三叶结与它的正交投影",
+      "caption": "同一环带三叶PL坐标由斜视图和xy正交图展示。左图只用于观察；右图的上下穿及Diagram由真实空间深度重新提取。",
+      "lessonIds": [
+        "read-diagram",
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/geometry-projection.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 340,
+      "sha256": "736b8bb8c590c7063312bcbc1aeee119cf22864514b8a51a920f46a09674994d"
+    },
+    {
+      "id": "crossing-versus-collision",
+      "number": 2,
+      "title": "影子交叉不等于空间碰撞",
+      "caption": "左为两段在同一投影点的深度剖面，右为真正相交的空间线段示意。投影允许交叉，嵌入不允许不同参数点重合。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/crossing-versus-collision.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "6b7f8938143427e2a054aa2d09588bdef42bea164e3fd60e90251d4b263cfac6"
+    },
+    {
+      "id": "spatial-workplanes",
+      "number": 3,
+      "title": "工作平面只决定新点的位置",
+      "caption": "工作平面偏移是屏幕到空间的明确映射。切换平面或高度不移动已经保存的控制点；连接到新点的边仍是空间直线。",
+      "lessonIds": [
+        "read-diagram"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/spatial-workplanes.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "3460ab5d7d614641e98f6129f401949add122d861ed8de00ea7652eebc5f5413"
+    },
+    {
+      "id": "regular-projection-degeneracies",
+      "number": 4,
+      "title": "合法空间曲线也可能产生不可计算的投影",
+      "caption": "四种应当拒绝的局部投影示意。顶点、切触、重叠与三重交点不能直接当作一般位置的四端口交叉；换观察方向不修改空间曲线。",
+      "lessonIds": [
+        "crossing-arrows"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/regular-projection-degeneracies.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "36ee69ec48715d36f446d83d1007525e02a3379c2c73af804f1026880285ff4b"
+    },
+    {
+      "id": "mirror-trefoil",
+      "number": 5,
+      "title": "真正镜像与观察角度变化不同",
+      "caption": "同一实际三叶影子翻转所有上下穿，全部交叉符号变号。它展示空间镜像的结果，不是简单把相机旋转180度。",
+      "lessonIds": [
+        "jones-normalize",
+        "mirror-jones"
+      ],
+      "theoremIds": [
+        "mirror",
+        "crossing-sign-reversal"
+      ],
+      "path": "figures/iteration-06/mirror-trefoil.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 335,
+      "sha256": "0986c13d00f52cbb1bc36b0e6b731cd463d8d8d9d541bfd250a55dcaed57fa4f"
+    },
+    {
+      "id": "link-comparison",
+      "number": 6,
+      "title": "同样两个分支，空间套接不同",
+      "caption": "实际Hopf图与分裂双环图由固定PL数据重新提取。混合交叉符号和的一半给两分支链接数；没有把图层位置当作空间链接。",
+      "lessonIds": [
+        "follow-components",
+        "alex-unit"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/link-comparison.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "przytycki-elementary-1998"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 355,
+      "sha256": "d16dda629c75883e8d593ffd8b6306ddf89126664a0da03206ce34d46c0fe873"
+    },
+    {
+      "id": "crossing-signs",
+      "number": 7,
+      "title": "由有向切向量决定交叉符号",
+      "caption": "数学坐标y向上，SVG显示纵轴向下。连续的绿色股上穿并向右；下股在左图向上、右图向下，行列式分别为正、负。",
+      "lessonIds": [
+        "crossing-arrows",
+        "oriented-sign",
+        "local-moves"
+      ],
+      "theoremIds": [
+        "crossing-sign-reversal",
+        "crossing-determinant-identity"
+      ],
+      "path": "figures/iteration-06/crossing-signs.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "正号为$\\det(v_{\\rm over},v_{\\rm under})>0$，显示坐标的y反转已显式处理。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "radko-knot-course-2005"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "9ef07b817f2ad527f0f6c014d66f042590302bd3891e1766dc64bd410a2239bb"
+    },
+    {
+      "id": "oriented-ports",
+      "number": 8,
+      "title": "逆时针端口与原绳、平滑的两种走法",
+      "caption": "四端口按数学平面的逆时针排列。原股连接对径端口，平滑连接相邻端口；具体哪组为A取决于上穿对的约定。",
+      "lessonIds": [
+        "crossing-arrows",
+        "four-ports"
+      ],
+      "theoremIds": [
+        "opposite-port-involution"
+      ],
+      "path": "figures/iteration-06/oriented-ports.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "889541c0674d1318cf0fb2957b896d9ce76b3fad51451601b7735a224151be36"
+    },
+    {
+      "id": "pd-encoding",
+      "number": 9,
+      "title": "PD来自当前Diagram的盘外弧",
+      "caption": "左图弧号与右图PD由同一真实Diagram生成。重标弧号会改变编码文本，不会因此改变结；编码须与完整定向约定一起理解。",
+      "lessonIds": [
+        "crossing-arrows",
+        "braid-ports"
+      ],
+      "theoremIds": [
+        "pd-relabeling"
+      ],
+      "path": "figures/iteration-06/pd-encoding.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 345,
+      "sha256": "2b1b9fa9b3923f57b1b10ec150359aa8c709eb5f4978f506e8d7987f5139607e"
+    },
+    {
+      "id": "reidemeister-moves",
+      "number": 10,
+      "title": "三种局部变换：端点与盘外保持一致",
+      "caption": "RI示意、两股逆交叉对和三股辫关系。局部圆盘边界端点与盘外弧固定，RII中同一股必须在两处都上穿。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [
+        "reidemeister-theorem",
+        "bracket-r3-invariance"
+      ],
+      "path": "figures/iteration-06/reidemeister-moves.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015",
+          "polyak-reidemeister-2010"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 590,
+      "sha256": "65db0e8948b6dca98aa4adc78753d05795c4082cf332ea39d7b4d86360aabe20"
+    },
+    {
+      "id": "empty-local-disk",
+      "number": 11,
+      "title": "局部变换需要真正空的操作圆盘",
+      "caption": "RI空圆盘条件的原创示意。窗外曲线靠近但不进入可允许；额外曲线进入时不能按单弧模板操作。",
+      "lessonIds": [
+        "local-moves"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/empty-local-disk.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-diagrammatics-2004"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "a7f7ff40d3504cc79abf11691275ade4f00c06b0a01888a68b5c719f1bef28ea"
+    },
+    {
+      "id": "smoothing-ab",
+      "number": 12,
+      "title": "同一交叉的A/B平滑",
+      "caption": "本图直接调用当前内核的smoothing配对，标准上穿端口为0与2。两种相邻端口配对不能脱离上穿约定孤立记忆。",
+      "lessonIds": [
+        "ab-smoothing",
+        "state-sum"
+      ],
+      "theoremIds": [
+        "port-local-smoothing"
+      ],
+      "path": "figures/iteration-06/smoothing-ab.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "a4f6b8b523a38bd02c7af8fa0eb7dc6f7c6f0fe515b327f4a69e6dde84970719"
+    },
+    {
+      "id": "extra-loop-factor",
+      "number": 13,
+      "title": "单圈归一化与额外圆环",
+      "caption": "非空归一化规定单圆为1，只有额外圆环贡献δ。一般k个圆的值为δ的k−1次幂，空图另需独立约定。",
+      "lessonIds": [
+        "loop-weight",
+        "state-sum"
+      ],
+      "theoremIds": [
+        "extra-loop-normalization"
+      ],
+      "path": "figures/iteration-06/extra-loop-factor.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "116dd68cdf0ca3afd53952242f01b92e5357151bdf5bbc295367452787034ecb"
+    },
+    {
+      "id": "smoothing-states-trefoil",
+      "number": 14,
+      "title": "真实三叶Diagram的全部八个状态",
+      "caption": "八个状态由同一个十二点三叶Diagram逐态平滑生成，圈数由实际闭环追踪与态和内核核对。彩色曲线分别标记平滑后的圈。",
+      "lessonIds": [
+        "state-sum",
+        "whole-state"
+      ],
+      "theoremIds": [
+        "smoothing-state-count",
+        "state-expansion-order"
+      ],
+      "path": "figures/iteration-06/smoothing-states-trefoil.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987",
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 600,
+      "sha256": "2c8707013111ebd1f77939c183b27bdab721db44c7b9797c9ece0dd59c2fe63c"
+    },
+    {
+      "id": "writhe-compensation",
+      "number": 15,
+      "title": "RI的两个因子精确抵消",
+      "caption": "正RI增加一个正交叉，bracket乘$-A^3$，writhe校正多乘$-A^{-3}$。负RI使用逆因子；局部几何合法性仍是前提。",
+      "lessonIds": [
+        "jones-normalize",
+        "curl-correction"
+      ],
+      "theoremIds": [
+        "ri-normalization-compensation"
+      ],
+      "path": "figures/iteration-06/writhe-compensation.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "e96e4fea28a2608f0d3693567c6eeedded0ad64a636b75ac58c0224269bda478"
+    },
+    {
+      "id": "temperley-lieb-composition",
+      "number": 16,
+      "title": "回接平方为何产生一个闭圈",
+      "caption": "把两个回接的中间端点粘合，内部形成一圈，外部仍是回接。因此配对代数中$E^2=\\delta E$；圆环权来自实际连通分量。",
+      "lessonIds": [
+        "state-sum",
+        "jones-normalize"
+      ],
+      "theoremIds": [
+        "braid-turnback-square",
+        "r2-bracket"
+      ],
+      "path": "figures/iteration-06/temperley-lieb-composition.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "kauffman-state-models-1987"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "1f60b8def0ae9d438813701b3cb762bb1c7e2447e3f60bcbc6d0e5c206444d77"
+    },
+    {
+      "id": "basepoint-loops",
+      "number": 17,
+      "title": "从同一个基点出发，闭路才能直接相乘",
+      "caption": "基点闭路的乘积按时间先后连接；这些路径是补空间里的探针，不要求中间闭路保持嵌入。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/basepoint-loops.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "3e4ee265cc157703a5e82ec59b59505d7565c7e93232fbcfac2fac2823faf2d6"
+    },
+    {
+      "id": "path-homotopy",
+      "number": 18,
+      "title": "端点固定的路径同伦",
+      "caption": "同伦连续地改变整条路径并固定端点；是否能跨越某个障碍取决于指定空间X。图中的无障碍线性形变只是示例。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/path-homotopy.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "2167fff8a4caa7957f3861b7a3e325ce79cc052b2d2e7fc6ad417712b5c6396f"
+    },
+    {
+      "id": "meridian-loop",
+      "number": 19,
+      "title": "经线和接柄共同构成群生成元",
+      "caption": "围绕一小段结的经线通过接柄接到共同基点。曲线与经线处在三维中，示意断口表示前后关系；图不主张已经构造任意输入的外围系统。",
+      "lessonIds": [
+        "loops-and-gluing",
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [],
+      "path": "figures/iteration-06/meridian-loop.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "417932c0db3ebe8fe8b271a439efef64b460978d9053c91ac540719bc6c6e0ec"
+    },
+    {
+      "id": "wirtinger-conjugation",
+      "number": 20,
+      "title": "下穿经线的接柄绕过上股",
+      "caption": "正交叉的局部共轭规则示意。两条下股标签表示不同接柄选择的经线；上股向右、下股向上，符号为正。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation"
+      ],
+      "path": "figures/iteration-06/wirtinger-conjugation.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "左共轭；正经线；$\\varepsilon$是$\\det(v_{\\rm over},v_{\\rm under})$的符号。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "b22f7482bd8a2878dfc196db98ce7754581786fa73b43b10b96897666ea41e65"
+    },
+    {
+      "id": "van-kampen-cover",
+      "number": 21,
+      "title": "用交集中的路径把局部闭路接回基点",
+      "caption": "二开集van Kampen的几何示意。把闭路细分为落在U或V的小段，并经交集路径返回同一基点；完整核分析需要同伦方形细分。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [
+        "van-kampen"
+      ],
+      "path": "figures/iteration-06/van-kampen-cover.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "b5cb003a38e2441b959a96075cb6c5e94b856c746e2ef02337a1f9a65ebe09b4"
+    },
+    {
+      "id": "trefoil-generators",
+      "number": 22,
+      "title": "真实三叶图的三个最大Wirtinger弧",
+      "caption": "颜色和生成元由当前Diagram的最大下穿弧追踪生成，右侧关系同源。标签可能不同于旧固定闭辫呈示，但每项都有实际端口来源。",
+      "lessonIds": [
+        "diagram-wirtinger"
+      ],
+      "theoremIds": [
+        "wirtinger-presentation",
+        "trefoil-group"
+      ],
+      "path": "figures/iteration-06/trefoil-generators.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "roberts-knotes-2015"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 375,
+      "sha256": "3d30252abd43c980064e8531a1be456b1cef898d7f08bfe998bc372365e1e13f"
+    },
+    {
+      "id": "cyclic-cover",
+      "number": 23,
+      "title": "圆周的无限循环覆盖是层平移的原型",
+      "caption": "直线上0和1的箭头落到同一个圆周标记点1。圆周正向为逆时针，沿圆正走一周的提升从k走到k+1；图中没有另画复平面坐标轴。这个原型解释正经线对应的层平移。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "regular-cover-deck-group"
+      ],
+      "path": "figures/iteration-06/cyclic-cover.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 335,
+      "sha256": "2a3f31d25d5d5fdd3dec6abcc834051bad96da05da94150eed8ec498fe1a8b3c"
+    },
+    {
+      "id": "deck-action",
+      "number": 24,
+      "title": "t是整体平移一层，而不是一个待代入的实数",
+      "caption": "同一个同调循环及它的甲板平移。Laurent多项式作用是平移与整数线性组合，例如$(2t-t^{-1})a$，不是先给t指定数值。",
+      "lessonIds": [
+        "alexander-module"
+      ],
+      "theoremIds": [
+        "regular-cover-deck-group"
+      ],
+      "path": "figures/iteration-06/deck-action.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "0ebc1052fb88cc475e8edbef5369624727b99630c0719a78bf78f3a69dc687ec"
+    },
+    {
+      "id": "fox-prefix",
+      "number": 25,
+      "title": "一个真实关系字的前缀层号",
+      "caption": "关系$x_3x_2x_3^{-1}x_1^{-1}$的实际前缀高度为0,1,2,1,0。负字母先退一层再贡献负项，因此导数行是$(-1,t,1-t)$。",
+      "lessonIds": [
+        "fox-calculus"
+      ],
+      "theoremIds": [
+        "fox-wirtinger-row"
+      ],
+      "path": "figures/iteration-06/fox-prefix.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "uzh-fox-calculus-2018"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "f3a1ec65eb13c3a541bdaec59401800edfe1537b9b1dbe0ef12e6be3144293ff"
+    },
+    {
+      "id": "alexander-boundary",
+      "number": 26,
+      "title": "关系行、链边界与差基的角色",
+      "caption": "软件矩阵J以关系为行、经线为列，故链边界为J转置。取∂₁的核后改用差基，才解释删除生成元列。",
+      "lessonIds": [
+        "fox-calculus",
+        "alexander-module",
+        "fox-alexander-matrix"
+      ],
+      "theoremIds": [
+        "alexander-cover-chain-model",
+        "alexander-boundary-kernel-basis"
+      ],
+      "path": "figures/iteration-06/alexander-boundary.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "ozsvath-stipsicz-szabo-grid-book"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "efc84bbdaa19a221b64691c5ef16c5f4ef29ba2726757f564da2c25f1f8a26cd"
+    },
+    {
+      "id": "seifert-smoothing",
+      "number": 27,
+      "title": "当前三叶图的唯一有向平滑",
+      "caption": "每个交叉选择一入一出的相邻配对，沿原方向追踪得到Seifert圈。此处两圈不等于原链环有两个分支。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-smoothing.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "4712c0706cc64988cbb49cb806fe11dd52336f1c16c32196220983cece20ae67"
+    },
+    {
+      "id": "seifert-bands",
+      "number": 28,
+      "title": "把原交叉记回Seifert圈之间的半扭带",
+      "caption": "实际有向平滑曲线和原交叉对应的带来自同一Diagram。带只画有符号局部投影；图不声称已经得到可旋转的三维曲面嵌入。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-bands.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "42a413dccabd410673c8520e9ac99507ebed3e66ed48c62118939b754f0c01b8"
+    },
+    {
+      "id": "seifert-cycle-basis",
+      "number": 29,
+      "title": "从真实圈带图选生成树与循环基",
+      "caption": "生成森林与非树带给出整数循环基。按实际数据，$b_1$、$b_2$从圈2到圈1，$b_3$从圈1到圈2，所以$z_1=b_2-b_1$、$z_2=b_3+b_1$的边界都为零。交叉正负号与链的计算方向分别记录；抽象图位置不代表空间基环。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-circle-band-euler"
+      ],
+      "path": "figures/iteration-06/seifert-cycle-basis.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "collins-seifert-2007"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 370,
+      "sha256": "108b4c52075ef5c9e6d0b965fb1bcb1691516dd975f8f653fa3b701928df2769"
+    },
+    {
+      "id": "push-off-pairing",
+      "number": 30,
+      "title": "正推离需要曲面的法向和空间基环",
+      "caption": "图中只画一个基环$\\alpha_i$的正推离；计算$S_{ij}$还须与另一个基环$\\alpha_j$配对。通用Seifert矩阵需要曲面的真实空间基环、正法向与两两链接数，不能只从抽象圈带图猜出。",
+      "lessonIds": [
+        "alex-unit"
+      ],
+      "theoremIds": [
+        "seifert-alexander-formula"
+      ],
+      "path": "figures/iteration-06/push-off-pairing.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "gardner-seifert-notes"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "601d583e2dba55281d007fd9bce78ea37466d5984c30ef5b12141cb5c0aeced2"
+    },
+    {
+      "id": "torus-cell",
+      "number": 31,
+      "title": "环面的二维胞腔加入一个交换子关系",
+      "caption": "相向的边按同方向粘合，定向边界字是交换子或其逆；附加二维胞腔强制a与b交换。只是画两个圈还没有这条关系。",
+      "lessonIds": [
+        "loops-and-gluing"
+      ],
+      "theoremIds": [
+        "torus-fundamental-group"
+      ],
+      "path": "figures/iteration-06/torus-cell.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "hatcher-algebraic-topology-2002"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 350,
+      "sha256": "00a3eff4ee95eaec44958bfba797ff27a099a83986b57a4d3768fcb6f3ae97c0"
+    },
+    {
+      "id": "peripheral-torus",
+      "number": 32,
+      "title": "边界环面上的经线和首选纬线",
+      "caption": "经纬线示意强调两个不同方向。仅凭图上长短不能定义首选纬线；它还依赖定向与零链接条件。",
+      "lessonIds": [
+        "exterior-peripheral",
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "meridian-longitude"
+      ],
+      "path": "figures/iteration-06/peripheral-torus.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 330,
+      "sha256": "4f3f4017699440f5246a991322c2bcc29ac24864a03231a780b3bc52264bc24f"
+    },
+    {
+      "id": "primitive-slope",
+      "number": 33,
+      "title": "本原斜率在环面基本多边形中的轨迹",
+      "caption": "精确分割直线(3t,2t)经过整数格的时刻，再折回基本多边形；边界配对恢复一条本原环面曲线。",
+      "lessonIds": [
+        "primitive-slopes",
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "primitive-torus-embedding"
+      ],
+      "path": "figures/iteration-06/primitive-slope.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "calegari-three-manifolds-ch0-2024"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 355,
+      "sha256": "f73ce1ddb1983e98224013d1979ac42db7086c01b33d5a46ad93bf2c09db660d"
+    },
+    {
+      "id": "dehn-filling",
+      "number": 34,
+      "title": "把新实心环面的经线粘到选定斜率",
+      "caption": "左侧以(3,2)斜率的精确基本多边形轨迹示意α，配对相对边后它是闭曲线。新实心环面的经线盘边界粘到α，使该类在填充后平凡；一般正规商公式来自van Kampen及核心生成元消去。",
+      "lessonIds": [
+        "dehn-filling-group"
+      ],
+      "theoremIds": [
+        "surgery-group"
+      ],
+      "path": "figures/iteration-06/dehn-filling.svg",
+      "kind": "teaching-schematic",
+      "computed": false,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 385,
+      "sha256": "c86b9a2d15155efe8c392b1d2ed542909fd65fed81929598913d7f86b9fcdcf9"
+    },
+    {
+      "id": "framed-link",
+      "number": 35,
+      "title": "带标架Hopf链环和整数手术矩阵",
+      "caption": "实际正HopfDiagram搭配固定整数标架(2,2)。链接矩阵和Smith因子均是已有精确手术实验的可核对例；不将矩阵合同当作任意Kirby等价判定。",
+      "lessonIds": [
+        "framed-link-homology"
+      ],
+      "theoremIds": [
+        "linking-matrix",
+        "hopf-smith-instance"
+      ],
+      "path": "figures/iteration-06/framed-link.svg",
+      "kind": "computed-diagram",
+      "computed": true,
+      "convention": "数学坐标右向上向；SVG仅在显示时翻转纵坐标。颜色标记数学分支或循环，不代表额外拓扑数据。",
+      "source": {
+        "kind": "original",
+        "author": "KnotLab Iteration06",
+        "license": "MIT",
+        "referenceIds": [
+          "martelli-geometric-topology-2025"
+        ],
+        "note": "项目原创矢量图。参考既有核读记录的数学组织方式，没有复制教材扫描图或原图。"
+      },
+      "width": 900,
+      "height": 370,
+      "sha256": "3f6100bf50af0ff61a7faa885f6a8b0e5cee19a6632c9817b1a3df4f4a654cdd"
+    }
+  ],
+  "figureDrawingHashes": {
+    "geometry-projection": "ca49e7e402188fb0fedfce1dd7700dbb0314ffcebb56d581d3763b2008c44d38",
+    "crossing-versus-collision": "86c1119c5fbcda77c7db0051aadbe4e087c8b24dc163327085a5811d5788ca0e",
+    "spatial-workplanes": "f183530939669f0810fe5bc39330b11cd9f815b6ad3cc23de9124f34eea866c3",
+    "regular-projection-degeneracies": "eb015d71d61e705953289ab88c0b7b1ab8def728ceb6930615e920600328cd50",
+    "mirror-trefoil": "8094d671f6a207a2c58a27207991bcad0d446fbdb6b403a43f32f3c00aee68a1",
+    "link-comparison": "976e7227b972b45077ae6d5d9dee506165d66e70901ab75ed6dac971c3f05508",
+    "crossing-signs": "0d9fd58d4b3edbdb4747c1c79a00a535f5938888e220f0c2f6dd0e4ea3a64ca1",
+    "oriented-ports": "5c3957aad9ae79529152ed773d1109b3cd3d8fcda8dbc7a6386a68e0b0721de1",
+    "pd-encoding": "a297d3c26847e734e10c47c51291e3d85be21b71e8dbc20fe14193e30e0e34ec",
+    "reidemeister-moves": "e8cf3ef70a98b10490d032562c70a648d5eb406b743643d1f8179db86b1f881a",
+    "empty-local-disk": "59802a99c737fc6260b17c126c4280472f317dd91c37bc9e6bf559896aab4f76",
+    "smoothing-ab": "03c271d13333d09ecc735a4e917bb16125406b92641f60887152ac0e40480609",
+    "extra-loop-factor": "76caaa0f920756cf7629cf9c06eec36208268e96f19873c698ddd37791eae91b",
+    "smoothing-states-trefoil": "2e4769650aa440867a647c25d255260ad4b56cca88899e89e433299dee8674eb",
+    "writhe-compensation": "e3e973dbb21cc04c777d1af923b2325ed8e7f61fa97125b5a400831b06dc9746",
+    "temperley-lieb-composition": "d3aa4cd6f17431287e13447a6f75f27696ae35c97845a1dfe38fad1b632ff510",
+    "basepoint-loops": "403fe4ef2ec9d4b1afdf191026ed3f677b880ff82dc9a9039c98b1862c7f8816",
+    "path-homotopy": "4f6aa7d2a074402366377abb1938aaa9c51f46f448d6fe48a81eceaf3e9fc287",
+    "meridian-loop": "6c0b6be5f9b8480d4f6d57794815f304caf3deca3094d8489cff04bdb4a96193",
+    "wirtinger-conjugation": "262d6c5c562659d3339192ad9cbeaec8adbd2a385dbcdc20ccad780be3759eb8",
+    "van-kampen-cover": "d8afef0474de2b624e4eb65345c6ea41737200c59068111e5297db50aefcff03",
+    "trefoil-generators": "dbf9fe06764af8f0792a320bf3d3f8f21cf33385aeec52a37669ea75ecab535a",
+    "cyclic-cover": "438c625fa4daabba9c219dfff974547eca6daa130655169672bb5d77a410566e",
+    "deck-action": "18f7ed840cc52f950ca4fbe3e95fdf63f477a74e82ccdff28b717dda3d4071ab",
+    "fox-prefix": "097e363c994e29a16d5e1b9f1911ff2867b15e3f6de4858b5f9c158acf1b6545",
+    "alexander-boundary": "c45158485761403e4a2c7b36fd1061386dab057c347eabdca32b7b6a8bd8f056",
+    "seifert-smoothing": "a34e3ef73c8c86172e981ab32910386db0142e44171056d99b0b62dc4ee8535a",
+    "seifert-bands": "bbe3f0cb28e4b0bc160b1965e589fd3f517d0066a1f432186b891ebb3ab1b32c",
+    "seifert-cycle-basis": "47ba43fa42a518c4c6a8ac244f6a52ded136b4ceed6538ad8004f16f9a8b7b55",
+    "push-off-pairing": "44bb23a7cbe4c125f24358b3bacdc4b2c53783dbfd20dc0222cefc457af6f525",
+    "torus-cell": "f9b7900997e22e146a542291eef55426bfdefd8fbc184468b62970b47f80fc99",
+    "peripheral-torus": "309955c808a5e18b37c00140e03c768cc2e0e949afc7e2044cbee801dda1881e",
+    "primitive-slope": "b9fd976fe565bf89c0cfec7f223f7c97e19787d52c6abb3cf12fdd88d1223256",
+    "dehn-filling": "0f691beaff26a6c62982a8c04a622ee03730ff27518bc45c92c367d72da7206b",
+    "framed-link": "dc23a6e9fbfee42c88dcbc027ce8551fe3f3d7c2de344a1a8ab0f175af4d9d5a"
+  }
+}

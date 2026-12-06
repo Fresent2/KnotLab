@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 data:validate
+> node scripts/validate-data.mjs && node scripts/validate-theorems.mjs && node scripts/validate-drawings.mjs && node scripts/export-spatial-casebook.mjs --check && node scripts/export-textbook-figures.mjs --check && node scripts/export-spatial-learning-cases.mjs --check && node scripts/export-textbook-figures-07.mjs --check && node scripts/export-spatial-witnesses.mjs --check
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Lean audit is stale. Run npm run formal:verify.
++ actual - expected
+
++ '91e10a0a958b825aa3d8986e899080f1ff7667850b51f3a3f6eca35ff043536d'
+- 'd53d30d4796176311f8824dda4a3a61e4457328ec3628a09aaf6460489cf9e0c'
+
+    at file:///workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-08/scripts/validate-data.mjs:23:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '91e10a0a958b825aa3d8986e899080f1ff7667850b51f3a3f6eca35ff043536d',
+  expected: 'd53d30d4796176311f8824dda4a3a61e4457328ec3628a09aaf6460489cf9e0c',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

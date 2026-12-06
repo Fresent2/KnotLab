@@ -1,0 +1,50 @@
+{
+  "reason": "Save actual07 outputs separately and restore inherited06 evidence bytes as history.",
+  "records": [
+    {
+      "path": "evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+      "observedSha256": "8fd04c2ef80fb96542e53913c9fd1c73e8fd6c4901f64507d9e24ebfbe818516",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-06/curriculum/seifert-mobile-dark.png"
+    },
+    {
+      "path": "evidence/iteration-05/fox/cli-receipts.json",
+      "observedSha256": "57cd238f105e87a4c991b07e9dfee97e84eef9a45cab2728149b768f1e3e918f",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/fox/cli-receipts.json"
+    },
+    {
+      "path": "evidence/iteration-05/latex/theorem-dom-audit.json",
+      "observedSha256": "5bcbbfe22f93955505cae571a5ac6da77d5c900c677101540a9b4450800462a9",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/theorem-dom-audit.json"
+    },
+    {
+      "path": "evidence/iteration-05/latex/seifert-reading-1440.png",
+      "observedSha256": "60e376ad09bb8b7a7bd22ae339b9cd3e3982aaf3b6fc738d4a1eda4daf80fcc1",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/seifert-reading-1440.png"
+    },
+    {
+      "path": "evidence/iteration-05/latex/seifert-reading-390-dark.png",
+      "observedSha256": "761fcb6552f010483c8509eb0398b9d796d8f5e6d6b16b62be1ffe397663812a",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/seifert-reading-390-dark.png"
+    },
+    {
+      "path": "evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+      "observedSha256": "664bfb27ed3647a55fad8fcca9154233c40381a6452c2b15cf6c34797ee80d2c",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/knowledge-fox-390-dark.png"
+    },
+    {
+      "path": "evidence/iteration-05/latex/course-dom-audit.json",
+      "observedSha256": "67ca432cbf5d77c7b1322157e76eaebad44bbc0412258955766cf437fae934a0",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/course-dom-audit.json"
+    },
+    {
+      "path": "evidence/iteration-05/latex/knowledge-fox-1440.png",
+      "observedSha256": "d310fbccb0c16ca97f9f395230add9c9b4a2cc287c2f908fe757bb5a4aebb837",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/knowledge-fox-1440.png"
+    },
+    {
+      "path": "evidence/iteration-05/latex/knowledge-dom-audit.json",
+      "observedSha256": "386f3d4a3f599ae0cc670042f1d4668a8680a51a3469276baa34a9a71cbd437a",
+      "saved": "evidence/iteration-07/development-regression-artifacts/iteration-05/latex/knowledge-dom-audit.json"
+    }
+  ]
+}

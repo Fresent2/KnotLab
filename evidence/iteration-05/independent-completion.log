@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "completedAt": "2026-12-04T15:13:07.315714+00:00",
+  "candidateArchiveSha256": "5b19396ec02ef750fe61aa9c609b8ab287b4f22dc83c09cf2abe70b0d3236d96",
+  "candidatePayloadsVerified": 1494,
+  "newNodeModules": true,
+  "npmVersion": "11.13.0",
+  "nodeVersion": "24.22.3",
+  "unitTests": 279,
+  "unitFiles": 19,
+  "productionBrowserTests": 123,
+  "staticBrowserTests": 18,
+  "skippedTests": 0,
+  "screenshotScenes": 23,
+  "runtimeFrozenFiles": 322,
+  "distFrozenFiles": 115,
+  "runtimeAndDistByteIdentical": true,
+  "fileSetMissing": 0,
+  "fileSetExtra": 0,
+  "freshLeanProjectModules": 42,
+  "leanDeclarations": 410,
+  "leanTheorems": 246,
+  "actualCliDecisions": 71,
+  "foxHTTP": {
+    "accepted": 9,
+    "leanRejected": 19,
+    "transportRejected": 14,
+    "mocked": false,
+    "productionPreview": true
+  },
+  "cacheScope": "New npm node_modules from fixed lock, existing npm download cache allowed. Shared fixed Elan and exact revision external Lake packages only; all project Lean products recompiled. Same host/browser, separate project directory.",
+  "humanParticipants": 0
+}

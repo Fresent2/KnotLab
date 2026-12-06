@@ -1,0 +1,148 @@
+{
+  "baseline": "KnotLab-Iteration-07.zip",
+  "baselineBytes": 120282915,
+  "baselineSha256": "427932084411aa34418621e185de0f24e990ed65530bf5dd7ecb8624b6d8b9af",
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 183,
+    "lectureSections": 398,
+    "sources": 42,
+    "readSources": 41,
+    "auditedDeclarations": 479,
+    "auditedTheorems": 293,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "inheritedTextbookFigures": 45,
+    "inheritedComputedFigures": 20,
+    "newStandaloneLocalFigures": 6,
+    "totalCataloguedSvgFigures": 51,
+    "figureScope": "45 inherited textbook figures plus six exported renders of the same local Kauffman component; these are finite teaching illustrations, not new general invariance proofs.",
+    "teachingTheorems": 101,
+    "naturalProofs": 95,
+    "dualProofs": 49
+  },
+  "preservationChecks": [
+    {
+      "kind": "lesson IDs",
+      "originalCount": 38,
+      "currentCount": 38,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "chapter IDs",
+      "originalCount": 8,
+      "currentCount": 8,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original lesson sections IDs",
+      "originalCount": 386,
+      "currentCount": 398,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original exercise question texts at original lesson positions",
+      "originalCount": 175,
+      "changed": [],
+      "passed": true,
+      "scope": "Question text and original lesson position; hints and answers may contain documented mathematical corrections."
+    },
+    {
+      "kind": "learning route stages IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "learning route goals IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original textbook figure IDs",
+      "originalCount": 45,
+      "currentCount": 45,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "knowledge IDs",
+      "originalCount": 85,
+      "currentCount": 85,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "source IDs",
+      "originalCount": 42,
+      "currentCount": 42,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "theorem IDs",
+      "originalCount": 106,
+      "currentCount": 107,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "audited declaration names",
+      "originalCount": 470,
+      "currentCount": 479,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original graph edges",
+      "originalCount": 229,
+      "currentCount": 229,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original computation targets",
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified mathematical kernel bytes",
+      "originalFiles": 41,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified Lean module bytes",
+      "originalFiles": 43,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "fixed dependency and formal toolchain bytes",
+      "files": [
+        "package-lock.json",
+        "formalization/lean-toolchain",
+        "formalization/lake-manifest.json"
+      ],
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original theorem statements and hypotheses",
+      "changed": [],
+      "scope": "All original statement, formula, hypotheses and entryKind values must equal the supplied Iteration07 baseline.",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

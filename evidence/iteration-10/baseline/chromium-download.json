@@ -1,0 +1,12 @@
+{
+  "label": "chromium",
+  "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip",
+  "startedUtc": "2026-12-06T05:47:26.764784+00:00",
+  "httpStatus": 200,
+  "bytes": 131851262,
+  "sha256": "77a6442fd3c8acd3bef9e1067fc26f5ef464277d22f0e8cb58dc3e4077a3e458",
+  "seconds": 6.426,
+  "endedUtc": "2026-12-06T05:47:33.190832+00:00",
+  "executable": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+  "version": "Google Chrome for Testing 159.0.8154.6"
+}

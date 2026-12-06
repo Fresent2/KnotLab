@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-03T16:07:12.718Z",
+  "mode": "independent development-source recheck; no dist writes",
+  "checks": [
+    {
+      "case": "mobile open library",
+      "focus": {
+        "tag": "INPUT",
+        "label": "搜索纽结库",
+        "text": "",
+        "top": 147.75,
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "mobile choose preset",
+      "focus": {
+        "tag": "BUTTON",
+        "label": "展开纽结库",
+        "text": "换一个结",
+        "top": 108.84375,
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "mobile open inspector",
+      "focus": {
+        "tag": "BUTTON",
+        "label": "折叠数学检查器",
+        "text": "",
+        "top": 405.578125,
+        "scrollY": 900
+      }
+    },
+    {
+      "case": "mobile close inspector",
+      "focus": {
+        "tag": "BUTTON",
+        "label": "展开数学检查器",
+        "text": "检查器",
+        "top": 108.84375,
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "catalog bottom to course",
+      "hash": "#course/alex-unit",
+      "focus": {
+        "tag": "H2",
+        "label": null,
+        "text": "从余子式选出 Δ(t)",
+        "top": 346.78125,
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "back to catalog scroll",
+      "hash": "#sources",
+      "before": 6519,
+      "after": 6519
+    },
+    {
+      "case": "back to filtered catalog",
+      "query": "Roberts",
+      "chapter": "jones",
+      "count": 1
+    },
+    {
+      "case": "next lesson resets answers and reveals heading",
+      "hash": "#course/follow-components",
+      "openAnswers": 0,
+      "focus": {
+        "tag": "H2",
+        "label": null,
+        "text": "沿绳子数分支",
+        "top": 346.78125,
+        "scrollY": 0
+      }
+    },
+    {
+      "case": "hash back to home",
+      "hash": "",
+      "activeTab": "图与几何",
+      "courseVisible": false
+    },
+    {
+      "case": "direct algebra route",
+      "hash": "#algebra",
+      "activeTab": "多项式"
+    }
+  ],
+  "errors": []
+}

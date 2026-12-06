@@ -1,0 +1,71 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 test:e2e
+> playwright test tests/e2e/knowledge-workbench.spec.ts --reporter=line
+
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 4 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/4] tests/e2e/knowledge-workbench.spec.ts:8:1 › searches the local knot library by name, notation, family and mirror mark without loading on input
+[2/4] tests/e2e/knowledge-workbench.spec.ts:33:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source
+  1) tests/e2e/knowledge-workbench.spec.ts:33:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open '<PROJECT_ROOT>/test-results/.playwright-artifacts-0/traces/50ebbfb2c9fb57cb60b4-311df1ec3e3a8e9affb5-recording2.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/knowledge-workbench-combin-95716-nks-to-an-exact-Lean-source/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/knowledge-workbench-combin-95716-nks-to-an-exact-Lean-source/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/knowledge-workbench-combin-95716-nks-to-an-exact-Lean-source/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/knowledge-workbench-combin-95716-nks-to-an-exact-Lean-source/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:187) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[3/4] tests/e2e/knowledge-workbench.spec.ts:74:1 › gives every published knowledge node a figure, reasoning and application
+  2) tests/e2e/knowledge-workbench.spec.ts:74:1 › gives every published knowledge node a figure, reasoning and application 
+
+    Error: browserContext.close: ENOENT: no such file or directory, open '<PROJECT_ROOT>/test-results/.playwright-artifacts-1/traces/50ebbfb2c9fb57cb60b4-e8e9a33f85eb35675ac4.trace'
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/knowledge-workbench-gives--5bb94-e-reasoning-and-application/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/knowledge-workbench-gives--5bb94-e-reasoning-and-application/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/knowledge-workbench-gives--5bb94-e-reasoning-and-application/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/knowledge-workbench-gives--5bb94-e-reasoning-and-application/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:273) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[4/4] tests/e2e/knowledge-workbench.spec.ts:99:1 › traces the current knot through a state-row selection, Jones terms and a checked Burau layer
+  2 failed
+    tests/e2e/knowledge-workbench.spec.ts:33:1 › combines theorem search with filters, opens proof and uses, and deep-links to an exact Lean source 
+    tests/e2e/knowledge-workbench.spec.ts:74:1 › gives every published knowledge node a figure, reasoning and application 
+  2 passed (32.6s)

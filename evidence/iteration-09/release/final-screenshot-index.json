@@ -1,0 +1,594 @@
+{
+  "recordedUtc": "2026-12-05T16:47:35.502637+00:00",
+  "scope": "Actual PNG outputs of the completed independent candidate02 browser runs; inherited and development screenshots are elsewhere.",
+  "screenshots": [
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-05/latex/knowledge-fox-1440.png",
+      "bytes": 155573,
+      "sha256": "8cb7d57183d4536259092ae3e04db79ab4fce6be3305f52188e50e6a65dbc725",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+      "bytes": 63870,
+      "sha256": "02b926c766f5c4437972461ebcdb27f4145066660388af84a21bf0a38cb34149",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-05/latex/seifert-reading-1440.png",
+      "bytes": 168629,
+      "sha256": "4a52031555765684e28c2db16fefb4381cbe57d2ba71fe9e886219d02be0153d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-05/latex/seifert-reading-390-dark.png",
+      "bytes": 72109,
+      "sha256": "d176bc5904810aa8ecdefb14aeeb6fab5b7dba71a49f2b2a440cb0367be06f8e",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-06/curriculum/projection-comparison-mobile-dark.png",
+      "bytes": 69400,
+      "sha256": "fe00d1ba1a14cc82a3fcfb60e8c1a7b291572db55ae61b5f5f19c547a8f61868",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+      "bytes": 95443,
+      "sha256": "0d65097ffd97f008b1ab2dc0e3769490947b84758f99fd9e14590163ff065721",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/firefox/course-mobile-dark.png",
+      "bytes": 120554,
+      "sha256": "05a32ac4d79de45428f96cc8e8521b83072cc49fb105b5964b690d20c68fd54e",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/firefox/evidence-mobile-dark.png",
+      "bytes": 174342,
+      "sha256": "d0c634cd856080716fa83b557dae9bf6d55cca59240e57fceb6fee9b7dd3468d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/firefox/fallback-and-real-jones.png",
+      "bytes": 248720,
+      "sha256": "2f33e1e3b2442eaee5aacfd4d14b61aba1987cb6f49ff8a02b16df6c92f9a219",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+      "bytes": 387007,
+      "sha256": "3b7b0c26a4c7528748ec1e769e2dbf2ae7140caacca802ec1e933f770793fbc0",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/motion-mobile-390.png",
+      "bytes": 199808,
+      "sha256": "4cf7e3463b8d3cfff5053172078359b15f00f49eb6f3d12c9c9b29d43ce19fa8",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/motion-near-degenerate.png",
+      "bytes": 268598,
+      "sha256": "69d748f76f7f7d7d61f29eaa441eb705831cbc6137c090b6bc70eeecc68c1972",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+      "bytes": 373857,
+      "sha256": "dc6494e7df38c8e75d0cd83cde3d51a1f2dff9ad29cb01f0be67e2c82618b0e1",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/projection-complete-evidence.png",
+      "bytes": 371233,
+      "sha256": "0261113c4c6a5769a2de3c3cf167967587bd57169b97a96c582ad42b32d9ae92",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-07/screenshots/projection-mobile-390.png",
+      "bytes": 171771,
+      "sha256": "43f98e18ae7e81c3d2a865cd3d792241cc2f42c434a9f22a81f3a894cecc9262",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-08/firefox/kauffman-390.png",
+      "bytes": 77044,
+      "sha256": "09f9018734e3b651060440d42bd7b73d4a7cb4f0accb4e998264aed9e063010f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-08/static/static-root-invariant-history.png",
+      "bytes": 148879,
+      "sha256": "ba003b33592e95caa8b4a5af6e711f387b702038f4138aa873c1484e15c16f57",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/evidence/iteration-08/static/static-subpath-invariant-history.png",
+      "bytes": 148879,
+      "sha256": "ba003b33592e95caa8b4a5af6e711f387b702038f4138aa873c1484e15c16f57",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/math-browser/alexander-underarc-cycle-390.png",
+      "bytes": 90228,
+      "sha256": "762da7ab0452da652f26ab6661bd2d0f6932cfcafbcc016bc880bc115e6f1f62",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/math-browser/cofactor-common-generators.png",
+      "bytes": 205960,
+      "sha256": "6753c6cb2a0e647947a538308ef0677f7793f25890b39685325f7350fe855a36",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/math-browser/fitting-generator-stabilization-390.png",
+      "bytes": 95267,
+      "sha256": "4128c70465ead757131703e5a9f9c89a79d5cfc33635d73be975ec8b41c66872",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/r3-browser/r3-coefficient-rejected.png",
+      "bytes": 399693,
+      "sha256": "2767eb928544711b5e46fb012ed2ef11f46099d589f8e10ed6ae578e6551f1ad",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/current-evidence/browser/r3-browser/r3-current-accepted.png",
+      "bytes": 379518,
+      "sha256": "aca6e6470735318504af6441c8027ccb2ef2b68f1a48fc8d445f764cd82a576d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/attachments/三叶结-ABA-的真实-Lean-单态回执-bdf018f4640ae3326a58947c08513be5e7c66ba6.png",
+      "bytes": 154408,
+      "sha256": "5d4e5c1a7532ec9e615d99b3ddceedbee5c8edd73452017edde6401bab08c20f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-highlights-a-real-l-1fa4a--to-one-exact-bracket-state/smoothing-receipt.png",
+      "bytes": 154408,
+      "sha256": "5d4e5c1a7532ec9e615d99b3ddceedbee5c8edd73452017edde6401bab08c20f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/attachments/三叶结-C₂-的-B-平滑-2b7e98664006904d794e991827d46e214f433467.png",
+      "bytes": 151985,
+      "sha256": "ca47239fd184213afd327f7072d1402372e7fca46b8ec07affed33a23e95039d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-keeps-C2-the-smooth-eec6c-essons-index-and-workspaces/course-trefoil-c2.png",
+      "bytes": 151985,
+      "sha256": "ca47239fd184213afd327f7072d1402372e7fca46b8ec07affed33a23e95039d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/attachments/八字结原图与-Burau-乘加-090d0673b36d327d8d5570a1374d1b3314990227.png",
+      "bytes": 155045,
+      "sha256": "28c17457a14b4c007bf0679c208872c3d1f72801c921dd47a1211af013b66d6c",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-links-figure-eight--26284-the-selected-cell-on-return/course-figure-eight-cell.png",
+      "bytes": 155045,
+      "sha256": "28c17457a14b4c007bf0679c208872c3d1f72801c921dd47a1211af013b66d6c",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/attachments/手机课程阅读-f016d8642e752b85990639886bfee995f33d62ea.png",
+      "bytes": 77487,
+      "sha256": "d4e619c55cc231841460e2332065df82c044ebd3ccba409cf65e83e5da8ea041",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/course-uses-the-current-pr-ee37b-d-the-empty-braid-on-mobile/course-mobile-reader.png",
+      "bytes": 77487,
+      "sha256": "d4e619c55cc231841460e2332065df82c044ebd3ccba409cf65e83e5da8ea041",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-constructs-a-twelv-9c574-pects-Jones-and-Fox-ledgers/mouse-trefoil-fox.png",
+      "bytes": 174712,
+      "sha256": "5e7b4c21375bf4876357c55419d5fac635057d0b4469cf3397e37ba511d7c5d1",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-draws-an-unknot-fr-d7463-nd-computes-both-invariants/mouse-unknot-alexander.png",
+      "bytes": 173967,
+      "sha256": "8b84459032b2242235a5de2065cb7a69ead4bddb2b7477ef7e6010ff87d9870b",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-reliability-comput-75cab-the-paged-state-Fox-ledgers/twelve-crossing-fox-ledger.png",
+      "bytes": 246371,
+      "sha256": "1cb34e0729babe325a671be1dfd686136bb9c2aba75e3ff6d932d5d0f5f2ca21",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-reliability-keeps--6906b-he-display-resolution-limit/small-drawing-local-glyphs.png",
+      "bytes": 177238,
+      "sha256": "f90c8987d8e9be2ead59fbb2ee5f8e6ee4db3ffbf1309a561ede457dc1972ce5",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-ri-performs-a-real-968c9-ion-on-a-mouse-drawn-unknot/ri-unknot-positive.png",
+      "bytes": 221867,
+      "sha256": "70afbc7fa8b3a76f90cdd90661e5cbce79072d5d7dff6df4acc3f9b2e4b90d2e",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/drawing-ri-rejects-an-occu-91b9b--actual-mouse-drawn-trefoil/ri-trefoil-negative.png",
+      "bytes": 224803,
+      "sha256": "adf741634e15b4d2108a31bb495cd570c547c9bd6a857d53a497569c24a3af2f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-real-fo-4fbbd-oses-the-exact-proof-module/current-figure-eight-actual-lean-accepted-and-rejected.png",
+      "bytes": 257672,
+      "sha256": "d814e03ce4fcd7cfe1e2636d01fb72549cd2d6767b5e04d3f9d89c2c231776a5",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-routes--c8ed2-ndoff-revoke-the-old-ledger/mouse-current-fox-matrix.png",
+      "bytes": 289713,
+      "sha256": "e7ccc2817d74bc89e8ad2cd33f2a7a7deae32049a421b4c9a4ca2f3f4a5b08e3",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/current-12-crossing-matrix-dark-390.png",
+      "bytes": 200383,
+      "sha256": "267074919ef27702edde0ee79e4b56aeb90178f81c1c2cb11ea4ad8de333bbcf",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-routes--d80ab-mit-at-390px-in-both-themes/current-12-crossing-page128-light-390.png",
+      "bytes": 256179,
+      "sha256": "cc0390fe1f586d75ef962eaaf6ce2f5b1b06d9c79400dc5ec17376ead131bf21",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/current-zero-crossing-boundary.png",
+      "bytes": 214542,
+      "sha256": "8b1aa70b727c74277dc66bf0256faa257f9c2dc555960fcd7fe27cb83c5b7155",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/editable-invariant-routes--ddc8e-ile-a-link-keeps-only-Jones/current-zero-crossing-cover-chain.png",
+      "bytes": 192721,
+      "sha256": "e07c84ceb2a5553ae937299086ef93aec84ecbcab1aa07273e2df7cff728c5f1",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/invariant-routes-Fox-words-25ad6--crossing-and-generator-arc/fox-cell-desktop.png",
+      "bytes": 202920,
+      "sha256": "d0d37027665bb65a45afad1e7a40752f499c40a57b02c941bbd9e12833f11db3",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/fox-cell-mobile-390.png",
+      "bytes": 166247,
+      "sha256": "3e424601a5b432bada68883e00292c7e11a0f5dacd7ca81df006531fb98bfeb4",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/invariant-routes-mobile-ro-c4698-x-cell-across-a-proof-visit/kauffman-mobile-390.png",
+      "bytes": 241395,
+      "sha256": "38cee303b53ba588aeb0fc5b2bc72002c2b134fe07655c9252e736c0bcef2d6f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/invariant-routes-one-origi-7ad76-s-and-exact-term-provenance/jones-states-desktop.png",
+      "bytes": 205929,
+      "sha256": "ccd18f37acc75f5eecb8d51ff1b24be84d1018eddcf22229f48289c56fcfa9dc",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/invariant-routes-the-four--cdac4-ns-from-a-general-evaluator/kauffman-negative-curl-desktop.png",
+      "bytes": 276542,
+      "sha256": "9009c061d7e5b6f0c1bc257d4c9c08f6853d008c64e37bbf5e9f562ea86e899e",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/attachments/多项式页的原图与完整平滑图-1ed9c00a5016c75a1e7801089bd72704883a1848.png",
+      "bytes": 147626,
+      "sha256": "2011a97b05212a50823329371b8ec201a5afea22c269c223046fd92ccd6b7cd6",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/knowledge-workbench-traces-ada9f-s-and-a-checked-Burau-layer/polynomial-diagrams.png",
+      "bytes": 147626,
+      "sha256": "2011a97b05212a50823329371b8ec201a5afea22c269c223046fd92ccd6b7cd6",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/attachments/实际结图上的-RII-手柄-81691318c39a129b9eb45fa3ada072a7eb1a56b0.png",
+      "bytes": 240689,
+      "sha256": "6e0bb2cdf9e5bbfb6a79e4c4c15375766bf0def925f387e6079d559a69dd42fb",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-drags-the-actual-RII-w-5a4eb--place-and-replays-the-move/rii-drag-preview.png",
+      "bytes": 240689,
+      "sha256": "6e0bb2cdf9e5bbfb6a79e4c4c15375766bf0def925f387e6079d559a69dd42fb",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/attachments/C₂-平滑与闭环-4bd0bda8d387a944dc51307b17850ad809ee449e.png",
+      "bytes": 207220,
+      "sha256": "fb97f1eedfadf1a84d050a640bcbde4caa9c9a2a9c51fa9771e1b64cc3b788f5",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-follows-C2-smoothing-t-7384a-beside-the-original-diagram/trefoil-classroom.png",
+      "bytes": 207220,
+      "sha256": "fb97f1eedfadf1a84d050a640bcbde4caa9c9a2a9c51fa9771e1b64cc3b788f5",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/attachments/工作台-986cc0a8a1b686513218af13d6d69bced6e99845.png",
+      "bytes": 237399,
+      "sha256": "f3b53c92c93ad2bf681285f61e2cb06ff821cee3df9d7ff5552633b0744ebc6b",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/lab-rotates-actual-Three-j-1c025-nspects-state-contributions/workbench.png",
+      "bytes": 237399,
+      "sha256": "f3b53c92c93ad2bf681285f61e2cb06ff821cee3df9d7ff5552633b0744ebc6b",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/proof-trace-acceptance-fol-3f17d-to-the-original-proposition/fox-actual-type-and-source.png",
+      "bytes": 168703,
+      "sha256": "4e7e12275bf997f12656a508eb1511957a3c232c4cdf60848045c11aac9d585c",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/history-390-light.png",
+      "bytes": 85554,
+      "sha256": "dff27c4d1f9699a545ea4ab06ad6375a653d141f05665b7261280b3178e923e4",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/proof-trace-acceptance-his-43874-ble-at-390px-in-both-themes/kauffman-proof-390-dark.png",
+      "bytes": 72325,
+      "sha256": "a3b36b3d87fcbae9bbd2b150877d3608c3d2ea1b04007a107c74fb513a25314d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/proof-trace-acceptance-ope-45b3f--compiled-conditional-proof/kauffman-conditional-lean.png",
+      "bytes": 143134,
+      "sha256": "ba2ef21d69b9ef50f4e67cbdb438cb7fc24e6930c356cc11925f4a16fef7c167",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/proof-trace-acceptance-sta-ec77d--changed-matrix-coefficient/trefoil-real-rejection.png",
+      "bytes": 142764,
+      "sha256": "1b00efa193b771d2d74be422d705d747270b20b09bfaac5ff095668c01a318ad",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/real-fox-actual-compiled-L-39782-ifies-the-empty-determinant/attachments/actual-mouse-unknot-acceptance-f35fb18f4c8efa5856f80527f1c94e16807329f5.png",
+      "bytes": 20522,
+      "sha256": "ca39a6311ce384f1bfad618eb2f410065f1a651239f194b1f30f5e6851e952e2",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/real-fox-actual-compiled-L-d8cc7-er-a-crossing-edit-and-undo/attachments/actual-mouse-trefoil-acceptance-27c854a9cf19b771a4f4ad04e4de0dfe0262260c.png",
+      "bytes": 94101,
+      "sha256": "73489b59e711a08594cd96812aafd3d2c7f064907b780ab2addfbac2ea5a71ef",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/real-lean-actual-local-Lea-04d60-tion-on-a-tilted-projection/attachments/Actual-ABA-acceptance-cc331f0eba37bc70becf25531a51fe2aaf7f4441.png",
+      "bytes": 48088,
+      "sha256": "a8e741b1442625cfef9d1d19341109bb38001d1f309d1b7482e0ced4975c7d94",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/real-lean-actual-local-Lea-3293a-cker-accepts-this-operation/attachments/Actual-RII-acceptance-15e3cb7ce733e9bfe52d61af991dbc460f5d8a06.png",
+      "bytes": 23368,
+      "sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/seifert-keeps-the-current--9ec4b--at-390-pixels-in-dark-mode/seifert-390.png",
+      "bytes": 196126,
+      "sha256": "7c77d176a64fb5673ca99276c6b1b2e2d040f6923f112a38454a729f697b6fa8",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-1440.png",
+      "bytes": 165821,
+      "sha256": "366545c24628f56093c7ca392de0c43c1346c40840750b8dc7aa90a17906dd88",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/seifert-separates-parallel-072f1-n-desktop-and-at-390-pixels/parallel-bands-390.png",
+      "bytes": 151082,
+      "sha256": "82cd2d9d2833de122272964dc40a4ab398ecc4aea2b23fb4a72ad291f59c92d5",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/e2e/seifert-traces-actual-orie-c5cbb-exposes-a-graph-cycle-basis/mouse-trefoil-seifert.png",
+      "bytes": 169051,
+      "sha256": "0dc5c50e441500fd5e4ce540ce70a1a574947397ebe662b40153465089645e96",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/firefox/editable-invariant-routes--7fdf0-abels-and-source-revocation/firefox-current-five-crossing-minor-dark-390.png",
+      "bytes": 251098,
+      "sha256": "0d1b7e4a740a9ab032251d61483a0852e3dc5ec776b21a5214faf538bb06759f",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/drawing-keeps-the-mobile-c-5de04-independent-panel-scrolling-static-root/mobile-drawing-fox.png",
+      "bytes": 171289,
+      "sha256": "baf74faa47a174eb9f0ae35a0ee5e77828467880b4570da92fab5112c3815350",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/drawing-keeps-the-mobile-c-5de04-independent-panel-scrolling-static-subpath/mobile-drawing-fox.png",
+      "bytes": 171289,
+      "sha256": "baf74faa47a174eb9f0ae35a0ee5e77828467880b4570da92fab5112c3815350",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/editable-invariant-routes--abfc5-ive-Fox-checker-unavailable-static-root/static-current-drawing-fox-unavailable.png",
+      "bytes": 268593,
+      "sha256": "e457bb0dfce959f8fa7535984ef339641d81f58b3593f642935055fe9b1f9775",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/editable-invariant-routes--abfc5-ive-Fox-checker-unavailable-static-root/static-current-drawing-kauffman-scope.png",
+      "bytes": 290196,
+      "sha256": "e4d2598770a1a697412094959a08e2bb1404be75c2bfff9b824fdd0dc35707fb",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/editable-invariant-routes--abfc5-ive-Fox-checker-unavailable-static-subpath/static-current-drawing-fox-unavailable.png",
+      "bytes": 268593,
+      "sha256": "e457bb0dfce959f8fa7535984ef339641d81f58b3593f642935055fe9b1f9775",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/editable-invariant-routes--abfc5-ive-Fox-checker-unavailable-static-subpath/static-current-drawing-kauffman-scope.png",
+      "bytes": 290196,
+      "sha256": "e4d2598770a1a697412094959a08e2bb1404be75c2bfff9b824fdd0dc35707fb",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/r3-ordinary-root-subpath-R-53aaa-nd-scrolls-locally-at-390px-static-root/r3-static-dark-390.png",
+      "bytes": 461784,
+      "sha256": "2ed5a9d861aae8094f3161c14871aeb372f53075c3c81a8af2086e68aa0ef75b",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/r3-ordinary-root-subpath-R-53aaa-nd-scrolls-locally-at-390px-static-root/r3-static-light-390.png",
+      "bytes": 459165,
+      "sha256": "fd4f3758f99be814079b39f2ec9d3b61c26421bea66deadb00405b6033057ea3",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/r3-ordinary-root-subpath-R-53aaa-nd-scrolls-locally-at-390px-static-subpath/r3-static-dark-390.png",
+      "bytes": 461647,
+      "sha256": "73a987296a782099f71ca688e612f3a41c7db230a13af4fa307b807caf4b096d",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/browser-artifacts/static/r3-ordinary-root-subpath-R-53aaa-nd-scrolls-locally-at-390px-static-subpath/r3-static-light-390.png",
+      "bytes": 458999,
+      "sha256": "efdfefac2067da5bd18a783690211dac5e5ef0b8defd0502b38db392d3379e62",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/fox/mouse-trefoil-accepted.png",
+      "bytes": 94101,
+      "sha256": "73489b59e711a08594cd96812aafd3d2c7f064907b780ab2addfbac2ea5a71ef",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/fox/mouse-unknot-accepted.png",
+      "bytes": 20522,
+      "sha256": "ca39a6311ce384f1bfad618eb2f410065f1a651239f194b1f30f5e6851e952e2",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/real-lean/aba-accepted.png",
+      "bytes": 48088,
+      "sha256": "a8e741b1442625cfef9d1d19341109bb38001d1f309d1b7482e0ced4975c7d94",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    },
+    {
+      "path": "evidence/iteration-09/independent/logs/real-lean/rii-accepted.png",
+      "bytes": 23368,
+      "sha256": "42922efde4293b4307a3e054d8e126d369c9684b8ca0bd2937172f1343f029e7",
+      "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+      "freezeSha256": "3ae3fbdf9a323b16ce8fbc9393245b0d40dc2fbc428ef91c270302a552804f83"
+    }
+  ]
+}

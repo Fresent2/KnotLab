@@ -1,0 +1,60 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "nodeVersion": "v24.22.3",
+  "npmVersion": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n11.13.0",
+  "steps": [
+    {
+      "name": "node-version",
+      "command": [
+        "node",
+        "--version"
+      ],
+      "startedAt": "2026-12-04T12:26:40.258830+00:00",
+      "seconds": 0.010366462000092724,
+      "exitCode": 0
+    },
+    {
+      "name": "fixed-npm-version",
+      "command": [
+        "npx",
+        "--yes",
+        "--package=npm@11.13.0",
+        "npm",
+        "--version"
+      ],
+      "startedAt": "2026-12-04T12:26:40.269516+00:00",
+      "seconds": 8.149395387999903,
+      "exitCode": 0
+    },
+    {
+      "name": "fixed-npm-ci",
+      "command": [
+        "npx",
+        "--yes",
+        "--package=npm@11.13.0",
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "startedAt": "2026-12-04T12:26:48.419981+00:00",
+      "seconds": 13.760591800000839,
+      "exitCode": 0
+    },
+    {
+      "name": "fresh-unit",
+      "command": [
+        "npm",
+        "test",
+        "--",
+        "--reporter=default",
+        "--reporter=json",
+        "--outputFile=<WORKSPACE>/verify-iteration-04/evidence/unit-results.json"
+      ],
+      "startedAt": "2026-12-04T12:27:02.181712+00:00",
+      "seconds": 4.746656756000448,
+      "exitCode": 0
+    }
+  ],
+  "passed": true
+}

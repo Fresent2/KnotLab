@@ -1,0 +1,287 @@
+{
+  "stableLessonIds": [
+    "read-diagram",
+    "follow-components",
+    "crossing-arrows",
+    "local-moves",
+    "braid-ports",
+    "invariant-test",
+    "four-ports",
+    "ab-smoothing",
+    "whole-state",
+    "loop-weight",
+    "state-sum",
+    "regular-isotopy",
+    "oriented-sign",
+    "writhe-sum",
+    "curl-correction",
+    "jones-normalize",
+    "jones-variable",
+    "mirror-jones",
+    "cut-braid",
+    "generator-block",
+    "row-column",
+    "burau-product",
+    "alex-minor",
+    "alex-unit"
+  ],
+  "allOriginalNodeIdsPreserved": true,
+  "baselineNodes": 40,
+  "releaseNodes": 56,
+  "newNodes": [
+    {
+      "id": "knot-link-components",
+      "name": "纽结、链环与分支数",
+      "directLean": null,
+      "citedWorkIds": [
+        "calegari-knot-theory-2025",
+        "przytycki-elementary-1998",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "braid-permutation-count",
+      "name": "闭辫置换怎样数分支",
+      "directLean": null,
+      "citedWorkIds": [
+        "birman-brendle-braids-2005",
+        "przytycki-elementary-1998"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "pd-relabeling",
+      "name": "弧号重标不会改动结图",
+      "directLean": null,
+      "citedWorkIds": [
+        "bar-natan-topics-2020",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 5
+    },
+    {
+      "id": "projection-degeneracy",
+      "name": "退化投影为什么不能继续数交叉",
+      "directLean": null,
+      "citedWorkIds": [
+        "calegari-knot-theory-2025",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "state-expansion-order",
+      "name": "态和为什么与展开顺序无关",
+      "directLean": null,
+      "citedWorkIds": [
+        "calegari-knot-theory-2025",
+        "kauffman-state-models-1987",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 5
+    },
+    {
+      "id": "extra-loop-normalization",
+      "name": "额外圆环与非空归一化",
+      "directLean": null,
+      "citedWorkIds": [
+        "calegari-knot-theory-2025",
+        "kauffman-new-invariants-1988",
+        "kauffman-state-models-1987"
+      ],
+      "reasoningSteps": 5
+    },
+    {
+      "id": "trefoil-eight-states",
+      "name": "正三叶结的八态账本",
+      "directLean": null,
+      "citedWorkIds": [
+        "bae-morton-extreme-2003",
+        "kauffman-state-models-1987",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 6
+    },
+    {
+      "id": "smoothing-circle-change",
+      "name": "切换一处平滑，圈数恰差一",
+      "directLean": null,
+      "citedWorkIds": [
+        "bae-morton-extreme-2003",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 5
+    },
+    {
+      "id": "crossing-sign-reversal",
+      "name": "交叉符号：镜像与反向",
+      "directLean": null,
+      "citedWorkIds": [
+        "collins-seifert-2007",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 3
+    },
+    {
+      "id": "curl-normalization",
+      "name": "正负卷曲与 Jones 校正",
+      "directLean": null,
+      "citedWorkIds": [
+        "kauffman-state-models-1987",
+        "roberts-knotes-2015"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "jones-term-trace",
+      "name": "三叶 Jones 的末项从哪里来",
+      "directLean": "KnotLab.LessonExamples.trefoilNormalization",
+      "citedWorkIds": [
+        "jones-survey-2005",
+        "kauffman-state-models-1987"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "jones-chirality-test",
+      "name": "Jones 判手性的充分条件",
+      "directLean": null,
+      "citedWorkIds": [
+        "jones-original-1985",
+        "ramadevi-chirality-1994"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "burau-inverse-block",
+      "name": "Burau 正负块互逆",
+      "directLean": "KnotLab.LessonExamples.generatorRows_cancel",
+      "citedWorkIds": [
+        "bnv-polynomial-time-2019",
+        "rolfsen-braids-2010"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "alexander-fixed-vector",
+      "name": "为什么先删行列：Burau 的固定向量",
+      "directLean": null,
+      "citedWorkIds": [
+        "birman-brendle-braids-2005",
+        "bnv-polynomial-time-2019",
+        "morton-alexander-1998"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "alexander-unit-normalization",
+      "name": "Alexander 单位类与单结标准代表",
+      "directLean": null,
+      "citedWorkIds": [
+        "bnv-polynomial-time-2019",
+        "cimasoni-seifert-2004",
+        "gardner-seifert-notes"
+      ],
+      "reasoningSteps": 4
+    },
+    {
+      "id": "seifert-matrix-check",
+      "name": "Seifert 矩阵：独立核对三叶 Alexander",
+      "directLean": null,
+      "citedWorkIds": [
+        "collins-seifert-2007",
+        "gardner-seifert-notes",
+        "spherogram-reference"
+      ],
+      "reasoningSteps": 4
+    }
+  ],
+  "edges": 145,
+  "readWorks": 32,
+  "bodyCitedWorks": 32,
+  "metadataOnlyWorks": 0,
+  "directLeanNodes": 32,
+  "chapters": [
+    {
+      "id": "basics",
+      "title": "纽结基础",
+      "lessons": 6,
+      "fixedExamples": 3,
+      "structuredExercises": 12,
+      "citedWorkIds": [
+        "bar-natan-topics-2020",
+        "birman-brendle-braids-2005",
+        "calegari-knot-theory-2025",
+        "eliahou-kauffman-thistlethwaite-2003",
+        "henrich-kauffman-unknotting-2014",
+        "kauffman-diagrammatics-2004",
+        "lackenby-elementary-2017",
+        "polyak-reidemeister-2010",
+        "przytycki-elementary-1998",
+        "radko-knot-course-2005",
+        "roberts-knotes-2015",
+        "spherogram-reference"
+      ]
+    },
+    {
+      "id": "bracket",
+      "title": "Kauffman bracket",
+      "lessons": 6,
+      "fixedExamples": 3,
+      "structuredExercises": 12,
+      "citedWorkIds": [
+        "bae-morton-extreme-2003",
+        "bar-natan-topics-2020",
+        "calegari-knot-theory-2025",
+        "kauffman-knots-essay",
+        "kauffman-new-invariants-1988",
+        "kauffman-regular-isotopy-1990",
+        "kauffman-state-models-1987",
+        "kauffman-tl-notes",
+        "radko-knot-course-2005",
+        "roberts-knotes-2015"
+      ]
+    },
+    {
+      "id": "jones",
+      "title": "Jones 多项式",
+      "lessons": 6,
+      "fixedExamples": 6,
+      "structuredExercises": 8,
+      "citedWorkIds": [
+        "akveld-eth-2019",
+        "collins-seifert-2007",
+        "jones-hecke-1987",
+        "jones-original-1985",
+        "jones-survey-2005",
+        "kauffman-state-models-1987",
+        "ramadevi-chirality-1994",
+        "roberts-knotes-2015",
+        "sage-knots-reference",
+        "watson-ubc-2023"
+      ]
+    },
+    {
+      "id": "alexander",
+      "title": "Alexander 多项式",
+      "lessons": 6,
+      "fixedExamples": 6,
+      "structuredExercises": 9,
+      "citedWorkIds": [
+        "alexander-invariants-1928",
+        "birman-brendle-braids-2005",
+        "bnv-polynomial-time-2019",
+        "cimasoni-seifert-2004",
+        "collins-seifert-2007",
+        "gardner-seifert-notes",
+        "jones-hecke-1987",
+        "morton-alexander-1998",
+        "rolfsen-braids-2010",
+        "sage-knots-reference",
+        "spherogram-reference",
+        "watson-ubc-2023"
+      ]
+    }
+  ]
+}

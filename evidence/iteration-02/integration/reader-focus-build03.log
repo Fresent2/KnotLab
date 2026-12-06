@@ -1,0 +1,98 @@
+  ➜  Local:   http://127.0.0.1:4194/
+
+Running 2 tests using 1 worker
+
+(node:63) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+History focus: source-back {"tag":"BODY","role":null,"label":null,"className":"","inReader":false}
+  ✘  1 tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit (2.6s)
+(node:148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+History focus: knowledge-back {"tag":"BODY","role":null,"label":null,"className":"","inReader":false}
+History focus: course-forward {"tag":"BODY","role":null,"label":null,"className":"","inReader":false}
+  ✘  2 tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation (2.7s)
+
+
+  1) tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit 
+
+    Error: History navigation to source-back must not leave keyboard focus on the page body
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not "BODY"
+
+      28 |   console.log('History focus:', destination, JSON.stringify(active));
+      29 |   await test.info().attach('history-focus-' + destination, { body: JSON.stringify(active, null, 2), contentType: 'application/json' });
+    > 30 |   expect.soft(active.tag, `History navigation to ${destination} must not leave keyboard focus on the page body`).not.toBe('BODY');
+         |                                                                                                                      ^
+      31 | }
+      32 |
+      33 | async function moveOverVisibleContent(page: Page, target: Locator) {
+        at expectHistoryFocus (<PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:30:118)
+        at <PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:168:3
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/reader-focus-build03/reader-scroll-restores-the-97567-sition-after-a-course-visit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/reader-focus-build03/reader-scroll-restores-the-97567-sition-after-a-course-visit/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/reader-focus-build03/reader-scroll-restores-the-97567-sition-after-a-course-visit/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/reader-focus-build03/reader-scroll-restores-the-97567-sition-after-a-course-visit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation 
+
+    Error: History navigation to knowledge-back must not leave keyboard focus on the page body
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not "BODY"
+
+      28 |   console.log('History focus:', destination, JSON.stringify(active));
+      29 |   await test.info().attach('history-focus-' + destination, { body: JSON.stringify(active, null, 2), contentType: 'application/json' });
+    > 30 |   expect.soft(active.tag, `History navigation to ${destination} must not leave keyboard focus on the page body`).not.toBe('BODY');
+         |                                                                                                                      ^
+      31 | }
+      32 |
+      33 | async function moveOverVisibleContent(page: Page, target: Locator) {
+        at expectHistoryFocus (<PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:30:118)
+        at <PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:193:3
+
+    Error: History navigation to course-forward must not leave keyboard focus on the page body
+
+    expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not "BODY"
+
+      28 |   console.log('History focus:', destination, JSON.stringify(active));
+      29 |   await test.info().attach('history-focus-' + destination, { body: JSON.stringify(active, null, 2), contentType: 'application/json' });
+    > 30 |   expect.soft(active.tag, `History navigation to ${destination} must not leave keyboard focus on the page body`).not.toBe('BODY');
+         |                                                                                                                      ^
+      31 | }
+      32 |
+      33 | async function moveOverVisibleContent(page: Page, target: Locator) {
+        at expectHistoryFocus (<PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:30:118)
+        at <PROJECT_ROOT>/tests/e2e/reader-scroll.spec.ts:198:3
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/reader-focus-build03/reader-scroll-keeps-indepe-d4886-back-and-forward-navigation/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/reader-focus-build03/reader-scroll-keeps-indepe-d4886-back-and-forward-navigation/error-context.md
+
+    attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/reader-focus-build03/reader-scroll-keeps-indepe-d4886-back-and-forward-navigation/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/reader-focus-build03/reader-scroll-keeps-indepe-d4886-back-and-forward-navigation/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2 failed
+    tests/e2e/reader-scroll.spec.ts:142:1 › restores the source filters and the actual reading position after a course visit 
+    tests/e2e/reader-scroll.spec.ts:171:1 › keeps independent article and course reading positions through back and forward navigation 

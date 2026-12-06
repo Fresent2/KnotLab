@@ -1,0 +1,114 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:31) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+[WebServer] npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+[WebServer] (node:44) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+
+Running 21 tests using 1 worker
+
+(node:82) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson free-groups, its exercises, original visual and exact Lean excerpts
+[2/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson group-presentations, its exercises, original visual and exact Lean excerpts
+[3/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson loops-and-gluing, its exercises, original visual and exact Lean excerpts
+[4/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson abelianization-homology, its exercises, original visual and exact Lean excerpts
+[5/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson exterior-peripheral, its exercises, original visual and exact Lean excerpts
+[6/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson diagram-wirtinger, its exercises, original visual and exact Lean excerpts
+[7/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson wirtinger-trefoil, its exercises, original visual and exact Lean excerpts
+[8/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson primitive-slopes, its exercises, original visual and exact Lean excerpts
+[9/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson dehn-filling-group, its exercises, original visual and exact Lean excerpts
+[10/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson dehn-homology-examples, its exercises, original visual and exact Lean excerpts
+[11/21] tests/e2e/academy.spec.ts:10:33 › reads the complete new lesson framed-link-homology, its exercises, original visual and exact Lean excerpts
+[12/21] tests/e2e/academy.spec.ts:57:1 › persists explicit reading marks and bookmarks, then resumes the last opened lesson
+[13/21] tests/e2e/academy.spec.ts:76:1 › downloads the complete compilable Lean module and returns from an exact declaration to the course position
+[14/21] tests/e2e/academy.spec.ts:101:1 › shows typed local proof dependencies with source attribution and a keyboard-operable graph
+[15/21] tests/e2e/academy.spec.ts:117:1 › keeps an expanded source-to-course mapping and its reading position after following the lesson
+[16/21] tests/e2e/learning-paths.spec.ts:10:1 › opens the real six-stage academy and follows every stage into its lesson
+[17/21] tests/e2e/learning-paths.spec.ts:26:1 › all 38 continuous course pages render their actual definitions, examples and marked proof limits
+[18/21] tests/e2e/learning-paths.spec.ts:44:1 › expands fixed case ledgers on demand and traces an actual Fox matrix entry
+[19/21] tests/e2e/learning-paths.spec.ts:70:1 › uses the three learning depths, current audited group proof, and a working drawing experiment link
+  1) tests/e2e/learning-paths.spec.ts:70:1 › uses the three learning depths, current audited group proof, and a working drawing experiment link 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('drawing-validation')
+    Expected substring: "已确认"
+    Received string:    "图已通过检查，可以开始精确计算"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('drawing-validation') with timeout 5000ms
+      - waiting for getByTestId('drawing-validation')
+        14 × locator resolved to <div role="status" class="drawing-status valid" data-testid="drawing-validation">…</div>
+           - unexpected value "图已通过检查，可以开始精确计算"
+
+
+      81 |   await expect(page).toHaveURL(/#draw\?example=unknot$/);
+      82 |   await expect(page.getByTestId('drawing-canvas')).toBeVisible();
+    > 83 |   await expect(page.getByTestId('drawing-validation')).toContainText('已确认');
+         |                                                        ^
+      84 | });
+      85 |
+      86 | test('routes a worked trefoil case to the editable confirmed diagram and continues into surgery courses', async ({ page }) => {
+        at <PROJECT_ROOT>/tests/e2e/learning-paths.spec.ts:83:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e/learning-paths-uses-the-th-4e080-ing-drawing-experiment-link/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e/learning-paths-uses-the-th-4e080-ing-drawing-experiment-link/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/e2e/learning-paths-uses-the-th-4e080-ing-drawing-experiment-link/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/e2e/learning-paths-uses-the-th-4e080-ing-drawing-experiment-link/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+(node:517) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[20/21] tests/e2e/learning-paths.spec.ts:86:1 › routes a worked trefoil case to the editable confirmed diagram and continues into surgery courses
+[21/21] tests/e2e/learning-paths.spec.ts:100:1 › keeps the academy and wide case matrix usable in a dark mobile viewport
+  2) tests/e2e/learning-paths.spec.ts:100:1 › keeps the academy and wide case matrix usable in a dark mobile viewport 
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 391
+    Received:    658
+
+      112 |   await expect(card.locator('.case-cell-trace')).toContainText('C1，x4');
+      113 |   const widths = await page.evaluate(() => ({ body: document.body.scrollWidth, viewport: innerWidth }));
+    > 114 |   expect(widths.body).toBeLessThanOrEqual(widths.viewport + 1);
+          |                       ^
+      115 |   await expect(page.locator('.katex-error')).toHaveCount(0);
+      116 |   mkdirSync('evidence/iteration-04/academy', { recursive: true });
+      117 |   await card.locator('.case-fox-matrix').scrollIntoViewIfNeeded();
+        at <PROJECT_ROOT>/tests/e2e/learning-paths.spec.ts:114:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/e2e/learning-paths-keeps-the-a-0fb44-e-in-a-dark-mobile-viewport/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/e2e/learning-paths-keeps-the-a-0fb44-e-in-a-dark-mobile-viewport/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/e2e/learning-paths-keeps-the-a-0fb44-e-in-a-dark-mobile-viewport/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/e2e/learning-paths-keeps-the-a-0fb44-e-in-a-dark-mobile-viewport/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2 failed
+    tests/e2e/learning-paths.spec.ts:70:1 › uses the three learning depths, current audited group proof, and a working drawing experiment link 
+    tests/e2e/learning-paths.spec.ts:100:1 › keeps the academy and wide case matrix usable in a dark mobile viewport 
+  19 passed (1.4m)

@@ -1,0 +1,276 @@
+{
+  "candidateSha256": "401ce497de4fd890119e0c9aa8e248aff4edfae79d024c0d8644feffb4e02084",
+  "freezeManifestSha256": "f36519522d391b743c3220ece126b9c1da0f6d0636d7637a3adc1dfa6d9c1e6e",
+  "observations": [
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/001-Actual-cofactor-reading-observations.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "reads the four deepened lessons and exact new diagrams, primary locators and answered activities at 390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Actual cofactor reading observations",
+      "sha256": "fd15f3b1c23f62bb600032288253a8793f55eaac14dd7fac837bb1fb03b769c1",
+      "bytes": 4960
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/002-Historical-entry-reading-observations.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "all13 historical entries render their real primary locators, boundaries and answered tasks without broken mathematics",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Historical entry reading observations",
+      "sha256": "1a030cc34e004f8b7a72630bfc23283c827e8075b3082c5183c3b51c0084a244",
+      "bytes": 9458
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/003-read-diagram-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "read-diagram header geometry",
+      "sha256": "55ba2cce5f3704391982ca21cbfcce4ae2af8fb20ae09da6bf6f2bed2b06d978",
+      "bytes": 1682
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/004-local-moves-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "local-moves header geometry",
+      "sha256": "55ba2cce5f3704391982ca21cbfcce4ae2af8fb20ae09da6bf6f2bed2b06d978",
+      "bytes": 1682
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/005-invariant-test-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "invariant-test header geometry",
+      "sha256": "55ba2cce5f3704391982ca21cbfcce4ae2af8fb20ae09da6bf6f2bed2b06d978",
+      "bytes": 1682
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/006-diagram-wirtinger-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "diagram-wirtinger header geometry",
+      "sha256": "55ba2cce5f3704391982ca21cbfcce4ae2af8fb20ae09da6bf6f2bed2b06d978",
+      "bytes": 1682
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/007-alexander-module-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "alexander-module header geometry",
+      "sha256": "752ed2dd86a5cf7b2dec234942270ea0be32d539fbf433da6424b37e201d3118",
+      "bytes": 1687
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/008-alex-minor-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "alex-minor header geometry",
+      "sha256": "752ed2dd86a5cf7b2dec234942270ea0be32d539fbf433da6424b37e201d3118",
+      "bytes": 1687
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/009-state-sum-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "state-sum header geometry",
+      "sha256": "752ed2dd86a5cf7b2dec234942270ea0be32d539fbf433da6424b37e201d3118",
+      "bytes": 1687
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/010-jones-normalize-header-geometry.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "jones-normalize header geometry",
+      "sha256": "752ed2dd86a5cf7b2dec234942270ea0be32d539fbf433da6424b37e201d3118",
+      "bytes": 1687
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/011-History-detour-observation.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "history detours preserve real mouse drawing, current route selection, undo and the history reading position",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "History detour observation",
+      "sha256": "5229d67b0cd5ac20be0d0edddde62dc4094143425c8e82003ccb18ee8849c4c8",
+      "bytes": 284
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/012-Real-Lean-accept-then-coefficient-reject.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "starts at the Fox proposition, accepts the real trefoil certificate then really rejects one changed matrix coefficient",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Real Lean accept then coefficient reject",
+      "sha256": "c989c3b0b42b3a7a399c0bd99852aefeef4baf0f0cb3701827fb2ac05c5cde95",
+      "bytes": 29180
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/013-Actual-Lean-replies-with-delayed-delivery-only.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "a real Lean rejection arriving after coefficient A to B to A cannot resurrect the aborted pending experiment",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Actual Lean replies with delayed delivery only",
+      "sha256": "4c092c66c678920308e458253fbbef7558951803191386b5eda1b48ba6d1f882",
+      "bytes": 30757
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/014-actual-RIII-HTTP-and-native-checker-receipts.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "HTTP checks all six strict heights and native mathematical counterexamples",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual RIII HTTP and native checker receipts",
+      "sha256": "b78297c337292fe84f148bfcef9ebfdc84686bdd4ca9e560e61766a8e2596011",
+      "bytes": 32135
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/015-history-focus-source-back.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "restores the source filters and the actual reading position after a course visit",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "history-focus-source-back",
+      "sha256": "0215adbd8759bf750369622e61a7373546df4d97ec37788ee02a7c93e858fd33",
+      "bytes": 117
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/016-history-focus-knowledge-back.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "keeps independent article and course reading positions through back and forward navigation",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "history-focus-knowledge-back",
+      "sha256": "0215adbd8759bf750369622e61a7373546df4d97ec37788ee02a7c93e858fd33",
+      "bytes": 117
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/017-history-focus-course-forward.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "keeps independent article and course reading positions through back and forward navigation",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "history-focus-course-forward",
+      "sha256": "0215adbd8759bf750369622e61a7373546df4d97ec37788ee02a7c93e858fd33",
+      "bytes": 117
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/018-actual-Fox-HTTP-receipts.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "accepts real diagrams and rejects all altered Fox fields over HTTP",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual Fox HTTP receipts",
+      "sha256": "c1da097667d80712e22d5095fa6f4e18dbed5a4580ec1d369ac085faa6354cbb",
+      "bytes": 89730
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/019-current-input-bindings-through-edit-and-undo.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "certifies a mouse trefoil, exports the exact claim, and withdraws it after a crossing edit and undo",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "current input bindings through edit and undo",
+      "sha256": "665f9af1487fc184e5f5f0f59c347f6d831ce4ee2e22d1780b43ea9c005c7f74",
+      "bytes": 48112
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/020-actual-Fox-receipts-for-a-new-RI-curl.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "actually certifies the repeated-generator Fox row of a newly inserted geometric RI curl and its elimination",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual Fox receipts for a new RI curl",
+      "sha256": "3375b91708d67c7eb4214945fe06083160df42a0943f1f4e091cefab8afb3659",
+      "bytes": 7989
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/021-actual-Lean-HTTP-receipts.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "accepts and rejects actual RII and smoothing claims over HTTP",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual Lean HTTP receipts",
+      "sha256": "0167ab02798516adb05205235644b8e26983b0c01ff43b126eada888ea1a650c",
+      "bytes": 6314
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/022-Actual-submitted-states-and-receipts.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "binds real AAA and ABA receipts to the selected state and withdraws the option on a tilted projection",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Actual submitted states and receipts",
+      "sha256": "a99f675e81ecb9054dec04e894c7f478f9923c88a9963c1a77cc28faa87ec7d6",
+      "bytes": 3575
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/023-actual-spatial-mouse-receipt.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "a mouse-built curve across XY and XZ reaches the real Lean empty-determinant checker",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual spatial mouse receipt",
+      "sha256": "a68d05ac6817ec0e2afb015664d3f6ed8cd98c7e55fb1aa24057dab13299d751",
+      "bytes": 3329
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/e2e/024-actual-depth-only-input-binding.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-e2e.json",
+      "test": "depth-only edits withdraw actual Lean acceptance even when the exact planar claim stays identical",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "actual depth-only input binding",
+      "sha256": "fbe0791885743f58df67eaee16b2136eed2eb38bb42dd00b597549fd79fa6f73",
+      "bytes": 57714
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/static/001-Static-history-assets.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-static.json",
+      "test": "ordinary static root and subpath serve the history/course loop and exact new diagrams",
+      "project": "static-root",
+      "resultStatus": "passed",
+      "attachmentName": "Static history assets",
+      "sha256": "ff345a39c88ae9cd3ae982c04fb7367a6932a2b2976215493759090cdf28202d",
+      "bytes": 1149
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/static/002-Static-history-assets.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-static.json",
+      "test": "ordinary static root and subpath serve the history/course loop and exact new diagrams",
+      "project": "static-subpath",
+      "resultStatus": "passed",
+      "attachmentName": "Static history assets",
+      "sha256": "65af095795460d0f02177defb79f6ca1f9d82a43281c9ddbd49ffe7ec07fa8cc",
+      "bytes": 1189
+    },
+    {
+      "path": "evidence/iteration-10/independent/observations/firefox/001-Actual-Firefox-history-observation.json",
+      "report": "evidence/iteration-10/independent/logs/browser-report-firefox.json",
+      "test": "Firefox reads the new historical sources, narrow course tasks and conditional proof without misreporting its renderer",
+      "project": "",
+      "resultStatus": "passed",
+      "attachmentName": "Actual Firefox history observation",
+      "sha256": "6d7f6acb9f0c2de2803cd2b436ed5945840730757fe827186ae6b56a763bcb1e",
+      "bytes": 287
+    }
+  ]
+}

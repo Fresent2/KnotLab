@@ -1,0 +1,10 @@
+{
+  "checkedUtc": "2026-12-05T15:10:29.447958+00:00",
+  "formalVerificationExitCode": 0,
+  "sourceHash": "ba23453e372f6e7672ebb05f0731537232801afaee1800d210f9aff6f7f77bc1",
+  "declarations": 479,
+  "theorems": 293,
+  "auditByteEqualImmutable08": true,
+  "lockByteEqualImmutable08": true,
+  "note": "Cold third-party native compilation extended the initial15-minute baseline target; development ran in a separate copy and no old project artifact was reused."
+}

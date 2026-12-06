@@ -1,0 +1,136 @@
+{
+  "format": "knotlab-drawing",
+  "version": 1,
+  "name": "我的纽结",
+  "components": [
+    {
+      "id": "c0",
+      "closed": true,
+      "points": [
+        {
+          "id": "pmxbhg1fx_1",
+          "x": 0.493403,
+          "y": -0.809481
+        },
+        {
+          "id": "pmxbhg1h9_2",
+          "x": 2.137233,
+          "y": 0.196012
+        },
+        {
+          "id": "pmxbhg1im_3",
+          "x": 2.015731,
+          "y": 1.504369
+        },
+        {
+          "id": "pmxbhg1k0_4",
+          "x": 0.450009,
+          "y": 1.554446
+        },
+        {
+          "id": "pmxbhg1lc_5",
+          "x": -0.947732,
+          "y": -0.022559
+        },
+        {
+          "id": "pmxbhg1nt_6",
+          "x": -0.898865,
+          "y": -1.948905
+        },
+        {
+          "id": "pmxbhg1p5_7",
+          "x": 0.294956,
+          "y": -2.497858
+        },
+        {
+          "id": "pmxbhg1qi_8",
+          "x": 1.121186,
+          "y": -1.166942
+        },
+        {
+          "id": "pmxbhg1s1_9",
+          "x": 0.454329,
+          "y": 0.83204
+        },
+        {
+          "id": "pmxbhg1v1_10",
+          "x": -1.238368,
+          "y": 1.752893
+        },
+        {
+          "id": "pmxbhg1wl_11",
+          "x": -2.310687,
+          "y": 0.99349
+        },
+        {
+          "id": "pmxbhg1xs_12",
+          "x": -1.571194,
+          "y": -0.387504
+        }
+      ]
+    }
+  ],
+  "choices": {
+    "c0:pmxbhg1fx_1>pmxbhg1h9_2|c0:pmxbhg1qi_8>pmxbhg1s1_9": "c0:pmxbhg1fx_1>pmxbhg1h9_2",
+    "c0:pmxbhg1k0_4>pmxbhg1lc_5|c0:pmxbhg1s1_9>pmxbhg1v1_10": "c0:pmxbhg1s1_9>pmxbhg1v1_10",
+    "c0:pmxbhg1lc_5>pmxbhg1nt_6|c0:pmxbhg1xs_12>pmxbhg1fx_1": "c0:pmxbhg1lc_5>pmxbhg1nt_6"
+  },
+  "diagram": {
+    "crossings": [
+      {
+        "over": 0,
+        "incoming": [
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      {
+        "over": 1,
+        "incoming": [
+          false,
+          true,
+          true,
+          false
+        ]
+      },
+      {
+        "over": 0,
+        "incoming": [
+          false,
+          false,
+          true,
+          true
+        ]
+      }
+    ],
+    "arcs": [
+      {
+        "from": 2,
+        "to": 6
+      },
+      {
+        "from": 4,
+        "to": 10
+      },
+      {
+        "from": 8,
+        "to": 1
+      },
+      {
+        "from": 3,
+        "to": 5
+      },
+      {
+        "from": 7,
+        "to": 11
+      },
+      {
+        "from": 9,
+        "to": 0
+      }
+    ],
+    "isolatedCircles": 0
+  }
+}

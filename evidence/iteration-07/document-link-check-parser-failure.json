@@ -1,0 +1,97 @@
+{
+  "checkedFiles": 33,
+  "relativeFileTargets": 104,
+  "scope": "Markdown file targets only; external URLs and fragment anchor existence are not tested.",
+  "issues": [
+    {
+      "file": "PROGRESS.md",
+      "target": "docs/iteration-07/VALIDATION.md)和[INDEPENDENT-UNPACK](docs/iteration-07/INDEPENDENT-UNPACK.md"
+    },
+    {
+      "file": "PROGRESS.md",
+      "target": "docs/iteration-07/NEXT-ITERATION-PROMPT.md)。原06进度原文保留于[历史进度](docs/iteration-06/release-root/PROGRESS.md"
+    },
+    {
+      "file": "REQUIREMENTS.md",
+      "target": "docs/iteration-07/TASK-COVERAGE.md)。最终测试和发布身份以[VALIDATION](docs/iteration-07/VALIDATION.md)、[INDEPENDENT-UNPACK](docs/iteration-07/INDEPENDENT-UNPACK.md"
+    },
+    {
+      "file": "REQUIREMENTS.md",
+      "target": "conventions.md)，本轮x=μ⁻¹术语勘误完整披露。历史06验收表原文见[历史需求](docs/iteration-06/release-root/REQUIREMENTS.md"
+    },
+    {
+      "file": "ROADMAP.md",
+      "target": "docs/iteration-07/NEXT-ITERATION-PROMPT.md)。本轮交付边界见[需求对应](docs/iteration-07/TASK-COVERAGE.md)、[数学审查](docs/iteration-07/MATHEMATICAL-REVIEW.md)和[实际验证](docs/iteration-07/VALIDATION.md)。原06路线图保留于[历史路线图](docs/iteration-06/release-root/ROADMAP.md"
+    },
+    {
+      "file": "START-HERE.md",
+      "target": "README.md)、[交接](HANDOFF.md)、[架构](ARCHITECTURE.md)、[约定](conventions.md)、[形式化状态](FORMALIZATION_STATUS.md"
+    },
+    {
+      "file": "START-HERE.md",
+      "target": "docs/iteration-07/SPATIAL-MOTION-WITNESS.md)、[投影证据](docs/iteration-07/PROJECTION-EVIDENCE.md"
+    },
+    {
+      "file": "START-HERE.md",
+      "target": "docs/iteration-07/CURRICULUM-ROADMAP.md)、[45幅图录](docs/iteration-07/FIGURE-CATALOG.md)、[自然证明审计](docs/iteration-07/NATURAL-PROOF-AUDIT.md"
+    },
+    {
+      "file": "START-HERE.md",
+      "target": "docs/iteration-07/VALIDATION.md)、[独立解包](docs/iteration-07/INDEPENDENT-UNPACK.md)、[数学审查](docs/iteration-07/MATHEMATICAL-REVIEW.md)、[当前限制](docs/limitations.md"
+    },
+    {
+      "file": "docs/iteration-07/CURRICULUM-ROADMAP.md",
+      "target": "../../data/knowledge/iteration-07/textbook-audit.json)、[实际输入基线](../../data/knowledge/iteration-07/baseline-textbook.json)与[新图录](../../data/knowledge/iteration-07/figure-catalogue.json"
+    },
+    {
+      "file": "docs/iteration-07/FIGURE-CATALOG.md",
+      "target": "../../data/knowledge/iteration-07/figure-catalogue.json)，输入和中间结果为[figure-fixtures.json](../../data/knowledge/iteration-07/figure-fixtures.json)。全局入口仍为[教材图录](../../data/knowledge/textbook-figures.json"
+    },
+    {
+      "file": "docs/iteration-07/FIGURE-CATALOG.md",
+      "target": "../../evidence/iteration-07/curriculum/figures-1.png)、[图表二](../../evidence/iteration-07/curriculum/figures-2.png)、[图表三](../../evidence/iteration-07/curriculum/figures-3.png)。SVG文字边界检查均未越出viewBox；这些是开发阶段真实渲染，不冒充生产发布截图或真人专家审稿。详见[视觉记录](../../evidence/iteration-07/curriculum/visual-review.json)和[独立算术](../../evidence/iteration-07/curriculum/independent-arithmetic.json"
+    },
+    {
+      "file": "docs/iteration-07/INDEPENDENT-UNPACK-CANDIDATE01.md",
+      "target": "../../evidence/iteration-07/independent/BUILD-REVIEW.md)。整个发布阶段实际起止与最终浏览器状态见[VALIDATION](VALIDATION.md"
+    },
+    {
+      "file": "docs/iteration-07/INDEPENDENT-UNPACK.md",
+      "target": "../../evidence/iteration-07/independent-02/BUILD-REVIEW.md)。最终起止、浏览器和失败历史见[VALIDATION](VALIDATION.md"
+    },
+    {
+      "file": "docs/iteration-07/MATHEMATICAL-REVIEW.md",
+      "target": "SPATIAL-MOTION-WITNESS.md)、[专项测量](SPATIAL-WITNESS-VALIDATION.md"
+    },
+    {
+      "file": "docs/iteration-07/MATHEMATICAL-REVIEW.md",
+      "target": "SIX-PORT-RIII.md)、[独立六端口审查](../../evidence/iteration-07/independent-six-port-review.md"
+    },
+    {
+      "file": "docs/iteration-07/MATHEMATICAL-REVIEW.md",
+      "target": "VALIDATION.md)、[INDEPENDENT-UNPACK](INDEPENDENT-UNPACK.md"
+    },
+    {
+      "file": "docs/iteration-07/VALIDATION.md",
+      "target": "FAILURES-AND-FIXES.md)，数学边界见[MATHEMATICAL-REVIEW](MATHEMATICAL-REVIEW.md"
+    },
+    {
+      "file": "evidence/iteration-07/SCREENSHOT-INDEX.md",
+      "target": "release/browser-gates.json)与[原始日志](release/production-e2e.log"
+    },
+    {
+      "file": "evidence/iteration-07/SCREENSHOT-INDEX.md",
+      "target": "curriculum/independent-ui-navigation.json)和[审查说明](independent-ui-navigation-review.md)；单独画布截图见[捕获日志](curriculum/capture-selected-edges-mobile.log"
+    },
+    {
+      "file": "evidence/iteration-07/final-curriculum-review.md",
+      "target": "../../data/knowledge/curriculum.json)、[课程学习元数据](../../data/knowledge/course-study.json)、[学习路径](../../data/knowledge/learning-paths.json)、[增量教材审计](../../data/knowledge/iteration-07/textbook-audit.json"
+    },
+    {
+      "file": "evidence/iteration-07/final-curriculum-review.md",
+      "target": "../../data/knowledge/textbook-figures.json)、[本轮图录](../../data/knowledge/iteration-07/figure-catalogue.json)、[实际输入夹具](../../data/knowledge/iteration-07/figure-fixtures.json)、[新图生成源](../../scripts/export-textbook-figures-07.mjs)、[旧分区生成源](../../scripts/export-textbook-figures.mjs)、[人读图录](../../docs/iteration-07/FIGURE-CATALOG.md)。本次没有重新生成图或执行生成器；既有实际生成器核对及独立Fraction算术见[独立图审查](independent-figure-review.md)、[生成器核对原始日志](independent-figure-generator-check.log)、[独立算术原始日志](independent-figure-arithmetic.log"
+    }
+  ],
+  "passed": false,
+  "diagnosis": "Checker regex incorrectly allowed a closing parenthesis in a destination, greedily joining adjacent valid Markdown links. No product file was changed for those false positives."
+}

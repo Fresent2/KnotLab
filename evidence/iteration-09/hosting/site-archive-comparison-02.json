@@ -1,0 +1,10 @@
+{
+  "recordedUtc": "2026-12-05T16:32:25.565885+00:00",
+  "candidateSha256": "5c1fb3e662c4f049046767f18d5849b4f3dfe029198d3c5fe1ed476c3a5c435c",
+  "commitSha": "72fd4b21cbcebe045dd3088d1f1a6a08707bb1c5",
+  "archive": "KnotLab-Iteration-09-site-02.tar.gz",
+  "archiveBytes": 2331062,
+  "archiveSha256": "fa8ed98faf1a39d16c269524c4025440e3ddf4b6feaea0ab5b67cbc07f2ce226",
+  "comparedDistFiles": 189,
+  "passed": true
+}

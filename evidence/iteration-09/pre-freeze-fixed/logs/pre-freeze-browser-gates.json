@@ -1,0 +1,259 @@
+{
+  "mode": "pre-freeze-browser",
+  "root": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+  "startedUtc": "2026-12-05T15:45:29.313569+00:00",
+  "commands": [
+    {
+      "label": "production-e2e",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:e2e",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/browser-artifacts/e2e"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T15:45:29.859537+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/production-e2e.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/r3-browser"
+      },
+      "endedUtc": "2026-12-05T15:59:35.225842+00:00",
+      "seconds": 845.366,
+      "exitCode": 0
+    },
+    {
+      "label": "static",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:static",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/browser-artifacts/static"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T15:59:35.234231+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/static.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/r3-browser"
+      },
+      "endedUtc": "2026-12-05T16:01:15.696439+00:00",
+      "seconds": 100.462,
+      "exitCode": 0
+    },
+    {
+      "label": "firefox",
+      "argv": [
+        "npm",
+        "exec",
+        "--yes",
+        "--package=npm@11.13.0",
+        "--",
+        "npm",
+        "run",
+        "test:firefox",
+        "--",
+        "--output=/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/browser-artifacts/firefox"
+      ],
+      "cwd": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09",
+      "startedUtc": "2026-12-05T16:01:15.697120+00:00",
+      "log": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/firefox.log",
+      "environmentOverrides": {
+        "PLAYWRIGHT_EXECUTABLE_PATH": "/workspace/scratch/5b2ca3ecb71a/browser-runtime/chrome-headless-shell-linux64/chrome-headless-shell",
+        "KNOTLAB_E2E_PREVIEW": "1",
+        "KNOTLAB_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/real-lean",
+        "KNOTLAB_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/fox",
+        "KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/spatial-fox",
+        "KNOTLAB_R3_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/logs/r3",
+        "KNOTLAB_MATH_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/math-browser",
+        "KNOTLAB_R3_BROWSER_EVIDENCE_DIR": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser/r3-browser"
+      },
+      "endedUtc": "2026-12-05T16:01:45.268556+00:00",
+      "seconds": 29.571,
+      "exitCode": 0
+    }
+  ],
+  "passed": true,
+  "endedUtc": "2026-12-05T16:01:45.269141+00:00",
+  "historicalEvidence": {
+    "inheritedFiles": 1961,
+    "changedOutputs": [
+      {
+        "path": "evidence/iteration-05/latex/course-dom-audit.json",
+        "inheritedSha256": "305dcd5b105fec99e1f89f5fa6b7c2c10e724688d43f3289c3cd48313095c17a",
+        "currentRunSha256": "286500dafe2755095acdcb049d7c74154f49e7738a5c421fc60d64b781348905",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-dom-audit.json",
+        "inheritedSha256": "27866c99d124f2e66b90730e92cb287eab33fbcc269e2ec2ea5a458dc1c3a17c",
+        "currentRunSha256": "1c3b8806e5e5fc01b82b7c657dd5448e98190d6e6fac563b0af2cbee946f5602",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-1440.png",
+        "inheritedSha256": "b747f9385e6018b8378c6c5d03033ca7f2883c99428c361eff560982f3936fd6",
+        "currentRunSha256": "ba3277e1cb9c2f1690c9b1f5968e6265fe3799a8fb284e9ea3d2431905367aa9",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/knowledge-fox-390-dark.png",
+        "inheritedSha256": "da27333ee606e268c163bd516574a634f296991a687570d7141459b449454acc",
+        "currentRunSha256": "02b926c766f5c4437972461ebcdb27f4145066660388af84a21bf0a38cb34149",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-1440.png",
+        "inheritedSha256": "ece15ca31160d8787f616231587e1dc15b426603e6232009bf223123cfef39d2",
+        "currentRunSha256": "4a52031555765684e28c2db16fefb4381cbe57d2ba71fe9e886219d02be0153d",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/seifert-reading-390-dark.png",
+        "inheritedSha256": "79e64eba514083f1fcdcba9cb1d21e3251b67049f8dd940b7bc55fc8fe79ed9b",
+        "currentRunSha256": "d176bc5904810aa8ecdefb14aeeb6fab5b7dba71a49f2b2a440cb0367be06f8e",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-05/latex/theorem-dom-audit.json",
+        "inheritedSha256": "3dcf7e36b7f05a90a548c77eab2c2993f66effae5e4fd822eeac9da50af486f7",
+        "currentRunSha256": "05470a72193b8c599d4908265cf36c6f1ff82b0aa3298bd2bc9867c5b1bc6e81",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/projection-comparison-mobile-dark.png",
+        "inheritedSha256": "05a2f9d4b5c6e454ac5455c3d664d980a7b70e29ec1a173a6b253ded5a627a5c",
+        "currentRunSha256": "fe00d1ba1a14cc82a3fcfb60e8c1a7b291572db55ae61b5f5f19c547a8f61868",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-06/curriculum/seifert-mobile-dark.png",
+        "inheritedSha256": "48aee05c140d8c286d665abe38480c39f794c3dd7dbf4f579cad77dd99d6fa6e",
+        "currentRunSha256": "0d65097ffd97f008b1ab2dc0e3769490947b84758f99fd9e14590163ff065721",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/course-mobile-dark.png",
+        "inheritedSha256": "8bb4ded15e8c58f6878c5c475383bbb94db0d164cbac0a38e3ff53653deddad9",
+        "currentRunSha256": "05a32ac4d79de45428f96cc8e8521b83072cc49fb105b5964b690d20c68fd54e",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/evidence-mobile-dark.png",
+        "inheritedSha256": "e3d0b524b265aa05160a20cda7b0fac2ecb09978263580f52c346c6b02910c5e",
+        "currentRunSha256": "d0c634cd856080716fa83b557dae9bf6d55cca59240e57fceb6fee9b7dd3468d",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/firefox/fallback-and-real-jones.png",
+        "inheritedSha256": "3fbc669b781be2c26df96908a2c4c5591c6b34ac39fcb95eb30d703579d4db6f",
+        "currentRunSha256": "2f33e1e3b2442eaee5aacfd4d14b61aba1987cb6f49ff8a02b16df6c92f9a219",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-intermediate-collision.png",
+        "inheritedSha256": "3971971761fd2f4c9ad4507b62b3da8287cab06245e91ccd50e7ed893070d129",
+        "currentRunSha256": "3b7b0c26a4c7528748ec1e769e2dbf2ae7140caacca802ec1e933f770793fbc0",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-mobile-390.png",
+        "inheritedSha256": "e72f2474216e4fa702cb41c4b55c86b3ae4fe2a8a0f62729c0a7504dc64ee735",
+        "currentRunSha256": "4cf7e3463b8d3cfff5053172078359b15f00f49eb6f3d12c9c9b29d43ce19fa8",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-near-degenerate.png",
+        "inheritedSha256": "7a4417744e09d9ba7b884fa47adb1afa8e66ffe9713c8106513da8efd3b32a27",
+        "currentRunSha256": "69d748f76f7f7d7d61f29eaa441eb705831cbc6137c090b6bc70eeecc68c1972",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/motion-safe-before-confirmation.png",
+        "inheritedSha256": "553f9dd756aa99691097ea0cb81cb1d899af1ca827ba305cc1768bf230add5d8",
+        "currentRunSha256": "dc6494e7df38c8e75d0cd83cde3d51a1f2dff9ad29cb01f0be67e2c82618b0e1",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-complete-evidence.png",
+        "inheritedSha256": "a8727bec2d61931e2dda6b004ab473ec58aab20356773ef41a536e636533c4f3",
+        "currentRunSha256": "68c6d9410510fd1707db20b080794fc756d4d6c141d8057d0cb577419939868a",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-07/screenshots/projection-mobile-390.png",
+        "inheritedSha256": "34243adee8b70f2216e2569dc2fadc57fc1ee08d5cb5787c39f0cc8cfa742bfb",
+        "currentRunSha256": "43f98e18ae7e81c3d2a865cd3d792241cc2f42c434a9f22a81f3a894cecc9262",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/history-390-light.png",
+        "inheritedSha256": "cf9e473c993452ce87abd1b150abc25bd10c1bdf9005ac6305c8b501f36d0bb6",
+        "currentRunSha256": "8b9e934d9464eba5696b63f83c2993f16aee7e5de2b6f485d86fe2c7a318839a",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/late-fox-rejection.json",
+        "inheritedSha256": "bc8e3166768e2fc7709c7e929434fa6affe48c7cf3ad7b466812a6b42887a85d",
+        "currentRunSha256": "003d264f4278834270ebb4472759d3b2581fa7d31743f39796c5d152c0deb69c",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/trefoil-accept-and-one-coefficient-reject.json",
+        "inheritedSha256": "cee35c19cd00fd33a610d6c499b9579f2a24135b30ada28b5a369554bae3057b",
+        "currentRunSha256": "4627686bed05b45a22cb7a730b28e349288da05d5f5907243767a9ba7ae60287",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/browser/trefoil-real-rejection.png",
+        "inheritedSha256": "4590822053c87feebd5a409da0173894bce2bc5575249eb26861dd67aa4f0236",
+        "currentRunSha256": "cc21a0be8080bb0a7450542f85b7b3c7fd190426aa2ef2621813294f12470ad4",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/firefox/kauffman-390.png",
+        "inheritedSha256": "b0bf94084a0955b6fe368187d4016e5808e222011a11ea5c53acbe99003190a3",
+        "currentRunSha256": "09f9018734e3b651060440d42bd7b73d4a7cb4f0accb4e998264aed9e063010f",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-root-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "ba003b33592e95caa8b4a5af6e711f387b702038f4138aa873c1484e15c16f57",
+        "currentOutputSaved": true
+      },
+      {
+        "path": "evidence/iteration-08/static/static-subpath-invariant-history.png",
+        "inheritedSha256": "93d6a00404b6c6c9c72d2f5e5f790c6e88b1c66f7ca14603bee1aac7772becd1",
+        "currentRunSha256": "ba003b33592e95caa8b4a5af6e711f387b702038f4138aa873c1484e15c16f57",
+        "currentOutputSaved": true
+      }
+    ],
+    "currentOutputDirectory": "/workspace/scratch/5b2ca3ecb71a/KnotLab-Iteration-09/evidence/iteration-09/pre-freeze-fixed/current-evidence/pre-freeze-browser",
+    "originalBytesRestored": true
+  }
+}

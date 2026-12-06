@@ -1,0 +1,161 @@
+{
+  "baseline": "KnotLab-Iteration-06.zip",
+  "baselineBytes": 76609328,
+  "baselineSha256": "0a523151c4cacd300efd169493030d9fe9cb6ba0842e8dabb0e13e9ed092a9d9",
+  "inventory": {
+    "chapters": 8,
+    "lessons": 38,
+    "knowledgeNodes": 85,
+    "graphEdges": 229,
+    "workedExamples": 38,
+    "exercises": 175,
+    "lectureSections": 386,
+    "sources": 42,
+    "readSources": 41,
+    "auditedDeclarations": 444,
+    "auditedTheorems": 271,
+    "learningUnits": 7,
+    "questionRoutes": 7,
+    "originalFigures": 45,
+    "computedFigures": 20,
+    "teachingTheorems": 100,
+    "naturalProofs": 94,
+    "dualProofs": 48
+  },
+  "preservationChecks": [
+    {
+      "kind": "lesson IDs",
+      "originalCount": 38,
+      "currentCount": 38,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "chapter IDs",
+      "originalCount": 8,
+      "currentCount": 8,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original lesson sections IDs",
+      "originalCount": 351,
+      "currentCount": 386,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original lesson exercises IDs",
+      "originalCount": 0,
+      "currentCount": 0,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "learning route stages IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "learning route goals IDs",
+      "originalCount": 7,
+      "currentCount": 7,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original textbook figure IDs",
+      "originalCount": 35,
+      "currentCount": 45,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "knowledge IDs",
+      "originalCount": 85,
+      "currentCount": 85,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "source IDs",
+      "originalCount": 41,
+      "currentCount": 42,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "theorem IDs",
+      "originalCount": 106,
+      "currentCount": 106,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "audited declaration names",
+      "originalCount": 416,
+      "currentCount": 444,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original graph edges",
+      "originalCount": 229,
+      "currentCount": 229,
+      "missing": [],
+      "passed": true
+    },
+    {
+      "kind": "original computation targets",
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified mathematical kernel bytes",
+      "originalFiles": 35,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "original verified Lean module bytes",
+      "originalFiles": 41,
+      "changedOrMissing": [],
+      "passed": true
+    },
+    {
+      "kind": "fixed dependency and formal toolchain bytes",
+      "files": [
+        "package-lock.json",
+        "formalization/lean-toolchain",
+        "formalization/lake-manifest.json"
+      ],
+      "changed": [],
+      "passed": true
+    },
+    {
+      "kind": "original theorem statements and hypotheses",
+      "changed": [
+        "fox-wirtinger-row"
+      ],
+      "documentedCorrections": [
+        {
+          "id": "fox-wirtinger-row",
+          "reason": "Corrects the geometric sign dictionary: existing Diagram letters are inverse geometric positive meridians under the fixed crossing, upper basepoint and path order conventions. Abstract Fox formula, Lean type, original theorem statement and all verified kernels remain unchanged.",
+          "before": [
+            "$R$为交换环，$t,u$互逆；$o,a,b$为任意生成元标签，可以相同。",
+            "关系字严格为 $o^{\\varepsilon}a o^{-\\varepsilon }b^{-1}$；所有正经线映到$t$。"
+          ],
+          "after": [
+            "$R$为交换环，$t,u$互逆；$o,a,b$为任意生成元标签，可以相同。",
+            "关系字严格为 $o^{\\varepsilon}a o^{-\\varepsilon}b^{-1}$；所有选定生成元的正字母映到$t$。当前Diagram中生成元为几何正经线的逆，几何正经线映到$t^{-1}$。"
+          ],
+          "review": "docs/iteration-07/NATURAL-PROOF-AUDIT.md"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

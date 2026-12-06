@@ -1,0 +1,12 @@
+{
+  "runtimeFiles": {
+    "baseDirectory": "<WORKSPACE>/verification/KnotLab-Iteration-02",
+    "checked": 128,
+    "failures": []
+  },
+  "distributionFiles": {
+    "baseDirectory": "<WORKSPACE>/verification/KnotLab-Iteration-02/apps/web/dist",
+    "checked": 95,
+    "failures": []
+  }
+}

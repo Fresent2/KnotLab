@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "completedAtUtc": "2026-12-04T17:38:38.308401+00:00",
+  "candidate": "KnotLab-Iteration-06-candidate-v2.zip",
+  "candidateSha256": "f830c9af2c9a72aef45ad6525dbf75382e698e596169204a161bb1991ae8e2a1",
+  "commandExitCode": 0,
+  "fixedNpmReinstalled": true,
+  "shippedDistStatic": {
+    "passed": 22,
+    "failed": 0
+  },
+  "rebuiltUnit": {
+    "passed": 336,
+    "failed": 0
+  },
+  "rebuiltBrowser": {
+    "passed": 156,
+    "failed": 0,
+    "skipped": 0,
+    "durationReported": "8.1m"
+  },
+  "rebuiltStatic": {
+    "passed": 22,
+    "failed": 0
+  },
+  "runtimeFilesByteIdentical": 411,
+  "distFilesByteIdentical": 158,
+  "freshProjectLeanModules": 43,
+  "auditAndCheckerByteIdentical": true,
+  "dependencyCacheReused": "Only locked Lake dependency packages; project .lake/build absent before build. npm used its download cache via actual npm ci.",
+  "mathChecksPassed": 5,
+  "newHttpReceipts": "fresh-http-evidence.json; spatial-fox/; lean-fox-cli-receipts.json",
+  "humanParticipants": 0
+}

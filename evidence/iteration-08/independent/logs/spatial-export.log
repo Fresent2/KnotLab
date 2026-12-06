@@ -1,0 +1,8 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> knotlab@0.1.0 spatial:export
+> node scripts/export-spatial-casebook.mjs && node scripts/export-spatial-learning-cases.mjs
+
+3:46:15 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+{"mode":"exported","spatialCases":8,"trefoilProjections":10,"defaultCrossings":[["unknot",0],["trefoil",3],["mirror-trefoil",3],["figure-eight",4],["cinquefoil",5],["hopf",2],["unlink",0],["trefoil-and-circle",3]],"variedCrossings":[3,4,5],"variedWrithe":[3,4],"exactReferencesAndBurau":"passed"}
+{"mode":"export","cases":8,"projections":10,"completeLedgers":["trefoil","figure-eight"],"sourceSha256":"9c5c08b594fa7f24fb7f927c8c1bdd105efb5aa43fec95dad6619638367cbd44"}

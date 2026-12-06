@@ -1,0 +1,20 @@
+{
+  "reviewedAtUtc": "2026-12-05T15:28:22.318085+00:00",
+  "reviewer": "root agent, independent of SVG generator author",
+  "humanReviewers": 0,
+  "screenshots": [
+    {
+      "path": "evidence/iteration-09/math-browser/development-01/alexander-underarc-cycle-390.png",
+      "sha256": "762da7ab0452da652f26ab6661bd2d0f6932cfcafbcc016bc880bc115e6f1f62"
+    },
+    {
+      "path": "evidence/iteration-09/math-browser/development-01/fitting-generator-stabilization-390.png",
+      "sha256": "4128c70465ead757131703e5a9f9c89a79d5cfc33635d73be975ec8b41c66872"
+    }
+  ],
+  "observations": [
+    "Actual light 390px course screenshot shows directed x2→x1, x3→x2, x1→x3 cycle, C3 deletion/root x3, 2×2 determinant1, source links and enlargement control. All text fits the page.",
+    "Actual dark390px screenshot shows the unit stabilization matrices and explicit inverse, source links and schematic-scope wording. Labels are visible; small equations can be enlarged locally."
+  ],
+  "scope": "Development screenshot review. Frozen-candidate browser evidence is recorded separately."
+}

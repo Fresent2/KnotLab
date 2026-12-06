@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": ".",
+      "exitCode": 2,
+      "outputCreated": false,
+      "stderr": "usage: package-release.py [-h] [--source SOURCE] --output OUTPUT [--name NAME]\n                          [--created-utc CREATED_UTC]\npackage-release.py: error: Archive root name must be one portable directory name.\n"
+    },
+    {
+      "name": "..",
+      "exitCode": 2,
+      "outputCreated": false,
+      "stderr": "usage: package-release.py [-h] [--source SOURCE] --output OUTPUT [--name NAME]\n                          [--created-utc CREATED_UTC]\npackage-release.py: error: Archive root name must be one portable directory name.\n"
+    },
+    {
+      "name": "CON",
+      "exitCode": 2,
+      "outputCreated": false,
+      "stderr": "usage: package-release.py [-h] [--source SOURCE] --output OUTPUT [--name NAME]\n                          [--created-utc CREATED_UTC]\npackage-release.py: error: Archive root name must be one portable directory name.\n"
+    },
+    {
+      "name": "release.",
+      "exitCode": 2,
+      "outputCreated": false,
+      "stderr": "usage: package-release.py [-h] [--source SOURCE] --output OUTPUT [--name NAME]\n                          [--created-utc CREATED_UTC]\npackage-release.py: error: Archive root name must be one portable directory name.\n"
+    }
+  ]
+}

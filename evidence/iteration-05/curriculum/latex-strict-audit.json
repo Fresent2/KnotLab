@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "file": "nodes",
+      "fragments": 282
+    },
+    {
+      "file": "teaching",
+      "fragments": 1618
+    },
+    {
+      "file": "curriculum",
+      "fragments": 3120
+    },
+    {
+      "file": "theorems",
+      "fragments": 2139
+    },
+    {
+      "file": "course-study",
+      "fragments": 106
+    },
+    {
+      "file": "relations",
+      "fragments": 17
+    }
+  ],
+  "total": 7282,
+  "errors": [],
+  "parser": "katex 0.19.1; throwOnError true, strict error, trust false",
+  "scope": "Explicit mathematical fragments in authored prose and formula fields; repeated occurrences counted independently."
+}

@@ -1,0 +1,41 @@
+{
+  "recordedAt": "2026-12-05",
+  "baseline": {
+    "command": "LEAN_NUM_THREADS=2 lake build",
+    "exitCode": 0,
+    "log": "evidence/iteration-08/lean/baseline-lake-build.log",
+    "projectBuildInitiallyAbsent": true,
+    "dependencyCacheOnly": true,
+    "builtKnotLabModules": 43,
+    "builtProjectLeanTargets": 45,
+    "totalLakeJobs": 3027,
+    "newKauffmanModuleNotYetImported": true
+  },
+  "strictCheck": {
+    "command": "LEAN_NUM_THREADS=2 lake env lean -DwarningAsError=true KnotLab/Kauffman.lean",
+    "exitCode": 0,
+    "log": "evidence/iteration-08/lean/kauffman-first-strict-check.log",
+    "outputBytes": 0
+  },
+  "formalVerification": {
+    "command": "LEAN_NUM_THREADS=2 npm run formal:verify",
+    "exitCode": 0,
+    "log": "evidence/iteration-08/lean/formal-verify-kauffman-development.log",
+    "totalLakeJobs": 3028,
+    "sourceHash": "ba23453e372f6e7672ebb05f0731537232801afaee1800d210f9aff6f7f77bc1",
+    "auditDeclarations": 479,
+    "auditTheorems": 293,
+    "cli": {
+      "riiCases": 8,
+      "smoothingAccepted": 9,
+      "smoothingRejected": 12,
+      "foxAccepted": 9,
+      "foxRejected": 33
+    },
+    "checkerSha256": "b76fb57df436910d27a3c65cd2bbd418f2ec645ad69b5887953439e923f29b2f"
+  },
+  "originalKnotLabModulesUnchanged": 43,
+  "oldAuditRowsUnchanged": true,
+  "humanTeachers": 0,
+  "humanStudents": 0
+}
