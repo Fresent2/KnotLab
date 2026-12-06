@@ -1,5 +1,13 @@
 # KnotLab · 课程、历史问题与可追溯证明
 
+## 在线试用
+
+[打开 KnotLab 实验室](https://fresent2.github.io/KnotLab/) · [进入课程学院](https://fresent2.github.io/KnotLab/#academy) · [提交试用反馈](https://github.com/Fresent2/KnotLab/issues/new)
+
+第一次试用可以打开三叶结示例，点击「计算 Jones 与 Alexander」，再切换到 Alexander 查看结果。反馈时请附上页面链接、所用设备，以及哪一步让你停了下来。[打开三叶结示例](https://fresent2.github.io/KnotLab/#draw?example=trefoil)
+
+在线版可直接绘图、计算和阅读证明。实时 Lean 核验需要在本机运行。[本机启动说明](START-HERE.md)
+
 Iteration10 在完整09源码上优化课程与结理论历史。先读 [START-HERE](START-HERE.md) 获取准确启动入口、全部规模、工程预算和证明范围。开发者首先阅读 [AGENTS](AGENTS.md)、[ARCHITECTURE](ARCHITECTURE.md)、[conventions](conventions.md)、[FORMALIZATION_STATUS](FORMALIZATION_STATUS.md)。
 
 ## 本轮新增
