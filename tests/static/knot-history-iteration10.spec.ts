@@ -7,7 +7,10 @@ test('ordinary static root and subpath serve independent story routes, course ci
   await page.goto('./#history/history-alexander-1928');
   await page.reload();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-alexander-1928');
-  await expect(page.locator('.story-section')).toHaveCount(3);
+  const manuscript = readFileSync('data/knowledge/history-stories/history-alexander-1928.md', 'utf8');
+  const headings = manuscript.split(/\r?\n/).filter(line => line.startsWith('## ')).map(line => line.slice(3));
+  await expect(page.locator('.story-section > h3')).toHaveText(headings);
+  await expect(page.locator('.story-plate').getByRole('tab')).toHaveCount(3);
   await expect(page.locator('.history-primary-sources')).toContainText('Alexander');
   await expect(page.locator('.knot-history-page a[href^="#course"]')).toHaveCount(0);
   await page.goto('./#course/alex-minor');
@@ -15,7 +18,8 @@ test('ordinary static root and subpath serve independent story routes, course ci
   await page.locator('.course-history-context a[href="#history/history-alexander-1928"]').click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-alexander-1928');
   await page.goto('./#history/unknot-sum');
-  const image = page.locator('.story-section img');
+  const image = page.locator('.story-section .reading-sketch img');
+  await expect(page.locator('.story-closing-figure img')).toHaveCount(1);
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(260);
   await expect(page.locator('.history-primary-sources')).toContainText('Hermiller');
