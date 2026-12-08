@@ -1,4 +1,4 @@
-import{A as e,At as t,B as n,Bt as r,D as i,Et as a,F as o,Ht as s,O as c,R as l,V as u,dt as d,et as f,gt as p,j as m,lt as h,mt as g,tt as _,x as v,z as ee,zt as y}from"./index-BgcD9rRJ.js";var b=`## 梳子不能穿过的地方
+import{A as e,At as t,B as n,Bt as r,D as i,Et as a,F as o,Ht as s,O as c,R as l,V as u,dt as d,et as f,gt as p,j as m,lt as h,mt as g,tt as _,x as v,z as ee,zt as y}from"./index-BDCLlQ9q.js";var b=`## 梳子不能穿过的地方
 
 给三根带子各夹住一个上端，让它们从左至右排开。左手把第一根从第二根上方送过去，右手再让现在挨在一起的另一对交换。到达底下，三个下端仍然排成一行。若用一把只容三根带子通过的小梳子自上往下梳，它会在交换处受阻。
 
