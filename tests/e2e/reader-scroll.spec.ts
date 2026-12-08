@@ -235,7 +235,7 @@ test('returns focus when the 390px directory closes and keeps wide formulas insi
   await expect(reader.locator('.node-detail')).toBeFocused();
   await expect(page.getByRole('searchbox', { name: '搜索知识条目' })).toBeHidden();
 
-  const formula = reader.locator('.node-detail > .math-block').first();
+  const formula = reader.locator('.node-detail .statement-card + .math-block').first();
   await formula.scrollIntoViewIfNeeded();
   await expect.poll(() => formula.evaluate(node => node.scrollWidth - node.clientWidth)).toBeGreaterThan(0);
   await moveOverVisibleContent(page, formula);

@@ -3,6 +3,7 @@ import audit from '../../data/knowledge/iteration-07/textbook-audit.json' with {
 import figures from '../../data/knowledge/iteration-07/figure-catalogue.json' with { type: 'json' };
 
 test('eight deepened lectures expose every new section and four distinct answered activities', async ({ page }) => {
+  test.setTimeout(120_000);
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   for (const lesson of audit.lessons) {

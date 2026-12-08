@@ -38,7 +38,8 @@ function runChecker(binary: string, bytes: Buffer, theorem: string, signal: Abor
     const child = spawn(binary, [], { shell: false, windowsHide: true, stdio: ['pipe', 'pipe', 'ignore'] });
     let output = '';
     const stop = () => { child.kill(); resolveResult(failure); };
-    const timeout = setTimeout(stop, theorem === foxCertificateTheorem ? 15_000 : 5000);
+    // Full-size smoothing, Fox and RIII checks can run for several seconds.
+    const timeout = setTimeout(stop, theorem === r2Theorem ? 5_000 : 15_000);
     signal.addEventListener('abort', stop, { once: true });
     if (signal.aborted) stop();
     child.stdout.setEncoding('utf8');

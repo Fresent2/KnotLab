@@ -26,7 +26,7 @@ export function SmoothingReceipt({ braid, diagram, state, onLearn }: { braid: Br
     try {
       const response = await fetch(`${import.meta.env.BASE_URL}api/verify-smoothing`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(claim),
-        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(8000)]),
+        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(20_000)]),
       });
       const reply = await response.json();
       if (controller.signal.aborted) return;

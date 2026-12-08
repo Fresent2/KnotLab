@@ -26,7 +26,7 @@ export function useR3Verification(certificate: R3Certificate | undefined) {
     try {
       const response = await fetch(`${import.meta.env.BASE_URL}api/verify-r3`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(certificate),
-        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10_000)]),
+        signal: AbortSignal.any([controller.signal, AbortSignal.timeout(20_000)]),
       });
       const reply = await response.json();
       if (controller.signal.aborted || request !== sequence.current) return;
