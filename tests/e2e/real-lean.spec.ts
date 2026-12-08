@@ -4,8 +4,8 @@ import { resolve } from 'node:path';
 import { expect, test } from '@playwright/test';
 import type { R2Certificate } from '../../packages/certificate-engine/r2';
 import type { SmoothingClaim } from '../../packages/certificate-engine/smoothing';
+import { checkerBinary } from './support';
 
-const binary = new URL(`../../formalization/.lake/build/bin/${process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck'}`, import.meta.url);
 const r2Cases = JSON.parse(readFileSync(new URL('../fixtures/r2-cases.json', import.meta.url), 'utf8')) as {
   name: string; accepted: boolean; certificate: R2Certificate;
 }[];
@@ -15,7 +15,7 @@ const smoothingCases = JSON.parse(readFileSync(new URL('../fixtures/smoothing-ca
 const evidenceDirectory = resolve(process.env.KNOTLAB_EVIDENCE_DIR ?? 'evidence/iteration-05/real-lean');
 
 test.describe('actual local Lean bridge', () => {
-  test.skip(!existsSync(binary), 'Run npm run formal:prepare and npm run formal:verify to build the real knotcheck executable.');
+  test.skip(!existsSync(checkerBinary), 'Run npm run formal:prepare and npm run formal:verify to build the real knotcheck executable.');
   test.beforeEach(() => {
     mkdirSync(evidenceDirectory, { recursive: true });
     test.info().annotations.push({ type: 'scope', description: 'Actual HTTP service and compiled knotcheck; no route or response mocks.' });
@@ -58,7 +58,7 @@ test.describe('actual local Lean bridge', () => {
     const report = {
       verifiedAt: new Date().toISOString(), backend: 'actual Vite Lean bridge → compiled knotcheck',
       mocked: false, productionPreview: process.env.KNOTLAB_E2E_PREVIEW === '1',
-      executableSha256: createHash('sha256').update(readFileSync(binary)).digest('hex'),
+      executableSha256: createHash('sha256').update(readFileSync(checkerBinary)).digest('hex'),
       accepted: receipts.filter(row => row.acceptedExpected).length,
       rejected: receipts.filter(row => !row.acceptedExpected).length,
       receipts,

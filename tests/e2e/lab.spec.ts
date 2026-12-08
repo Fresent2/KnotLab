@@ -1,10 +1,9 @@
-import { loadPreset, openInspector } from './support';
+import { checkerBinary, loadPreset, openInspector } from './support';
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import type { R2Certificate } from '../../packages/certificate-engine/r2';
 
-const binary = new URL(`../../formalization/.lake/build/bin/${process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck'}`, import.meta.url);
 const trefoilJones = 't+t^{3}-t^{4}';
 
 test('rotates actual Three.js geometry, selects a numerical crossing and inspects state contributions', async ({ page }, info) => {
@@ -281,7 +280,7 @@ test('drags the actual RII window, verifies its certificate in place and replays
   expect(changedCurve).not.toBe(originalCurve);
   const receipt = page.getByRole('region', { name: '当前 RII 证书' });
   await receipt.getByRole('button', { name: '用 Lean 核验当前证书' }).click();
-  await expect(receipt.getByRole('status')).toHaveText(existsSync(binary) ? 'Lean 已验证当前证书' : 'Lean 验证器不可用');
+  await expect(receipt.getByRole('status')).toHaveText(existsSync(checkerBinary) ? 'Lean 已验证当前证书' : 'Lean 验证器不可用');
 
   await page.getByRole('button', { name: '撤销', exact: true }).click();
   await expect(planar.getByRole('button', { name: '交叉点 C2，正交叉' })).toHaveAttribute('aria-pressed', 'true');
@@ -383,7 +382,7 @@ test('applies, undoes and redoes RII, exports the certificate and navigates to a
   await expect(inverse).toHaveCount(1);
   expect(await inverse.textContent()).toEqual(await through.textContent());
   await expect(page.getByText('窗外分解与整图态求和分别一致。')).toBeVisible();
-  if (existsSync(binary)) {
+  if (existsSync(checkerBinary)) {
     await page.getByRole('button', { name: '用 Lean 核验当前证书' }).click();
     await expect(page.getByText('Lean 已验证当前证书', { exact: true })).toBeVisible();
     await expect(page.getByText('当前 2 股证书已通过 Lean 检查，满足环带闭包定理的条件。')).toBeVisible();
@@ -430,7 +429,7 @@ test('handles valid and invalid import, a corrupted certificate and a degenerate
   await file.setInputFiles({ name: 'wider.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(wider.certificate)) });
   const annularVerdict = page.getByText('当前 3 股证书已通过 Lean 检查，满足环带闭包定理的条件。');
   await expect(annularVerdict).toHaveCount(0);
-  if (existsSync(binary)) {
+  if (existsSync(checkerBinary)) {
     await page.getByRole('button', { name: '用 Lean 核验当前证书' }).click();
     await expect(page.getByText('Lean 已验证当前证书', { exact: true })).toBeVisible();
     await expect(annularVerdict).toBeVisible();
@@ -456,7 +455,7 @@ test('handles valid and invalid import, a corrupted certificate and a degenerate
     move: { kind: 'r2.insert', offset: 0, generator: 1, boundary: { inner: 1, outer: 2, orientation: 'forward' } } };
   await file.setInputFiles({ name: 'tampered.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(malformed)) });
   await expect(page.getByText('组合算法验证失败', { exact: true })).toBeVisible();
-  if (existsSync(binary)) {
+  if (existsSync(checkerBinary)) {
     await page.getByRole('button', { name: '用 Lean 核验当前证书' }).click();
     await expect(page.getByText('Lean 验证失败', { exact: true })).toBeVisible();
     await expect(annularVerdict).toHaveCount(0);

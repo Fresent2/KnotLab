@@ -4,8 +4,8 @@ import { resolve } from 'node:path';
 import { foxCertificateTheorem, type DrawingFoxCertificate } from '../../packages/certificate-engine/fox';
 import { spatialInputKey } from '../../packages/geometry-engine/spatial';
 import { closeSpatialPanel, drawSpatialUnknot, savedSpatial, spatialStudio } from './spatial-support';
+import { checkerBinary } from './support';
 
-const binary = new URL(`../../formalization/.lake/build/bin/${process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck'}`, import.meta.url);
 const evidenceDirectory = resolve(process.env.KNOTLAB_SPATIAL_FOX_EVIDENCE_DIR ?? 'evidence/iteration-06/fox');
 async function submitCurrent(page: Page) {
   const studio = spatialStudio(page);
@@ -19,7 +19,7 @@ async function submitCurrent(page: Page) {
 }
 
 test.describe('actual Lean certificates reached from xyz spatial curves', () => {
-  test.skip(!existsSync(binary), 'Real fixed-toolchain knotcheck is absent. A skip does not count as actual acceptance.');
+  test.skip(!existsSync(checkerBinary), 'Real fixed-toolchain knotcheck is absent. A skip does not count as actual acceptance.');
   test.beforeEach(() => {
     mkdirSync(evidenceDirectory, { recursive: true });
     test.info().annotations.push({ type: 'scope', description: 'Actual compiled Lean checker via local HTTP bridge. No intercepted or fabricated acceptance. Geometry remains numerical.' });

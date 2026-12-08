@@ -3,8 +3,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
 import { r3InputKey, r3Theorem, type R3Certificate } from '../../packages/certificate-engine/r3';
+import { checkerBinary } from './support';
 
-const binary = new URL('../../formalization/.lake/build/bin/knotcheck', import.meta.url);
 const fixtures = JSON.parse(readFileSync(new URL('../fixtures/r3-cases.json', import.meta.url), 'utf8')) as {
   name: string; accepted: boolean; certificate: R3Certificate;
 }[];
@@ -21,7 +21,7 @@ async function enter(page: Page) {
 }
 
 test.describe('actual current-input three-strand RIII', () => {
-  test.skip(!existsSync(binary), 'Build the pinned actual Lean knotcheck; no simulated acceptance is allowed.');
+  test.skip(!existsSync(checkerBinary), 'Build the pinned actual Lean knotcheck; no simulated acceptance is allowed.');
 
   test('HTTP checks all six strict heights and native mathematical counterexamples', async ({ request }, info) => {
     const receipts = [];
@@ -45,7 +45,7 @@ test.describe('actual current-input three-strand RIII', () => {
     expect(await rebound.json()).toMatchObject({ status: 'accepted', inputKey: changed.inputKey });
     mkdirSync(evidence, { recursive: true });
     const report = { verifiedAt: new Date().toISOString(), mocked: false, productionPreview: process.env.KNOTLAB_E2E_PREVIEW === '1',
-      executableSha256: createHash('sha256').update(readFileSync(binary)).digest('hex'), receipts };
+      executableSha256: createHash('sha256').update(readFileSync(checkerBinary)).digest('hex'), receipts };
     const body = JSON.stringify(report, null, 2) + '\n';
     writeFileSync(resolve(evidence, 'r3-http-receipts.json'), body);
     await info.attach('actual RIII HTTP and native checker receipts', { body, contentType: 'application/json' });

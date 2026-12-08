@@ -5,8 +5,8 @@ import { expect, test, type Page } from '@playwright/test';
 import { foxCertificateTheorem, type DrawingFoxCertificate } from '../../packages/certificate-engine/fox';
 import type { FoxCertificateCase } from '../fixtures/fox-cases';
 import { drawByMouse, drawTrefoilByMouse, drawingAnnotation, drawingPanel, drawingStudio } from './drawing-support';
+import { checkerBinary } from './support';
 
-const binary = new URL(`../../formalization/.lake/build/bin/${process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck'}`, import.meta.url);
 const fixtures = JSON.parse(readFileSync(new URL('../fixtures/fox-cases.json', import.meta.url), 'utf8')) as FoxCertificateCase[];
 const evidenceDirectory = resolve(process.env.KNOTLAB_FOX_EVIDENCE_DIR ?? 'evidence/iteration-05/fox');
 const certificatePanel = (page: Page) => page.getByRole('region', { name: '当前绘图 Fox 计算证书', exact: true });
@@ -26,7 +26,7 @@ async function submitCurrent(page: Page) {
 }
 
 test.describe('actual compiled Lean Fox certificates', () => {
-  test.skip(!existsSync(binary), 'Real knotcheck is absent: run the fixed Lean build. A skip is not an acceptance test.');
+  test.skip(!existsSync(checkerBinary), 'Real knotcheck is absent: run the fixed Lean build. A skip is not an acceptance test.');
   test.beforeEach(() => {
     mkdirSync(evidenceDirectory, { recursive: true });
     test.info().annotations.push({ type: 'scope', description: 'Actual Vite HTTP bridge and compiled Lean checker. No route interception or fake acceptance.' });
@@ -56,7 +56,7 @@ test.describe('actual compiled Lean Fox certificates', () => {
     }
     const report = { verifiedAt: new Date().toISOString(), backend: 'actual Vite bridge with numerical preflight → compiled knotcheck',
       mocked: false, productionPreview: process.env.KNOTLAB_E2E_PREVIEW === '1',
-      executableSha256: createHash('sha256').update(readFileSync(binary)).digest('hex'),
+      executableSha256: createHash('sha256').update(readFileSync(checkerBinary)).digest('hex'),
       accepted: fixtures.filter(row => row.accepted).length, rejected: fixtures.filter(row => !row.accepted).length,
       leanRejected, transportRejected, receipts };
     const body = JSON.stringify(report, null, 2) + '\n';

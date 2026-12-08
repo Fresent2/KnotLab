@@ -1,4 +1,4 @@
-import { loadPreset, openKnowledgeDirectory } from './support';
+import { checkerBinary, loadPreset, openKnowledgeDirectory } from './support';
 import { expect, test, type Page } from '@playwright/test';
 import { existsSync } from 'node:fs';
 import chaptersData from '../../data/knowledge/curriculum.json' with { type: 'json' };
@@ -282,11 +282,10 @@ test('highlights a real loop and binds the Lean receipt to one exact bracket sta
 
   const receipt = work(page).getByRole('region', { name: '当前平滑态 Lean 核验' });
   const trigger = receipt.getByRole('button', { name: '用 Lean 核验本态' });
-  const binary = new URL(`../../formalization/.lake/build/bin/${process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck'}`, import.meta.url);
   const first = page.waitForResponse(response => response.url().endsWith('/api/verify-smoothing'));
   await trigger.click();
   const reply = await first;
-  if (!existsSync(binary)) {
+  if (!existsSync(checkerBinary)) {
     await expect(receipt.getByRole('status')).toHaveText('本机 Lean 核验不可用');
     return;
   }

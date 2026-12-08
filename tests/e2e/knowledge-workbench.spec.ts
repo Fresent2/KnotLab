@@ -49,7 +49,7 @@ test('combines theorem search with filters, opens proof and uses, and deep-links
   const article = page.getByRole('article');
   await expect(article.getByRole('heading', { name: 'RII 的局部 Laurent 恒等式' })).toBeVisible();
   await article.getByRole('button', { name: 'BA · E 接 E', exact: true }).click();
-  await expect(article.getByRole('figure')).toContainText('独立圈留下 δE');
+  await expect(article.getByRole('figure', { name: '数学图解' })).toContainText('独立圈留下 δE');
   const proof = article.getByRole('region', { name: '详细证明' });
   await expect(proof.locator('li')).toHaveCount(3);
   await expect(article.getByRole('region', { name: '具体用途' })).toContainText('32 个状态');

@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { DrawingFoxCertificate } from '../../packages/certificate-engine/fox';
+import { checkerBinary } from './support';
 
 test('preserves an actual lemma chain but resets its origin across App pushState into another workbench proof', async ({ page }) => {
   const original = '#theorem/fox-certificate-soundness';
@@ -141,7 +142,7 @@ test('a real Lean rejection arriving after coefficient A to B to A cannot resurr
   const observation = JSON.stringify({
     mockedVerdicts: false, transportControl: 'Held one actual response.json result; ignored only that held request AbortSignal; response contents unchanged.',
     productionPreview: process.env.KNOTLAB_E2E_PREVIEW === '1', checkedAt: new Date().toISOString(),
-    checkerSha256: createHash('sha256').update(readFileSync('formalization/.lake/build/bin/knotcheck')).digest('hex'),
+    checkerSha256: createHash('sha256').update(readFileSync(checkerBinary)).digest('hex'),
     original, accepted, held, editSequence: [coefficientA, coefficientB.toString(), coefficientA], finalReply,
   }, null, 2) + '\n';
   mkdirSync('evidence/iteration-08/browser', { recursive: true });

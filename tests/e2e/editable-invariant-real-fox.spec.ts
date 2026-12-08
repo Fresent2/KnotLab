@@ -2,8 +2,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 import { foxCertificateTheorem, type DrawingFoxCertificate } from '../../packages/certificate-engine/fox';
 import { drawingStudio } from './drawing-support';
+import { checkerBinary } from './support';
 
-const binary = new URL('../../formalization/.lake/build/bin/knotcheck', import.meta.url);
 const routeApp = (page: Page) => page.getByTestId('invariant-routes');
 const status = (page: Page) => routeApp(page).getByTestId('drawing-fox-certificate-status');
 async function enterFox(page: Page) {
@@ -16,7 +16,7 @@ async function send(page: Page) { await drawingStudio(page).getByRole('button', 
 async function edit(page: Page) { await page.getByRole('region', { name: '同图推导输入来源', exact: true }).getByRole('button', { name: '返回编辑当前绘图', exact: true }).click(); }
 
 test.describe('Iteration09 current drawing → actual Lean Fox bridge', () => {
-  test.skip(!existsSync(binary), 'The real knotcheck binary is absent; this skip is not an acceptance result.');
+  test.skip(!existsSync(checkerBinary), 'The real knotcheck binary is absent; this skip is not an acceptance result.');
 
   test('accepts the current four-crossing drawing, rejects one changed matrix coefficient, and exposes the exact proof module', async ({ page }, info) => {
     await page.goto('/#draw?example=figure-eight'); await send(page);

@@ -1,5 +1,8 @@
 import type { Page } from '@playwright/test';
 
+const checkerName = process.platform === 'win32' ? 'knotcheck.exe' : 'knotcheck';
+export const checkerBinary = new URL(`../../formalization/.lake/build/bin/${checkerName}`, import.meta.url);
+
 /** Mobile deliberately starts with the knot visible and the library folded. */
 export async function loadPreset(page: Page, name: string) {
   const library = page.getByRole('navigation', { name: '标准纽结' });

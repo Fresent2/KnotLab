@@ -1,6 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { checkerBinary } from './support';
 
 test('follows Fox definitions and proof lemmas to actual Lean bodies and returns to the original proposition',async({page},info)=>{
   await page.goto('/#theorem/fox-certificate-soundness');
@@ -65,7 +66,7 @@ test('starts at the Fox proposition, accepts the real trefoil certificate then r
   expect(differences).toHaveLength(1);
   await expect(page.getByTestId('fox-tamper-status')).toHaveText('本机 Lean 已实际拒绝改动后的矩阵');
   const observation={mocked:false,productionPreview:process.env.KNOTLAB_E2E_PREVIEW==='1',checkedAt:new Date().toISOString(),
-    executableSha256:createHash('sha256').update(readFileSync('formalization/.lake/build/bin/knotcheck')).digest('hex'),
+    executableSha256:createHash('sha256').update(readFileSync(checkerBinary)).digest('hex'),
     original,accepted,altered,rejected,differences};
   const body=JSON.stringify(observation,null,2)+'\n';
   writeFileSync(info.outputPath('trefoil-accept-and-one-coefficient-reject.json'),body);
