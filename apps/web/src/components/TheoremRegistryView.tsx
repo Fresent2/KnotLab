@@ -7,9 +7,9 @@ import { courseHref, lessons } from '../../../../packages/knowledge-engine/curri
 import { LeanSource } from './LeanSource';
 import { ReadingText } from './ReadingText';
 import { MathText } from './MathText';
-import { SourceReferences } from './SourceReferences';
+import { Bibliography, CitationDocument, Cites } from './Bibliography';
 import { KnowledgeFigure } from './KnowledgeFigures';
-import { TextbookFigure, textbookFigures } from './TextbookFigure';
+import { figureReferences, TextbookFigure, textbookFigures } from './TextbookFigure';
 import teachingData from '../../../../data/knowledge/teaching.json';
 import { proofTraceFor } from '../../../../packages/knowledge-engine/proof-traces';
 import { ProofDefinitions, StepTraceDependencies, ProofContracts, ProofFurtherGaps } from './ProofTracePanels';
@@ -33,12 +33,13 @@ function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
   const trace = proofTraceFor(theorem.id);
   const classicFigure = theorem.nodeIds.map(id => ({id, figure:teachingFigures[id]?.figure})).find(item => item.figure);
   const figureIds = theorem.figureIds?.length ? theorem.figureIds : textbookFigures.filter(figure=>figure.theoremIds.some(id=>id===theorem.id)).map(figure=>figure.id);
+  const references = [...theorem.references, ...figureReferences(figureIds)];
   const navigateSection = (id: string) => {
     const heading = document.getElementById(id);
     heading?.scrollIntoView({behavior:'smooth',block:'start'});
     heading?.focus({preventScroll:true});
   };
-  return <article className={'proof-article'+(compare?' proof-compare':'')} onClick={event=>rememberProofLink(event,theorem.id)}>
+  return <CitationDocument references={references}><article className={'proof-article'+(compare?' proof-compare':'')} onClick={event=>rememberProofLink(event,theorem.id)}>
     <a className="proof-back" href="#proofs"><ArrowLeft size={16}/>全部定理与覆盖率</a>
     <header className="proof-title"><span className="proof-eyebrow">{theorem.domain} · {theorem.english}</span>
       <h1>{theorem.name}</h1>{trace&&<p className="proof-one-sentence" data-testid="proof-one-sentence"><ReadingText>{trace.summary}</ReadingText></p>}<ProofStatusBadge status={theorem.status}/>
@@ -55,7 +56,7 @@ function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
     </nav>
     {theorem.motivation&&<section className="proof-motivation"><h2>为什么需要这个结论</h2><p><ReadingText>{theorem.motivation}</ReadingText></p></section>}
     <section aria-labelledby="proof-statement"><h2 id="proof-statement" tabIndex={-1}>数学陈述</h2>
-      <p><ReadingText>{theorem.statement}</ReadingText></p>
+      <p><ReadingText>{theorem.statement}</ReadingText> <Cites references={theorem.references} /></p>
       {theorem.formula&&<div className="proof-formula"><MathText block>{theorem.formula}</MathText></div>}
       <h3>对象与假设</h3><ul>{theorem.hypotheses.map((h,i)=><li key={i}><ReadingText>{h}</ReadingText></li>)}</ul>
     </section>
@@ -113,15 +114,14 @@ function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
     </section>
     <ProofFurtherGaps theoremId={theorem.id}/>
     {theorem.obligations.length>0&&<section className="proof-obligations"><h2>尚未完成的证明义务</h2><ul>{theorem.obligations.map((g,i)=><li key={i}><ReadingText>{g}</ReadingText></li>)}</ul></section>}
-    <section><h2 id="proof-references" tabIndex={-1}>文献与课程位置</h2><SourceReferences references={theorem.references}/>
-      {theorem.legacySources?.length?<details className="proof-legacy-sources"><summary>原知识节点保留的来源链接</summary>
-        <p className="proof-small">这些原始链接随历史节点保留；本轮结构化核读范围以其上方的来源记录为准，未列入的链接不冒充重新核读。</p>
-        <ul>{theorem.legacySources.map(url=><li key={url}><a href={url} target="_blank" rel="noreferrer">{url}</a></li>)}</ul>
-      </details>:theorem.references.length===0&&<p>本条采用项目的明确正式模型；一手依据为上方对应模块、实际类型和审计记录。未另附声称证明本实现命题的外部教材引用。</p>}
+    <section><h2>关联课程</h2>
       {theorem.lessonIds.length>0&&<div className="proof-links">{theorem.lessonIds.map(id=><a key={id} href={courseHref(id)}>{lessonTitle(id)}</a>)}</div>}
       <p className="proof-small">唯一 ID：<code>{theorem.id}</code>。课程中的重复引用归并到本记录，不重复计数。</p>
     </section>
-  </article>;
+    {references.length || theorem.legacySources?.length
+      ? <Bibliography headingId="proof-references" legacyUrls={theorem.legacySources}/>
+      : <section><h2 id="proof-references" tabIndex={-1}>参考文献</h2><p>本条的直接依据见上方正式模块、实际类型与审计记录。</p></section>}
+  </article></CitationDocument>;
 }
 export function TheoremRegistryView({ theoremId }: {theoremId?: string}) {
   const [query,setQuery]=useState('');const [status,setStatus]=useState('');const scroll=useRef<HTMLDivElement>(null);

@@ -32,11 +32,9 @@ test('reads the completed cofactor argument, its actual formal gap and the old c
   await expect(proof.locator('.proof-step')).toHaveCount(14);
 
   await proof.getByRole('navigation', { name: '定理页内导航' }).getByRole('button', { name: '文献来源', exact: true }).click();
-  // The enriched course contributes another citation to the same work. Identify
-  // the original theorem's exact locator, rather than assuming one use per title.
-  const primary = proof.locator('.source-reference')
-    .filter({ has: page.locator('summary', { hasText: 'Free Differential Calculus. II.' }) })
-    .filter({ has: page.locator('summary', { hasText: 'pp.199–202' }) });
+  // All uses of Fox's paper now share a single numbered bibliography entry.
+  const primary = proof.locator('.bibliography-entry')
+    .filter({ has: page.locator('summary', { hasText: 'Free Differential Calculus. II.' }) });
   await expect(primary).toHaveCount(1);
   await primary.locator('summary').click();
   await expect(primary).toContainText('pp.199–202');
@@ -66,8 +64,9 @@ test('reads the four deepened lessons and exact new diagrams, primary locators a
     const section = article.locator('[data-lecture-section="' + sectionId + '"]');
     await section.scrollIntoViewIfNeeded();
     await expect(section).toBeVisible();
-    const primary = section.locator('.source-reference').first();
-    await primary.locator('summary').click();
+    const citation = section.getByRole('button', { name: /^参考文献 / }).first();
+    await citation.click();
+    const primary = article.locator('.bibliography-entry[open]').filter({ has: page.locator('.citation-return') });
     await expect(primary.getByRole('link', { name: /打开原文/ })).toHaveAttribute('href', /^https:\/\//);
     await expect(primary).toContainText('已核读所列段落');
     const exercises = article.locator('.course-exercise').filter({ hasText: 'Iteration09 · ' });

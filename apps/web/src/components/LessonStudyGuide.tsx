@@ -15,7 +15,7 @@ export function LessonStudyGuide({ lesson, onLesson }: { lesson: CourseLesson; o
   const selected = study.depths.find(item => item.id === depth) ?? study.depths[0];
   return <section className="lesson-study-guide" aria-label="本课学习路径与三种深度">
     <nav className="lesson-path-links"><a href="#academy">七单元学习路线</a><span>阶段 {study.stageNumber}</span><a href="#proofs">全库证明</a></nav>
-    <p><strong>本课要解决：</strong><ReadingText>{study.question}</ReadingText></p>
+    {study.question !== lesson.question && <p><ReadingText>{study.question}</ReadingText></p>}
     <div className="lesson-depth-tabs" role="group" aria-label="选择学习深度">{study.depths.map(item => <button key={item.id} aria-pressed={depth === item.id} onClick={() => setDepth(item.id)}>{item.title}</button>)}</div>
     <p className="lesson-depth-goal"><ReadingText>{selected.goal}</ReadingText></p>
     <div className="lesson-study-actions"><button className="text-button" onClick={event => {

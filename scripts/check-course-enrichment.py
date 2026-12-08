@@ -13,17 +13,17 @@ parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--overlay-only',action='store_true',help='Check draft additions before central source/figure merging or course application.')
 parser.add_argument('--output',type=Path,default=ROOT/'evidence/iteration-10/curriculum/check.json')
 args=parser.parse_args()
-read=lambda p:json.loads((ROOT/p).read_text())
+read=lambda p:json.loads((ROOT/p).read_text(encoding='utf8'))
 data=read('data/knowledge/iteration-10/course-enrichment.json')
 baseline_path=ROOT/data['baseline']['path']
 assert hashlib.sha256(baseline_path.read_bytes()).hexdigest()==data['baseline']['sha256']
-baseline=json.loads(baseline_path.read_text()); original={l['id']:l for c in baseline for l in c['lessons']}
+baseline=json.loads(baseline_path.read_text(encoding='utf8')); original={l['id']:l for c in baseline for l in c['lessons']}
 current=read('data/knowledge/curriculum.json');actual={l['id']:l for c in current for l in c['lessons']}
 sources={s['id'] for s in read('data/knowledge/sources.json')}
 figures={f['id'] for f in read('data/knowledge/textbook-figures.json')['figures']}
 theorems={x['id'] for x in read('data/knowledge/theorems.json')['records']}
 history_path=ROOT/'data/knowledge/iteration-10/knot-history.json'
-history=json.loads(history_path.read_text()) if history_path.exists() else None
+history=json.loads(history_path.read_text(encoding='utf8')) if history_path.exists() else None
 history_ids={m['id'] for m in history.get('milestones',[])} if history else set()
 checks=[]
 def check(label,condition,detail=None):
@@ -33,6 +33,7 @@ check('all 8 chapters and 38 lesson IDs/order remain',[ (c['id'],[l['id'] for l 
 check('immutable snapshot counts',(len(baseline),len(original),sum(len(l['sections']) for l in original.values()),sum(len(l['exercises']) for l in original.values()))==(8,38,410,191))
 overlay={x['lessonId']:x for x in data['lessons']}
 check('exactly eight distinct existing lessons',len(overlay)==len(data['lessons'])==8 and set(overlay)<=set(original))
+jones={x['lessonId']:x for x in read('data/knowledge/jones-course.json')['lessons']}
 new_sections=[];new_questions=[]
 for id,old in original.items():
  cur=actual[id]
@@ -41,7 +42,8 @@ for id,old in original.items():
  check('full inherited exercise objects and order '+id,cur['exercises'][:len(old['exercises'])]==old['exercises'])
  if not args.overlay_only:
   added=overlay.get(id,{'sections':[],'exercises':[]})
-  check('exact declared additions '+id,cur['sections']==old['sections']+added['sections'] and cur['exercises']==old['exercises']+added['exercises'])
+  extra=jones.get(id,{'sections':[],'exercises':[]})
+  check('exact declared additions '+id,cur['sections']==old['sections']+added['sections']+extra['sections'] and cur['exercises']==old['exercises']+added['exercises']+extra['exercises'])
 for id,add in overlay.items():
  check('three substantive sections and two answered tasks '+id,len(add['sections'])==3 and len(add['exercises'])==2)
  check('motivation and historical links '+id,len(add['motivation'])>=30 and bool(add['historyMilestones']))
@@ -75,12 +77,18 @@ def strings(obj):
   for x in obj:strings(x)
  elif isinstance(obj,dict):
   for x in obj.values():strings(x)
-strings(data['lessons'])
+for additions in (data['lessons'], list(jones.values())):
+ strings(additions)
+for id,add in jones.items():
+ check('Jones section IDs and linked milestones '+id, id in original and all(s['id'].startswith('jones-reading-') for s in add['sections']) and set(add['historyMilestones']) <= history_ids)
+ if not args.overlay_only:
+  check('Jones sections cite registered works '+id, all(s.get('references') and all(r['sourceId'] in sources for r in s['references']) for s in add['sections']))
 check('no accidental control characters',all(not any(ord(c)<32 and c not in '\n\t' for c in s) for s in new_strings))
 check('balanced inline math delimiters',all(s.count('$')%2==0 for s in new_strings))
 result={'recordedUtc':datetime.now(timezone.utc).isoformat(),'mode':'overlay-only' if args.overlay_only else 'applied-course',
  'baselineSha256':data['baseline']['sha256'],'overlaySha256':hashlib.sha256((ROOT/'data/knowledge/iteration-10/course-enrichment.json').read_bytes()).hexdigest(),
- 'counts':{'chapters':8,'lessons':38,'inheritedSections':410,'inheritedExercises':191,'inheritedWorkedExamples':38,'enrichedLessons':8,'addedSections':24,'addedExercises':16,'expectedSections':434,'expectedExercises':207},
+ 'jonesOverlaySha256':hashlib.sha256((ROOT/'data/knowledge/jones-course.json').read_bytes()).hexdigest(),
+ 'counts':{'chapters':8,'lessons':38,'inheritedSections':410,'inheritedExercises':191,'inheritedWorkedExamples':38,'enrichedLessons':len(set(overlay) | set(jones)),'addedSections':sum(len(add['sections']) for add in [*overlay.values(),*jones.values()]),'addedExercises':sum(len(add['exercises']) for add in [*overlay.values(),*jones.values()]),'expectedSections':sum(len(l['sections']) for l in actual.values()),'expectedExercises':sum(len(l['exercises']) for l in actual.values())},
  'checks':checks,'passed':True,'scope':'Exact inherited-object preservation, actual references/targets after merge, and specific finite hand calculations. Not a proof of all Chinese claims or human learning effectiveness.','humanParticipants':0}
 args.output.parent.mkdir(parents=True,exist_ok=True);args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'passed':True,'mode':result['mode'],'checks':len(checks),'counts':result['counts'],'output':str(args.output)},ensure_ascii=False))

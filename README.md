@@ -4,13 +4,19 @@
 
 [打开 KnotLab 实验室](https://fresent2.github.io/KnotLab/) · [进入课程学院](https://fresent2.github.io/KnotLab/#academy) · [提交试用反馈](https://github.com/Fresent2/KnotLab/issues/new)
 
-第一次试用可以打开三叶结示例，点击「计算 Jones 与 Alexander」，再切换到 Alexander 查看结果。反馈时请附上页面链接、所用设备，以及哪一步让你停了下来。[打开三叶结示例](https://fresent2.github.io/KnotLab/#draw?example=trefoil)
+在 [Jones 三图实验](https://fresent2.github.io/KnotLab/#course/jones-variable) 选择「单个卷曲」，先猜定向平滑有几个分支，再核对三个多项式。也可以从 [不变量发展史](https://fresent2.github.io/KnotLab/#history/history-homfly-1985) 进入原作，或在 [Jones 不变性定理](https://fresent2.github.io/KnotLab/#theorem/jones-topological-invariance) 按引用编号查出处。欢迎在反馈中附上页面链接、设备和让你停下来的那一步。
 
 在线版可直接绘图、计算和阅读证明。实时 Lean 核验需要在本机运行。[本机启动说明](START-HERE.md)
 
 Iteration10 在完整09源码上优化课程与结理论历史。先读 [START-HERE](START-HERE.md) 获取准确启动入口、全部规模、工程预算和证明范围。开发者首先阅读 [AGENTS](AGENTS.md)、[ARCHITECTURE](ARCHITECTURE.md)、[conventions](conventions.md)、[FORMALIZATION_STATUS](FORMALIZATION_STATUS.md)。
 
-## 本轮新增
+## Jones 课程与阅读版式
+
+- 四门课程增加五节正文和四道练习，涵盖闭辫的迹、卷曲归一化、Jones 三图关系、变量约定和分次欧拉示性数。
+- 课程的提问、提示和解答在宽屏作为页边批注显示，手机上可从篇首直接跳到批注。课程、历史和定理的完整题录集中在文末，展开编号可查原文位置并返回引用处。
+- 历史目录共 16 站。新增 HOMFLY（1985）、Witten（1989）和 Khovanov（1999 年预印本、2000 年期刊版），并关联相应课程与原文。
+
+## Iteration 10 初版内容
 
 - 独立历史阅读页 `#history`，13个问题节点跨4阶段，每站包含年份/原文位置、贡献、边界、课程/知识/证明链接及带提示和答案的学习任务。
 - 8门旧课各增3段2题，完整保留原410节与191题。新增课程段落、动机和历史关联集中在 `data/knowledge/iteration-10/course-enrichment.json`。

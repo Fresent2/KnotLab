@@ -18,27 +18,32 @@ const byId = new Map(expected.flatMap(chapter => chapter.lessons).map(lesson => 
 const seenLessons = new Set();
 const seenSections = new Set(expected.flatMap(chapter => chapter.lessons).flatMap(lesson => lesson.sections ?? []).map(section => section.id));
 let sections = 0, exercises = 0;
-for (const addition of data.lessons) {
-  assert.ok(byId.has(addition.lessonId), 'Course enrichment must use an existing lesson ID.');
-  assert.ok(!seenLessons.has(addition.lessonId), 'Repeated enrichment lesson.');
-  seenLessons.add(addition.lessonId);
-  const lesson = byId.get(addition.lessonId);
-  assert.ok(typeof addition.motivation === 'string' && addition.motivation.trim());
-  assert.ok(Array.isArray(addition.historyMilestones) && addition.historyMilestones.length > 0);
-  for (const section of addition.sections) {
-    assert.match(section.id, /^iteration10-[a-z0-9-]+$/);
-    assert.ok(!seenSections.has(section.id), 'Existing or duplicated section ID.');
-    seenSections.add(section.id);
-    lesson.sections.push(structuredClone(section));
-    sections++;
-  }
-  const originalQuestions = new Set(lesson.exercises.map(exercise => exercise.question));
-  for (const exercise of addition.exercises) {
-    assert.ok(!originalQuestions.has(exercise.question), 'A new activity repeats an existing question.');
-    for (const field of ['question', 'hint', 'answer']) assert.ok(typeof exercise[field] === 'string' && exercise[field].trim());
-    originalQuestions.add(exercise.question);
-    lesson.exercises.push(structuredClone(exercise));
-    exercises++;
+const jones = JSON.parse(readFileSync(resolve(root, 'data/knowledge/jones-course.json'), 'utf8'));
+for (const [additions, prefix] of [[data.lessons, 'iteration10-'], [jones.lessons, 'jones-reading-']]) {
+  const inOverlay = new Set();
+  for (const addition of additions) {
+    assert.ok(byId.has(addition.lessonId), 'Course enrichment must use an existing lesson ID.');
+    assert.ok(!inOverlay.has(addition.lessonId), 'Repeated enrichment lesson.');
+    inOverlay.add(addition.lessonId);
+    seenLessons.add(addition.lessonId);
+    const lesson = byId.get(addition.lessonId);
+    assert.ok(typeof addition.motivation === 'string' && addition.motivation.trim());
+    assert.ok(Array.isArray(addition.historyMilestones) && addition.historyMilestones.length > 0);
+    for (const section of addition.sections) {
+      assert.ok(section.id.startsWith(prefix) && /^[a-z][a-z0-9-]+$/.test(section.id));
+      assert.ok(!seenSections.has(section.id), 'Existing or duplicated section ID.');
+      seenSections.add(section.id);
+      lesson.sections.push(structuredClone(section));
+      sections++;
+    }
+    const originalQuestions = new Set(lesson.exercises.map(exercise => exercise.question));
+    for (const exercise of addition.exercises) {
+      assert.ok(!originalQuestions.has(exercise.question), 'A new activity repeats an existing question.');
+      for (const field of ['question', 'hint', 'answer']) assert.ok(typeof exercise[field] === 'string' && exercise[field].trim());
+      originalQuestions.add(exercise.question);
+      lesson.exercises.push(structuredClone(exercise));
+      exercises++;
+    }
   }
 }
 

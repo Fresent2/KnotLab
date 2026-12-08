@@ -4,7 +4,7 @@ import relations from '../../../../data/knowledge/relations.json';
 import { curriculum } from '../../../../packages/knowledge-engine/curriculum';
 import { auditFor, formalLinks, knowledgeFor, knowledgeHref, type KnowledgeNode, type KnowledgeSection } from '../../../../packages/knowledge-engine/knowledge';
 import type { SourceReference } from '../../../../packages/knowledge-engine/sources';
-import { SourceReferences } from './SourceReferences';
+import { Cites } from './Bibliography';
 import { theoremForNode } from '../../../../packages/knowledge-engine/theorems';
 import { LeanDependencyGraph } from './ProofTracePanels';
 import { ReadingText } from './ReadingText';
@@ -70,7 +70,7 @@ export function LocalKnowledgeGraph({ node, onOpen }: { node: KnowledgeNode; onO
         {edge.description && <p><ReadingText>{edge.description}</ReadingText></p>}
         <p className="relation-provenance">{edge.provenance}</p>
         {edge.formal&&<p>{edge.dependencyKinds?.join('、')}：<a href={knowledgeHref(edge.declaration!)}>{edge.declaration}</a> → <a href={knowledgeHref(edge.targetDeclaration!)}>{edge.targetDeclaration}</a></p>}
-        <SourceReferences references={edge.references} compact />
+        <Cites references={edge.references} />
       </article>)}</div>
       {selected.length > 6 && <button className="text-button" onClick={() => setExpanded(value => !value)}>{expanded ? '收起更多关系' : `显示全部 ${selected.length} 条关系`}</button>}
     </> : <p className="muted">这个筛选下尚无局部关系；可以切回全部课程或全部关系。</p>}

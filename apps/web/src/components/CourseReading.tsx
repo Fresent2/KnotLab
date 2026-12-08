@@ -1,11 +1,11 @@
-import { BookOpen, CornerDownRight } from 'lucide-react';
+import { CornerDownRight } from 'lucide-react';
 import type { CourseLesson } from '../../../../packages/knowledge-engine/curriculum';
 import { knowledgeLabel, type KnowledgeSection } from '../../../../packages/knowledge-engine/knowledge';
 import { evidenceLabel } from '../../../../packages/knowledge-engine/sources';
 import { KnowledgeFigure } from './KnowledgeFigures';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
-import { SourceReferences } from './SourceReferences';
+import { Cites } from './Bibliography';
 import { ReadingDetails } from './ReadingDetails';
 
 /** Fixed hand-worked examples and current live calculations are deliberately labelled. */
@@ -24,13 +24,25 @@ export function CourseReading({ lesson, onExample, onNode }: {
         <CornerDownRight size={15} /> 在工作台载入本例</button>}
       {example.figure && <KnowledgeFigure node={lesson.node} figure={example.figure} />}
       <ol className="worked-steps">{example.steps.map((step, index) => <li key={index}>
-        <h4>{step.title}</h4><p><ReadingText>{step.text}</ReadingText></p>
+        <h4>{step.title}</h4><p><ReadingText>{step.text}</ReadingText> <Cites references={step.references} /></p>
         {step.formula && <MathText block>{step.formula}</MathText>}
         {step.basis && <button className="text-button" onClick={() => onNode(step.basis!, 'proof')}>依据 · {knowledgeLabel(step.basis)}</button>}
-        <SourceReferences references={step.references} compact />
       </li>)}</ol>
       <p className="example-conclusion"><strong>算到这里，你应能解释：</strong><ReadingText>{example.conclusion}</ReadingText></p>
     </section>}
+  </div>;
+}
+
+export function CourseMarginNotes({ lesson, answerOpen, onAnswer }: {
+  lesson: CourseLesson; answerOpen: boolean; onAnswer: () => void;
+}) {
+  return <aside className="course-margin-notes" aria-label="本节页边批注">
+    <h3 data-reader-heading tabIndex={-1}>页边批注</h3>
+    <section className="course-question"><h4>想一想</h4>
+      <p><ReadingText>{lesson.question}</ReadingText></p>
+      <button className="text-button" aria-expanded={answerOpen} onClick={onAnswer}>{answerOpen ? '收起解答' : '查看解答'}</button>
+      {answerOpen && <p className="course-answer"><ReadingText>{lesson.answer}</ReadingText></p>}
+    </section>
     {lesson.pitfall && <aside className="course-pitfall" aria-label="易错与边界"><h3>留意这个边界</h3><p><ReadingText>{lesson.pitfall}</ReadingText></p></aside>}
     {lesson.exercises?.length ? <section className="course-exercises" aria-label="本节练习与提示">
       <div className="reading-section-title"><span>自己试</span><h3>把这一步算明白</h3></div>
@@ -40,8 +52,5 @@ export function CourseReading({ lesson, onExample, onNode }: {
         <ReadingDetails disclosureKey={`exercise-answer:${lesson.id}:${index}`}><summary>核对答案与理由</summary><p><ReadingText>{exercise.answer}</ReadingText></p></ReadingDetails>
       </article>)}
     </section> : null}
-    {lesson.references?.length ? <section className="course-literature" aria-label="本节原文出处">
-      <h3><BookOpen size={17} /> 这一节读过哪些原文</h3><SourceReferences references={lesson.references} />
-    </section> : null}
-  </div>;
+  </aside>;
 }

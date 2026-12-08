@@ -8,6 +8,7 @@ export interface LiteratureSource {
   year: number | string | null;
   url: string;
   doi?: string;
+  publication?: string;
   readStatus: 'read' | 'metadata-only';
   locators: string[];
   supports: string[];
@@ -38,4 +39,24 @@ export const evidenceLabel = (scope?: EvidenceScope) => scope?.kind === 'literat
 
 export function uniqueReferences(references: SourceReference[]): SourceReference[] {
   return [...new Map(references.map(reference => [reference.sourceId + '\n' + reference.locator, reference])).values()];
+}
+
+export interface CitationUse extends SourceReference { url?: string; readScope?: string }
+export interface BibliographyEntry { number: number; source: LiteratureSource; uses: CitationUse[] }
+
+/** Number each work once, retaining distinct passages and reasons for citation. */
+export function buildBibliography(references: readonly CitationUse[]): Map<string, BibliographyEntry> {
+  const entries = new Map<string, BibliographyEntry>();
+  for (const ref of references) {
+    const source = sourceFor(ref.sourceId);
+    if (!source) throw new Error('未登记的文献 ' + ref.sourceId);
+    let entry = entries.get(source.id);
+    if (!entry) {
+      entry = { number: entries.size + 1, source, uses: [] };
+      entries.set(source.id, entry);
+    }
+    if (!entry.uses.some(use => use.locator === ref.locator && use.supports === ref.supports &&
+      use.url === ref.url && use.readScope === ref.readScope)) entry.uses.push(ref);
+  }
+  return entries;
 }

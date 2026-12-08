@@ -1,3 +1,4 @@
+import { sourceFor } from './sources';
 import data from '../../data/knowledge/iteration-10/knot-history.json';
 
 export type HistoryRelationKind = 'historical-motivation' | 'representation' | 'computation' | 'normalization' | 'theorem-application' | 'limitation';
@@ -43,6 +44,7 @@ export function readHistoryHref(hash: string): { id?: string; invalid?: string }
 export function findHistory(query: string, eraId = ''): HistoryMilestone[] {
   const words = query.trim().toLocaleLowerCase().split(/\s+/u).filter(Boolean);
   return historyMilestones.filter(item => (!eraId || item.eraId === eraId) && words.every(word =>
-    [item.id, item.year, item.yearLabel, item.title, item.question, item.contribution, ...item.explanation]
+    [item.id, item.year, item.yearLabel, item.title, item.question, item.contribution, ...item.explanation,
+      ...item.citations.map(c => { const work = sourceFor(c.sourceId); return work && [work.title, ...work.authors].join(' '); })]
       .join(' ').toLocaleLowerCase().includes(word)));
 }

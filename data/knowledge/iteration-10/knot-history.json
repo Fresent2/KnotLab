@@ -450,6 +450,46 @@
       "figureIds": []
     },
     {
+      "id": "history-homfly-1985",
+      "year": 1985,
+      "yearLabel": "1985",
+      "eraId": "polynomial-routes",
+      "title": "HOMFLY 把两种多项式放进同一个局部关系",
+      "question": "只改一个小圆盘里的交叉，怎样让同一条递推关系同时容纳 Alexander 和 Jones？",
+      "contribution": "Freyd 等人把正交叉、负交叉和定向平滑的系数保留为变量，再用单圆的取值确定归一化。",
+      "explanation": [
+        "在纸上盖住交叉周围的一小块。三张图在纸片外连得完全一样，揭开后才分别看见正交叉、负交叉和沿方向接通的两条弧。只有这个共同的外部固定下来，三项关系才有意义。",
+        "原文以三个齐次变量写主定理。齐次次数为零，所以只有两个独立的变量比。第 240 页 Remark (2) 给出两组代入，分别得到 Alexander–Conway 与 Jones。每次代入都压缩信息，已特化的一个多项式通常不足以反推出原二变量式。"
+      ],
+      "boundary": "原文与本课各自规定正负交叉和变量方向。比较两个版本的公式时，须先对齐局部图、单圆值和变量。",
+      "citations": [
+        {
+          "sourceId": "freyd-yetter-homfly-1985",
+          "locator": "pp. 239–240，Fig. 1、Main Theorem、Remarks (1)–(3)",
+          "supports": "有向三图关系、单圆取值以及 Alexander–Conway 与 Jones 两种特化。",
+          "url": "https://www.math.ucdavis.edu/~egorskiy/MAT280-s18/HOMFLY.pdf",
+          "readScope": "核读了原刊首页的局部图和第 240 页的主定理与特化公式。"
+        }
+      ],
+      "lessonIds": [
+        "jones-variable",
+        "invariant-test"
+      ],
+      "nodeIds": [
+        "jones",
+        "alexander"
+      ],
+      "theoremIds": [],
+      "activity": {
+        "question": "把三张图中的平滑换成另一种接线，还能沿用原关系吗？",
+        "hint": "沿着进入圆盘的一条有向弧走到出口。",
+        "answer": "原关系指定与方向相容的平滑。改接法会换掉第三个链环，也就换掉了等式中的对象。",
+        "experimentEntry": "#course/jones-variable",
+        "experimentLabel": "计算三张局部替换图"
+      },
+      "figureIds": []
+    },
+    {
       "id": "history-bracket-1987",
       "year": 1987,
       "yearLabel": "1987 正式发表",
@@ -595,6 +635,46 @@
       "figureIds": []
     },
     {
+      "id": "history-witten-1989",
+      "year": 1989,
+      "yearLabel": "1989",
+      "eraId": "polynomial-routes",
+      "title": "Witten 从三维空间读出 Jones 值",
+      "question": "同一个由平面交叉算出的量，能否直接从链环所在的三维空间理解？",
+      "contribution": "Witten 在 Chern–Simons 理论中沿链环放置 Wilson 环。选取群、表示和能级后，三维理论给出链环量。",
+      "explanation": [
+        "把一条曲线加厚成窄带，带边就是原曲线沿法向的小推移。多扭一圈可以改变自链接数，这解释了原文为什么要指定标架。",
+        "在三维球面中固定闭合路径，切出包含局部交叉的小球。外部决定相同的边界数据，球内三种替换对应的态满足线性关系。取 SU(2) 的基本表示并对齐规范，便能在相应单位根处读到 Jones 的值。"
+      ],
+      "boundary": "固定能级选定一个单位根。在一个点求得的数值只记录多项式在该点的取值。",
+      "citations": [
+        {
+          "sourceId": "witten-chern-simons-1989",
+          "locator": "pp. 351–353、363–364；§4.1，式 (4.21)–(4.22)",
+          "supports": "三维理论中的 Wilson 环、标架依赖与单位根处的链环关系。",
+          "url": "https://www.math.ucdavis.edu/~egorskiy/MAT280-s18/Jones.pdf",
+          "readScope": "核读摘要与开头、标架的定义，以及 §4.1 推出局部关系的段落。"
+        }
+      ],
+      "lessonIds": [
+        "invariant-test",
+        "jones-normalize"
+      ],
+      "nodeIds": [
+        "jones",
+        "writhe"
+      ],
+      "theoremIds": [],
+      "activity": {
+        "question": "若两个 Laurent 多项式在同一单位根取值相同，可以推出所有系数都相同吗？",
+        "hint": "在 q 的 k 次方等于 1 的地方，比较两个相差 q 的 k 次方减 1 的式子。",
+        "answer": "一个取值无法逐项确定系数。任意两个相差单位根消去因子的多项式，都能给出同样的这一次读数。",
+        "experimentEntry": "#course/invariant-test",
+        "experimentLabel": "比较形式多项式和一次取值"
+      },
+      "figureIds": []
+    },
+    {
       "id": "history-kauffman-existence-1990",
       "year": 1990,
       "yearLabel": "1990：An Invariant of Regular Isotopy",
@@ -636,6 +716,46 @@
         "answer": "没有。固定例只检查有限输入；还需要合法递归及下降度量、各选择给相同结果、四图与卷曲/分离圈规则相容，以及相应不变性。要把输出认作唯一的经典 F，还需满足同一对象与约定下的存在唯一性定理。",
         "experimentEntry": "#theorem/kauffman-ri-normalization",
         "experimentLabel": "核对项目实际 Lean 范围"
+      },
+      "figureIds": []
+    },
+    {
+      "id": "history-khovanov-2000",
+      "year": 2000,
+      "yearLabel": "1999 预印本 · 2000 刊出",
+      "eraId": "comparison-limits",
+      "title": "Khovanov 把平滑态组织成双分次同调",
+      "question": "两个状态的贡献相消以后，还能留下什么可以比较的信息？",
+      "contribution": "Khovanov 在平滑态之间加入映射，组成链复形。其双分次上同调保留同调次数和内部次数。",
+      "explanation": [
+        "每个交叉提供两种平滑，所有选择排成一个立方体。一个顶点变动一个选择就沿一条边前进，圆的合并或分裂给出边上的映射。与只给顶点加权求和相比，这一步增加了可计算同调的结构。",
+        "固定内部次数 j，对不同同调次数的有理维数交错求和，就得到该次幂的系数。若相邻两行各有一个维度，它们对这个系数的贡献相消。分别保留两行的维数，才能看到求和丢失了什么。"
+      ],
+      "boundary": "命题 27 给出带单圈因子的规范。与本课单圈值为 1 的 Jones 比较时，要对齐变量并除去相应的单圈因子。课程的状态账本只计算 Jones。",
+      "citations": [
+        {
+          "sourceId": "khovanov-categorification-2000",
+          "locator": "作者预印本 §1，式 (1)；§7.2，Proposition 27，式 (154)",
+          "supports": "双分次群的有理秩给出分次欧拉示性数，继而恢复相应规范下的 Jones 多项式。",
+          "url": "https://arxiv.org/pdf/math/9908171",
+          "readScope": "核对作者预印本引言的单圈因子和 §7.2 命题 27。预印本发表于 1999 年，期刊卷册发表于 2000 年。"
+        }
+      ],
+      "lessonIds": [
+        "state-sum",
+        "jones-variable"
+      ],
+      "nodeIds": [
+        "jones",
+        "state-expansion-order"
+      ],
+      "theoremIds": [],
+      "activity": {
+        "question": "在同一内部次数，偶数行与奇数行的秩都是 1。这一列会怎样进入 Jones 系数？",
+        "hint": "分次欧拉示性数先固定内部次数，再按同调次数交错相加。",
+        "answer": "这一列的交错和是 0。系数为零仍可能来自两个非零群，单看多项式系数不能恢复这两行。",
+        "experimentEntry": "#course/state-sum",
+        "experimentLabel": "回到平滑态的系数抵消"
       },
       "figureIds": []
     },
@@ -855,6 +975,42 @@
       "boundary": "这是外部多分支结果，未声称当前单结Fox功能能计算该族。",
       "sourceIds": [
         "eliahou-kauffman-thistlethwaite-2003"
+      ]
+    },
+    {
+      "id": "history-relation-jones-homfly",
+      "from": "history-jones-1985",
+      "to": "history-homfly-1985",
+      "kind": "representation",
+      "label": "同一局部关系中的特化",
+      "meaning": "把三图系数作为变量，以单圆定标，Jones 就能从一般式的一组代入读出。",
+      "boundary": "变量代入有方向，一个特化值无法还原全部二变量系数。",
+      "sourceIds": [
+        "freyd-yetter-homfly-1985"
+      ]
+    },
+    {
+      "id": "history-relation-jones-witten",
+      "from": "history-jones-1985",
+      "to": "history-witten-1989",
+      "kind": "representation",
+      "label": "三维量子场论的解释",
+      "meaning": "取合适的群与表示，球内交叉替换的线性关系连接 Wilson 环与 Jones 值。",
+      "boundary": "固定能级对应特定单位根，还需约定标架和归一化。",
+      "sourceIds": [
+        "witten-chern-simons-1989"
+      ]
+    },
+    {
+      "id": "history-relation-bracket-khovanov",
+      "from": "history-bracket-1987",
+      "to": "history-khovanov-2000",
+      "kind": "computation",
+      "label": "从平滑立方体取分次欧拉示性数",
+      "meaning": "给平滑圆附上分次群，沿立方体边加上合并和分裂映射。取同调后仍可用交错和恢复相应的多项式。",
+      "boundary": "求交错和会压缩分次和挠元信息。",
+      "sourceIds": [
+        "khovanov-categorification-2000"
       ]
     }
   ],

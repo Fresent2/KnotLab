@@ -12,9 +12,10 @@ import { DiagramView, SmoothingStateView } from './DiagramView';
 import { LeanSource } from './LeanSource';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
-import { SourceReferences } from './SourceReferences';
-import { CourseReading } from './CourseReading';
+import { Bibliography, CitationDocument, Cites } from './Bibliography';
+import { CourseMarginNotes, CourseReading } from './CourseReading';
 import { CourseLecture, LessonRecord } from './CourseLecture';
+import { figureReferences } from './TextbookFigure';
 import { CourseHistoryContext } from './CourseHistoryContext';
 import { LessonStudyGuide, studyExperimentHref } from './LessonStudyGuide';
 import { SurgeryExperimentView } from './SurgeryLab';
@@ -44,9 +45,8 @@ function LessonEvidence({ lesson, open, toggle, onNode }: {
     <button type="button" className="course-disclosure" aria-expanded={open} onClick={toggle}>
       <BookOpen size={16} /> {lesson.lean.length ? '本节公式与 Lean 依据' : '本节公式与文献依据'} <ChevronDown size={16} /></button>
     {open && <div className="course-evidence-body">
-      <MathText block>{lesson.formula}</MathText><p><ReadingText>{lesson.basis}</ReadingText></p>
+      <MathText block>{lesson.formula}</MathText><p><ReadingText>{lesson.basis}</ReadingText> <Cites references={lesson.references} /></p>
       {lesson.evidence && <p className="evidence-scope">{lesson.evidence.scope}</p>}
-      <SourceReferences references={lesson.references} compact />
       {lesson.lean.map(name => {
         const declaration = auditFor(name)!;
         return <div className="course-declaration" key={name}>
@@ -56,8 +56,6 @@ function LessonEvidence({ lesson, open, toggle, onNode }: {
         </div>;
       })}
       <button className="text-button" onClick={() => onNode(lesson.node)}>查阅知识节点 · {node.name} <ArrowRight size={14} /></button>
-      {node.sources.length > 0 && <p className="references">{node.sources.map((url, i) =>
-        <a key={url} href={url} target="_blank" rel="noreferrer">节点参考文献 {i + 1}</a>)}</p>}
     </div>}
   </section>;
 }
@@ -143,6 +141,11 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
       scrollReadingTo(header.current, scrollPosition.current);
     });
   }
+  function focusReadingTarget(selector: string) {
+    const target = header.current?.closest('article')?.querySelector<HTMLElement>(selector);
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: 'start' });
+  }
   const { result, alexander } = calculation;
   const diagram = projection?.diagram;
   const stateIndex = step >= 0 ? visibleSmoothingIndex(work.derivation) : undefined;
@@ -162,7 +165,13 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
     {calculation.cancelled && <button onClick={calculation.resume}>重新计算</button>}</div>;
   const formula = <LessonEvidence lesson={lesson} open={Boolean(disclosures[lesson.id])} toggle={() => toggle(lesson.id)} onNode={onNode} />;
   const answerKey = lesson.id + '-answer';
-  return <section className="course" aria-label="纽结入门课程">
+  const references = [
+    ...(lesson.references ?? []), ...(lesson.sections ?? []).flatMap(section => section.references ?? []),
+    ...(lesson.workedExample?.steps ?? []).flatMap(step => step.references ?? []),
+    ...figureReferences((lesson.sections ?? []).flatMap(section => section.figures ?? [])),
+  ];
+  const bibliography = <Bibliography label="本节原文出处" legacyUrls={knowledge.find(node => node.id === lesson.node)?.sources} />;
+  return <CitationDocument references={references}><section className="course" aria-label="纽结入门课程">
     <p className="course-invariant-entry"><a href="#invariants">不变量脉络 · 同一张有向三叶图的三条理论路线</a></p>
     <ReaderNavigation><div className="reader-course-navigation">
     <div className="course-navigation">
@@ -182,10 +191,10 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
         {practicing && <button className="text-button course-back" onClick={back}><ArrowLeft size={15} /> 返回本节讲解</button>}
         <header className="course-heading"><p>{chapter.title} <span>·</span> 第 {section + 1} / {chapter.lessons.length} 节</p>
           <h2 ref={header} tabIndex={-1}>{lesson.title}</h2>
-          {!practicing && <a className="lesson-link" href={courseHref(lesson.id)} title="可复制此小节链接；固定例题可在页面中载入">本节链接</a>}</header>
+          {!practicing && <a className="lesson-link" href={courseHref(lesson.id)} title="可复制此小节链接；固定例题可在页面中载入">本节链接</a>}
+          {!practicing && lesson.id === 'jones-variable' && <button className="text-button course-skein-jump" onClick={() => focusReadingTarget('.skein-lesson h4')}>进入三图关系实验 <ArrowRight size={14}/></button>}
+          {!practicing && <button className="text-button course-note-jump" onClick={() => focusReadingTarget('.course-margin-notes > h3')}>读本节批注</button>}</header>
         {!practicing && <LessonRecord lesson={lesson} onLesson={go} />}
-        {!practicing && <CourseHistoryContext lessonId={lesson.id} />}
-        {!practicing && <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />}
         {practicing && topologyLesson && lesson.experiment ? <>
           <SurgeryExperimentView key={lesson.id + '-practice'} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />
           {formula}
@@ -213,30 +222,34 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
             </div>
           </div>
         </> : <>
-          {topologyLesson ? <>
-            <div className="lecture-intro"><p><ReadingText>{lesson.body}</ReadingText></p>{lesson.experiment ? <button ref={launch} className="primary" onClick={enter}>{lesson.action}<ArrowRight size={15} /></button> : <a className="primary" href={studyExperimentHref(lesson.id)}>打开本课建模与计算<ArrowRight size={15} /></a>}</div>
-            <CourseLecture lesson={lesson} onNode={onNode} visual={lesson.experiment && <SurgeryExperimentView key={lesson.id} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />} />
-            {formula}
-            <div className="course-question"><h3>检验你的理解</h3><p><ReadingText>{lesson.question}</ReadingText></p><details><summary>查看解答</summary><p><ReadingText>{lesson.answer}</ReadingText></p></details></div>
-          </> : <div className="course-intro"><div className="course-drawings">{art}</div>
-            <div className="course-prose"><p><ReadingText>{lesson.body}</ReadingText></p>
-              <button ref={launch} type="button" className="primary" onClick={enter}>{lesson.action} <ArrowRight size={15} /></button>
-              {formula}
-              <div className="course-question"><h3>想一想</h3><p><ReadingText>{lesson.question}</ReadingText></p>
-                <button className="text-button" aria-expanded={Boolean(disclosures[answerKey])} onClick={() => toggle(answerKey)}>
-                  {disclosures[answerKey] ? '收起解答' : '查看解答'} <ChevronDown size={14} /></button>
-                {disclosures[answerKey] && <p className="course-answer"><ReadingText>{lesson.answer}</ReadingText></p>}</div>
+          <div className="course-reading-grid">
+            <div className="course-main-text">
+              <CourseHistoryContext lessonId={lesson.id} />
+              <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />
+              {topologyLesson ? <>
+                <div className="lecture-intro"><p><ReadingText>{lesson.body}</ReadingText></p>{lesson.experiment ? <button ref={launch} className="primary" onClick={enter}>{lesson.action}<ArrowRight size={15} /></button> : <a className="primary" href={studyExperimentHref(lesson.id)}>打开本课建模与计算<ArrowRight size={15} /></a>}</div>
+                <CourseLecture lesson={lesson} onNode={onNode} visual={lesson.experiment && <SurgeryExperimentView key={lesson.id} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />} />
+                {formula}
+              </> : <div className="course-intro"><div className="course-drawings">{art}</div>
+                <div className="course-prose"><p><ReadingText>{lesson.body}</ReadingText></p>
+                  <button ref={launch} type="button" className="primary" onClick={enter}>{lesson.action} <ArrowRight size={15} /></button>
+                  {formula}
+                </div>
+              </div>}
+              {!topologyLesson && lesson.sections?.length ? <CourseLecture lesson={lesson} onNode={onNode} /> : null}
+              <CourseReading key={'worked-' + lesson.id} lesson={lesson} onExample={onExample} onNode={onNode} />
             </div>
-          </div>}
-          {!topologyLesson && lesson.sections?.length ? <CourseLecture lesson={lesson} onNode={onNode} /> : null}
-          <CourseReading key={lesson.id} lesson={lesson} onExample={onExample} onNode={onNode} />
+            <CourseMarginNotes key={lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
+          </div>
+          {bibliography}
           <nav className="course-paging" aria-label="小节翻页">
             <button disabled={!position} onClick={() => go(lessons[position - 1].id)}><ArrowLeft size={14} /> 上一节</button>
             {onWorkbench && <button onClick={onWorkbench}>返回刚才的推导</button>}
             <button disabled={position === lessons.length - 1} onClick={() => go(lessons[position + 1].id)}>下一节 <ArrowRight size={14} /></button>
           </nav>
         </>}
+      {practicing && bibliography}
       </article>
     </div>
-  </section>;
+  </section></CitationDocument>;
 }

@@ -9,6 +9,8 @@ import { experimentsForNode } from '../../../../packages/knowledge-engine/experi
 import { LeanSource } from './LeanSource';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
+import { nodeLiterature } from '../../../../packages/knowledge-engine/node-literature';
+import { Bibliography, CitationDocument } from './Bibliography';
 import { NodeHistoryContext } from './CourseHistoryContext';
 import { WorkbenchSearch } from './WorkbenchSearch';
 import { ReaderNavigation } from './KnowledgeReader';
@@ -103,7 +105,7 @@ function TeachingArticle({ node, focus, certificate, onOpen, onExperiment, onLes
     if (!restorePosition && focus === 'certificate' && hasCertificate) certificateSection.current?.scrollIntoView({ block: 'start' });
   }, [focus, hasCertificate, navigationVersion, restorePosition]);
 
-  return <>
+  return <CitationDocument references={nodeLiterature(node.id)}>
     <div className="node-type"><BookOpen size={14} /> {kindLabel(node.kind)} · {node.topic}</div>
     <h2>{node.name}</h2>
     <p className="muted">{node.english}</p>
@@ -138,10 +140,9 @@ function TeachingArticle({ node, focus, certificate, onOpen, onExperiment, onLes
     {formal.length > 0 && <><h3 data-reader-heading>直接 Lean 依赖</h3><NodeLinks items={formal} onOpen={onOpen} /></>}
     <ResearchEvidence proof={proof} focus={focus} onOpen={onOpen}
       navigationVersion={navigationVersion} restorePosition={restorePosition} />
-    {node.sources.length > 0 && <p className="references">{node.sources.map((url, index) =>
-      <a key={url} href={url} target="_blank" rel="noreferrer">文献 {index + 1}</a>)}</p>}
     {experiment && <button className="primary" onClick={() => onExperiment(experiment)}><Route size={15} /> 在当前结试做 · {experiment.name}</button>}
-  </>;
+    <Bibliography label="条目原文出处" legacyUrls={node.sources}/>
+  </CitationDocument>;
 }
 
 export function KnowledgeLab({ id, focus, pinned, lookup, onLookup, onSelect, onOpen, onExperiment, onLesson,

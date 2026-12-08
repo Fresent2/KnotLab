@@ -3,6 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { findHistory, historyHref, historyMilestones, readHistoryHref } from '../../packages/knowledge-engine/knot-history';
 import { curriculum } from '../../packages/knowledge-engine/curriculum';
 import enrichment from '../../data/knowledge/iteration-10/course-enrichment.json';
+import jonesCourse from '../../data/knowledge/jones-course.json';
 import registry from '../../data/knowledge/theorems.json';
 import audit from '../../data/knowledge/lean-audit.json';
 
@@ -37,8 +38,8 @@ describe('Iteration10 historical routes and immutable learning contracts', () =>
       expect(now.workedExample, lesson.id + '/workedExample').toEqual(lesson.workedExample);
     }
     expect(enrichment.lessons).toHaveLength(8);
-    expect(current.reduce((sum, lesson) => sum + (lesson.sections?.length ?? 0), 0)).toBe(434);
-    expect(current.reduce((sum, lesson) => sum + (lesson.exercises?.length ?? 0), 0)).toBe(207);
+    expect(current.reduce((sum, lesson) => sum + (lesson.sections?.length ?? 0), 0)).toBe(434 + jonesCourse.lessons.reduce((n, l) => n + l.sections.length, 0));
+    expect(current.reduce((sum, lesson) => sum + (lesson.exercises?.length ?? 0), 0)).toBe(207 + jonesCourse.lessons.reduce((n, l) => n + l.exercises.length, 0));
   });
   test('does not turn historical exposition into additional formal proofs or changed teaching claims', () => {
     const previous = read('evidence/iteration-10/curriculum/baseline-theorems.json');

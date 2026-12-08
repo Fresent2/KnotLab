@@ -1,0 +1,155 @@
+{
+  "lessons": [
+    {
+      "lessonId": "state-sum",
+      "motivation": "状态求和会抵消贡献。跟踪抵消以前的分次，是从括号走向 Khovanov 同调的一条路线。",
+      "historyMilestones": [
+        "history-khovanov-2000"
+      ],
+      "sections": [
+        {
+          "id": "jones-reading-cube",
+          "title": "抵消前后，还看得见哪些信息",
+          "kind": "explanation",
+          "body": "设某一内部次数只有两行有贡献，偶数同调次数和相邻奇数同调次数的秩各为一。交错求和得到零，分别记录时却能看见两个非零群。Khovanov 的构造为相邻平滑之间的圆合并与分裂指定映射，取同调后再作分次交错和。单有这一页的平滑表，还缺少这些映射。",
+          "references": [
+            {
+              "sourceId": "khovanov-categorification-2000",
+              "locator": "§1，式 (1)；§7.2，命题 27",
+              "supports": "说明交错和、变量以及单圈因子的约定。"
+            }
+          ],
+          "formula": "\\chi_q=\\sum_{i,j}(-1)^i q^j\\dim_{\\mathbb Q}(H^{i,j}\\otimes\\mathbb Q)"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "某次幂的系数为零，能由此判断所有相应的群都是零吗？",
+          "hint": "试一组偶数行秩为 2、奇数行秩也为 2 的数据。",
+          "answer": "这一列的贡献是 2 减 2，结果为零。交错和保留了差值，分别保存两行才看得见原来的维数。"
+        }
+      ]
+    },
+    {
+      "lessonId": "jones-normalize",
+      "motivation": "Jones 原文从闭辫取迹。比较表示同一条链环的不同辫词，才能看见归一化要修正的量。",
+      "historyMilestones": [
+        "history-jones-1985",
+        "history-witten-1989"
+      ],
+      "sections": [
+        {
+          "id": "jones-reading-closure",
+          "title": "同一条闭辫为什么需要两种检查",
+          "kind": "explanation",
+          "body": "把闭辫的接缝沿着环移动，会改变辫词的起点。迹的循环性解释了共轭为什么可以消去。再给辫增加一股，在末尾添一个正或负交叉并闭合，仍得到相同链环，这一次却跨到了不同股数的代数。Jones 的构造需要控制迹在稳定化下的因子。在括号模型里可以在图上看到相应问题：加一个正卷曲，括号乘以负的 A 三次方，而归一化因子恰好乘以它的逆。",
+          "references": [
+            {
+              "sourceId": "jones-original-1985",
+              "locator": "pp. 103–105，Theorems 1–3",
+              "supports": "闭辫、Markov 移动和归一化迹。"
+            },
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，Theorem 2.6，p. 399",
+              "supports": "括号与 writhe 校正在卷曲下的配合。"
+            }
+          ],
+          "formula": "(-A^3)^{-(w+1)}(-A^3)\\langle D\\rangle=(-A^3)^{-w}\\langle D\\rangle"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "移走闭辫的接缝和增加一股，对代数计算提出的要求有何不同？",
+          "hint": "比较两种操作之前和之后的股数。",
+          "answer": "移动接缝时可在同一代数用迹的循环性。稳定化改变股数，还必须比较相邻代数的迹并校正新增交叉带来的因子。"
+        }
+      ]
+    },
+    {
+      "lessonId": "jones-variable",
+      "motivation": "先统一交叉和半整数次幂的约定，才能用三张局部替换图直接核对 Jones 关系。",
+      "historyMilestones": [
+        "history-homfly-1985",
+        "history-bracket-1987"
+      ],
+      "sections": [
+        {
+          "id": "jones-reading-skein",
+          "title": "固定窗外，比较正交叉、负交叉与定向平滑",
+          "kind": "explanation",
+          "body": "所有辫股朝同一个方向通过小圆盘。把选中的生成元换成正号或负号，分别得到两种穿越；删掉它时，两股各自向前，得到定向平滑。三张闭合图的分支数可能不同。下表从每一条辫词重新求状态和，才比较等式两侧的 Laurent 系数。",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，pp. 399–400，Theorem 2.8",
+              "supports": "归一化括号在所列交叉约定下满足 Jones 关系。"
+            }
+          ]
+        },
+        {
+          "id": "jones-reading-unlink",
+          "title": "用单个卷曲读出双圆的值",
+          "kind": "explanation",
+          "body": "让圆盘外的两股分别从底部接回顶部。选中的一层取正号或负号时都是一个可解开的卷曲，所以两份 Jones 值都等于一。沿方向抹平后留下两个分离的圆。把前两项代入三图关系，在形式 Laurent 环中约去共同因子，就能求出双圆值。先将 t 代成一会把等式变成零等于零，从而失去这一步的信息。",
+          "references": [
+            {
+              "sourceId": "kauffman-state-models-1987",
+              "locator": "§2，pp. 396–400",
+              "supports": "圈因子、单圆以及从括号到 Jones 的变量代换。"
+            }
+          ],
+          "formula": "V_{\\bigcirc\\sqcup\\bigcirc}=-(t^{1/2}+t^{-1/2})"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "在三图实验中选择单个卷曲。为什么第三行有两个分支，前两行各有一个？",
+          "hint": "从两股的上端出发，跟踪经过一层后各自回到哪个上端。",
+          "answer": "正负交叉都会交换股的位置，闭合后两股连成一圈。平滑保留每股的位置，闭合后各自成圈。半整数次幂出现在双圆行。"
+        }
+      ]
+    },
+    {
+      "lessonId": "invariant-test",
+      "motivation": "比较不变量时，先记录从一个对象到另一个对象所用的操作。取特化、取值和取交错和会丢掉不同信息。",
+      "historyMilestones": [
+        "history-homfly-1985",
+        "history-witten-1989",
+        "history-khovanov-2000"
+      ],
+      "sections": [
+        {
+          "id": "jones-reading-specialization",
+          "title": "特化、取值和取交错和分别做了什么",
+          "kind": "explanation",
+          "body": "HOMFLY 原文的二变量信息可以沿不同代入恢复 Alexander–Conway 或 Jones。Witten 固定能级所得的是特定单位根处的值，这一步把形式多项式变为数。Khovanov 则先保留双分次群，再通过交错和回到多项式。倒过来思考：知道一个数能否恢复所有系数，知道一个交错和能否恢复两行维数？这些问题分别检验了两种信息损失。",
+          "references": [
+            {
+              "sourceId": "freyd-yetter-homfly-1985",
+              "locator": "p. 240，Main Theorem 与 Remark (2)",
+              "supports": "同一齐次多项式的两种特化。"
+            },
+            {
+              "sourceId": "witten-chern-simons-1989",
+              "locator": "§4.1，式 (4.21)–(4.22)",
+              "supports": "固定能级的变量与局部关系。"
+            },
+            {
+              "sourceId": "khovanov-categorification-2000",
+              "locator": "§7.2，命题 27",
+              "supports": "同调与多项式的分次欧拉示性数关系。"
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "question": "有人用同一个单位根得到两个相等的数，就宣布两结的 Jones 多项式相等。还缺少什么？",
+          "hint": "考虑两式的差恰好含有在该点消去的因子。",
+          "answer": "一个点的读数不足以确定形式多项式。可以直接逐项比较 Laurent 系数，或者在已知次数界下选取足够多的不同取值点。"
+        }
+      ]
+    }
+  ]
+}

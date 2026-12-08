@@ -42,7 +42,7 @@ test('historical questions are searchable, keyboard reachable, sourced and linke
   await page.screenshot({ path: info.outputPath('history-method-comparison.png') });
 });
 
-test('all13 historical entries render their real primary locators, boundaries and answered tasks without broken mathematics', async ({ page, browser }, info) => {
+test('all historical entries render their real primary locators, boundaries and answered tasks without broken mathematics', async ({ page, browser }, info) => {
   test.setTimeout(120_000);
   const errors: string[] = [], observations: unknown[] = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -51,8 +51,13 @@ test('all13 historical entries render their real primary locators, boundaries an
     const article = page.locator('.history-milestone');
     await expect(article).toHaveAttribute('data-history-id', milestone.id);
     await expect(article.locator('.history-boundary')).toContainText(milestone.boundary.slice(0, 18));
-    await expect(article.locator('.history-primary-sources > ul > li')).toHaveCount(milestone.citations.length);
-    for (const [i, citation] of milestone.citations.entries()) await expect(article.locator('.history-primary-sources > ul > li').nth(i).getByRole('link')).toHaveAttribute('href', citation.url);
+    const references = article.getByRole('region', { name: '参考文献', exact: true });
+    for (const citation of milestone.citations) {
+      const entry = references.locator('[data-source-id="' + citation.sourceId + '"]');
+      if (await entry.getAttribute('open') === null) await entry.locator('summary').click();
+      const passage = entry.locator('.bibliography-detail li').filter({ has: page.getByText(citation.locator, { exact: true }) });
+      await expect(passage.getByRole('link', { name: '核对这一出处' }).first()).toHaveAttribute('href', citation.url);
+    }
     await article.getByText('查看提示', { exact: true }).click();
     await article.getByRole('button', { name: '查看答案与理由', exact: true }).click();
     await expect(article.locator('.history-activity .history-answer')).toBeVisible();
@@ -144,15 +149,15 @@ test('history detours preserve real mouse drawing, current route selection, undo
   await page.locator('.history-list a[href="#history/history-fox-1954"]').click();
   await page.locator('.history-activity').scrollIntoViewIfNeeded();
   await page.locator('.history-activity').getByRole('button', { name: '查看答案与理由', exact: true }).click();
+  await page.locator('.history-activity').evaluate(el => el.scrollIntoView({block: 'start'}));
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(0);
   const historyY = await page.evaluate(() => scrollY);
   await page.getByRole('button', { name: '不变量脉络', exact: true }).click();
   await expect(routes.getByTestId('ir-selection')).toHaveText(selection);
   await page.getByRole('button', { name: '结理论历史', exact: true }).click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-fox-1954');
   await expect(page.locator('.history-activity .history-answer')).toBeVisible();
-  // Clicking the global tab may bring the top navigation into view; the page stores
-  // the last position before leaving and restores it after the hidden view returns.
-  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(0);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeCloseTo(historyY, 0);
   await page.getByRole('button', { name: '不变量脉络', exact: true }).click();
   await page.getByRole('button', { name: '返回编辑当前绘图', exact: true }).click();
   await expect(drawingStudio(page).getByTestId('drawing-curve')).toHaveAttribute('d', mirrorCurve!);
@@ -202,8 +207,9 @@ test('unknown historical deep links stay explicit after reload and the mobile di
   await page.getByRole('button', { name: '查找历史节点', exact: true }).click();
   await page.getByLabel('筛选历史阶段', { exact: true }).selectOption('polynomial-routes');
   await page.getByLabel('搜索历史问题、人物或年份').fill('Jones 1985');
-  await expect(page.locator('.history-list a')).toHaveCount(1);
-  await page.locator('.history-list a').click();
+  await expect(page.locator('.history-list a')).toHaveCount(2);
+  await expect(page.locator('.history-list a[href="#history/history-homfly-1985"]')).toBeVisible();
+  await page.locator('.history-list a[href="#history/history-jones-1985"]').click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-jones-1985');
   await expect(page.getByRole('button', { name: '查找历史节点', exact: true })).toHaveAttribute('aria-expanded', 'false');
   await page.getByRole('button', { name: '查找历史节点', exact: true }).click();

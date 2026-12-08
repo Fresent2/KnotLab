@@ -260,6 +260,10 @@
         "readNote": {
           "type": "string",
           "minLength": 1
+        },
+        "publication": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "allOf": [

@@ -78,3 +78,13 @@
 .course-history-link{font-size:13px;margin:12px 0}
 @media(max-width:850px){.history-layout{grid-template-columns:210px minmax(0,1fr);gap:20px}.history-directory{padding-right:12px}.history-milestone-heading h2{font-size:24px}.history-course-bridge nav{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.knot-history-page{padding:10px 0 30px}.history-page-heading h1{font-size:27px}.history-page-heading>p:last-of-type{font-size:14px}.history-layout{display:block}.history-directory{position:static;border:0;padding:0;margin-bottom:18px}.history-directory-body{display:none;max-height:65dvh;padding:14px;border:1px solid var(--border);border-radius:7px;background:var(--panel)}.history-directory.is-open .history-directory-body{display:block}.history-directory-toggle{display:flex;align-items:center;justify-content:center;width:100%;gap:8px;margin-bottom:8px}.history-directory-close{display:block;width:100%;margin:12px 0 0}.history-list a{padding:12px}.history-list strong{font-size:14px}.history-keyboard-note{display:none}.history-view-tabs{margin-bottom:20px}.history-milestone-heading h2{font-size:24px}.history-problem,.history-primary-sources,.history-activity{padding:16px}.history-milestone>section,.history-explanation{margin-top:22px}.history-connections h4{font-size:14px}.history-course-bridge nav a{padding:12px}.course-history-context{padding:14px}.history-comparison>h2{font-size:22px}}
+
+.history-milestone .history-primary-sources { padding: 1.15rem 0 0; border: 0; border-top: 1px solid var(--border-strong); border-radius: 0; background: transparent; }
+.history-milestone .history-primary-sources > ol { padding: 0; }
+.history-milestone .history-primary-sources .bibliography-detail > ul { padding-left: 1.1rem; }
+@media (min-width: 1100px) {
+  .app-shell:has(.knot-history-page:not([hidden])) > .app-header { position: sticky; top: 0; }
+  .knot-history-page .history-directory { top: 80px; }
+  .knot-history-page .history-directory-body { max-height: calc(100dvh - 100px); }
+  .knot-history-page .bibliography-entry { scroll-margin-block-start: 80px; }
+}

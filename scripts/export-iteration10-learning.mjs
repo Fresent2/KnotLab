@@ -15,7 +15,10 @@ function emit(path, value) {
 const baselineSources = read('evidence/iteration-10/curriculum/baseline-sources.json');
 const additionFile = read('data/knowledge/iteration-10/history-source-additions.json');
 const additions = Array.isArray(additionFile) ? additionFile : additionFile.sources;
-const sources = [...baselineSources, ...additions];
+const journals = read('data/knowledge/journal-citations.json');
+const sources = [...baselineSources, ...additions].map(source => journals[source.id]
+  ? { ...source, publication: journals[source.id] } : source);
+for (const id of Object.keys(journals)) assert(sources.some(source => source.id === id), 'Unknown journal citation: ' + id);
 assert.equal(new Set(sources.map(source => source.id)).size, sources.length, 'Duplicate or replaced source ID');
 const lessons = read('data/knowledge/curriculum.json').flatMap(chapter => chapter.lessons);
 emit('data/knowledge/sources.json', sourceCatalogWithUsage(sources, lessons, read('data/knowledge/teaching.json')));

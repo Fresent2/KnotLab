@@ -5,7 +5,8 @@ import { knowledgeLabel, type KnowledgeSection } from '../../../../packages/know
 import { LeanSource } from './LeanSource';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
-import { SourceReferences } from './SourceReferences';
+import { Cites } from './Bibliography';
+import { JonesSkeinLesson } from './JonesSkeinLesson';
 import { ReadingDetails } from './ReadingDetails';
 import { TextbookFigure } from './TextbookFigure';
 import './academy.css';
@@ -50,14 +51,14 @@ export function CourseLecture({ lesson, onNode, visual }: {
       <section className={`lecture-section lecture-${section.kind}`} aria-label={section.title} data-lecture-section={section.id}>
         <div className="lecture-section-heading"><span>{({ explanation: '理解', definition: '定义', theorem: '命题', proof: '证明', example: '例子' })[section.kind]} §{index + 1}</span><h3 data-reader-heading>{section.title}</h3></div>
         {section.proofStatus && <p className="lecture-proof-scope">{({ complete: '本段完整给出所述结论的论证；形式化范围另见定理页。', conditional: '以下推导依赖列明的经典拓扑输入；这些输入尚未全部形式化。', outline: '本课此段为证明提纲；完整论证及当前审阅状态见统一定理页。' })[section.proofStatus]}{section.theoremId && <a href={`#theorem/${section.theoremId}`}>统一定理与 Lean 范围 →</a>}</p>}
-        {section.body.split(/\n\n+/).map((paragraph, i) => <p key={i}><ReadingText>{paragraph}</ReadingText></p>)}
+        {section.body.split(/\n\n+/).map((paragraph, i, paragraphs) => <p key={i}><ReadingText>{paragraph}</ReadingText>{i === paragraphs.length - 1 && <> <Cites references={section.references} /></>}</p>)}
         {section.formula && <MathText block>{section.formula}</MathText>}
         {section.figures?.map(id => <TextbookFigure key={id} id={id} />)}
         {section.kind === 'proof' && !section.lean?.length && <p className="lecture-proof-status">{section.theoremId
           ? '本段未内嵌 Lean 代码；准确的形式化结论与范围见统一定理页。'
           : '中文论证；本段尚无覆盖其结论的 Lean 代码。'}</p>}
         {section.lean?.length ? <ReadingDetails disclosureKey={`lecture:${lesson.id}:${section.id}`} className="lecture-lean"><summary>展开对应的 Lean 代码 · {section.lean.length} 条已审计声明</summary><p>以下代码只证明各声明类型写出的结论。课程的几何解释与适用条件见正文。</p>{section.lean.map(name => <div className="lecture-declaration" key={name}><code>{name}</code><LeanSource name={name} /><button className="text-button" onClick={() => onNode(name, 'source')}>查看声明与依赖</button></div>)}</ReadingDetails> : null}
-        <SourceReferences references={section.references} compact />
+        {section.id === 'jones-reading-skein' && <JonesSkeinLesson />}
       </section>
       {index === Math.min(1, (lesson.sections?.length ?? 1) - 1) && visual}
     </div>)}

@@ -122,8 +122,10 @@ test('shows typed local proof dependencies with source attribution and a keyboar
   await graph.getByRole('button', { name: '证明依赖', exact: true }).click();
   const peripheral = graph.locator('.local-relation').filter({ hasText: '经线生成外部' });
   await expect(peripheral).toContainText('用于证明 · 教学整理');
-  await peripheral.locator('.source-reference > summary').click();
-  await expect(peripheral.getByRole('link', { name: /打开原文/ })).toHaveAttribute('href', /^https:\/\//);
+  await peripheral.getByRole('button', { name: /^参考文献 / }).first().click();
+  const entry = page.getByRole('region', { name: '条目原文出处' }).locator('.bibliography-entry[open]');
+  await expect(entry.getByRole('link', { name: '打开原文', exact: true })).toHaveAttribute('href', /^https:\/\//);
+  await entry.getByRole('button', { name: '返回引用处' }).click();
   await graph.locator('.local-graph-disclosure > summary').click();
   const neighbor = graph.getByRole('button', { name: /^打开知识条目：/ }).first();
   await neighbor.focus();
