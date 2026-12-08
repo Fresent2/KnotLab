@@ -25,6 +25,10 @@
 .course-prose { min-width: 0; }
 .course-prose p, .course-question p, .course-evidence-body p, .course-calculation p { margin: 0; line-height: 1.7; }
 .course-prose .primary { margin-top: .95rem; }
+.course-article .lecture-intro > .primary { display: inline-flex; align-items: center; gap: .4rem; margin-top: .7rem;
+  padding: .43rem .8rem; min-height: 2rem; border: 1px solid var(--violet); border-radius: 6px;
+  color: #fff; text-decoration: none; font-size: .88rem; line-height: 1.45; }
+.course-article .lecture-intro > a.primary:hover { background: #49319b; }
 .course-figure { min-width: 0; }
 .course-figure .viewer-heading { min-height: 2.2rem; padding: .35rem .55rem; }
 .course-figure .viewer-heading h3 { color: var(--ink); font-size: .86rem; }
@@ -88,26 +92,16 @@
   }
 }
 
-/* Give the notes their own measure, independent of the chapter directory. */
 .knowledge-reader[data-view="course"] .reader-document:has(.course-reader) { width: min(100%, 1340px); }
-.course-reading-grid, .course-main-text, .course-margin-notes { min-width: 0; }
-.course-main-text .lecture-section > p { line-height: 1.95; }
-.course-margin-notes { align-self: start; border-top: 2px solid var(--violet); padding: 1rem 0 0; margin-block: 1.5rem; }
-.course-margin-notes > h3 { color: var(--violet); margin: 0 0 .8rem; font-size: 1rem; }
-.course-margin-notes .course-question, .course-margin-notes .course-pitfall, .course-margin-notes .course-exercise { border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; padding: .85rem 0; margin: 0; }
-.course-margin-notes .course-question h4, .course-margin-notes .course-pitfall h3 { font-size: .91rem; margin: 0 0 .35rem; }
-.course-margin-notes .course-exercises { border: 0; padding: 0; margin: 1rem 0 0; }
-.course-margin-notes .course-exercises .reading-section-title span { display: none; }
-.course-margin-notes .course-exercises .reading-section-title h3 { font-size: .92rem; }
-.course-margin-notes p, .course-margin-notes summary { font-size: .85rem; line-height: 1.8; overflow-wrap: anywhere; }
-.course-margin-notes details { margin: .35rem 0; }
-.course-margin-notes .math-block { max-width: 100%; overflow-x: auto; }
-.course-note-jump { margin-inline-start: .7rem; font-size: .8rem; }
-@container (min-width: 820px) {
-  .course-reading-grid { display: grid; grid-template-columns: minmax(0, 1fr) clamp(210px, 21cqi, 275px); gap: clamp(24px, 3cqi, 48px); align-items: start; }
-  .course-margin-notes { margin: 18px 0 0; border-top: 0; border-left: 1px solid var(--border-strong); padding: 0 0 0 1.1rem; }
-  .course-note-jump { display: none; }
-}
+.course-main-text { min-width: 0; }
+.course-main-text .lecture-intro { max-width: 54rem; margin: .8rem 0 1.2rem; }
+.course-main-text .lecture-intro p { line-height: 1.85; }
+.course-note-jump { margin-inline-start: .7rem; font-size: .85rem; }
+.course-end-exercises { max-width: 54rem; margin-block: 2.4rem 1.5rem; padding-top: 1.15rem; border-top: 2px solid var(--border-strong); }
+.course-end-exercises > h3 { scroll-margin-block-start: 1rem; font-size: 1.4rem; }
+.course-end-exercises .course-exercise { padding-block: 1rem; border-bottom: 1px solid var(--border); }
+.course-end-exercises .course-exercise p { line-height: 1.85; }
+.course-end-exercises .math-block { max-width: 100%; overflow-x: auto; }
 .skein-lesson { margin: 1.2rem 0 .4rem; padding: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
 .skein-lesson h4 { margin: 0 0 .55rem; }
 .skein-selectors { display: flex; flex-wrap: wrap; gap: .65rem 1rem; margin-block: .9rem; }

@@ -13,7 +13,7 @@ import { LeanSource } from './LeanSource';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
 import { Bibliography, CitationDocument, Cites } from './Bibliography';
-import { CourseMarginNotes, CourseReading } from './CourseReading';
+import { CourseExercises, CourseReading } from './CourseReading';
 import { CourseLecture, LessonRecord } from './CourseLecture';
 import { figureReferences } from './TextbookFigure';
 import { CourseHistoryContext } from './CourseHistoryContext';
@@ -193,8 +193,7 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
           <h2 ref={header} tabIndex={-1}>{lesson.title}</h2>
           {!practicing && <a className="lesson-link" href={courseHref(lesson.id)} title="可复制此小节链接；固定例题可在页面中载入">本节链接</a>}
           {!practicing && lesson.id === 'jones-variable' && <button className="text-button course-skein-jump" onClick={() => focusReadingTarget('.skein-lesson h4')}>进入三图关系实验 <ArrowRight size={14}/></button>}
-          {!practicing && <button className="text-button course-note-jump" onClick={() => focusReadingTarget('.course-margin-notes > h3')}>读本节批注</button>}</header>
-        {!practicing && <LessonRecord lesson={lesson} onLesson={go} />}
+          {!practicing && <button className="text-button course-note-jump" onClick={() => focusReadingTarget('.course-end-exercises > h3')}>跳到课末练习</button>}</header>
         {practicing && topologyLesson && lesson.experiment ? <>
           <SurgeryExperimentView key={lesson.id + '-practice'} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />
           {formula}
@@ -222,10 +221,7 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
             </div>
           </div>
         </> : <>
-          <div className="course-reading-grid">
-            <div className="course-main-text">
-              <CourseHistoryContext lessonId={lesson.id} />
-              <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />
+          <div className="course-main-text">
               {topologyLesson ? <>
                 <div className="lecture-intro"><p><ReadingText>{lesson.body}</ReadingText></p>{lesson.experiment ? <button ref={launch} className="primary" onClick={enter}>{lesson.action}<ArrowRight size={15} /></button> : <a className="primary" href={studyExperimentHref(lesson.id)}>打开本课建模与计算<ArrowRight size={15} /></a>}</div>
               </> : <div className="course-intro"><div className="course-drawings">{art}</div>
@@ -234,13 +230,15 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
                   {formula}
                 </div>
               </div>}
-            </div>
-            <CourseMarginNotes key={lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
           </div>
           <CourseLecture lesson={lesson} onNode={onNode} visual={topologyLesson && lesson.experiment &&
             <SurgeryExperimentView key={lesson.id} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />} />
           {topologyLesson && formula}
           <CourseReading key={'worked-' + lesson.id} lesson={lesson} onExample={onExample} onNode={onNode}/>
+          <CourseHistoryContext lessonId={lesson.id} />
+          <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />
+          <LessonRecord lesson={lesson} onLesson={go} />
+          <CourseExercises key={lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
           {bibliography}
           <nav className="course-paging" aria-label="小节翻页">
             <button disabled={!position} onClick={() => go(lessons[position - 1].id)}><ArrowLeft size={14} /> 上一节</button>

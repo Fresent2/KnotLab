@@ -1,0 +1,1812 @@
+{
+  "first-cord": {
+    "title": "从一束细丝看到三股绳",
+    "steps": [
+      {
+        "title": "看细丝",
+        "graphic": {
+          "kind": "fibres",
+          "stage": 0
+        },
+        "caption": "镜头先对准一束。细线斜绕的方向，给这束纤维留下了捻向。"
+      },
+      {
+        "title": "分清三股",
+        "graphic": {
+          "kind": "fibres",
+          "stage": 1
+        },
+        "caption": "把三束分开放，逐束观察里面的细纹。图中将它们拉开，便于辨认层次。"
+      },
+      {
+        "title": "反向合股",
+        "graphic": {
+          "kind": "fibres",
+          "stage": 2
+        },
+        "caption": "三股沿相反方向合拢。细纹和粗股在两种尺度上分别转动。"
+      }
+    ],
+    "closing": {
+      "sketch": "cord",
+      "caption": "沿一股追过去，再退远看三股的走向。两层旋转共同构成了制绳的证据。"
+    }
+  },
+  "net": {
+    "title": "多一只网眼，多几段边？",
+    "steps": [
+      {
+        "title": "一只网眼",
+        "graphic": {
+          "kind": "mesh",
+          "stage": 0
+        },
+        "caption": "先用四段边围成一个眼。方格只用来计数，真网入水时会变形。"
+      },
+      {
+        "title": "相邻两眼",
+        "graphic": {
+          "kind": "mesh",
+          "stage": 1
+        },
+        "caption": "右边的新眼借到了原来的一条边，两个眼一共七段边。"
+      },
+      {
+        "title": "连成一排",
+        "graphic": {
+          "kind": "mesh",
+          "stage": 2
+        },
+        "caption": "再添一个，只增加三段。共有的那一段若断掉，左右两眼都会开口。"
+      }
+    ],
+    "closing": {
+      "sketch": "crossing",
+      "caption": "网结处的线互相牵住。线图里看似相遇的两条笔画，却也可能只是一上一下经过。"
+    }
+  },
+  "boat": {
+    "title": "一条接缝上的三个受力点",
+    "steps": [
+      {
+        "title": "牵住一处",
+        "graphic": {
+          "kind": "seam",
+          "stage": 0
+        },
+        "caption": "一根扎绳拉住一对孔槽，另外两处还留着活动的余地。"
+      },
+      {
+        "title": "再牵一处",
+        "graphic": {
+          "kind": "seam",
+          "stage": 1
+        },
+        "caption": "两个相隔的系扎点共同约束接缝。留心木板边缘的相对位置。"
+      },
+      {
+        "title": "沿缝分担",
+        "graphic": {
+          "kind": "seam",
+          "stage": 2
+        },
+        "caption": "数道系扎共同承力。这是工艺剖意图，船体各部位的实际孔槽依木板而异。"
+      }
+    ],
+    "closing": {
+      "sketch": "seam",
+      "caption": "循着扎绳通过的孔槽读图。可见的凹口是实物线索，接绳次序来自复原。"
+    }
+  },
+  "china": {
+    "title": "同一串绳可以有几种读法",
+    "steps": [
+      {
+        "title": "看见痕迹",
+        "graphic": {
+          "kind": "sketch",
+          "name": "memory"
+        },
+        "caption": "先只记录两端出现了哪些结，以及它们之间隔着多长的空段。"
+      },
+      {
+        "title": "约定起点",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "近端",
+            "远端"
+          ],
+          "values": [
+            2,
+            1
+          ],
+          "limit": 2
+        },
+        "caption": "若只按两组计数，从一头数是二、一。换一头开始，读数顺序也随之改变。"
+      },
+      {
+        "title": "寻找读者",
+        "graphic": {
+          "kind": "sketch",
+          "name": "quipu"
+        },
+        "caption": "实物的分组和位置能检验某些解读。图为安第斯悬绳记数，供对照两种证据来源。"
+      }
+    ],
+    "closing": {
+      "sketch": "memory",
+      "caption": "纸上只画出了绳和痕迹。要还原一句具体的消息，还得知道递绳人与收绳人共有的约定。"
+    }
+  },
+  "kells": {
+    "title": "一个留白可以把带子藏起来",
+    "steps": [
+      {
+        "title": "看两根带",
+        "graphic": {
+          "kind": "sketch",
+          "name": "crossing"
+        },
+        "caption": "完整的两条边属于上层带。另一条带在交叉边缘隐入它的下面。"
+      },
+      {
+        "title": "跟过路口",
+        "graphic": {
+          "kind": "sketch",
+          "name": "braid"
+        },
+        "caption": "把局部接在下一段上，先认清同一股从哪侧回来，再继续沿它走。"
+      },
+      {
+        "title": "沿圈回家",
+        "graphic": {
+          "kind": "sketch",
+          "name": "trefoil"
+        },
+        "caption": "读成闭路以后，铅笔会回到出发点；每次碰到留白仍沿原股通过。"
+      }
+    ],
+    "closing": {
+      "sketch": "shadow",
+      "caption": "只留下外轮廓会丢掉遮挡信息。补回恰当的留白，才能重新读出带子的上下。"
+    }
+  },
+  "khipu": {
+    "title": "三个数怎样在悬绳上互相验算",
+    "steps": [
+      {
+        "title": "读第一根",
+        "graphic": {
+          "kind": "digits",
+          "numbers": [
+            203
+          ]
+        },
+        "caption": "用点表示计数单位。百位有二、个位有三，十位的空处让它读作二百零三。"
+      },
+      {
+        "title": "添第二根",
+        "graphic": {
+          "kind": "digits",
+          "numbers": [
+            203,
+            120
+          ]
+        },
+        "caption": "第二根是一百二十，个位空着。横向对照同一高度，就能把百、十、个分别相加。"
+      },
+      {
+        "title": "核对总数",
+        "graphic": {
+          "kind": "digits",
+          "numbers": [
+            203,
+            120,
+            323
+          ]
+        },
+        "caption": "第三根写三百二十三。三个数专为说明读法而设；实物上的个位还要辨结形。"
+      }
+    ],
+    "closing": {
+      "sketch": "quipu",
+      "caption": "主绳保住悬绳的次序。把一根单独取下，可能仍能读出数字，却失去了同别根核对的位置。"
+    }
+  },
+  "vandermonde": {
+    "title": "把骑士走过的格子留在纸上",
+    "steps": [
+      {
+        "title": "起步",
+        "graphic": {
+          "kind": "knight",
+          "stage": 0
+        },
+        "caption": "从左下角出发。棋盘大小只是背景，此时还没有经过任何邻格。"
+      },
+      {
+        "title": "第一次落脚",
+        "graphic": {
+          "kind": "knight",
+          "stage": 1
+        },
+        "caption": "向右两格、向上一格。斜线连接连续的两个落点，中途的格子没有被访问。"
+      },
+      {
+        "title": "再次转向",
+        "graphic": {
+          "kind": "knight",
+          "stage": 2
+        },
+        "caption": "再向右一格、向上两格。一根由起点直达终点的线会漏掉中途的落脚处。"
+      }
+    ],
+    "closing": {
+      "sketch": "braid",
+      "caption": "只记录端点容易得多，路上谁先经过谁却会丢失。给编织过程设计记号也会遇到这个取舍。"
+    }
+  },
+  "gauss": {
+    "title": "为什么两处交叉只记作一次相扣？",
+    "steps": [
+      {
+        "title": "看两只环",
+        "graphic": {
+          "kind": "sketch",
+          "name": "rings"
+        },
+        "caption": "只挑不同分支相遇的地方。在相扣两环的标准投影中，这样的路口有两个。"
+      },
+      {
+        "title": "给路口加号",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "第一处",
+            "第二处"
+          ],
+          "values": [
+            1,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "选择使两个交叉都取正的定向。两个正一相加，再除以二，链数为一。"
+      },
+      {
+        "title": "反向一环",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "第一处",
+            "第二处"
+          ],
+          "values": [
+            -1,
+            -1
+          ],
+          "limit": 1
+        },
+        "caption": "只反转一只环的箭头，两处符号一起变。链数成为负一，两环依旧相扣。"
+      }
+    ],
+    "closing": {
+      "sketch": "unlink",
+      "caption": "两只分离的圈给出零。反过来，单凭链数零不能保证任何两条闭线都可分开。"
+    }
+  },
+  "history-vortex-1867": {
+    "title": "烟圈留下了哪一种形状？",
+    "steps": [
+      {
+        "title": "看流动",
+        "graphic": {
+          "kind": "sketch",
+          "name": "vortex"
+        },
+        "caption": "弯箭头表示示意的局部环流。环的整体还可以向前移动。"
+      },
+      {
+        "title": "只留闭线",
+        "graphic": {
+          "kind": "sketch",
+          "name": "trefoil"
+        },
+        "caption": "把细管里复杂的运动略去，只用一条闭合曲线记下缠绕。图中是三叶形的假想涡线。"
+      },
+      {
+        "title": "开始编表",
+        "graphic": {
+          "kind": "sketch",
+          "name": "catalog"
+        },
+        "caption": "若不同的缠绕曾被期待对应不同的物质，首先便要弄清哪些图代表不同的闭线。"
+      }
+    ],
+    "closing": {
+      "sketch": "vortex",
+      "caption": "烟的轮廓会散去。那些理想涡线能分成多少类，却成了可以独立研究的数学问题。"
+    }
+  },
+  "history-tables-1877": {
+    "title": "一张图的交叉数和一只结的交叉数",
+    "steps": [
+      {
+        "title": "三叶原图",
+        "graphic": {
+          "kind": "sketch",
+          "name": "trefoil"
+        },
+        "caption": "标准三叶图有三处路口。从这里知道存在一张三交叉的图。"
+      },
+      {
+        "title": "多画一弯",
+        "graphic": {
+          "kind": "sketch",
+          "name": "curl"
+        },
+        "caption": "在一段弧上添这个局部卷曲，得到四交叉的三叶图。"
+      },
+      {
+        "title": "两张图一栏",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "原图",
+            "加卷曲"
+          ],
+          "values": [
+            3,
+            4
+          ],
+          "limit": 4
+        },
+        "caption": "柱高数的是这两张图。结表采用所有合法图能达到的最小值。"
+      }
+    ],
+    "closing": {
+      "sketch": "catalog",
+      "caption": "候选图可以画出很多。表中每一格却还需要辨认重复、控制遗漏，并说明镜像约定。"
+    }
+  },
+  "dehn": {
+    "title": "镜子怎样改写三叶结的证词",
+    "steps": [
+      {
+        "title": "比外形",
+        "graphic": {
+          "kind": "sketch",
+          "name": "mirror"
+        },
+        "caption": "两幅图都由一条闭绳组成。镜面反转了环境的左右手性。"
+      },
+      {
+        "title": "走小圈",
+        "graphic": {
+          "kind": "sketch",
+          "name": "meridian"
+        },
+        "caption": "取走绳，沿紧靠一段弧的小圈走。记录小圈在补空间中的身份。"
+      },
+      {
+        "title": "再认方向",
+        "graphic": {
+          "kind": "sketch",
+          "name": "torus"
+        },
+        "caption": "还要辨别管壁上绕管口与沿管身的方向。只有抽象的群名会漏掉这层消息。"
+      }
+    ],
+    "closing": {
+      "sketch": "mirror",
+      "caption": "把图在纸上转过来，不能实现整个空间的镜面反射。三叶的两种手性正是在这处分开。"
+    }
+  },
+  "artin": {
+    "title": "三条带如何换成同一排次序？",
+    "steps": [
+      {
+        "title": "先换左边",
+        "graphic": {
+          "kind": "braid",
+          "strands": 3,
+          "word": [
+            1
+          ]
+        },
+        "caption": "A 与 B 换位，底端依次是 B、A、C。下一个指令仍按眼前的位置读。"
+      },
+      {
+        "title": "左、右、左",
+        "graphic": {
+          "kind": "braid",
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1
+          ]
+        },
+        "caption": "三次同号交换后，底端成为 C、B、A。跟着 A 可核对它经过了哪两股。"
+      },
+      {
+        "title": "右、左、右",
+        "graphic": {
+          "kind": "braid",
+          "strands": 3,
+          "word": [
+            2,
+            1,
+            2
+          ]
+        },
+        "caption": "另一读法也得到 C、B、A。此处两条辫确实可作三股移动；仅靠端点相同不足以证明一般等价。"
+      }
+    ],
+    "closing": {
+      "sketch": "closure",
+      "caption": "把底端按位置接回顶端，原来标作开头的那条横线就变成了可以挪动的接缝。"
+    }
+  },
+  "history-moves-1927": {
+    "title": "三次停格各改变了什么？",
+    "steps": [
+      {
+        "title": "第一类",
+        "graphic": {
+          "kind": "sketch",
+          "name": "curl"
+        },
+        "caption": "小弧卷起或松开，一个交叉出现或消失。窗外的线不动。"
+      },
+      {
+        "title": "第二类",
+        "graphic": {
+          "kind": "sketch",
+          "name": "rii"
+        },
+        "caption": "同一股在两处都从另一股同侧经过，一对相反交叉可以一起消去。"
+      },
+      {
+        "title": "第三类",
+        "graphic": {
+          "kind": "braid",
+          "strands": 3,
+          "word": [
+            1,
+            2,
+            1
+          ]
+        },
+        "caption": "这三次同号交换能改排为右、左、右。交叉总数仍为三，三股的相对高度相容。"
+      }
+    ],
+    "closing": {
+      "sketch": "crossing",
+      "caption": "仅把一个路口的上、下股互换，是交叉改变。它与准许的三种投影移动有不同后果。"
+    }
+  },
+  "history-complement-group-1927": {
+    "title": "把一条闭路搬回同一个营地",
+    "steps": [
+      {
+        "title": "绕一股",
+        "graphic": {
+          "kind": "sketch",
+          "name": "meridian"
+        },
+        "caption": "先在绳旁走一个很小的圈。给它取名之前，还要指定从哪里出发。"
+      },
+      {
+        "title": "从营地来回",
+        "graphic": {
+          "kind": "sketch",
+          "name": "loops"
+        },
+        "caption": "把局部的小圈接到共同的基点，才可以依次拼接两次旅行。"
+      },
+      {
+        "title": "改写行程",
+        "graphic": {
+          "kind": "sketch",
+          "name": "word"
+        },
+        "caption": "改变接近路时，新路径包在原圈前后。末尾要沿来路的逆向返回。"
+      }
+    ],
+    "closing": {
+      "sketch": "matrix",
+      "caption": "若只把各生成元累计成整数，原有的行走次序会丢失。三叶结群能记住比这张加总表更多的东西。"
+    }
+  },
+  "history-alexander-1928": {
+    "title": "挪动零号门，会改变哪几格？",
+    "steps": [
+      {
+        "title": "走上楼层",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            0,
+            1,
+            2,
+            1
+          ]
+        },
+        "caption": "上、上、下三步的终点是一层，中途还见过二层。纵向位置表示层号。"
+      },
+      {
+        "title": "摆出三枚章",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "0次",
+            "1次",
+            "2次"
+          ],
+          "values": [
+            1,
+            -1,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "按层号摆正、负、正，是三叶结的一种亚历山大多项式代表。"
+      },
+      {
+        "title": "换零号门",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "−1次",
+            "0次",
+            "1次"
+          ],
+          "values": [
+            1,
+            -1,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "三格整体左移，正负和间距原样保留。这对应整体乘一个变量的整数幂。"
+      }
+    ],
+    "closing": {
+      "sketch": "levels",
+      "caption": "相邻楼层看起来相同。沿哪条路到达哪一层，才是在无限循环覆盖里额外保存的消息。"
+    }
+  },
+  "history-seifert-1935": {
+    "title": "两片盘和三条带怎样记账？",
+    "steps": [
+      {
+        "title": "数圆盘",
+        "graphic": {
+          "kind": "sketch",
+          "name": "oriented"
+        },
+        "caption": "按箭头在每个路口平滑。正三叶的标准图得到两个可用圆盘来填的圈。"
+      },
+      {
+        "title": "接回交叉",
+        "graphic": {
+          "kind": "sketch",
+          "name": "bands"
+        },
+        "caption": "三条带按原交叉接回。沿整张面的边界走一圈，会重新走出三叶结。"
+      },
+      {
+        "title": "逐次记账",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            2,
+            1,
+            0,
+            -1
+          ]
+        },
+        "caption": "把两张盘记成二，添一条带就减一。连通定向面只有一条边界，最后的负一对应一个把手。"
+      }
+    ],
+    "closing": {
+      "sketch": "framing",
+      "caption": "一张定向面具有相容的两侧。把面上的曲线往同一侧轻推，便能比较原曲线和它的邻居。"
+    }
+  },
+  "markov": {
+    "title": "同一个圆能用几股辫子表示？",
+    "steps": [
+      {
+        "title": "一条直股",
+        "graphic": {
+          "kind": "braid",
+          "strands": 1,
+          "word": []
+        },
+        "caption": "让 A 从顶端直下再闭合，得到一圈。"
+      },
+      {
+        "title": "交换一次",
+        "graphic": {
+          "kind": "braid",
+          "strands": 2,
+          "word": [
+            1
+          ]
+        },
+        "caption": "新增一股并与邻股交叉一次。按位置闭合，两股串成同一圈，可松掉局部卷曲。"
+      },
+      {
+        "title": "只添直股",
+        "graphic": {
+          "kind": "braid",
+          "strands": 2,
+          "word": []
+        },
+        "caption": "把上一步的交叉也去掉，两股各自闭回起点。结果变为两个圈。"
+      }
+    ],
+    "closing": {
+      "sketch": "trace",
+      "caption": "沿闭合路线移动接缝，只改写辫词的起读处。真正的闭圈没有指定第一页。"
+    }
+  },
+  "ashley": {
+    "title": "先分清绳头要替人做什么",
+    "steps": [
+      {
+        "title": "挡住线尾",
+        "graphic": {
+          "kind": "sketch",
+          "name": "stopper"
+        },
+        "caption": "线尾变粗，可以挡在孔口。能否挡住还取决于孔径和材料。"
+      },
+      {
+        "title": "留一个眼",
+        "graphic": {
+          "kind": "sketch",
+          "name": "bow"
+        },
+        "caption": "带有绳眼的形状能给物体留位置。图为日常活结形状，不作负载说明。"
+      },
+      {
+        "title": "牵住两边",
+        "graphic": {
+          "kind": "sketch",
+          "name": "seam"
+        },
+        "caption": "跨过一条接缝牵住两侧，是另一项工作。应当先看拉力从哪里来。"
+      }
+    ],
+    "closing": {
+      "sketch": "cord",
+      "caption": "捻向、纤维和摩擦都会影响真实绳件。只给一条闭曲线的类别，无法还原这些材料性质。"
+    }
+  },
+  "prime": {
+    "title": "接两根绳之后，还剩几条边？",
+    "steps": [
+      {
+        "title": "两处局部",
+        "graphic": {
+          "kind": "sketch",
+          "name": "mirror"
+        },
+        "caption": "两只完整的结各有一条闭合分支。可以先各挑一小段普通弧。"
+      },
+      {
+        "title": "切开并连接",
+        "graphic": {
+          "kind": "sketch",
+          "name": "sum"
+        },
+        "caption": "取去两段短弧，以互不交错的两座桥跨过接缝，整体变成一条闭线。"
+      },
+      {
+        "title": "寻找分界",
+        "graphic": {
+          "kind": "cut",
+          "stage": 0
+        },
+        "caption": "围住一个因子的分解球面在绳上相遇两次。图中轮廓帮助想象截面，局部必须按空间理解。"
+      }
+    ],
+    "closing": {
+      "sketch": "catalog",
+      "caption": "两个素因子的清单可以确定。把它们接成一只结以后，其他数值是否可加仍须分别研究。"
+    }
+  },
+  "history-fox-1954": {
+    "title": "一次回撤把负章盖在哪里？",
+    "steps": [
+      {
+        "title": "走完三个字母",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            0,
+            1,
+            2,
+            1
+          ]
+        },
+        "caption": "甲、乙、甲的逆，一齐投到整数楼梯时走出零、一、二、一。"
+      },
+      {
+        "title": "看甲的账",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "零层",
+            "一层"
+          ],
+          "values": [
+            1,
+            -1
+          ],
+          "limit": 1
+        },
+        "caption": "开头的正甲盖在零层，逆甲盖负章在回到的一层。结果是一减 t。"
+      },
+      {
+        "title": "看乙的账",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "零层",
+            "一层"
+          ],
+          "values": [
+            0,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "经过正乙时，前面已经走过一个甲。乙列的印章在一层，结果为 t。"
+      }
+    ],
+    "closing": {
+      "sketch": "fox",
+      "caption": "把词接在另一个词后面，后段各印章的地址须带上整个前缀。这就是乘积规则里多出来的消息。"
+    }
+  },
+  "milnor": {
+    "title": "三次两两检查能否看见整组？",
+    "steps": [
+      {
+        "title": "三环同在",
+        "graphic": {
+          "kind": "sketch",
+          "name": "triple"
+        },
+        "caption": "三只博罗米安环要合在一起才显出非平凡的牵连。"
+      },
+      {
+        "title": "移去其一",
+        "graphic": {
+          "kind": "sketch",
+          "name": "unlink"
+        },
+        "caption": "删掉任一整根，余下的两个分支都能分开。只把颜色遮住不算删除。"
+      },
+      {
+        "title": "填好三栏",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "甲乙",
+            "乙丙",
+            "丙甲"
+          ],
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "limit": 1
+        },
+        "caption": "三对的链数都是零。这一排零没有记录它们共同在场的情形。"
+      }
+    ],
+    "closing": {
+      "sketch": "triple",
+      "caption": "把第三个名字放回图中。每对都可分开的结论依旧正确，三个能一齐分开的推断却失败了。"
+    }
+  },
+  "haken": {
+    "title": "四面体里允许放哪几种裁片？",
+    "steps": [
+      {
+        "title": "截掉一角",
+        "graphic": {
+          "kind": "normal",
+          "stage": 0
+        },
+        "caption": "三角片有三个顶点，各落在四面体的一条棱上。换一个被截下的角，就换一种类型。"
+      },
+      {
+        "title": "隔开对棱",
+        "graphic": {
+          "kind": "normal",
+          "stage": 1
+        },
+        "caption": "四边片把一对不相交的棱隔在两侧。一个四面体有三种这样的分法。"
+      },
+      {
+        "title": "沿面相接",
+        "graphic": {
+          "kind": "normal",
+          "stage": 2
+        },
+        "caption": "相邻小室的裁片必须在共同面上留下相同的弧，才缝得成连续曲面。"
+      }
+    ],
+    "closing": {
+      "sketch": "attached",
+      "caption": "找到一片曲面后，还要核对它怎样沿边界接合。局部裁片数量相合只是全程的一关。"
+    }
+  },
+  "conway": {
+    "title": "给四端的盒子转一次身",
+    "steps": [
+      {
+        "title": "守住边端",
+        "graphic": {
+          "kind": "sketch",
+          "name": "ports"
+        },
+        "caption": "把四个端点固定在边框；外面认得每根线从哪一站进来。"
+      },
+      {
+        "title": "扭两次",
+        "graphic": {
+          "kind": "braid",
+          "strands": 2,
+          "word": [
+            1,
+            1
+          ]
+        },
+        "caption": "两个同向半扭使上下两排的端点顺序相同，中间却确实多了两次交叉。"
+      },
+      {
+        "title": "接上外线",
+        "graphic": {
+          "kind": "sketch",
+          "name": "closure"
+        },
+        "caption": "盒中资料与外面的接线合起来才构成闭合曲线。连分数的读法还须认准盒子朝向。"
+      }
+    ],
+    "closing": {
+      "sketch": "tangle",
+      "caption": "盒内怎样纠缠和盒外怎样闭合分两步记录。换一下外面的接法，就值得重新沿线走一遍。"
+    }
+  },
+  "perko": {
+    "title": "从两份目录走回同一类",
+    "steps": [
+      {
+        "title": "先录两张",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "图甲",
+            "图乙"
+          ],
+          "values": [
+            1,
+            1
+          ],
+          "limit": 2
+        },
+        "caption": "每张图各占一条候选记录。这两条记录目前只说明入库两次。"
+      },
+      {
+        "title": "分开核对",
+        "graphic": {
+          "kind": "sketch",
+          "name": "catalog"
+        },
+        "caption": "编码和不变量适合先分组；同组还要核对实际的结型。"
+      },
+      {
+        "title": "合并名牌",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "图的份数",
+            "结型数"
+          ],
+          "values": [
+            2,
+            1
+          ],
+          "limit": 2
+        },
+        "caption": "佩尔科对的两张旧图仍可保存。确认等价以后，对应的结型只登记一次。"
+      }
+    ],
+    "closing": {
+      "sketch": "shadow",
+      "caption": "从同一条闭绳的另一点开始追线，抄出的记录可能换了开头。知道从哪里读，比只比较字形稳妥。"
+    }
+  },
+  "thurston": {
+    "title": "两枚理想四面体怎样装进一间房？",
+    "steps": [
+      {
+        "title": "看一枚",
+        "graphic": {
+          "kind": "sketch",
+          "name": "tetra"
+        },
+        "caption": "把四面体当作小室；理想顶点在无穷远处，图上的顶点只标示它的方向。"
+      },
+      {
+        "title": "看面配对",
+        "graphic": {
+          "kind": "sketch",
+          "name": "tetra-pair"
+        },
+        "caption": "八字结补空间可以由两枚理想正四面体按指定的面配对组成。只把它们靠拢还没有完成粘合。"
+      },
+      {
+        "title": "切开尖端",
+        "graphic": {
+          "kind": "sketch",
+          "name": "torus"
+        },
+        "caption": "在尖端附近取一截，截面连成环面。图上横纵两种绕法给这一截可辨的方向。"
+      }
+    ],
+    "closing": {
+      "sketch": "slope",
+      "caption": "在截面的环面上选一条斜率，后来的人还能沿它填回实心环面。几何的房间由此又接上拼装空间的手艺。"
+    }
+  },
+  "history-jones-1985": {
+    "title": "镜子搬动的是哪几个系数？",
+    "steps": [
+      {
+        "title": "三叶结",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "−4",
+            "−3",
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            -1
+          ],
+          "limit": 1
+        },
+        "caption": "横轴是 t 的次数，柱高是系数。读出 t + t³ − t⁴，负系数画在零线下面。"
+      },
+      {
+        "title": "镜中的结",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "−4",
+            "−3",
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "values": [
+            -1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "limit": 1
+        },
+        "caption": "左右对折，次数全部变号，柱子的正负保持原样。读出 t⁻¹ + t⁻³ − t⁻⁴。"
+      },
+      {
+        "title": "只取一点",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "原图 t＝1",
+            "镜像 t＝1"
+          ],
+          "values": [
+            1,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "两个多项式都取 t 等于一，两根柱便一样高。换到 t 等于二，正文里两次计算马上分开。"
+      }
+    ],
+    "closing": {
+      "sketch": "trace",
+      "caption": "起点换了，闭辫仍是同一个整体。寻找能在切口挪动后保留的代数读数，是琼斯走过的一道门。"
+    }
+  },
+  "history-homfly-1985": {
+    "title": "同一扇窗口里的三张底片",
+    "steps": [
+      {
+        "title": "看正反路口",
+        "graphic": {
+          "kind": "sketch",
+          "name": "swap"
+        },
+        "caption": "四个端点固定，先看换过上下的两个局部；带上方向后可区分正交叉与负交叉。"
+      },
+      {
+        "title": "沿箭头重接",
+        "graphic": {
+          "kind": "sketch",
+          "name": "oriented"
+        },
+        "caption": "顺着端点箭头把入端接到出端，擦去原先那一次交叉，得到第三张图。"
+      },
+      {
+        "title": "并看三图",
+        "graphic": {
+          "kind": "sketch",
+          "name": "skein"
+        },
+        "caption": "窗外的线全都相同；把正、负、有向平滑三张闭图的多项式放进同一条关系，两个变量各有位置。"
+      }
+    ],
+    "closing": {
+      "sketch": "half",
+      "caption": "固定变量约定并做适当代换后，二变量不变量可通往琼斯读数。半整数的次数也须连同规范一起看。"
+    }
+  },
+  "history-bracket-1987": {
+    "title": "三处交叉，八张小票",
+    "steps": [
+      {
+        "title": "按 B 数分叠",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "零处",
+            "一处",
+            "两处",
+            "三处"
+          ],
+          "values": [
+            1,
+            3,
+            3,
+            1
+          ],
+          "limit": 3
+        },
+        "caption": "三个路口各取 A 或 B。按 B 出现次数分组，八个状态落成一、三、三、一张。"
+      },
+      {
+        "title": "数闭圈",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "零处",
+            "一处",
+            "两处",
+            "三处"
+          ],
+          "values": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "limit": 3
+        },
+        "caption": "对本章固定的正三交叉二股闭辫，同一叠内的每一张分别有二、一、二、三个闭圈。这里数的是每张里的圈。"
+      },
+      {
+        "title": "留一只作基准",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "零处",
+            "一处",
+            "两处",
+            "三处"
+          ],
+          "values": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "limit": 3
+        },
+        "caption": "单圈取一，每张状态贡献的额外圈因子次数，比刚才的圈数少一。再把每叠的项相加。"
+      }
+    ],
+    "closing": {
+      "sketch": "tree",
+      "caption": "两处交叉已经给四个末端，再添一处分岔便有八个。相同次数上的正负项最后仍可能抵消。"
+    }
+  },
+  "history-tait-minimality-1987": {
+    "title": "一段跨度怎样拦住更短的图？",
+    "steps": [
+      {
+        "title": "读两端",
+        "graphic": {
+          "kind": "sketch",
+          "name": "span"
+        },
+        "caption": "图中最高次数为五，最低为负七，两端相距十二。平移整个刻度不会改变距离。"
+      },
+      {
+        "title": "给三处预算",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "一处",
+            "两处",
+            "三处"
+          ],
+          "values": [
+            4,
+            8,
+            12
+          ],
+          "limit": 12
+        },
+        "caption": "以括号的 A 次数计，连通投影有 c 个交叉时跨度至多 4c。三处的预算正好抵达十二。"
+      },
+      {
+        "title": "少画一处",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "两处预算",
+            "已测跨度"
+          ],
+          "values": [
+            8,
+            12
+          ],
+          "limit": 12
+        },
+        "caption": "若想以两个交叉表现同样跨度，预算只到八。约化交替图达到界时，这个差距便能排除更短的图。"
+      }
+    ],
+    "closing": {
+      "sketch": "flype",
+      "caption": "同样最少的交叉仍能排成不同图。紧邻缠结的一个交叉能随翻转搬家，引出下一桩历史问题。"
+    }
+  },
+  "history-kauffman-1988": {
+    "title": "同一只圆的正卷与反卷",
+    "steps": [
+      {
+        "title": "看中间表",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            0,
+            1,
+            2
+          ]
+        },
+        "caption": "两个同向正卷把卷曲数依次推到一和二，中间量随之乘 a、再乘 a。"
+      },
+      {
+        "title": "第二卷反向",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            0,
+            1,
+            0
+          ]
+        },
+        "caption": "若第二卷为负，第二次乘 a 的倒数，曲线回到零，两个因子也相消。"
+      },
+      {
+        "title": "看窗中四图",
+        "graphic": {
+          "kind": "sketch",
+          "name": "four"
+        },
+        "caption": "交换卷的上下，或取两种平滑，可把正卷、负卷、原圆及额外的分离圆放进同一条关系。"
+      }
+    ],
+    "closing": {
+      "sketch": "weight",
+      "caption": "旁添分离圆会带来一个因子。它的具体写法随所用的多项式规范而定。"
+    }
+  },
+  "gordon": {
+    "title": "要沿管壁上的哪条线补回去？",
+    "steps": [
+      {
+        "title": "看管子",
+        "graphic": {
+          "kind": "sketch",
+          "name": "torus"
+        },
+        "caption": "环面上既可顺管身走，也可绕截面走。两条路都是闭合的。"
+      },
+      {
+        "title": "看边界斜率",
+        "graphic": {
+          "kind": "sketch",
+          "name": "slope"
+        },
+        "caption": "沿两个基本方向组合也能闭合，斜率记录这两种绕行各占多少。"
+      },
+      {
+        "title": "认出经线",
+        "graphic": {
+          "kind": "sketch",
+          "name": "surgery"
+        },
+        "caption": "填入实心环面时，指定斜率的曲线成了盘边。对三维球面中的非平凡结，重得三维球面识别出经线斜率。"
+      }
+    ],
+    "closing": {
+      "sketch": "meridian",
+      "caption": "在绳旁绕的小圈，原可围住细管里的一张横截盘。这条不起眼的路是把绳放回外部空间的线索。"
+    }
+  },
+  "history-witten-1989": {
+    "title": "在闭环上换一座起点",
+    "steps": [
+      {
+        "title": "圈上起程",
+        "graphic": {
+          "kind": "sketch",
+          "name": "trace"
+        },
+        "caption": "闭合路线可以换出发点。沿途传递的先后只作循环移位。"
+      },
+      {
+        "title": "看积累的转动",
+        "graphic": {
+          "kind": "sketch",
+          "name": "matrix"
+        },
+        "caption": "沿路的传递用矩阵合成。改换起点的坐标给出共轭，迹仍相同。"
+      },
+      {
+        "title": "留一条邻线",
+        "graphic": {
+          "kind": "sketch",
+          "name": "framing"
+        },
+        "caption": "在原路旁推一条近邻线，记录框架。把读数和通常的结多项式相认时，需要对齐这个约定。"
+      }
+    ],
+    "closing": {
+      "sketch": "rings",
+      "caption": "一根线和它的近邻一旦分开，就可以问两者如何相扣。框架把原本没有标示的侧向也留在了图上。"
+    }
+  },
+  "history-kauffman-existence-1990": {
+    "title": "两位计算者的路线会合吗？",
+    "steps": [
+      {
+        "title": "两窗先后",
+        "graphic": {
+          "kind": "sketch",
+          "name": "tree"
+        },
+        "caption": "对两个独立的平滑窗口，每处选甲或乙，会排出四个末端。"
+      },
+      {
+        "title": "换个次序",
+        "graphic": {
+          "kind": "sketch",
+          "name": "diamond"
+        },
+        "caption": "先处理甲再处理乙与倒过来处理，各沿菱形的一侧前行。简单情形能逐张配对末端。"
+      },
+      {
+        "title": "保留交叉",
+        "graphic": {
+          "kind": "sketch",
+          "name": "four"
+        },
+        "caption": "完整两变量关系中还有一项只换上下，仍有原来的交叉数。停机和不同选择的一致性都要另行证明。"
+      }
+    ],
+    "closing": {
+      "sketch": "shadow",
+      "caption": "给闭绳标起点，初遇每个交叉时的上下有了次序。定义好的不变量最终要经得起搬动这个起点。"
+    }
+  },
+  "flype": {
+    "title": "交叉怎样移到盒子的另一边？",
+    "steps": [
+      {
+        "title": "给四端编号",
+        "graphic": {
+          "kind": "sketch",
+          "name": "ports"
+        },
+        "caption": "端点是认路的地标，先沿窗外一段线找到它进入盒子的位置。"
+      },
+      {
+        "title": "只换上下",
+        "graphic": {
+          "kind": "sketch",
+          "name": "swap"
+        },
+        "caption": "这种改法只动一处路口，可能改变结型。它说明为什么不能把翻转简写成换一个交叉。"
+      },
+      {
+        "title": "盒子一同翻",
+        "graphic": {
+          "kind": "sketch",
+          "name": "flype"
+        },
+        "caption": "正确的翻转带着整块缠结，连同紧邻的交叉一起调整。总交叉数保持，盒内原有关系得以追踪。"
+      }
+    ],
+    "closing": {
+      "sketch": "catalog",
+      "caption": "翻转的序列可以作为两张合乎条件的约化交替图属于同一类的凭据。"
+    }
+  },
+  "history-khovanov-2000": {
+    "title": "一样是零，两间房里究竟有没有人？",
+    "steps": [
+      {
+        "title": "两间各一份",
+        "graphic": {
+          "kind": "maps",
+          "stage": 0
+        },
+        "caption": "同一内部次数，偶层和奇层各有一份。分次欧拉和是一减一，等于零。"
+      },
+      {
+        "title": "门封住",
+        "graphic": {
+          "kind": "maps",
+          "stage": 1
+        },
+        "caption": "若层间映射为零，计算同调后两份都在，总秩为二；欧拉和仍为零。"
+      },
+      {
+        "title": "一一送达",
+        "graphic": {
+          "kind": "maps",
+          "stage": 2
+        },
+        "caption": "若映射是同构，两层都不剩同调，总秩为零。相同的欧拉和把这两种不同的情形压在一起。"
+      }
+    ],
+    "closing": {
+      "sketch": "grades",
+      "caption": "只在固定内部次数中作带号求和。把各栏排回对应次数，才得到分次的多项式记录。"
+    }
+  },
+  "history-invariant-limits-2003": {
+    "title": "谁来做多项式的标准件？",
+    "steps": [
+      {
+        "title": "两个分支",
+        "graphic": {
+          "kind": "sketch",
+          "name": "unlink"
+        },
+        "caption": "两只分离圆是二分支的标准件。与它比的是整项多项式。"
+      },
+      {
+        "title": "在一处取值",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "一只圆",
+            "两只圆"
+          ],
+          "values": [
+            1,
+            -2
+          ],
+          "limit": 2
+        },
+        "caption": "在本章规范下令 t 等于一，单圆为一，双圆为负二。分支数不同，校准值就不同。"
+      },
+      {
+        "title": "真的交换一次",
+        "graphic": {
+          "kind": "sketch",
+          "name": "swap"
+        },
+        "caption": "换一处上下可能改变纠缠。构造反例还得独立证明交来的链确实非平凡，只因图形复杂不能断案。"
+      }
+    ],
+    "closing": {
+      "sketch": "rings",
+      "caption": "是否相扣与纸面投影有几处遮挡是不同问题。多项式与相应分支数的无链接完全一致，仍可能留有真正纠缠。"
+    }
+  },
+  "floer": {
+    "title": "三叶结的哪扇窗还亮着？",
+    "steps": [
+      {
+        "title": "先看无结",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "−1层",
+            "0层",
+            "1层"
+          ],
+          "values": [
+            0,
+            1,
+            0
+          ],
+          "limit": 1
+        },
+        "caption": "按对称的亚历山大次数，无结的帽子版结弗洛尔同调只在零层有一份。"
+      },
+      {
+        "title": "换三叶结",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "−1层",
+            "0层",
+            "1层"
+          ],
+          "values": [
+            1,
+            1,
+            1
+          ],
+          "limit": 1
+        },
+        "caption": "三叶结在这三层各有一份，最高的非零层为一，检测定理读出的亏格为一。"
+      },
+      {
+        "title": "核对边界",
+        "graphic": {
+          "kind": "sketch",
+          "name": "bands"
+        },
+        "caption": "圆盘与带子给出具体的曲面；有一张面和再也找不到更省的面，是上下两个方向的证据。"
+      }
+    ],
+    "closing": {
+      "sketch": "levels",
+      "caption": "按照分次逐层查看，最高一层是否有资料与带号总账是否为零，是两个可以分开问的问题。"
+    }
+  },
+  "string": {
+    "title": "自由端怎样在邻近线圈之间穿行？",
+    "steps": [
+      {
+        "title": "挨着线圈",
+        "graphic": {
+          "kind": "tumble",
+          "stage": 0
+        },
+        "caption": "黑点是自由端，弯线是相邻的两段绳。这一格只把起始位置标清楚。"
+      },
+      {
+        "title": "越过一股",
+        "graphic": {
+          "kind": "tumble",
+          "stage": 1
+        },
+        "caption": "自由端从第一股的上方跨过。交叉处下层的线由小留白标出。"
+      },
+      {
+        "title": "从下方穿行",
+        "graphic": {
+          "kind": "tumble",
+          "stage": 2
+        },
+        "caption": "再从邻股下方穿过，末端在盘绕的长绳里留下通路。这是一种可能的模型路径。"
+      }
+    ],
+    "closing": {
+      "sketch": "box",
+      "caption": "盒子的大小、绳的长度、翻动的条件都会影响结果。试验中没有形成结的次数也属于分母。"
+    }
+  },
+  "unknot-detect": {
+    "title": "一张相同的收据能藏几份记录？",
+    "steps": [
+      {
+        "title": "一份",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "偶",
+            "奇"
+          ],
+          "values": [
+            1,
+            0
+          ],
+          "limit": 2
+        },
+        "caption": "玩具表中偶层一份、奇层零份，带号合计一，总秩一。"
+      },
+      {
+        "title": "添一对",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "偶",
+            "奇"
+          ],
+          "values": [
+            2,
+            1
+          ],
+          "limit": 2
+        },
+        "caption": "在相同内部次数添一偶一奇，带号合计仍是一，总秩已变成三。"
+      },
+      {
+        "title": "分别读两把尺",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "带号合计",
+            "总秩"
+          ],
+          "values": [
+            1,
+            3
+          ],
+          "limit": 3
+        },
+        "caption": "对后一张玩具表，两把尺报告不同数字。无结检测定理用真实的约化同调总秩。"
+      }
+    ],
+    "closing": {
+      "sketch": "grades",
+      "caption": "只有同一内部次数内的奇偶份数能在该多项式系数里相消；从差额无法直接读回总秩。"
+    }
+  },
+  "move-bound": {
+    "title": "数动作，还是数眼前的交叉？",
+    "steps": [
+      {
+        "title": "加一个小卷",
+        "graphic": {
+          "kind": "sketch",
+          "name": "curl"
+        },
+        "caption": "第一类移动可使眼前的交叉数增加一。是否最终能解开，要看整个过程。"
+      },
+      {
+        "title": "消去一对",
+        "graphic": {
+          "kind": "sketch",
+          "name": "rii"
+        },
+        "caption": "第二类移动可令交叉数一次减少二。这仍只是一项移动。"
+      },
+      {
+        "title": "记一段行程",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        "caption": "从圆起步，给一小段加卷再退掉，另添一对可撤交叉后又撤回。四次移动走完，交叉数的净变化为零。"
+      }
+    ],
+    "closing": {
+      "sketch": "shadow",
+      "caption": "上界从起图的交叉数出发，限制到达无交叉图所需的步数。它没有标出下一步要碰哪一股绳。"
+    }
+  },
+  "shoelace": {
+    "title": "鞋带从夹口里滑出了多少？",
+    "steps": [
+      {
+        "title": "找记号",
+        "graphic": {
+          "kind": "lace",
+          "stage": 0
+        },
+        "caption": "深色点在带子上，虚线标出固定夹口。先记住点到夹口的距离。"
+      },
+      {
+        "title": "碰地松动",
+        "graphic": {
+          "kind": "lace",
+          "stage": 1
+        },
+        "caption": "着地冲击可使夹口变形，示意图把两处夹持面之间的空隙放大。"
+      },
+      {
+        "title": "尾端滑出",
+        "graphic": {
+          "kind": "lace",
+          "stage": 2
+        },
+        "caption": "摆动时带子从松动处滑过，带上的记号离夹口更远，自由端外露的长度增加。"
+      }
+    ],
+    "closing": {
+      "sketch": "bow",
+      "caption": "蝴蝶结两侧既有绳耳也有自由端。最后拖地的长尾巴是结果，原因还得回到较早的冲击和摆动去找。"
+    }
+  },
+  "slice": {
+    "title": "两位证人分别替哪一步担保？",
+    "steps": [
+      {
+        "title": "找那张盘",
+        "graphic": {
+          "kind": "sketch",
+          "name": "slice"
+        },
+        "caption": "不同高度的截线只是帮助想象四维问题；要求的是内部嵌在四维球里的光滑盘。"
+      },
+      {
+        "title": "换一位证人",
+        "graphic": {
+          "kind": "sketch",
+          "name": "attached"
+        },
+        "caption": "沿指定位置附上把手得到结迹。必须证实两份结迹光滑等价，伙伴才有资格替康威结回答切片问题。"
+      },
+      {
+        "title": "单查伙伴",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "切片必需",
+            "伙伴实测"
+          ],
+          "values": [
+            0,
+            2
+          ],
+          "limit": 2
+        },
+        "caption": "光滑切片要求拉斯穆森 s 为零，论文里伙伴的 s 等于二。把“不光滑切片”传回原结有结迹作证。"
+      }
+    ],
+    "closing": {
+      "sketch": "framing",
+      "caption": "装把手前要说清框架。故事中用的是零框架结迹，伙伴的 s 值始终记在伙伴名下。"
+    }
+  },
+  "burton": {
+    "title": "名单上的数是这一页，还是前几页相加？",
+    "steps": [
+      {
+        "title": "翻到六交叉",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "三处",
+            "四处",
+            "五处",
+            "六处"
+          ],
+          "values": [
+            1,
+            1,
+            2,
+            3
+          ],
+          "limit": 3
+        },
+        "caption": "按合并镜像的通常约定，各栏分别是恰有那么多最小交叉的素结种数。"
+      },
+      {
+        "title": "从头累加",
+        "graphic": {
+          "kind": "walk",
+          "values": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        "caption": "从三到六交叉逐栏累加，依次收进一、二、四、七个非平凡素结。终点包括前几栏。"
+      },
+      {
+        "title": "筛出重号",
+        "graphic": {
+          "kind": "sketch",
+          "name": "catalog"
+        },
+        "caption": "结的总数需要同时保证候选齐全、同名合并、异名有据。单数候选图还没有走完这些工序。"
+      }
+    ],
+    "closing": {
+      "sketch": "shadow",
+      "caption": "从平面影子出发还需填写交叉信息。同一只结可由多个投影进入候选名单。"
+    }
+  },
+  "unknot-sum": {
+    "title": "五次怎样推翻三加三？",
+    "steps": [
+      {
+        "title": "分头结账",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "七交叉结",
+            "它的镜像"
+          ],
+          "values": [
+            3,
+            3
+          ],
+          "limit": 6
+        },
+        "caption": "单独解两只结，各自最少换三次交叉。照镜把任何一条路线送到对面的同价路线。"
+      },
+      {
+        "title": "一同结账",
+        "graphic": {
+          "kind": "bars",
+          "names": [
+            "分头方案",
+            "已有合做方案"
+          ],
+          "values": [
+            6,
+            5
+          ],
+          "limit": 6
+        },
+        "caption": "分头做花六次；论文给出的连通和路线只花五次。后一根柱说明存在这样的路线。"
+      },
+      {
+        "title": "看接缝",
+        "graphic": {
+          "kind": "sketch",
+          "name": "sum"
+        },
+        "caption": "连接成一条绳后，允许整根移动，接缝两侧不必各自留在原处。五给上界，已足以否定普遍相加。"
+      }
+    ],
+    "closing": {
+      "sketch": "swap",
+      "caption": "这里计费的是实际交换一处交叉上下的动作，普通的图移动可在两次换交叉之间自由进行。"
+    }
+  }
+}

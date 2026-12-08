@@ -1,12 +1,30 @@
 import { expect, test } from '@playwright/test';
 
-test('reads a Jones lesson with marginal exercises, follows a footnote and computes a new triple', async ({ page }) => {
+test('the Fox lesson starts the lecture straight after its introduction at both reading widths', async ({ page }) => {
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/#course/fox-calculus');
+    const course = page.locator('.course-article');
+    const intro = course.locator('.lecture-intro');
+    const lecture = course.locator('.course-lecture');
+    const exercises = course.getByRole('region', { name: '课末练习', exact: true });
+    const bibliography = course.getByRole('region', { name: '本节原文出处', exact: true });
+    const [a, b, e, f] = await Promise.all([intro.boundingBox(), lecture.boundingBox(), exercises.boundingBox(), bibliography.boundingBox()]);
+    expect(b!.y - (a!.y + a!.height)).toBeLessThan(72);
+    expect(e!.y).toBeGreaterThanOrEqual(b!.y + b!.height - 1);
+    expect(f!.y).toBeGreaterThanOrEqual(e!.y + e!.height - 1);
+    await course.getByRole('button', { name: '跳到课末练习' }).click();
+    await expect(exercises.getByRole('heading', { name: '课末练习' })).toBeFocused();
+  }
+});
+
+test('reads a Jones lesson with end exercises, follows a footnote and computes a new triple', async ({ page }) => {
   await page.goto('/#course/jones-variable');
   const course = page.locator('.course-article');
-  const notes = course.getByRole('complementary', { name: '本节页边批注' });
-  const main = course.locator('.course-main-text');
+  const notes = course.getByRole('region', { name: '课末练习', exact: true });
+  const main = course.locator('.worked-example');
   const [left, right] = await Promise.all([main.boundingBox(), notes.boundingBox()]);
-  expect(right!.x).toBeGreaterThanOrEqual(left!.x + left!.width);
+  expect(right!.y).toBeGreaterThanOrEqual(left!.y + left!.height);
   await notes.getByRole('button', { name: '查看解答', exact: true }).click();
   await expect(notes.locator('.course-answer')).toBeVisible();
   await course.getByRole('button', { name: '进入三图关系实验' }).click();
@@ -27,12 +45,12 @@ test('reads a Jones lesson with marginal exercises, follows a footnote and compu
   await expect(page).toHaveURL(/#course\/jones-variable$/);
 });
 
-test('moves notes into the reading flow on a phone and keeps the historical bibliography last', async ({ page }) => {
+test('navigates to the end exercises on a phone and keeps the historical bibliography last', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/#course/state-sum');
-  await page.getByRole('button', { name: '读本节批注' }).click();
-  const notes = page.getByRole('complementary', { name: '本节页边批注' });
-  await expect(notes.getByRole('heading', { name: '页边批注' })).toBeInViewport();
+  await page.getByRole('button', { name: '跳到课末练习' }).click();
+  const notes = page.getByRole('region', { name: '课末练习', exact: true });
+  await expect(notes.getByRole('heading', { name: '课末练习' })).toBeInViewport();
   expect(await page.locator('[data-reader-scroll]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   await page.goto('/#history/history-khovanov-2000');
   const milestone = page.locator('.history-milestone');

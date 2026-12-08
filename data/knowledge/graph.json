@@ -22691,7 +22691,7 @@
       ],
       "lessonIds": [],
       "nodeIds": [],
-      "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+      "licenseNote": "两幅研究影像采用原作者的 CC BY 4.0 许可，逐图署名见图注。其余叙事和线图由本项目创作。",
       "readNote": "本章所据范围为Results，石器附着纤维和旋向。"
     },
     {
@@ -23351,6 +23351,91 @@
       "nodeIds": [],
       "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
       "readNote": "本章所据范围为摘要，七交叉环面结与镜像的连通和。"
+    },
+    {
+      "id": "jones-account-1986",
+      "authors": [
+        "Vaughan F. R. Jones"
+      ],
+      "title": "A New Knot Polynomial and von Neumann Algebras",
+      "year": 1986,
+      "url": "https://www.ams.org/journals/notices/198603/198603FullIssue.pdf#page=6",
+      "publication": "Notices of the American Mathematical Society 33 (1986), p. 219 起",
+      "readStatus": "read",
+      "locators": [
+        "p. 219，作者对 1984 年发现经过的回顾"
+      ],
+      "supports": [
+        "琼斯回忆，比尔曼提醒他用马尔可夫定理连接辫子和链环。"
+      ],
+      "lessonIds": [],
+      "nodeIds": [],
+      "licenseNote": "链接原作。叙事与示意图由本项目创作。",
+      "readNote": "p. 219，作者对 1984 年发现经过的回顾。"
+    },
+    {
+      "id": "przytycki-traczyk-conway",
+      "authors": [
+        "Józef H. Przytycki",
+        "Paweł Traczyk"
+      ],
+      "title": "Invariants of links of Conway type",
+      "year": 1987,
+      "url": "https://arxiv.org/abs/1610.06679",
+      "publication": "Kobe Journal of Mathematics 4 (1987), 115–139",
+      "readStatus": "read",
+      "locators": [
+        "摘要及第 1 节；2016 年上传原文"
+      ],
+      "supports": [
+        "独立构造康威型链环不变量及 HOMFLYPT 名称中 PT 的来源。"
+      ],
+      "lessonIds": [],
+      "nodeIds": [],
+      "licenseNote": "链接原作。叙事与示意图由本项目创作。",
+      "readNote": "摘要及第 1 节；2016 年上传原文。"
+    },
+    {
+      "id": "murasugi-jones-1987",
+      "authors": [
+        "Kunio Murasugi"
+      ],
+      "title": "Jones polynomials and classical conjectures in knot theory",
+      "year": 1987,
+      "url": "https://doi.org/10.1016/0040-9383(87)90058-9",
+      "publication": "Topology 26 (1987), 187–194",
+      "readStatus": "read",
+      "locators": [
+        "§1，Theorems A、B、1、2"
+      ],
+      "supports": [
+        "约化连通交替投影的琼斯跨度与最少交叉数。"
+      ],
+      "lessonIds": [],
+      "nodeIds": [],
+      "licenseNote": "链接原作。叙事与示意图由本项目创作。",
+      "readNote": "§1，Theorems A、B、1、2。"
+    },
+    {
+      "id": "thistlethwaite-tree-1987",
+      "authors": [
+        "Morwen B. Thistlethwaite"
+      ],
+      "title": "A spanning tree expansion of the Jones polynomial",
+      "year": 1987,
+      "url": "https://doi.org/10.1016/0040-9383(87)90003-6",
+      "publication": "Topology 26 (1987), 297–309",
+      "readStatus": "read",
+      "locators": [
+        "§1，图的生成树展开与交替投影"
+      ],
+      "supports": [
+        "通过生成树展开考察琼斯多项式的次数和交替图。"
+      ],
+      "lessonIds": [],
+      "nodeIds": [],
+      "licenseNote": "链接原作。叙事与示意图由本项目创作。",
+      "readNote": "§1，图的生成树展开与交替投影。"
     }
   ]
 }

@@ -3,8 +3,71 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import history from '../../data/knowledge/iteration-10/knot-history.json' with { type: 'json' };
 import stories from '../../data/knowledge/history-story-index.json' with { type: 'json' };
+import plates from '../../data/knowledge/history-plates.json' with { type: 'json' };
 import enrichment from '../../data/knowledge/iteration-10/course-enrichment.json' with { type: 'json' };
 import { drawTrefoilByMouse, drawingStudio } from './drawing-support';
+
+test('moves through three illustrated steps, the archival magnification and the chronology on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/#history');
+  const story = page.locator('.history-milestone');
+  const archive = story.locator('.story-archive');
+  await archive.getByRole('button', { name: '看显微图' }).click();
+  await expect.poll(() => archive.locator('img').evaluate(async image => {
+    const photo = image as HTMLImageElement;
+    await photo.decode(); return photo.naturalWidth;
+  })).toBe(1902);
+  await archive.getByRole('button', { name: '看石片' }).click();
+  await expect(archive.locator('img')).toHaveAttribute('src', /maras-stone\.jpg$/);
+  const plate = story.locator('.story-plate');
+  const tabs = plate.getByRole('tab');
+  await tabs.first().focus();
+  await page.keyboard.press('End');
+  await expect(tabs.nth(2)).toBeFocused();
+  await expect(plate.getByRole('tabpanel')).toContainText('合股');
+  await page.keyboard.press('ArrowRight');
+  await expect(tabs.first()).toHaveAttribute('aria-selected', 'true');
+  const slider = page.getByRole('slider', { name: '选择历史节点' });
+  await slider.focus();
+  await page.keyboard.press('End');
+  await expect(slider).toHaveAttribute('aria-valuetext', /2026/);
+  await expect(story).toHaveAttribute('data-history-id', 'first-cord');
+  await page.locator('.timeline-preview a').click();
+  await expect(story).toHaveAttribute('data-history-id', 'unknot-sum');
+  expect(await page.locator('.knot-history-page').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  await page.goto('/#history/history-jones-1985');
+  const jones = page.locator('.story-plate');
+  await jones.getByRole('tab').last().click();
+  await jones.getByLabel('取值 t').selectOption('2');
+  await expect(jones.getByRole('tabpanel').locator('p')).toHaveText(/三叶结读作 -6，镜像读作 9\/16/);
+  await jones.getByLabel('取值 t').selectOption('-1');
+  await expect(jones.getByRole('tabpanel').locator('p')).toHaveText(/三叶结读作 -3，镜像读作 -3/);
+});
+
+test('reads recent deposits on demand and keeps an accessible bibliography when the journal is offline', async ({ page }) => {
+  let requested = 0;
+  await page.route('https://api.crossref.org/journals/0218-2165/works?**', route => {
+    requested++;
+    if (requested > 1) return route.abort();
+    return route.fulfill({ json: { message: { items: [
+      { DOI: '10.1234/example', title: ['Sample knot paper'], 'published-online': { 'date-parts': [[2026, 1, 2]] } }
+    ] } } });
+  });
+  await page.goto('/#history');
+  const shelf = page.locator('.history-research');
+  await expect(shelf.locator('summary')).toBeVisible();
+  expect(requested).toBe(0);
+  await shelf.locator('summary').click();
+  await expect(shelf.getByRole('link', { name: 'Sample knot paper' })).toHaveAttribute('href', 'https://doi.org/10.1234/example');
+  await expect(shelf.getByRole('status')).toContainText('已同步');
+  await shelf.getByRole('button', { name: '刷新题录' }).click();
+  await expect(shelf.getByRole('status')).toContainText('暂时无法连接');
+  await expect(shelf.locator('time')).toHaveText('2026-01-02');
+  await page.reload();
+  await shelf.locator('summary').click();
+  await expect(shelf.getByRole('status')).toContainText('暂时无法连接');
+  await expect(shelf.getByRole('link')).toHaveCount(3);
+});
 
 test('the standalone story directory supports dates, keyboard selection and original Fox references', async ({ page }) => {
   await page.goto('/#academy');
@@ -42,7 +105,16 @@ test('every story renders its full manuscript, monochrome illustration and refer
     const article = page.locator('.history-milestone');
     await expect(article).toHaveAttribute('data-history-id', chapter.id);
     const sections = article.locator('.story-section');
-    expect(await sections.count()).toBeGreaterThanOrEqual(3);
+    expect(await sections.count()).toBeGreaterThanOrEqual(4);
+    const plate = article.locator('.story-plate');
+    const expected = plates[chapter.id as keyof typeof plates];
+    await expect(plate.getByRole('tab')).toHaveText(expected.steps.map(step => step.title));
+    for (let i = 0; i < expected.steps.length; i++) {
+      const tab = plate.getByRole('tab').nth(i);
+      await tab.click();
+      await expect(plate.getByRole('tabpanel')).toContainText(expected.steps[i].caption);
+      await expect(plate.getByRole('img')).toHaveAccessibleName(expected.steps[i].caption);
+    }
     const paragraphs = readFileSync('data/knowledge/history-stories/' + chapter.id + '.md', 'utf8').split(/\r?\n/).filter(line => line.trim() && !line.startsWith('#'));
     expect((await sections.locator(':scope > p').allTextContents()).map(p => p.replace(/(?:\[\d+\])+$/g, ''))).toEqual(paragraphs);
     const image = article.locator('.reading-sketch img');

@@ -1,3 +1,4 @@
+import { jonesValueAtInteger } from '../../packages/knowledge-engine/jones-skein';
 import { describe, expect, it } from 'vitest';
 import library from '../../data/knots/library.json';
 import references from '../../data/knots/references.json';
@@ -148,4 +149,16 @@ describe('RII certificates', () => {
   it.each(checkerCases)('agrees with the shared Lean certificate case: $name', ({ accepted, certificate }) => {
     expect(checkCertificate(certificate).accepted).toBe(accepted);
   });
+});
+
+it('reads normalized Jones values as exact fractions at integer t', () => {
+  const positive = bracketAndJones(diagramFromBraid({strands: 2, word: [1, 1, 1]})).jones;
+  const negative = bracketAndJones(diagramFromBraid({strands: 2, word: [-1, -1, -1]})).jones;
+  expect(jonesValueAtInteger(positive, 2n)).toEqual({numerator: -6n, denominator: 1n});
+  expect(jonesValueAtInteger(negative, 2n)).toEqual({numerator: 9n, denominator: 16n});
+  expect(jonesValueAtInteger(negative, -1n)).toEqual({numerator: -3n, denominator: 1n});
+  expect(jonesValueAtInteger([[4, '2']], -2n)).toEqual({numerator: -1n, denominator: 1n});
+  expect(jonesValueAtInteger(positive, 0n)).toEqual({numerator: 0n, denominator: 1n});
+  expect(() => jonesValueAtInteger(negative, 0n)).toThrow();
+  expect(() => jonesValueAtInteger([[2, '1']], 1n)).toThrow();
 });

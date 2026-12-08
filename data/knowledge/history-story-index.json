@@ -320,7 +320,9 @@
       "keywords": "琼斯 Jones 迹 辫 镜像",
       "figure": "trace",
       "caption": "把辫的两端在外侧接回。黑点换了位置，沿线走完一圈经过的仍是同一条闭路。",
-      "citations": []
+      "citations": [
+        "jones-account-1986"
+      ]
     },
     {
       "id": "history-homfly-1985",
@@ -330,7 +332,9 @@
       "keywords": "HOMFLY Freyd Yetter Hoste Lickorish Millett Ocneanu 特化",
       "figure": "skein",
       "caption": "窗外完全相同，窗内分别取两个交叉和顺着箭头的平滑。",
-      "citations": []
+      "citations": [
+        "przytycki-traczyk-conway"
+      ]
     },
     {
       "id": "history-bracket-1987",
@@ -350,7 +354,10 @@
       "keywords": "Tait 泰特 Murasugi Thistlethwaite 交替 跨度",
       "figure": "span",
       "caption": "三叶结的括号式最外两项在负七和五，之间相距十二。",
-      "citations": []
+      "citations": [
+        "murasugi-jones-1987",
+        "thistlethwaite-tree-1987"
+      ]
     },
     {
       "id": "history-kauffman-1988",

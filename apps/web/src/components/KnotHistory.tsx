@@ -1,9 +1,11 @@
-import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowRight, List, Search } from 'lucide-react';
 import { historyFor, historyHref, storyChapters, storyEras } from '../../../../packages/knowledge-engine/knot-history';
 import { sourceFor, type CitationUse } from '../../../../packages/knowledge-engine/sources';
 import { Bibliography, CitationDocument, Cites } from './Bibliography';
+import { RecentKnotResearch } from './RecentKnotResearch';
 import { ReadingSketch } from './ReadingSketch';
+import { CordPhotograph, HistoryTimeline, historyPlates, StoryClosingFigure, StoryPlate } from './HistoryAtlas';
 import './knot-history.css';
 
 const manuscripts = import.meta.glob<string>('../../../../data/knowledge/history-stories/*.md', { query: '?raw', import: 'default', eager: true });
@@ -14,13 +16,19 @@ const chapters = storyChapters.map(chapter => {
     return { heading, paragraphs };
   });
   const legacy = historyFor(chapter.id);
-  const references: CitationUse[] = legacy?.citations.map(c => ({ ...c, supports: c.supports ?? legacy.contribution })) ??
-    chapter.citations.map(sourceId => {
-      const work = sourceFor(sourceId)!;
-      return { sourceId, locator: work.locators[0], supports: work.supports[0] };
-    });
+  const original = legacy?.citations.map(c => ({ ...c, supports: c.supports ?? legacy.contribution })) ?? [];
+  const additions = chapter.citations.filter(id => !original.some(ref => ref.sourceId === id)).map(sourceId => {
+    const work = sourceFor(sourceId)!;
+    return { sourceId, locator: work.locators[0], supports: work.supports[0] };
+  });
+  const references: CitationUse[] = [...original, ...additions];
+  const sceneReferences = sections.map((_, i) => references.filter((_, n) => {
+    if (original.length && n >= original.length) return i === 1;
+    const oldScene = Math.min(n, sections.length - 2);
+    return i === (oldScene === 0 ? 0 : oldScene + 1);
+  }));
   const searchText = [chapter.id, chapter.year, chapter.title, chapter.keywords, ...references.map(r => sourceFor(r.sourceId)?.authors.join(' ')), raw].join(' ').toLocaleLowerCase();
-  return { ...chapter, sections, references, searchText };
+  return { ...chapter, sections, references, sceneReferences, searchText };
 });
 
 type Props = { active: boolean; milestoneId?: string; invalid?: string };
@@ -85,8 +93,9 @@ export function KnotHistory({ active, milestoneId, invalid }: Props) {
   function closeDirectory() { setDirectoryOpen(false); directoryButton.current?.focus(); }
 
   return <article ref={article} className="knot-history-page" aria-label="纽结历史" hidden={!active}>
-    <header className="history-page-heading"><h1>一根绳的历史</h1>
-      <p>从石片上留下的一小股纤维，到数学家还在追问的一圈绳。</p></header>
+    <header className="history-page-heading"><div><h1>一根绳的历史</h1>
+      <p>从石片上留下的一小股纤维，到数学家还在追问的一圈绳。</p></div>
+      <HistoryTimeline key={selection} current={index}/><RecentKnotResearch/></header>
     <div className="history-layout">
       <aside className={'history-directory' + (directoryOpen ? ' is-open' : '')} aria-label="历史故事目录" onKeyDown={directoryKeys}>
         <button ref={directoryButton} className="history-directory-toggle" aria-expanded={directoryOpen} onClick={() => setDirectoryOpen(!directoryOpen)}><List size={16}/>{directoryOpen ? '收起目录' : '打开故事目录'}</button>
@@ -106,8 +115,13 @@ export function KnotHistory({ active, milestoneId, invalid }: Props) {
               <h2>{selected.title}</h2></header>
             {selected.sections.map((scene, i) => <section className="story-section" key={scene.heading}>
               <h3>{scene.heading}</h3>
-              {scene.paragraphs.map((paragraph, j) => <p key={j}>{paragraph}{j === scene.paragraphs.length - 1 && <Cites references={selected.references.filter((_, n) => Math.min(n, selected.sections.length - 1) === i)}/>}</p>)}
-              {i === 0 && <ReadingSketch kind={selected.figure} caption={selected.caption}/>}
+              {scene.paragraphs.map((paragraph, j) => <Fragment key={j}>
+                <p>{paragraph}{j === scene.paragraphs.length - 1 && <Cites references={selected.sceneReferences[i]}/>}</p>
+                {i === 0 && j === 0 && selected.id === 'first-cord' && <CordPhotograph/>}
+                {j === 0 && i === (selected.id === 'first-cord' ? 2 : 0) && <ReadingSketch kind={selected.figure} caption={selected.caption}/>}
+                {i === 1 && j === Math.max(1, Math.floor(scene.paragraphs.length / 2) - 1) && <StoryPlate plate={historyPlates[selected.id]} jones={selected.id === 'history-jones-1985'}/>}
+                {i === selected.sections.length - 1 && j === 0 && <StoryClosingFigure plate={historyPlates[selected.id]}/>}
+              </Fragment>)}
             </section>)}
             <Bibliography className="history-primary-sources"/>
             <nav className="history-paging" aria-label="历史故事翻页">{index > 0 ? <a href={historyHref(chapters[index - 1].id)}><ArrowLeft size={15}/>上一篇 · {chapters[index - 1].title}</a> : <span/>}{index + 1 < chapters.length && <a href={historyHref(chapters[index + 1].id)}>下一篇 · {chapters[index + 1].title}<ArrowRight size={15}/></a>}</nav>

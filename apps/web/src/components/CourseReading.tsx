@@ -35,24 +35,25 @@ export function CourseReading({ lesson, onExample, onNode }: {
   </div>;
 }
 
-export function CourseMarginNotes({ lesson, answerOpen, onAnswer }: {
+export function CourseExercises({ lesson, answerOpen, onAnswer }: {
   lesson: CourseLesson; answerOpen: boolean; onAnswer: () => void;
 }) {
-  return <aside className="course-margin-notes" aria-label="本节页边批注">
-    <h3 data-reader-heading tabIndex={-1}>页边批注</h3>
-    <section className="course-question"><h4>想一想</h4>
+  const repeatedQuestion = lesson.exercises?.some(exercise =>
+    exercise.question.trim() === lesson.question.trim() && exercise.answer.trim() === lesson.answer.trim());
+  return <section className="course-end-exercises" aria-label="课末练习">
+    <h3 data-reader-heading tabIndex={-1}>课末练习</h3>
+    {!repeatedQuestion && <section className="course-question"><h4>想一想</h4>
       <p><ReadingText>{lesson.question}</ReadingText></p>
       <button className="text-button" aria-expanded={answerOpen} onClick={onAnswer}>{answerOpen ? '收起解答' : '查看解答'}</button>
       {answerOpen && <p className="course-answer"><ReadingText>{lesson.answer}</ReadingText></p>}
-    </section>
-    {lesson.pitfall && <aside className="course-pitfall" aria-label="易错与边界"><h3>留意这个边界</h3><p><ReadingText>{lesson.pitfall}</ReadingText></p></aside>}
+    </section>}
     {lesson.exercises?.length ? <section className="course-exercises" aria-label="本节练习与提示">
-      <div className="reading-section-title"><span>自己试</span><h3>把这一步算明白</h3></div>
       {lesson.exercises.map((exercise, index) => <article key={index} className="course-exercise">
         <p><strong>练习 {index + 1}</strong> <ReadingText>{exercise.question}</ReadingText></p>
         <ReadingDetails disclosureKey={`exercise-hint:${lesson.id}:${index}`}><summary>先看提示</summary><p><ReadingText>{exercise.hint}</ReadingText></p></ReadingDetails>
         <ReadingDetails disclosureKey={`exercise-answer:${lesson.id}:${index}`}><summary>核对答案与理由</summary><p><ReadingText>{exercise.answer}</ReadingText></p></ReadingDetails>
       </article>)}
     </section> : null}
-  </aside>;
+    {lesson.pitfall && <aside className="course-pitfall" aria-label="易错与边界"><h3>留意这个边界</h3><p><ReadingText>{lesson.pitfall}</ReadingText></p></aside>}
+  </section>;
 }

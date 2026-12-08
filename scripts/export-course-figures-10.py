@@ -11,7 +11,7 @@ source_sha=digest(ledger_bytes); stale=[]
 def emit(path,text):
  if args.check:
   if not path.exists() or path.read_text()!=text:stale.append(str(path.relative_to(ROOT)))
- else:path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
+ else:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(text.encode('utf-8'))
 def dump(value):return json.dumps(value,ensure_ascii=False,indent=2)+'\n'
 def el(parent,tag,attrs=None,text=None):
  node=ET.SubElement(parent,tag,{str(k):str(v) for k,v in (attrs or {}).items()});node.text=text;return node
