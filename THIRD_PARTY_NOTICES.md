@@ -405,3 +405,7 @@ Przytycki 的原直链为 `https://matwbn.icm.edu.pl/ksiazki/bcp/bcp42/bcp42120.
 | `scheduler-0.28.0-LICENSE.txt` | `da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93` |
 | `three-0.181.1-LICENSE.txt` | `bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601` |
 | `vite-core-8.4.1-LICENSE.txt` | `692057af3d664cbb79ac38293eb50aa3c4987f8182e2a440136e59e08f1b4a54` |
+
+## 《一根绳的历史》图像
+
+马拉岩棚石片及绳段图像出自 Hardy、Moncel、Kerfant 等于 2020 年发表的研究。石片摄影 M.-H. Moncel，旋向示意图 C. Kerfant，Hirox 图像 C2RMF / N. Mélard。网页按所列文件原样展示，在不同屏幕上等比缩放。[研究原文](https://doi.org/10.1038/s41598-020-61839-w) · [石片图](https://commons.wikimedia.org/wiki/File:Abri_du_Maras_cord_a.jpg) · [显微图](https://commons.wikimedia.org/wiki/File:Abri_du_Maras_cord_b.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
