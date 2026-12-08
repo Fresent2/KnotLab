@@ -1,4 +1,4 @@
-import{$ as e,A as t,B as n,D as r,E as i,L as a,P as o,R as s,Rt as ee,Tt as te,Vt as c,k as l,kt as ne,z as re,zt as u}from"./index-r10ZUOCr.js";var d=`## 梳子不能穿过的地方
+import{$ as e,A as t,B as n,D as r,E as i,L as a,P as o,R as s,Rt as ee,Tt as te,Vt as c,k as l,kt as ne,z as re,zt as u}from"./index-BLc5uqBL.js";var d=`## 梳子不能穿过的地方
 
 给三根带子各夹住一个上端，让它们从左至右排开。左手把第一根从第二根上方送过去，右手再让现在挨在一起的另一对交换。到达底下，三个下端仍然排成一行。若用一把只容三根带子通过的小梳子自上往下梳，它会在交换处受阻。我们的手记得刚才做过什么，布带也以自己的方式记得。二十世纪二十年代，埃米尔·阿廷为辫子写下系统的数学理论。那篇德文论文的题目直接得让人喜欢，讲的就是辫子这件事。
 
