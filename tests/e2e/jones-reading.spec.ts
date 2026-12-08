@@ -8,6 +8,8 @@ test('the Fox lesson starts the lecture straight after its introduction at both 
     const intro = course.locator('.lecture-intro');
     const lecture = course.locator('.course-lecture');
     const exercises = course.getByRole('region', { name: '课末练习', exact: true });
+    await expect(exercises.locator('.course-question')).toHaveCount(0);
+    await expect(exercises.locator('.course-exercise').first()).toContainText('练习 1');
     const bibliography = course.getByRole('region', { name: '本节原文出处', exact: true });
     const [a, b, e, f] = await Promise.all([intro.boundingBox(), lecture.boundingBox(), exercises.boundingBox(), bibliography.boundingBox()]);
     expect(b!.y - (a!.y + a!.height)).toBeLessThan(72);

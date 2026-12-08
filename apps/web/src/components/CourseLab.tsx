@@ -238,7 +238,7 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
           <CourseHistoryContext lessonId={lesson.id} />
           <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />
           <LessonRecord lesson={lesson} onLesson={go} />
-          <CourseExercises key={lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
+          <CourseExercises key={'exercises-' + lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
           {bibliography}
           <nav className="course-paging" aria-label="小节翻页">
             <button disabled={!position} onClick={() => go(lessons[position - 1].id)}><ArrowLeft size={14} /> 上一节</button>
