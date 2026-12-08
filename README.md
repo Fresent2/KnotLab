@@ -2,7 +2,7 @@
 
 ## 在线试用
 
-[打开 KnotLab 实验室](https://fresent2.github.io/KnotLab/) · [进入课程学院](https://fresent2.github.io/KnotLab/#academy) · [提交试用反馈](https://github.com/Fresent2/KnotLab/issues/new)
+[打开 KnotLab 实验室](https://fresent2.github.io/KnotLab/) · [阅读《一根绳的历史》](https://fresent2.github.io/KnotLab/#history) · [进入课程学院](https://fresent2.github.io/KnotLab/#academy) · [提交试用反馈](https://github.com/Fresent2/KnotLab/issues/new)
 
 在 [Jones 三图实验](https://fresent2.github.io/KnotLab/#course/jones-variable) 选择「单个卷曲」，先猜定向平滑有几个分支，再核对三个多项式。也可以从 [不变量发展史](https://fresent2.github.io/KnotLab/#history/history-homfly-1985) 进入原作，或在 [Jones 不变性定理](https://fresent2.github.io/KnotLab/#theorem/jones-topological-invariance) 按引用编号查出处。欢迎在反馈中附上页面链接、设备和让你停下来的那一步。
 
@@ -14,7 +14,8 @@ Iteration10 在完整09源码上优化课程与结理论历史。先读 [START-H
 
 - 四门课程增加五节正文和四道练习，涵盖闭辫的迹、卷曲归一化、Jones 三图关系、变量约定和分次欧拉示性数。
 - 课程的提问、提示和解答在宽屏作为页边批注显示，手机上可从篇首直接跳到批注。课程、历史和定理的完整题录集中在文末，展开编号可查原文位置并返回引用处。
-- 历史目录共 16 站。新增 HOMFLY（1985）、Witten（1989）和 Khovanov（1999 年预印本、2000 年期刊版），并关联相应课程与原文。
+- 《一根绳的历史》共 44 篇，按五个时期编排。61,906 个正文汉字从早期绳索实物写到 2026 年的解结数反例，每篇附黑白线图与文末出处。旧的篇章链接仍可直达相应故事。
+- 课程的定义、证明与手算例使用逐段对齐的页边图。Jones 换元一课的圈数、指数和模 4 余类由程序根据图的端口与平滑选择计算。
 
 ## Iteration 10 初版内容
 

@@ -6,6 +6,7 @@ import { KnowledgeFigure } from './KnowledgeFigures';
 import { MathText } from './MathText';
 import { ReadingText } from './ReadingText';
 import { Cites } from './Bibliography';
+import { illustrationFor, ReadingSketch } from './ReadingSketch';
 import { ReadingDetails } from './ReadingDetails';
 
 /** Fixed hand-worked examples and current live calculations are deliberately labelled. */
@@ -13,11 +14,12 @@ export function CourseReading({ lesson, onExample, onNode }: {
   lesson: CourseLesson; onExample?: (id: string) => void; onNode: (id: string, section?: KnowledgeSection) => void;
 }) {
   const example = lesson.workedExample;
+  const sketch = illustrationFor(lesson.id, example?.title);
   return <div className="course-reading-more">
     {lesson.evidence && <div className="lesson-scope" aria-label="本节证据范围">
       <span className="evidence-tag">{evidenceLabel(lesson.evidence)}</span><p><ReadingText>{lesson.evidence.scope}</ReadingText></p>
     </div>}
-    {example && <section className="worked-example" aria-label="完整手算例">
+    {example && <div className="illustrated-row"><section className="worked-example" aria-label="完整手算例">
       <div className="reading-section-title"><span>算一遍</span><h3>{example.title}</h3></div>
       {example.input && <p className="example-input"><strong>固定例题输入</strong> <ReadingText>{example.input}</ReadingText></p>}
       {example.presetId && onExample && <button className="example-load" onClick={() => onExample(example.presetId!)}>
@@ -29,7 +31,7 @@ export function CourseReading({ lesson, onExample, onNode }: {
         {step.basis && <button className="text-button" onClick={() => onNode(step.basis!, 'proof')}>依据 · {knowledgeLabel(step.basis)}</button>}
       </li>)}</ol>
       <p className="example-conclusion"><strong>算到这里，你应能解释：</strong><ReadingText>{example.conclusion}</ReadingText></p>
-    </section>}
+    </section>{sketch && <ReadingSketch {...sketch}/>}</div>}
   </div>;
 }
 

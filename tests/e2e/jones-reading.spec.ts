@@ -37,7 +37,29 @@ test('moves notes into the reading flow on a phone and keeps the historical bibl
   await page.goto('/#history/history-khovanov-2000');
   const milestone = page.locator('.history-milestone');
   await expect(milestone.getByRole('region', { name: '参考文献' })).toContainText('Proposition 27');
-  expect(await milestone.locator('.reading-bibliography').evaluate(el => el.previousElementSibling?.classList.contains('history-connections'))).toBe(true);
-  await milestone.locator('.history-contribution .citation-marks button').click();
+  expect(await milestone.locator('.reading-bibliography').evaluate(el => el.previousElementSibling?.classList.contains('story-section'))).toBe(true);
+  await milestone.locator('.story-section .citation-marks button').click();
   await expect(milestone.locator('.bibliography-entry[open]')).toContainText('Duke Math. J.');
+});
+
+test('aligns the two Jones proof figures with their paragraphs and computes their examples', async ({ page }) => {
+  await page.goto('/#course/jones-variable');
+  for (const [section, kind, value] of [
+    ['iteration04-variable-mod-four', 'residue', ['ABA', '1', '-8']],
+    ['iteration04-variable-oriented-state', 'oriented', ['Hopf 链', '2', '2']]
+  ] as const) {
+    const block = page.locator('[data-lecture-section="' + section + '"]');
+    const image = block.locator('..').locator('[data-sketch="' + kind + '"]');
+    await image.scrollIntoViewIfNeeded();
+    const [text, art] = await Promise.all([block.boundingBox(), image.boundingBox()]);
+    expect(art!.x).toBeGreaterThanOrEqual(text!.x + text!.width);
+    expect(Math.abs(art!.y - text!.y)).toBeLessThan(35);
+    await expect(image.locator('tbody tr').last().locator('th, td')).toHaveText([...value]);
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  const section = page.locator('[data-lecture-section="iteration04-variable-mod-four"]');
+  const image = section.locator('..').locator('[data-sketch="residue"]');
+  const [a, b] = await Promise.all([section.boundingBox(), image.boundingBox()]);
+  expect(b!.y).toBeGreaterThanOrEqual(a!.y + a!.height);
+  expect(await page.locator('[data-reader-scroll]').evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
 });

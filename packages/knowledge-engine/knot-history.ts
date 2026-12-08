@@ -1,4 +1,5 @@
 import { sourceFor } from './sources';
+import stories from '../../data/knowledge/history-story-index.json';
 import data from '../../data/knowledge/iteration-10/knot-history.json';
 
 export type HistoryRelationKind = 'historical-motivation' | 'representation' | 'computation' | 'normalization' | 'theorem-application' | 'limitation';
@@ -24,6 +25,8 @@ export interface KnotHistory {
 
 /** Human-authored historical relations are separate from elaborated Lean dependencies. */
 export const knotHistory = data as KnotHistory;
+export const storyChapters = stories.chapters;
+export const storyEras = stories.eras;
 export const historyMilestones = knotHistory.milestones;
 export const historyFor = (id?: string) => historyMilestones.find(item => item.id === id);
 export const historyHref = (id?: string) => id ? '#history/' + encodeURIComponent(id) : '#history';
@@ -36,7 +39,7 @@ export function readHistoryHref(hash: string): { id?: string; invalid?: string }
   if (!encoded || encoded.length > 256 || encoded.includes('/')) return { invalid: encoded.slice(0, 80) };
   try {
     const id = decodeURIComponent(encoded);
-    return historyFor(id) ? { id } : { invalid: id.slice(0, 80) };
+    return storyChapters.some(chapter => chapter.id === id) ? { id } : { invalid: id.slice(0, 80) };
   } catch { return { invalid: encoded.slice(0, 80) }; }
 }
 

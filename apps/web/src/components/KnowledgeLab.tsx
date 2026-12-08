@@ -1,3 +1,4 @@
+import { illustrationFor, ReadingSketch } from './ReadingSketch';
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { ArrowLeft, BookOpen, Network, Route } from 'lucide-react';
 import { auditFor, declarations, experiments, formalLinks, initialLookup, kindLabel, kindLabels, knowledge,
@@ -92,6 +93,7 @@ function TeachingArticle({ node, focus, certificate, onOpen, onExperiment, onLes
 } & ReadingNavigation) {
   const proof = auditFor(node.lean);
   const registered = theoremForNode(node.id);
+  const sketch = illustrationFor(node.id, node.name, registered?.id);
   const certificateSection = useRef<HTMLElement>(null);
   const sections = lessons.filter(lesson => lesson.node === node.id ||
     lesson.workedExample?.steps.some(step => step.basis === node.id));
@@ -113,8 +115,8 @@ function TeachingArticle({ node, focus, certificate, onOpen, onExperiment, onLes
     <NodeHistoryContext nodeId={node.id}/>
     {registered && <div className="registered-proof-link"><a href={theoremHref(registered.id)}>{node.id==='kauffman-two'?'条件 RI 系数命题':'统一定理与双重证明'} · {registered.status} · {proofStatusLabels[registered.status]}</a><a href="#proofs">全库覆盖情况</a></div>}
     {node.id==='kauffman-two'&&<p className="proof-scope">Iteration08加入的 A 级声明只证明“给定正负卷曲律时的归一化抵消”。本节点的一般 Λ 存在唯一性仍依赖所列文献，未在 Lean 中完整形式化。</p>}
-    <div className="statement-card"><small>命题与适用条件</small><p><ReadingText>{node.statement}</ReadingText></p></div>
-    {node.formula && <MathText block>{node.formula}</MathText>}
+    <div className={sketch ? "illustrated-row" : undefined}><div><div className="statement-card"><small>命题与适用条件</small><p><ReadingText>{node.statement}</ReadingText></p></div>
+    {node.formula && <MathText block>{node.formula}</MathText>}</div>{sketch && <ReadingSketch {...sketch}/>}</div>
     <div className="node-links knowledge-jumps" aria-label="条目段落">
       <button onClick={() => onOpen(node.id, 'proof')}>{['theorem', 'proposition', 'lemma'].includes(node.kind) ? '跳到证明' : '跳到推导'}</button>
       <button onClick={() => onOpen(node.id, 'uses')}>跳到用途</button>

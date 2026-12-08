@@ -1,0 +1,528 @@
+{
+  "eras": [
+    {
+      "id": "material",
+      "title": "绳在人手里"
+    },
+    {
+      "id": "origins",
+      "title": "从图案到数学问题"
+    },
+    {
+      "id": "topological-language",
+      "title": "给软绳找可靠的证人"
+    },
+    {
+      "id": "polynomial-routes",
+      "title": "多项式的年代"
+    },
+    {
+      "id": "contemporary",
+      "title": "走到今天"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "first-cord",
+      "era": "material",
+      "year": "四万多年前",
+      "title": "石片抓住了一小段绳",
+      "keywords": "马拉岩棚 尼安德特人 搓绳 Hardy",
+      "figure": "cord",
+      "caption": "三束纤维各自搓成股，再反向合成一根绳。图为工艺示意。",
+      "citations": [
+        "hardy-cord"
+      ]
+    },
+    {
+      "id": "net",
+      "era": "material",
+      "year": "石器时代",
+      "title": "捞起一片有洞的墙",
+      "keywords": "安特雷亚 渔网 柳树 浮子 Antrea",
+      "figure": "net",
+      "caption": "浮子提起上缘，石坠拉住下缘，网眼随水张开。",
+      "citations": [
+        "antrea-fibres",
+        "antrea-net"
+      ]
+    },
+    {
+      "id": "boat",
+      "era": "material",
+      "year": "约公元前二千五百年",
+      "title": "把一艘船缝起来",
+      "keywords": "埃及 胡夫 木板 吉萨 Khufu",
+      "figure": "seam",
+      "caption": "线从相邻木板的孔折回，拉紧时两块板互相靠拢。绑缚原理示意。",
+      "citations": [
+        "khufu-boat"
+      ]
+    },
+    {
+      "id": "china",
+      "era": "material",
+      "year": "中国古代传世文献",
+      "title": "留在古书里的绳头",
+      "keywords": "周易 系辞 老子 结绳 书契",
+      "figure": "memory",
+      "caption": "同一根绳上的结处在不同位置，约定读法后才能传意。",
+      "citations": [
+        "yijing-cord",
+        "laozi-cord"
+      ]
+    },
+    {
+      "id": "kells",
+      "era": "material",
+      "year": "约公元八百年",
+      "title": "用一点留白画出上下",
+      "keywords": "凯尔经 手稿 装饰 都柏林 Kells",
+      "figure": "crossing",
+      "caption": "一条带的边在另一条带旁短暂中断，眼睛会把它接下去。",
+      "citations": [
+        "kells-page"
+      ]
+    },
+    {
+      "id": "khipu",
+      "era": "material",
+      "year": "十五至十六世纪的安第斯",
+      "title": "一本能提在手里的账",
+      "keywords": "英卡 印加 奇普 十进制 安第斯 Locke",
+      "figure": "quipu",
+      "caption": "示例垂绳的十位有两结，个位长结绕八次，合读为二十八。",
+      "citations": [
+        "locke-khipu",
+        "inka-museum"
+      ]
+    },
+    {
+      "id": "vandermonde",
+      "era": "origins",
+      "year": "十八世纪七十年代",
+      "title": "棋盘旁的一束丝带",
+      "keywords": "巴黎 范德蒙德 位置 几何 Vandermonde",
+      "figure": "braid",
+      "caption": "三股线的上下端位置相同，也可能在途中交换过两次。",
+      "citations": [
+        "vandermonde-position"
+      ]
+    },
+    {
+      "id": "gauss",
+      "era": "origins",
+      "year": "1833—1847",
+      "title": "笔记本里的两个环",
+      "keywords": "高斯 利斯廷 Gauss Listing 环绕数",
+      "figure": "rings",
+      "caption": "在画出的相扣两环里，两处相遇都发生在不同分支之间。",
+      "citations": [
+        "epple-gauss"
+      ]
+    },
+    {
+      "id": "history-vortex-1867",
+      "era": "origins",
+      "year": "1867",
+      "title": "烟圈飞过的房间",
+      "keywords": "开尔文 汤姆孙 泰特 Thomson Kelvin Tait 涡旋原子",
+      "figure": "vortex",
+      "caption": "剖开一只涡环，两侧看起来旋向相反，合起来属于同一圈。",
+      "citations": []
+    },
+    {
+      "id": "history-tables-1877",
+      "era": "origins",
+      "year": "1877",
+      "title": "给绳圈编户口",
+      "keywords": "泰特 利特尔 Kirkman Tait Little 结表 交替",
+      "figure": "trefoil",
+      "caption": "沿三叶结绕一圈，三处交叉各从上方和下方经过一次。",
+      "citations": []
+    },
+    {
+      "id": "dehn",
+      "era": "topological-language",
+      "year": "1914",
+      "title": "镜子里住着另一只三叶结",
+      "keywords": "德恩 Dehn 手性 镜像",
+      "figure": "mirror",
+      "caption": "镜像交换所有交叉的左右手性，看两只图时始终沿同一条线走。",
+      "citations": [
+        "dehn-clover"
+      ]
+    },
+    {
+      "id": "artin",
+      "era": "topological-language",
+      "year": "1925",
+      "title": "梳子记得的三步舞",
+      "keywords": "阿廷 Artin 辫群 三股",
+      "figure": "braid",
+      "caption": "在三股辫里从上往下读，留白的那股从后方经过。",
+      "citations": [
+        "artin-braids"
+      ]
+    },
+    {
+      "id": "history-moves-1927",
+      "era": "topological-language",
+      "year": "1920年代",
+      "title": "把一段绳的电影按下暂停",
+      "keywords": "莱德迈斯特 Reidemeister 亚历山大 布里格斯 Alexander Briggs",
+      "figure": "curl",
+      "caption": "一段线可以添入一个小卷再退回，圆盘外的两端接法相同。",
+      "citations": []
+    },
+    {
+      "id": "history-complement-group-1927",
+      "era": "topological-language",
+      "year": "1920年代",
+      "title": "绳子不在场，四周的路作证",
+      "keywords": "补空间 群 Wirtinger Alexander Briggs",
+      "figure": "meridian",
+      "caption": "横截面上的黑点是避开的绳，小圈绕它一次。",
+      "citations": []
+    },
+    {
+      "id": "history-alexander-1928",
+      "era": "topological-language",
+      "year": "1928",
+      "title": "一座永远还有下一层的楼",
+      "keywords": "亚历山大 Alexander 覆盖 多项式",
+      "figure": "levels",
+      "caption": "门的样子逐层重复，走一圈后所在的楼层也可能改变。",
+      "citations": []
+    },
+    {
+      "id": "history-seifert-1935",
+      "era": "topological-language",
+      "year": "1934—1935",
+      "title": "替一根绳裁张纸样",
+      "keywords": "塞弗特 Seifert 曲面 亏格",
+      "figure": "bands",
+      "caption": "三叶结的定向平滑给两片盘，三个交叉在构造里对应三条扭带。",
+      "citations": []
+    },
+    {
+      "id": "markov",
+      "era": "topological-language",
+      "year": "1923—1930年代",
+      "title": "两张收据，一只圆圈",
+      "keywords": "亚历山大 马尔可夫 Markov Alexander 闭辫",
+      "figure": "closure",
+      "caption": "两股交换一次再闭合成一个圈，不交换则各自成圈。",
+      "citations": [
+        "alex-braid",
+        "birman-brendle-braids-2005"
+      ]
+    },
+    {
+      "id": "ashley",
+      "era": "topological-language",
+      "year": "1944",
+      "title": "码头上另有一本结表",
+      "keywords": "阿什利 Ashley 实用绳结",
+      "figure": "stopper",
+      "caption": "自由端、受力端和固定孔决定实际绳结所处的情境。",
+      "citations": [
+        "ashley-book"
+      ]
+    },
+    {
+      "id": "prime",
+      "era": "topological-language",
+      "year": "1949",
+      "title": "能给一只结找出素因子吗",
+      "keywords": "舒伯特 Schubert 连通和 素结",
+      "figure": "sum",
+      "caption": "分隔球的截面用虚线表示，整根绳出入球面两次。",
+      "citations": [
+        "schubert-prime"
+      ]
+    },
+    {
+      "id": "history-fox-1954",
+      "era": "topological-language",
+      "year": "1950年代",
+      "title": "福克斯给来回的路盖邮戳",
+      "keywords": "Fox 福克斯 自由微分 覆盖层",
+      "figure": "levels",
+      "caption": "向前走再倒退应当抵消，反向经过同一道门要记在相应层上。",
+      "citations": []
+    },
+    {
+      "id": "milnor",
+      "era": "topological-language",
+      "year": "1954",
+      "title": "三个圈只肯一起作证",
+      "keywords": "米尔诺 Milnor 博罗米安 环绕数",
+      "figure": "triple",
+      "caption": "三个长椭圆轮流在另外两圈的上方、下方经过。移开任一圈，余下两圈可分开。",
+      "citations": [
+        "milnor-links"
+      ]
+    },
+    {
+      "id": "haken",
+      "era": "topological-language",
+      "year": "1961",
+      "title": "谁能保证找得到最后一步",
+      "keywords": "哈肯 Haken 正规曲面 平凡结 识别",
+      "figure": "tetra",
+      "caption": "四面体里的三角片切下一个角，四边片分开一对对边。",
+      "citations": [
+        "haken-normal"
+      ]
+    },
+    {
+      "id": "conway",
+      "era": "topological-language",
+      "year": "1970",
+      "title": "康威把乱麻装进小盒",
+      "keywords": "康威 Conway 缠结 分数",
+      "figure": "tangle",
+      "caption": "窗内弯绕可以变化，边缘四个端点依旧要和窗外接上。",
+      "citations": [
+        "conway-notate"
+      ]
+    },
+    {
+      "id": "perko",
+      "era": "topological-language",
+      "year": "1974",
+      "title": "名册上多出来的一位",
+      "keywords": "佩尔科 Perko 十交叉 Little 结表",
+      "figure": "shadow",
+      "caption": "连续的线经过留白处还在延伸。认出相同的接法需要追完整圈。",
+      "citations": [
+        "perko-tables"
+      ]
+    },
+    {
+      "id": "thurston",
+      "era": "topological-language",
+      "year": "1970年代末",
+      "title": "称一称八字结旁边的空气",
+      "keywords": "瑟斯顿 Thurston Riley 双曲 体积",
+      "figure": "tetra-pair",
+      "caption": "八字结补空间可用两枚理想四面体粘合。图示给出积木，不展开粘合表。",
+      "citations": [
+        "thurston-notes"
+      ]
+    },
+    {
+      "id": "history-jones-1985",
+      "era": "polynomial-routes",
+      "year": "1984—1985",
+      "title": "一个从别处赶来的多项式",
+      "keywords": "琼斯 Jones 迹 辫 镜像",
+      "figure": "trace",
+      "caption": "把辫的两端在外侧接回。黑点换了位置，沿线走完一圈经过的仍是同一条闭路。",
+      "citations": []
+    },
+    {
+      "id": "history-homfly-1985",
+      "era": "polynomial-routes",
+      "year": "1985",
+      "title": "六个姓氏和一扇小窗",
+      "keywords": "HOMFLY Freyd Yetter Hoste Lickorish Millett Ocneanu 特化",
+      "figure": "skein",
+      "caption": "窗外完全相同，窗内分别取两个交叉和顺着箭头的平滑。",
+      "citations": []
+    },
+    {
+      "id": "history-bracket-1987",
+      "era": "polynomial-routes",
+      "year": "1987",
+      "title": "把一团交错拆成许多个圆",
+      "keywords": "Kauffman 考夫曼 括号 平滑 态和 Jones",
+      "figure": "tree",
+      "caption": "每个未处理的交叉都可往两边分支，两个交叉已有四份完整选择。",
+      "citations": []
+    },
+    {
+      "id": "history-tait-minimality-1987",
+      "era": "polynomial-routes",
+      "year": "1987",
+      "title": "一百年后寄到的回信",
+      "keywords": "Tait 泰特 Murasugi Thistlethwaite 交替 跨度",
+      "figure": "span",
+      "caption": "三叶结的括号式最外两项在负七和五，之间相距十二。",
+      "citations": []
+    },
+    {
+      "id": "history-kauffman-1988",
+      "era": "polynomial-routes",
+      "year": "1988",
+      "title": "再给卷曲留一只表盘",
+      "keywords": "Kauffman 考夫曼 二元 多项式",
+      "figure": "four",
+      "caption": "同一窗口的两种交叉和两种平滑，四个端点的位置均相同。",
+      "citations": []
+    },
+    {
+      "id": "gordon",
+      "era": "polynomial-routes",
+      "year": "1989",
+      "title": "把绳拿走以后，还能认回它吗",
+      "keywords": "Gordon Luecke 戈登 卢克 补空间",
+      "figure": "torus",
+      "caption": "绳外细管的边界上，小环绕截面，长路沿绳身返回。",
+      "citations": [
+        "gordon-complement"
+      ]
+    },
+    {
+      "id": "history-witten-1989",
+      "era": "polynomial-routes",
+      "year": "1989",
+      "title": "物理学家沿绳圈走了一周",
+      "keywords": "威滕 Witten Chern Simons Wilson 量子",
+      "figure": "framing",
+      "caption": "将一根细线加宽为窄带，带边留住了沿线的扭转。",
+      "citations": []
+    },
+    {
+      "id": "history-kauffman-existence-1990",
+      "era": "polynomial-routes",
+      "year": "1990",
+      "title": "两本账为什么会在终点相遇",
+      "keywords": "考夫曼 Kauffman 存在 唯一 递归",
+      "figure": "diamond",
+      "caption": "先处理甲或先处理乙构成两条支路，必须证明所得结果相容。",
+      "citations": []
+    },
+    {
+      "id": "flype",
+      "era": "polynomial-routes",
+      "year": "1993",
+      "title": "把整团绳翻一个身",
+      "keywords": "Menasco Thistlethwaite 泰特 翻转 flype",
+      "figure": "flype",
+      "caption": "框 T 代表四端缠结。做一次飞转，整团缠结翻过半圈，旁边的交叉来到另一侧。",
+      "citations": [
+        "flype-class"
+      ]
+    },
+    {
+      "id": "history-khovanov-2000",
+      "era": "contemporary",
+      "year": "1999—2000",
+      "title": "抵消以后，抽屉里还剩下什么",
+      "keywords": "Khovanov 霍瓦诺夫 同调 分次 欧拉示性数",
+      "figure": "grades",
+      "caption": "同一列的两格各有一份，交错求和为零，分开读仍看得到两格。",
+      "citations": []
+    },
+    {
+      "id": "history-invariant-limits-2003",
+      "era": "contemporary",
+      "year": "2003",
+      "title": "数都对上了，圈还是分不开",
+      "keywords": "Eliahou Kauffman Thistlethwaite 反例 平凡链环",
+      "figure": "unlink",
+      "caption": "两只分离圆是比较基准。相同的多项式读数不能充当拆开绳圈的动作。",
+      "citations": []
+    },
+    {
+      "id": "floer",
+      "era": "contemporary",
+      "year": "2000年代初",
+      "title": "棋盘上的另一种影子",
+      "keywords": "Ozsváth Szabó Rasmussen 弗洛尔 Floer 亏格",
+      "figure": "grid",
+      "caption": "记号分布在横行和竖列，组合模型把一部分空间问题放进格点。",
+      "citations": [
+        "os-invariants",
+        "os-genus",
+        "ozsvath-stipsicz-szabo-grid-book"
+      ]
+    },
+    {
+      "id": "string",
+      "era": "contemporary",
+      "year": "2007",
+      "title": "一截绳在盒子里做了什么",
+      "keywords": "Raymer Smith 绳 盒子 自发打结",
+      "figure": "box",
+      "caption": "绳有两个自由端，转动容器时末端可能从卷起的线束之间钻过。",
+      "citations": [
+        "raymer-string"
+      ]
+    },
+    {
+      "id": "unknot-detect",
+      "era": "contemporary",
+      "year": "2011",
+      "title": "认准最普通的那个圆",
+      "keywords": "Kronheimer Mrowka 平凡结 Khovanov 检测",
+      "figure": "grades",
+      "caption": "保留每格的资料，比只报一列的交错总数多一次分辨机会。",
+      "citations": [
+        "km-unknot"
+      ]
+    },
+    {
+      "id": "move-bound",
+      "era": "contemporary",
+      "year": "2015",
+      "title": "一段解结电影最长要拍多久",
+      "keywords": "Lackenby 拉肯比 移动 上界",
+      "figure": "curl",
+      "caption": "一次动作只改一个小窗，整段解结过程的长度是另一种测量。",
+      "citations": [
+        "lackenby-bound"
+      ]
+    },
+    {
+      "id": "shoelace",
+      "era": "contemporary",
+      "year": "2017",
+      "title": "鞋带究竟在哪一步松开",
+      "keywords": "Daily-Diamond Gregg O'Reilly 冲击 惯性 鞋带",
+      "figure": "bow",
+      "caption": "脚落地时结体变形，摆动的自由端和绳耳受力的方式不同。",
+      "citations": [
+        "shoelace-study"
+      ]
+    },
+    {
+      "id": "slice",
+      "era": "contemporary",
+      "year": "2018—2020",
+      "title": "康威结等到了另一位证人",
+      "keywords": "Piccirillo 皮奇里洛 Conway 光滑 切片 四维",
+      "figure": "slice",
+      "caption": "同一张盘切在不同高度时截线会变。由截面想象高一维只是类比。",
+      "citations": [
+        "piccirillo-conway"
+      ]
+    },
+    {
+      "id": "burton",
+      "era": "contemporary",
+      "year": "2020",
+      "title": "三亿多只结怎样放进一本表",
+      "keywords": "Burton 伯顿 十九交叉 计算 结表",
+      "figure": "catalog",
+      "caption": "编码、去重、复查是不同步骤，每一步都可能把两张相似的图分到不同位置。",
+      "citations": [
+        "burton-table"
+      ]
+    },
+    {
+      "id": "unknot-sum",
+      "era": "contemporary",
+      "year": "2025—2026",
+      "title": "三加三，为什么五步就够了",
+      "keywords": "Brittenham Hermiller 解结数 连通和 镜像",
+      "figure": "sum",
+      "caption": "分别解开两边要各付代价，把两边接成一个整体却可能找到更短的路。",
+      "citations": [
+        "bh-sum"
+      ]
+    }
+  ]
+}

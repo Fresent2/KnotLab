@@ -3,18 +3,22 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import history from '../../data/knowledge/iteration-10/knot-history.json' with { type: 'json' };
 
-test('ordinary static root and subpath serve the history/course loop and exact new diagrams', async ({ page, request, baseURL }, info) => {
+test('ordinary static root and subpath serve independent story routes, course citations and exact new diagrams', async ({ page, request, baseURL }, info) => {
   await page.goto('./#history/history-alexander-1928');
   await page.reload();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-alexander-1928');
-  const proofLink = page.locator('.history-proof-status a[href="#theorem/alexander-cofactor-theorem"]');
-  await proofLink.click();
-  await expect(page.getByTestId('proof-workspace').locator('.proof-title .proof-badge')).toHaveText('C · 尚待形式化');
-  await page.goBack();
-  await page.locator('.history-course-bridge a[href="#course/alex-minor"]').click();
+  await expect(page.locator('.story-section')).toHaveCount(3);
+  await expect(page.locator('.history-primary-sources')).toContainText('Alexander');
+  await expect(page.locator('.knot-history-page a[href^="#course"]')).toHaveCount(0);
+  await page.goto('./#course/alex-minor');
   await expect(page.locator('[data-lecture-section="iteration10-minor-row-sum-counterexample"]')).toBeAttached();
   await page.locator('.course-history-context a[href="#history/history-alexander-1928"]').click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-alexander-1928');
+  await page.goto('./#history/unknot-sum');
+  const image = page.locator('.story-section img');
+  await image.scrollIntoViewIfNeeded();
+  await expect.poll(() => image.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(260);
+  await expect(page.locator('.history-primary-sources')).toContainText('Hermiller');
   const figures = ['course', 'history'].flatMap(kind => JSON.parse(readFileSync('data/knowledge/iteration-10/' + kind + '-figure-catalogue.json', 'utf8')).figures);
   const observations = [];
   for (const figure of figures) {

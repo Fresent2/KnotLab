@@ -88,3 +88,13 @@
   .knot-history-page .history-directory-body { max-height: calc(100dvh - 100px); }
   .knot-history-page .bibliography-entry { scroll-margin-block-start: 80px; }
 }
+
+.history-page-heading { margin-bottom: clamp(1.4rem, 4vw, 3.3rem); border-bottom: 1px solid var(--border-strong); max-width: none; }
+.history-page-heading h1, .history-milestone-heading h2, .story-section h3 { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif; }
+.history-content { max-width: 48rem; margin-inline: auto; width: 100%; }
+.history-milestone-heading h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.history-milestone > .story-section { margin-top: 2rem; }
+.story-section h3 { font-size: clamp(1.12rem, 2vw, 1.36rem); }
+.story-section > p { font-size: clamp(1rem, 1.4vw, 1.08rem); line-height: 2.05; margin: .85rem 0; }
+.story-section .reading-sketch { max-width: 26rem; margin: 1.7rem auto 2.1rem; }
+.history-paging a { max-width: 48%; }

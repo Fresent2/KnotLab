@@ -2,77 +2,59 @@ import { expect, test } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import history from '../../data/knowledge/iteration-10/knot-history.json' with { type: 'json' };
+import stories from '../../data/knowledge/history-story-index.json' with { type: 'json' };
 import enrichment from '../../data/knowledge/iteration-10/course-enrichment.json' with { type: 'json' };
 import { drawTrefoilByMouse, drawingStudio } from './drawing-support';
 
-test('historical questions are searchable, keyboard reachable, sourced and linked to the actual Fox proof body', async ({ page }, info) => {
+test('the standalone story directory supports dates, keyboard selection and original Fox references', async ({ page }) => {
   await page.goto('/#academy');
-  await page.getByRole('link', { name: '按历史问题阅读课程', exact: true }).click();
-  await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-vortex-1867');
-  const directory = page.getByRole('complementary', { name: '历史节点目录' });
+  await page.getByRole('link', { name: '阅读纽结历史故事', exact: true }).click();
+  const article = page.locator('.history-milestone');
+  await expect(article).toHaveAttribute('data-history-id', 'first-cord');
+  const directory = page.getByRole('complementary', { name: '历史故事目录' });
   await directory.getByLabel('搜索历史问题、人物或年份').fill('Fox 1954');
-  await expect(directory.locator('.history-list a')).toHaveCount(1);
-  await directory.locator('.history-list a').press('Enter');
-  await expect(page).toHaveURL(/#history\/history-fox-1954$/);
-  await expect(page.locator('.history-primary-sources')).toContainText('Theorem (2.1)');
-  await page.locator('.history-primary-sources .source-reference summary').first().click();
-  await expect(page.locator('.history-primary-sources').getByRole('link', { name: /打开原文/ }).first()).toHaveAttribute('href', /fox2\.pdf$/);
-  await page.locator('.history-proof-status a[href="#theorem/fox-certificate-soundness"]').click();
-  const proof = page.getByTestId('proof-workspace');
-  await expect(proof.getByTestId('proof-one-sentence')).toContainText('check c = true');
-  const contract = proof.getByTestId('proof-contract').filter({ has: page.locator('h3 a', { hasText: 'KnotLab.FoxCheck.check_sound' }) });
-  await contract.getByText('展开实际类型、证明正文与公理', { exact: true }).click();
-  await expect(contract.locator('.lean-source pre')).toContainText('theorem check_sound');
-  await page.goBack();
-  await expect(directory.getByLabel('搜索历史问题、人物或年份')).toHaveValue('Fox 1954');
-  await directory.getByRole('button', { name: '清除筛选', exact: true }).click();
+  const result = directory.locator('a[href="#history/history-fox-1954"]');
+  await result.press('Enter');
+  await expect(article).toHaveAttribute('data-history-id', 'history-fox-1954');
+  await article.locator('.citation-marks button').first().click();
+  const ref = article.locator('.bibliography-entry[open]').first();
+  await expect(ref).toContainText('Theorem (2.1)');
+  await expect(ref.getByRole('link', { name: '打开原文' })).toHaveAttribute('href', /fox2\.pdf$/);
+  await ref.getByRole('button', { name: '返回引用处' }).click();
+  await expect(article.locator('.citation-marks button').first()).toBeFocused();
+  await directory.getByRole('button', { name: '清除筛选' }).click();
   await directory.locator('.history-list a').first().focus();
   await page.keyboard.press('End');
   await expect(directory.locator('.history-list a').last()).toBeFocused();
   await page.keyboard.press('Home');
   await page.keyboard.press('ArrowDown');
   await page.keyboard.press('Enter');
-  await expect(page).toHaveURL(/#history\/history-tables-1877$/);
-  await page.getByRole('button', { name: '跨时代比较', exact: true }).click();
-  await expect(page.locator('.history-comparison-question')).toHaveCount(4);
-  const first = page.locator('.history-comparison-question').first();
-  await first.getByText('思考提示', { exact: true }).click();
-  await first.getByRole('button', { name: '核对答案与理由', exact: true }).click();
-  await expect(first.locator('.history-answer')).toBeVisible();
-  await page.screenshot({ path: info.outputPath('history-method-comparison.png') });
+  await expect(page).toHaveURL(/#history\/net$/);
 });
 
-test('all historical entries render their real primary locators, boundaries and answered tasks without broken mathematics', async ({ page, browser }, info) => {
-  test.setTimeout(120_000);
-  const errors: string[] = [], observations: unknown[] = [];
+test('every story renders its full manuscript, monochrome illustration and references in reading order', async ({ page }) => {
+  test.setTimeout(150_000);
+  const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
-  for (const milestone of history.milestones) {
-    await page.goto('/#history/' + milestone.id);
+  await page.goto('/#history');
+  for (const chapter of stories.chapters) {
+    await page.evaluate(id => { location.hash = 'history/' + id; }, chapter.id);
     const article = page.locator('.history-milestone');
-    await expect(article).toHaveAttribute('data-history-id', milestone.id);
-    await expect(article.locator('.history-boundary')).toContainText(milestone.boundary.slice(0, 18));
-    const references = article.getByRole('region', { name: '参考文献', exact: true });
-    for (const citation of milestone.citations) {
-      const entry = references.locator('[data-source-id="' + citation.sourceId + '"]');
-      if (await entry.getAttribute('open') === null) await entry.locator('summary').click();
-      const passage = entry.locator('.bibliography-detail li').filter({ has: page.getByText(citation.locator, { exact: true }) });
-      await expect(passage.getByRole('link', { name: '核对这一出处' }).first()).toHaveAttribute('href', citation.url);
-    }
-    await article.getByText('查看提示', { exact: true }).click();
-    await article.getByRole('button', { name: '查看答案与理由', exact: true }).click();
-    await expect(article.locator('.history-activity .history-answer')).toBeVisible();
-    await expect(article.locator('.history-experiment-link')).toHaveAttribute('href', milestone.activity.experimentEntry);
-    await expect(article.locator('.katex-error')).toHaveCount(0);
-    observations.push({ id: milestone.id, citations: milestone.citations, activityHref: milestone.activity.experimentEntry });
+    await expect(article).toHaveAttribute('data-history-id', chapter.id);
+    const sections = article.locator('.story-section');
+    expect(await sections.count()).toBeGreaterThanOrEqual(3);
+    const paragraphs = readFileSync('data/knowledge/history-stories/' + chapter.id + '.md', 'utf8').split(/\r?\n/).filter(line => line.trim() && !line.startsWith('#'));
+    expect((await sections.locator(':scope > p').allTextContents()).map(p => p.replace(/(?:\[\d+\])+$/g, ''))).toEqual(paragraphs);
+    const image = article.locator('.reading-sketch img');
+    await image.scrollIntoViewIfNeeded();
+    await expect.poll(() => image.evaluate(el => (el as HTMLImageElement).naturalWidth)).toBe(260);
+    await expect(image).toHaveAttribute('alt', chapter.caption);
+    const refs = chapter.citations.length ? chapter.citations : history.milestones.find(item => item.id === chapter.id)!.citations.map(c => c.sourceId);
+    for (const id of refs) await expect(article.locator('[data-source-id="' + id + '"]')).toHaveCount(1);
+    await expect(article.locator('.story-section + .reading-bibliography + nav')).toHaveCount(1);
+    await expect(article.locator('a[href^="#course"], a[href^="#theorem"], a[href^="#academy"], .history-activity')).toHaveCount(0);
   }
-  await page.goto('/#history/history-seifert-1935');
-  await expect(page.locator('.history-milestone')).toContainText('1934');
-  await expect(page.locator('.history-milestone')).toContainText('1935');
-  await page.goto('/#history/history-invariant-limits-2003');
-  await expect(page.locator('.history-boundary')).toContainText('单结');
-  await expect(page.locator('.history-milestone .katex-error')).toHaveCount(0);
   expect(errors).toEqual([]);
-  await info.attach('Historical entry reading observations', { body: JSON.stringify({ checkedAt: new Date().toISOString(), browser: browser.version(), humanParticipants: 0, observations }, null, 2), contentType: 'application/json' });
 });
 
 test('eight enriched old lessons expose24 new sections and16 distinct hinted and answered exercises at390px', async ({ page }, info) => {
@@ -147,16 +129,14 @@ test('history detours preserve real mouse drawing, current route selection, undo
   const selection = await routes.getByTestId('ir-selection').innerText();
   await page.getByRole('button', { name: '结理论历史', exact: true }).click();
   await page.locator('.history-list a[href="#history/history-fox-1954"]').click();
-  await page.locator('.history-activity').scrollIntoViewIfNeeded();
-  await page.locator('.history-activity').getByRole('button', { name: '查看答案与理由', exact: true }).click();
-  await page.locator('.history-activity').evaluate(el => el.scrollIntoView({block: 'start'}));
+  await page.locator('.story-section').nth(1).evaluate(el => el.scrollIntoView({ block: 'start' }));
   await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(0);
   const historyY = await page.evaluate(() => scrollY);
   await page.getByRole('button', { name: '不变量脉络', exact: true }).click();
   await expect(routes.getByTestId('ir-selection')).toHaveText(selection);
   await page.getByRole('button', { name: '结理论历史', exact: true }).click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-fox-1954');
-  await expect(page.locator('.history-activity .history-answer')).toBeVisible();
+  await expect(page.locator('.story-section').nth(1)).toBeInViewport();
   await expect.poll(() => page.evaluate(() => scrollY)).toBeCloseTo(historyY, 0);
   await page.getByRole('button', { name: '不变量脉络', exact: true }).click();
   await page.getByRole('button', { name: '返回编辑当前绘图', exact: true }).click();
@@ -170,14 +150,14 @@ test('history detours preserve real mouse drawing, current route selection, undo
     crossingSignsBeforeMirror: ['+', '+', '+'], afterMirrorAndReturn: ['−', '−', '−'], afterUndo: ['+', '+', '+'], undoAvailable: true }), contentType: 'application/json' });
 });
 
-test('all four new SVGs load, enlarge locally and download exact bytes in narrow light and dark history or course pages', async ({ page }, info) => {
+test('the four archival textbook SVGs enlarge and download unchanged in narrow course and theorem readers', async ({ page }, info) => {
   test.setTimeout(90_000);
-  const figures = ['course', 'history'].flatMap(kind => JSON.parse(readFileSync('data/knowledge/iteration-10/' + kind + '-figure-catalogue.json', 'utf8')).figures) as {id: string; width: number; path: string; sha256: string; lessonIds: string[]}[];
+  const figures = ['course', 'history'].flatMap(kind => JSON.parse(readFileSync('data/knowledge/iteration-10/' + kind + '-figure-catalogue.json', 'utf8')).figures) as {id: string; width: number; path: string; sha256: string; lessonIds: string[]; theoremIds: string[]}[];
   expect(figures).toHaveLength(4);
   await page.setViewportSize({ width: 390, height: 844 });
   for (const [i, item] of figures.entries()) {
     const milestone = history.milestones.find(entry => entry.figureIds.includes(item.id));
-    await page.goto(milestone ? '/#history/' + milestone.id : '/#course/' + item.lessonIds[0]);
+    await page.goto(milestone ? '/#theorem/' + item.theoremIds[0] : '/#course/' + item.lessonIds[0]);
     if (i === 2) await page.getByRole('button', { name: '切换深色主题', exact: true }).click();
     const figure = page.locator('[data-figure-id="' + item.id + '"]').first();
     await figure.scrollIntoViewIfNeeded();
@@ -204,15 +184,14 @@ test('unknown historical deep links stay explicit after reload and the mobile di
   await expect(page.getByRole('heading', { name: '没有找到这个历史节点', exact: true })).toBeVisible();
   await page.reload();
   await expect(page.getByRole('heading', { name: '没有找到这个历史节点', exact: true })).toBeVisible();
-  await page.getByRole('button', { name: '查找历史节点', exact: true }).click();
+  await page.getByRole('button', { name: '打开故事目录', exact: true }).click();
   await page.getByLabel('筛选历史阶段', { exact: true }).selectOption('polynomial-routes');
   await page.getByLabel('搜索历史问题、人物或年份').fill('Jones 1985');
-  await expect(page.locator('.history-list a')).toHaveCount(2);
-  await expect(page.locator('.history-list a[href="#history/history-homfly-1985"]')).toBeVisible();
+  await expect(page.locator('.history-list a[href="#history/history-jones-1985"]')).toBeVisible();
   await page.locator('.history-list a[href="#history/history-jones-1985"]').click();
   await expect(page.locator('.history-milestone')).toHaveAttribute('data-history-id', 'history-jones-1985');
-  await expect(page.getByRole('button', { name: '查找历史节点', exact: true })).toHaveAttribute('aria-expanded', 'false');
-  await page.getByRole('button', { name: '查找历史节点', exact: true }).click();
+  await expect(page.getByRole('button', { name: '打开故事目录', exact: true })).toHaveAttribute('aria-expanded', 'false');
+  await page.getByRole('button', { name: '打开故事目录', exact: true }).click();
   await expect(page.getByLabel('搜索历史问题、人物或年份')).toHaveValue('Jones 1985');
   await page.getByLabel('搜索历史问题、人物或年份').fill('no such entry');
   await expect(page.locator('.history-empty')).toBeVisible();

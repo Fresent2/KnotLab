@@ -1,40 +1,43 @@
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, History, List, Search } from 'lucide-react';
-import { courseHref, lessons } from '../../../../packages/knowledge-engine/curriculum';
-import { knowledgeHref, knowledgeLabel } from '../../../../packages/knowledge-engine/knowledge';
-import { findHistory, historyFor, historyHref, historyMilestones, knotHistory } from '../../../../packages/knowledge-engine/knot-history';
-import type { CitationUse } from '../../../../packages/knowledge-engine/sources';
-import { theoremFor, theoremHref } from '../../../../packages/knowledge-engine/theorems';
-import { ReadingText } from './ReadingText';
+import { ArrowLeft, ArrowRight, List, Search } from 'lucide-react';
+import { historyFor, historyHref, storyChapters, storyEras } from '../../../../packages/knowledge-engine/knot-history';
+import { sourceFor, type CitationUse } from '../../../../packages/knowledge-engine/sources';
 import { Bibliography, CitationDocument, Cites } from './Bibliography';
-import { figureReferences, TextbookFigure } from './TextbookFigure';
+import { ReadingSketch } from './ReadingSketch';
 import './knot-history.css';
+
+const manuscripts = import.meta.glob<string>('../../../../data/knowledge/history-stories/*.md', { query: '?raw', import: 'default', eager: true });
+const chapters = storyChapters.map(chapter => {
+  const raw = manuscripts['../../../../data/knowledge/history-stories/' + chapter.id + '.md'];
+  const sections = raw.trim().split(/^## /m).filter(Boolean).map(part => {
+    const [heading, ...paragraphs] = part.trim().split(/\s*\n\s*\n\s*/);
+    return { heading, paragraphs };
+  });
+  const legacy = historyFor(chapter.id);
+  const references: CitationUse[] = legacy?.citations.map(c => ({ ...c, supports: c.supports ?? legacy.contribution })) ??
+    chapter.citations.map(sourceId => {
+      const work = sourceFor(sourceId)!;
+      return { sourceId, locator: work.locators[0], supports: work.supports[0] };
+    });
+  const searchText = [chapter.id, chapter.year, chapter.title, chapter.keywords, ...references.map(r => sourceFor(r.sourceId)?.authors.join(' ')), raw].join(' ').toLocaleLowerCase();
+  return { ...chapter, sections, references, searchText };
+});
 
 type Props = { active: boolean; milestoneId?: string; invalid?: string };
 
-/** A sourced problem history; its arrows never stand for formal proof dependencies. */
 export function KnotHistory({ active, milestoneId, invalid }: Props) {
   const [query, setQuery] = useState('');
   const [era, setEra] = useState('');
   const [directoryOpen, setDirectoryOpen] = useState(false);
-  const [compare, setCompare] = useState(false);
-  const [disclosures, setDisclosures] = useState<Record<string, boolean>>({});
   const article = useRef<HTMLElement>(null);
-  const heading = useRef<HTMLHeadingElement>(null);
   const directoryButton = useRef<HTMLButtonElement>(null);
   const places = useRef(new Map<string, number>());
   const current = useRef({ active: false, id: '' });
-  const selected = historyFor(milestoneId) ?? historyMilestones[0];
-  const selection = invalid !== undefined ? 'invalid:' + invalid : selected?.id ?? '';
-  const matches = findHistory(query, era);
-  const index = historyMilestones.findIndex(item => item.id === selected?.id);
-  const relations = knotHistory.relations.filter(edge => edge.from === selected?.id || edge.to === selected?.id);
-  const citations: CitationUse[] = selected.citations.map(c => ({ ...c, supports: c.supports ?? selected.contribution }));
-  const relationCitations = relations.flatMap(edge => edge.sourceIds.map(sourceId => ({
-    sourceId, locator: '', supports: edge.meaning,
-  })));
-  const evidenceSources = new Set(historyMilestones.flatMap(item => item.citations.map(c => c.sourceId)));
-
+  const selected = chapters.find(chapter => chapter.id === milestoneId) ?? chapters[0];
+  const selection = invalid !== undefined ? 'invalid:' + invalid : selected.id;
+  const terms = query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+  const matches = chapters.filter(chapter => (!era || chapter.era === era) && terms.every(term => chapter.searchText.includes(term)));
+  const index = chapters.indexOf(selected);
   useLayoutEffect(() => {
     const previous = current.current;
     current.current = { active, id: selection };
@@ -69,8 +72,6 @@ export function KnotHistory({ active, milestoneId, invalid }: Props) {
     return () => window.removeEventListener('scroll', remember);
   }, []);
 
-  function toggle(key: string) { setDisclosures(value => ({ ...value, [key]: !value[key] })); }
-  function select() { setDirectoryOpen(false); setCompare(false); }
   function directoryKeys(event: KeyboardEvent<HTMLElement>) {
     if (!['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
     const links = Array.from(event.currentTarget.querySelectorAll<HTMLAnchorElement>('.history-list a'));
@@ -83,49 +84,33 @@ export function KnotHistory({ active, milestoneId, invalid }: Props) {
   }
   function closeDirectory() { setDirectoryOpen(false); directoryButton.current?.focus(); }
 
-  return <article ref={article} className="knot-history-page" aria-label="结理论历史课程" hidden={!active}>
-    <header className="history-page-heading">
-      <p className="history-eyebrow"><History size={16}/> 结理论的问题与方法</p>
-      <h1>{knotHistory.title}</h1>
-      <p><ReadingText>{knotHistory.introduction}</ReadingText></p>
-      <div className="history-page-meta"><span>{historyMilestones.length} 个历史节点</span><span>{evidenceSources.size} 份所引作品</span><a href="#academy">回到课程学院 <ArrowRight size={14}/></a></div>
-    </header>
-    <details className="history-reading-guide"><summary>怎样把历史读成一条数学学习路线</summary>
-      <ol>{knotHistory.readingGuide.map((text, i) => <li key={i}><ReadingText>{text}</ReadingText></li>)}</ol>
-      <p>出版年、数学定理成立与本项目的证明状态分别记录。历史关系由人工依据文献整理，形式依赖仍以 Lean 的实际类型和证明项为准。</p>
-    </details>
+  return <article ref={article} className="knot-history-page" aria-label="纽结历史" hidden={!active}>
+    <header className="history-page-heading"><h1>一根绳的历史</h1>
+      <p>从石片上留下的一小股纤维，到数学家还在追问的一圈绳。</p></header>
     <div className="history-layout">
-      <aside className={'history-directory' + (directoryOpen ? ' is-open' : '')} aria-label="历史节点目录" onKeyDown={directoryKeys}>
-        <button ref={directoryButton} className="history-directory-toggle" aria-expanded={directoryOpen} onClick={() => setDirectoryOpen(value => !value)}><List size={16}/> {directoryOpen ? '收起历史目录' : '查找历史节点'}</button>
+      <aside className={'history-directory' + (directoryOpen ? ' is-open' : '')} aria-label="历史故事目录" onKeyDown={directoryKeys}>
+        <button ref={directoryButton} className="history-directory-toggle" aria-expanded={directoryOpen} onClick={() => setDirectoryOpen(!directoryOpen)}><List size={16}/>{directoryOpen ? '收起目录' : '打开故事目录'}</button>
         <div className="history-directory-body">
-          <h2>按问题找到这一站</h2>
-          <label className="history-search"><Search size={15}/><input aria-label="搜索历史问题、人物或年份" value={query} onChange={e => setQuery(e.target.value)} placeholder="如：结表、Fox、归一化"/></label>
-          <label className="history-era-filter">历史阶段<select aria-label="筛选历史阶段" value={era} onChange={e => setEra(e.target.value)}><option value="">全部阶段</option>{knotHistory.eras.map(item => <option value={item.id} key={item.id}>{item.title}</option>)}</select></label>
-          <p className="history-match-count" role="status">找到 {matches.length} 个节点{(query || era) && <button className="text-button" onClick={() => { setQuery(''); setEra(''); }}>清除筛选</button>}</p>
-          {matches.length ? <ol className="history-list">{matches.map(item => <li key={item.id}><a href={historyHref(item.id)} aria-current={selected?.id === item.id && invalid === undefined ? 'page' : undefined} onClick={select}><time>{item.yearLabel}</time><strong>{item.title}</strong><span>{item.question}</span></a></li>)}</ol> : <p className="history-empty">没有匹配的节点。可以用问题关键词搜索，或清除筛选；右侧保留你正在阅读的节点。</p>}
-          <p className="history-keyboard-note">目录链接支持上下方向键、Home／End；按 Enter 打开。</p>
-          <button className="history-directory-close" onClick={closeDirectory}>收起目录并返回按钮</button>
+          <h2>故事目录</h2>
+          <label className="history-search"><Search size={15}/><input aria-label="搜索历史问题、人物或年份" value={query} onChange={e => setQuery(e.target.value)} placeholder="搜索故事、人物或年份"/></label>
+          <label className="history-era-filter">历史阶段<select aria-label="筛选历史阶段" value={era} onChange={e => setEra(e.target.value)}><option value="">全部阶段</option>{storyEras.map(item => <option value={item.id} key={item.id}>{item.title}</option>)}</select></label>
+          <p className="history-match-count" role="status">{matches.length} 篇故事{(query || era) && <button className="text-button" onClick={() => { setQuery(''); setEra(''); }}>清除筛选</button>}</p>
+          {matches.length ? <ol className="history-list">{matches.map(item => <li key={item.id}><a href={historyHref(item.id)} aria-current={selected.id === item.id && invalid === undefined ? 'page' : undefined} onClick={() => setDirectoryOpen(false)}><time>{item.year}</time><strong>{item.title}</strong></a></li>)}</ol> : <p className="history-empty">没有找到故事，可以换一个关键词。</p>}
+          <button className="history-directory-close" onClick={closeDirectory}>收起目录</button>
         </div>
       </aside>
       <div className="history-content">
-        <div className="history-view-tabs" role="group" aria-label="历史阅读方式"><button aria-pressed={!compare} onClick={() => setCompare(false)}>阅读这一站</button><button aria-pressed={compare} onClick={() => setCompare(true)}>跨时代比较</button></div>
-        {invalid !== undefined ? <section className="history-not-found" role="status"><h2>没有找到这个历史节点</h2><p>该链接没有对应的已发布条目。</p><a href="#history">返回历史课程起点</a></section>
-          : compare ? <section className="history-comparison" aria-label="历史方法比较"><h2>同一个分类问题，为什么会有不同工具</h2><p>先比较各自保留的信息和适用条件，再判断计算或证明能支持什么结论。</p>
-            {knotHistory.comparisonQuestions.map(item => <section key={item.id} className="history-comparison-question"><h3><ReadingText>{item.question}</ReadingText></h3><details open={Boolean(disclosures[item.id + ':hint'])} onToggle={e => { const open = e.currentTarget.open; setDisclosures(value => value[item.id + ':hint'] === open ? value : { ...value, [item.id + ':hint']: open }); }}><summary>思考提示</summary><p><ReadingText>{item.hint}</ReadingText></p></details><button className="text-button" aria-expanded={Boolean(disclosures[item.id])} onClick={() => toggle(item.id)}>核对答案与理由</button>{disclosures[item.id] && <p className="history-answer"><ReadingText>{item.answer}</ReadingText></p>}</section>)}
-            <p><a href="#invariants">回到同一张图的实际 Jones／Fox 账本</a></p>
-          </section> : selected && <CitationDocument references={[...citations, ...relationCitations, ...figureReferences(selected.figureIds)]}><section className="history-milestone" aria-label={selected.title} data-history-id={selected.id}>
-            <header className="history-milestone-heading"><p>{knotHistory.eras.find(item => item.id === selected.eraId)?.title} <span>·</span> {selected.yearLabel}</p><h2 ref={heading} tabIndex={-1}>{selected.title}</h2><a className="lesson-link" href={historyHref(selected.id)}>本节点链接</a></header>
-            <section className="history-problem"><h3>当时需要解决什么</h3><p><ReadingText>{selected.question}</ReadingText></p></section>
-            <section className="history-contribution"><h3>这项工作改变了什么</h3><p><ReadingText>{selected.contribution}</ReadingText> <Cites references={citations}/></p></section>
-            <div className="history-explanation">{selected.explanation.map((text, i) => <p key={i}><ReadingText>{text}</ReadingText></p>)}</div>
-            {selected.figureIds.map(id => <TextbookFigure key={id} id={id}/>)}
-            <section className="history-boundary"><h3>它能说明什么，边界在哪里</h3><p><ReadingText>{selected.boundary}</ReadingText></p></section>
-            {selected.theoremIds.length > 0 && <section className="history-proof-status"><h3>本项目目前证明到了哪里</h3><p>以下状态来自当前定理注册表；原文中的经典结论与本项目的形式化进度分开呈现。</p><ul>{selected.theoremIds.map(id => { const theorem = theoremFor(id); return theorem && <li key={id}><a href={theoremHref(id)}>{theorem.name}</a><span className="history-status-badge">{theorem.status}</span><span>{theorem.naturalComplete ? '自然证明完整' : '自然证明仍有缺口'}；{theorem.leanCoverage === 'complete' ? '完整匹配 Lean' : theorem.leanCoverage === 'partial' ? 'Lean 部分覆盖' : '完整 Lean 仍缺'}</span></li>; })}</ul></section>}
-            <section className="history-course-bridge"><h3><BookOpen size={18}/> 在课程中把这一步算清楚</h3><nav aria-label="本历史节点关联课程">{selected.lessonIds.map(id => <a key={id} href={courseHref(id)}>{lessons.find(item => item.id === id)?.title ?? id}<ArrowRight size={14}/></a>)}</nav>{selected.nodeIds.length > 0 && <p className="history-node-links">相关对象：{selected.nodeIds.map(id => <a key={id} href={knowledgeHref(id)}>{knowledgeLabel(id)}</a>)}</p>}</section>
-            <section className="history-activity" aria-label="本节点学习任务"><h3>带着问题做一次实验</h3><p><ReadingText>{selected.activity.question}</ReadingText></p><details open={Boolean(disclosures[selected.id + ':activity-hint'])} onToggle={e => { const open = e.currentTarget.open; setDisclosures(value => value[selected.id + ':activity-hint'] === open ? value : { ...value, [selected.id + ':activity-hint']: open }); }}><summary>查看提示</summary><p><ReadingText>{selected.activity.hint}</ReadingText></p></details><button className="text-button" aria-expanded={Boolean(disclosures[selected.id + ':activity-answer'])} onClick={() => toggle(selected.id + ':activity-answer')}>查看答案与理由</button>{disclosures[selected.id + ':activity-answer'] && <p className="history-answer"><ReadingText>{selected.activity.answer}</ReadingText></p>}<a className="history-experiment-link" href={selected.activity.experimentEntry}>{selected.activity.experimentLabel}<ArrowRight size={14}/></a></section>
-            {relations.length > 0 && <section className="history-connections"><h3>这一步怎样通向其他方法</h3><p className="muted">以下是有文献依据的历史／教学关系，由人工整理；不表示数学蕴含或 Lean 依赖。</p>{relations.map(edge => { const from = historyFor(edge.from), to = historyFor(edge.to); return <article key={edge.id}><span className="history-relation-kind">{knotHistory.kindLabels[edge.kind]}</span><h4><a href={historyHref(edge.from)}>{from?.title}</a><span aria-label="关系方向"> → </span><a href={historyHref(edge.to)}>{to?.title}</a></h4><strong>{edge.label}</strong><p><ReadingText>{edge.meaning}</ReadingText></p><p className="muted"><ReadingText>{edge.boundary}</ReadingText></p><Cites references={edge.sourceIds.map(sourceId => ({ sourceId }))}/></article>; })}</section>}
-            <Bibliography className="history-primary-sources" />
-            <nav className="history-paging" aria-label="历史节点翻页">{index > 0 ? <a href={historyHref(historyMilestones[index - 1].id)}><ArrowLeft size={14}/> 上一站 · {historyMilestones[index - 1].yearLabel}</a> : <span/>}{index + 1 < historyMilestones.length ? <a href={historyHref(historyMilestones[index + 1].id)}>下一站 · {historyMilestones[index + 1].yearLabel}<ArrowRight size={14}/></a> : <a href="#academy">回到课程学院<ArrowRight size={14}/></a>}</nav>
+        {invalid !== undefined ? <section className="history-not-found" role="status"><h2>没有找到这个历史节点</h2><a href="#history">从第一篇读起</a></section>
+          : <CitationDocument key={selected.id} references={selected.references}><section className="history-milestone" data-history-id={selected.id} aria-label={selected.title}>
+            <header className="history-milestone-heading"><p>{storyEras.find(item => item.id === selected.era)?.title} <span>·</span> {selected.year}</p>
+              <h2>{selected.title}</h2></header>
+            {selected.sections.map((scene, i) => <section className="story-section" key={scene.heading}>
+              <h3>{scene.heading}</h3>
+              {scene.paragraphs.map((paragraph, j) => <p key={j}>{paragraph}{j === scene.paragraphs.length - 1 && <Cites references={selected.references.filter((_, n) => Math.min(n, selected.sections.length - 1) === i)}/>}</p>)}
+              {i === 0 && <ReadingSketch kind={selected.figure} caption={selected.caption}/>}
+            </section>)}
+            <Bibliography className="history-primary-sources"/>
+            <nav className="history-paging" aria-label="历史故事翻页">{index > 0 ? <a href={historyHref(chapters[index - 1].id)}><ArrowLeft size={15}/>上一篇 · {chapters[index - 1].title}</a> : <span/>}{index + 1 < chapters.length && <a href={historyHref(chapters[index + 1].id)}>下一篇 · {chapters[index + 1].title}<ArrowRight size={15}/></a>}</nav>
           </section></CitationDocument>}
       </div>
     </div>

@@ -1,0 +1,21 @@
+.reading-sketch { min-width: 0; margin: 0; color: var(--ink); }
+.reading-sketch img { display: block; width: 100%; height: auto; background: white; border: 1px solid var(--border); border-radius: 3px; }
+.reading-sketch figcaption { margin: .55rem 0 0; font-size: .81rem; line-height: 1.7; color: var(--muted); overflow-wrap: anywhere; }
+.illustrated-row { min-width: 0; }
+.illustrated-row > :first-child { min-width: 0; }
+.illustrated-row > .reading-sketch, .illustrated-row > .illustration-margin { max-width: 27rem; margin: .65rem auto 1.55rem; }
+.illustration-margin { min-width: 0; }
+.course-lecture .illustrated-row .lecture-section { margin-block: 1.25rem; width: 100%; }
+.illustration-margin .textbook-figure { margin: .65rem 0; }
+.proof-article, .knowledge-reader .node-detail { container-type: inline-size; }
+@container (min-width: 760px) {
+  .illustrated-row { display: grid; grid-template-columns: minmax(0, 1fr) clamp(200px, 21cqi, 275px); align-items: start; column-gap: clamp(1.5rem, 3cqi, 3rem); }
+  .illustrated-row > .reading-sketch, .illustrated-row > .illustration-margin { width: 100%; max-width: none; margin: 1.25rem 0; padding-inline-start: .8rem; border-inline-start: 1px solid var(--border); }
+  .illustrated-row .textbook-figure figcaption { font-size: .82rem; }
+  .illustrated-row > .illustration-margin:has(.is-enlarged) { grid-column: 1 / -1; }
+  .course-lecture .illustrated-row .lecture-section { max-width: none; margin-inline: 0; }
+}
+
+.sketch-values { width: 100%; border-collapse: collapse; margin-top: .65rem; text-align: start; font-size: .78rem; font-variant-numeric: tabular-nums; }
+.sketch-values caption { text-align: start; font-weight: 650; }
+.sketch-values th, .sketch-values td { padding: .2rem .15rem; border-bottom: 1px solid var(--border); text-align: start; }

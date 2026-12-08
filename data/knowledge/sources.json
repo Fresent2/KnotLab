@@ -1550,5 +1550,684 @@
     "nodeIds": [],
     "licenseNote": "原作由原作者或出版方持有版权。此处提供题录和定位。",
     "readNote": "核对作者预印本引言的单圈因子和 §7.2 命题 27。预印本发表于 1999 年，期刊卷册发表于 2000 年。"
+  },
+  {
+    "id": "hardy-cord",
+    "authors": [
+      "B. L. Hardy et al."
+    ],
+    "title": "Direct evidence of Neanderthal fibre technology and its cognitive and behavioral implications",
+    "year": 2020,
+    "url": "https://doi.org/10.1038/s41598-020-61839-w",
+    "publication": "Scientific Reports 10, 4889",
+    "readStatus": "read",
+    "locators": [
+      "Results，石器附着纤维和旋向"
+    ],
+    "supports": [
+      "马拉岩棚三股绳的显微观察及沉积层年代。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为Results，石器附着纤维和旋向。"
+  },
+  {
+    "id": "antrea-net",
+    "authors": [
+      "Arto Miettinen et al."
+    ],
+    "title": "The palaeoenvironment of the Antrea Net Find",
+    "year": 2008,
+    "url": "https://researchportal.helsinki.fi/en/publications/the-palaeoenvironment-of-the-antrea-net-find/",
+    "publication": "Karelian Isthmus, pp. 71–87",
+    "readStatus": "metadata-only",
+    "locators": [
+      "大学馆藏题录，另见同章渔网材料文献"
+    ],
+    "supports": [
+      "卡累利阿地峡出土地的环境研究。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为大学馆藏题录，另见同章渔网材料文献。"
+  },
+  {
+    "id": "antrea-fibres",
+    "authors": [
+      "Marian Berihuete-Azorín",
+      "Olga Lozovskaya",
+      "Maria Herrero-Otal",
+      "Raquel Piqué i Huerta"
+    ],
+    "title": "Fishing Nets and String at the Final Mesolithic and Early Neolithic Site of Zamostje 2, Sergiev Posad (Russia)",
+    "year": 2023,
+    "url": "https://doi.org/10.1515/opar-2022-0283",
+    "publication": "Open Archaeology",
+    "readStatus": "read",
+    "locators": [
+      "对比 Antrea Korpilahti 渔网的段落及所引 Pälsi 1920"
+    ],
+    "supports": [
+      "安特雷亚网的捻线与早期制网工艺。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为对比 Antrea Korpilahti 渔网的段落及所引 Pälsi 1920。"
+  },
+  {
+    "id": "khufu-boat",
+    "authors": [
+      "Institute of Nautical Archaeology"
+    ],
+    "title": "Khufu Boat Project Documents and Drawings",
+    "year": null,
+    "url": "https://nauticalarch.org/projects/khufu-boat-project-documents-and-drawings/",
+    "readStatus": "read",
+    "locators": [
+      "项目介绍与船图档案"
+    ],
+    "supports": [
+      "胡夫船的拆件、复原和文献记录。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为项目介绍与船图档案。"
+  },
+  {
+    "id": "yijing-cord",
+    "authors": [
+      "《周易》传文"
+    ],
+    "title": "系辞下",
+    "year": "先秦至汉初传本",
+    "url": "https://ctext.org/book-of-changes/xi-ci-xia/zh",
+    "readStatus": "read",
+    "locators": [
+      "第二章，结绳与书契"
+    ],
+    "supports": [
+      "传世文字怎样追述以结绳处理事务的往昔。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为第二章，结绳与书契。"
+  },
+  {
+    "id": "laozi-cord",
+    "authors": [
+      "《老子》传文"
+    ],
+    "title": "道德经",
+    "year": "先秦传本",
+    "url": "https://ctext.org/dao-de-jing/zh",
+    "readStatus": "read",
+    "locators": [
+      "第八十章"
+    ],
+    "supports": [
+      "结绳在古典政治想象中的位置。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为第八十章。"
+  },
+  {
+    "id": "kells-page",
+    "authors": [
+      "Trinity College Dublin"
+    ],
+    "title": "Symbolism in the Book of Kells: The Chi Rho Page",
+    "year": null,
+    "url": "https://www.visittrinity.ie/blog/symbolism-in-the-book-of-kells-the-chi-rho-page/",
+    "readStatus": "read",
+    "locators": [
+      "馆方介绍，第 34r 页"
+    ],
+    "supports": [
+      "手抄本页面、字母与交织装饰。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为馆方介绍，第 34r 页。"
+  },
+  {
+    "id": "locke-khipu",
+    "authors": [
+      "L. Leland Locke"
+    ],
+    "title": "The Ancient Quipu, a Peruvian Knot Record",
+    "year": 1912,
+    "url": "https://doi.org/10.1525/aa.1912.14.2.02a00070",
+    "publication": "American Anthropologist 14",
+    "readStatus": "read",
+    "locators": [
+      "绳结数位与加总的实例"
+    ],
+    "supports": [
+      "数值绳记的位值读法。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为绳结数位与加总的实例。"
+  },
+  {
+    "id": "inka-museum",
+    "authors": [
+      "National Museum of the American Indian"
+    ],
+    "title": "The Great Inka Road: Engineering an Empire. The Chaski: Official Messengers of the Inka Empire",
+    "year": null,
+    "url": "https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf",
+    "readStatus": "read",
+    "locators": [
+      "Reading a Khipu，垂绳与数量的示例"
+    ],
+    "supports": [
+      "十位上的单结与个位长结的读数。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为Reading a Khipu，垂绳与数量的示例。"
+  },
+  {
+    "id": "vandermonde-position",
+    "authors": [
+      "A.-T. Vandermonde"
+    ],
+    "title": "Remarques sur les problèmes de situation",
+    "year": 1771,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/vandermonde.pdf",
+    "publication": "Mémoires de l’Académie royale des sciences（1771 年卷）",
+    "readStatus": "read",
+    "locators": [
+      "开篇对绳股与交织记法的讨论"
+    ],
+    "supports": [
+      "以关系记号表达位置问题。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为开篇对绳股与交织记法的讨论。"
+  },
+  {
+    "id": "epple-gauss",
+    "authors": [
+      "Moritz Epple"
+    ],
+    "title": "Orbits of Asteroids, a Braid, and the First Link Invariant",
+    "year": 1998,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/epple8.pdf",
+    "publication": "The Mathematical Intelligencer 20",
+    "readStatus": "read",
+    "locators": [
+      "第 45 页所引高斯笔记与脚注"
+    ],
+    "supports": [
+      "1833 年笔记、1867 年刊行与绕数公式的语境。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为第 45 页所引高斯笔记与脚注。"
+  },
+  {
+    "id": "dehn-clover",
+    "authors": [
+      "Max Dehn"
+    ],
+    "title": "Die beiden Kleeblattschlingen",
+    "year": 1914,
+    "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0075/LOG_0030.pdf",
+    "publication": "Mathematische Annalen 75",
+    "readStatus": "read",
+    "locators": [
+      "开篇与左右三叶结的判别"
+    ],
+    "supports": [
+      "用外围信息识别三叶结的手性。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为开篇与左右三叶结的判别。"
+  },
+  {
+    "id": "artin-braids",
+    "authors": [
+      "Emil Artin"
+    ],
+    "title": "Theorie der Zöpfe",
+    "year": 1925,
+    "url": "https://doi.org/10.1007/BF02950718",
+    "publication": "Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg 4",
+    "readStatus": "read",
+    "locators": [
+      "辫及相邻生成元的关系"
+    ],
+    "supports": [
+      "辫的定义与绳股交换的代数描述。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为辫及相邻生成元的关系。"
+  },
+  {
+    "id": "alex-braid",
+    "authors": [
+      "J. W. Alexander"
+    ],
+    "title": "A Lemma on Systems of Knotted Curves",
+    "year": 1923,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/alexlem.pdf",
+    "publication": "Proceedings of the National Academy of Sciences 9",
+    "readStatus": "read",
+    "locators": [
+      "开篇定理，第 93–95 页"
+    ],
+    "supports": [
+      "定向链可以呈为闭辫。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为开篇定理，第 93–95 页。"
+  },
+  {
+    "id": "ashley-book",
+    "authors": [
+      "Clifford W. Ashley"
+    ],
+    "title": "The Ashley Book of Knots",
+    "year": 1944,
+    "url": "https://www.penguinrandomhouse.com/books/5478/ashley-book-of-knots-by-clifford-ashley/",
+    "publication": "Doubleday",
+    "readStatus": "read",
+    "locators": [
+      "出版方对原书年代与分类的介绍"
+    ],
+    "supports": [
+      "依用途观察实际绳结的编目传统。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为出版方对原书年代与分类的介绍。"
+  },
+  {
+    "id": "schubert-prime",
+    "authors": [
+      "Horst Schubert"
+    ],
+    "title": "Die eindeutige Zerlegbarkeit eines Knotens in Primknoten",
+    "year": 1949,
+    "url": "https://doi.org/10.1007/978-3-642-45813-2",
+    "publication": "Heidelberger Akademie der Wissenschaften",
+    "readStatus": "read",
+    "locators": [
+      "原作题录、开篇的空间与分解问题"
+    ],
+    "supports": [
+      "经典纽结的素分解。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为原作题录、开篇的空间与分解问题。"
+  },
+  {
+    "id": "milnor-links",
+    "authors": [
+      "John Milnor"
+    ],
+    "title": "Link Groups",
+    "year": 1954,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/milnorlink.pdf",
+    "publication": "Annals of Mathematics 59",
+    "readStatus": "read",
+    "locators": [
+      "引言与几何形式的链同伦问题"
+    ],
+    "supports": [
+      "分支成组产生的纠缠及高阶信息。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为引言与几何形式的链同伦问题。"
+  },
+  {
+    "id": "haken-normal",
+    "authors": [
+      "Wolfgang Haken"
+    ],
+    "title": "Theorie der Normalflächen: Ein Isotopiekriterium für den Kreisknoten",
+    "year": 1961,
+    "url": "https://doi.org/10.1007/BF02559591",
+    "publication": "Acta Mathematica 105, 245–375",
+    "readStatus": "read",
+    "locators": [
+      "题名、原作引言的识别问题"
+    ],
+    "supports": [
+      "正常曲面方法与平凡结识别。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为题名、原作引言的识别问题。"
+  },
+  {
+    "id": "conway-notate",
+    "authors": [
+      "J. H. Conway"
+    ],
+    "title": "An Enumeration of Knots and Links, and Some of Their Algebraic Properties",
+    "year": 1970,
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/conway.pdf",
+    "publication": "Computational Problems in Abstract Algebra",
+    "readStatus": "read",
+    "locators": [
+      "tangles 的记号、分数和 potential function"
+    ],
+    "supports": [
+      "分块制表以及局部三图关系。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为tangles 的记号、分数和 potential function。"
+  },
+  {
+    "id": "perko-tables",
+    "authors": [
+      "Kenneth A. Perko, Jr."
+    ],
+    "title": "On the Classification of Knots",
+    "year": 1974,
+    "url": "https://oeis.org/A002863/a002863_7.pdf",
+    "publication": "Proceedings of the American Mathematical Society 45",
+    "readStatus": "read",
+    "locators": [
+      "十交叉表的重复与配图"
+    ],
+    "supports": [
+      "旧结表中同型图重复计数的订正。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为十交叉表的重复与配图。"
+  },
+  {
+    "id": "thurston-notes",
+    "authors": [
+      "William P. Thurston"
+    ],
+    "title": "The Geometry and Topology of Three-Manifolds",
+    "year": "1978–1981",
+    "url": "https://homepages.math.uic.edu/~kauffman/Thurston.pdf",
+    "publication": "Princeton lecture notes",
+    "readStatus": "read",
+    "locators": [
+      "开篇示例与理想四面体章节"
+    ],
+    "supports": [
+      "八字结补空间与两枚理想四面体。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为开篇示例与理想四面体章节。"
+  },
+  {
+    "id": "gordon-complement",
+    "authors": [
+      "C. McA. Gordon",
+      "J. Luecke"
+    ],
+    "title": "Knots Are Determined by Their Complements",
+    "year": 1989,
+    "url": "https://doi.org/10.1090/S0894-0347-1989-0965210-7",
+    "publication": "Journal of the American Mathematical Society 2",
+    "readStatus": "read",
+    "locators": [
+      "主定理及其适用空间"
+    ],
+    "supports": [
+      "三维球面中结与补空间的对应。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为主定理及其适用空间。"
+  },
+  {
+    "id": "flype-class",
+    "authors": [
+      "William Menasco",
+      "Morwen Thistlethwaite"
+    ],
+    "title": "The Classification of Alternating Links",
+    "year": 1993,
+    "url": "https://annals.math.princeton.edu/1993/138-1/p03",
+    "publication": "Annals of Mathematics 138",
+    "readStatus": "read",
+    "locators": [
+      "摘要与 flyping theorem"
+    ],
+    "supports": [
+      "既约交替素链图由 flype 联系。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要与 flyping theorem。"
+  },
+  {
+    "id": "os-invariants",
+    "authors": [
+      "Peter Ozsváth",
+      "Zoltán Szabó"
+    ],
+    "title": "Holomorphic Disks and Knot Invariants",
+    "year": 2004,
+    "url": "https://arxiv.org/abs/math/0209056",
+    "publication": "Advances in Mathematics 186",
+    "readStatus": "read",
+    "locators": [
+      "作者预印本摘要"
+    ],
+    "supports": [
+      "纽结 Floer 同调与亚历山大多项式的关系。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为作者预印本摘要。"
+  },
+  {
+    "id": "os-genus",
+    "authors": [
+      "Peter Ozsváth",
+      "Zoltán Szabó"
+    ],
+    "title": "Holomorphic Disks and Genus Bounds",
+    "year": 2004,
+    "url": "https://arxiv.org/abs/math/0311496",
+    "publication": "Geometry & Topology 8",
+    "readStatus": "read",
+    "locators": [
+      "摘要与纽结亏格结论"
+    ],
+    "supports": [
+      "由非零的最高 Alexander 次数读出亏格。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要与纽结亏格结论。"
+  },
+  {
+    "id": "raymer-string",
+    "authors": [
+      "Dorian M. Raymer",
+      "Douglas E. Smith"
+    ],
+    "title": "Spontaneous Knotting of an Agitated String",
+    "year": 2007,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17911269/",
+    "publication": "Proceedings of the National Academy of Sciences 104",
+    "readStatus": "read",
+    "locators": [
+      "摘要、转动盒子与绳长的比较"
+    ],
+    "supports": [
+      "有自由端的绳在规定扰动下的打结概率。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要、转动盒子与绳长的比较。"
+  },
+  {
+    "id": "km-unknot",
+    "authors": [
+      "P. B. Kronheimer",
+      "T. S. Mrowka"
+    ],
+    "title": "Khovanov Homology Is an Unknot-detector",
+    "year": 2011,
+    "url": "https://www.numdam.org/articles/10.1007/s10240-010-0030-y/",
+    "publication": "Publications mathématiques de l’IHÉS 113",
+    "readStatus": "read",
+    "locators": [
+      "摘要，约化同调的判据"
+    ],
+    "supports": [
+      "以约化霍瓦诺夫同调识别无结。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要，约化同调的判据。"
+  },
+  {
+    "id": "lackenby-bound",
+    "authors": [
+      "Marc Lackenby"
+    ],
+    "title": "A Polynomial Upper Bound on Reidemeister Moves",
+    "year": 2015,
+    "url": "https://annals.math.princeton.edu/2015/182-2/p03",
+    "publication": "Annals of Mathematics 182",
+    "readStatus": "read",
+    "locators": [
+      "摘要，平凡结投影的移动次数上界"
+    ],
+    "supports": [
+      "交叉数与解开图所需动作数的上界。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要，平凡结投影的移动次数上界。"
+  },
+  {
+    "id": "shoelace-study",
+    "authors": [
+      "Christopher A. Daily-Diamond",
+      "Christine E. Gregg",
+      "Oliver M. O’Reilly"
+    ],
+    "title": "The Roles of Impact and Inertia in the Failure of a Shoelace Knot",
+    "year": 2017,
+    "url": "https://doi.org/10.1098/rspa.2016.0770",
+    "publication": "Proceedings of the Royal Society A 473",
+    "readStatus": "read",
+    "locators": [
+      "摘要、慢动作观察与摆动装置"
+    ],
+    "supports": [
+      "冲击和自由端惯性在蝴蝶结松脱中的共同作用。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要、慢动作观察与摆动装置。"
+  },
+  {
+    "id": "piccirillo-conway",
+    "authors": [
+      "Lisa Piccirillo"
+    ],
+    "title": "The Conway Knot Is Not Slice",
+    "year": 2020,
+    "url": "https://arxiv.org/abs/1808.02923",
+    "publication": "Annals of Mathematics 191",
+    "readStatus": "read",
+    "locators": [
+      "引言、主定理和结迹论证"
+    ],
+    "supports": [
+      "康威结的光滑切片问题。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为引言、主定理和结迹论证。"
+  },
+  {
+    "id": "burton-table",
+    "authors": [
+      "Benjamin A. Burton"
+    ],
+    "title": "The Next 350 Million Knots",
+    "year": 2020,
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SoCG.2020.25",
+    "publication": "36th International Symposium on Computational Geometry",
+    "readStatus": "read",
+    "locators": [
+      "摘要与枚举流程"
+    ],
+    "supports": [
+      "把素结表延伸至十九个交叉。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要与枚举流程。"
+  },
+  {
+    "id": "bh-sum",
+    "authors": [
+      "Mark Brittenham",
+      "Susan Hermiller"
+    ],
+    "title": "Unknotting Number Is Not Additive under Connected Sum",
+    "year": 2026,
+    "url": "https://annals.math.princeton.edu/2026/204-2/p07",
+    "publication": "Annals of Mathematics 204, 795–817",
+    "readStatus": "read",
+    "locators": [
+      "摘要，七交叉环面结与镜像的连通和"
+    ],
+    "supports": [
+      "两因子各需三次交换，合起来至多五次。"
+    ],
+    "lessonIds": [],
+    "nodeIds": [],
+    "licenseNote": "链接原作与馆藏。故事和线图由本项目撰写和绘制。",
+    "readNote": "本章所据范围为摘要，七交叉环面结与镜像的连通和。"
   }
 ]

@@ -4,6 +4,7 @@ import { registeredTheorems, theoremFor, theoremHref, theoremRegistry, proofStat
   type ProofStatus, type RegisteredTheorem } from '../../../../packages/knowledge-engine/theorems';
 import { auditFor, knowledgeHref, knowledgeLabel } from '../../../../packages/knowledge-engine/knowledge';
 import { courseHref, lessons } from '../../../../packages/knowledge-engine/curriculum';
+import { sources } from '../../../../packages/knowledge-engine/sources';
 import { LeanSource } from './LeanSource';
 import { ReadingText } from './ReadingText';
 import { MathText } from './MathText';
@@ -14,6 +15,7 @@ import teachingData from '../../../../data/knowledge/teaching.json';
 import { proofTraceFor } from '../../../../packages/knowledge-engine/proof-traces';
 import { ProofDefinitions, StepTraceDependencies, ProofContracts, ProofFurtherGaps } from './ProofTracePanels';
 import { rememberProofLink } from './ProofReturnLink';
+import { illustrationFor, ReadingSketch } from './ReadingSketch';
 import './proof-registry.css';
 
 const statuses: ProofStatus[] = ['A','B','C','D','E'];
@@ -31,9 +33,22 @@ export function ProofStatusBadge({ status }: {status: ProofStatus}) {
 function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
   const [compare, setCompare] = useState(false);
   const trace = proofTraceFor(theorem.id);
+  const sketch = illustrationFor(theorem.id, theorem.name, theorem.nodeIds[0]);
   const classicFigure = theorem.nodeIds.map(id => ({id, figure:teachingFigures[id]?.figure})).find(item => item.figure);
   const figureIds = theorem.figureIds?.length ? theorem.figureIds : textbookFigures.filter(figure=>figure.theoremIds.some(id=>id===theorem.id)).map(figure=>figure.id);
   const references = [...theorem.references, ...figureReferences(figureIds)];
+  for (const url of theorem.legacySources ?? []) {
+    const work = sources.find(item => item.url === url);
+    if (work && !references.some(item => item.sourceId === work.id)) {
+      references.push({ sourceId: work.id, locator: '', supports: '条目原有书目所引的数学背景。' });
+    }
+  }
+  if (!references.length && theorem.id === 'braid-r3') references.push({
+    sourceId: 'artin-braids', locator: '辫群的相邻生成元关系', supports: '三股交换的辫关系。'
+  });
+  if (!references.length && theorem.id === 'matching-algebra') references.push({
+    sourceId: 'kauffman-tl-notes', locator: 'Temperley–Lieb 图的乘法', supports: '端口配对通过叠接相乘的图演算背景。'
+  });
   const navigateSection = (id: string) => {
     const heading = document.getElementById(id);
     heading?.scrollIntoView({behavior:'smooth',block:'start'});
@@ -55,11 +70,11 @@ function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
       <button onClick={()=>navigateSection('proof-references')}>文献来源</button>
     </nav>
     {theorem.motivation&&<section className="proof-motivation"><h2>为什么需要这个结论</h2><p><ReadingText>{theorem.motivation}</ReadingText></p></section>}
-    <section aria-labelledby="proof-statement"><h2 id="proof-statement" tabIndex={-1}>数学陈述</h2>
+    <div className={sketch ? "illustrated-row" : undefined}><section aria-labelledby="proof-statement"><h2 id="proof-statement" tabIndex={-1}>数学陈述</h2>
       <p><ReadingText>{theorem.statement}</ReadingText> <Cites references={theorem.references} /></p>
       {theorem.formula&&<div className="proof-formula"><MathText block>{theorem.formula}</MathText></div>}
       <h3>对象与假设</h3><ul>{theorem.hypotheses.map((h,i)=><li key={i}><ReadingText>{h}</ReadingText></li>)}</ul>
-    </section>
+    </section>{sketch && <ReadingSketch {...sketch}/>}</div>
     <ProofDefinitions theoremId={theorem.id}/>
     {figureIds.length>0&&<section className="proof-geometric-intuition" aria-label="证明中的数学图解"><h2>几何与组合解释</h2>
       {figureIds.map(id=><TextbookFigure id={id} key={id}/>)}</section>}
@@ -120,7 +135,12 @@ function ProofArticle({ theorem }: {theorem: RegisteredTheorem}) {
     </section>
     {references.length || theorem.legacySources?.length
       ? <Bibliography headingId="proof-references" legacyUrls={theorem.legacySources}/>
-      : <section><h2 id="proof-references" tabIndex={-1}>参考文献</h2><p>本条的直接依据见上方正式模块、实际类型与审计记录。</p></section>}
+      : <section className="reading-bibliography" aria-label="参考文献"><h2 id="proof-references" tabIndex={-1}>参考文献</h2>
+        <ol>{theorem.lean.map((declaration, i) => <li key={declaration.name}><details className="bibliography-entry">
+          <summary><span className="bibliography-number">[{i + 1}]</span><span>KnotLab. <cite>{declaration.name}</cite>. {declaration.file.split('/').pop()}，第 {declaration.line} 行。</span></summary>
+          <div className="bibliography-detail"><a href={knowledgeHref(declaration.name, 'source')}>查看声明与证明</a>
+            {' · '}<a href={'https://github.com/Fresent2/KnotLab/blob/main/' + declaration.file + '#L' + declaration.line} target="_blank" rel="noreferrer">仓库原文</a></div>
+        </details></li>)}</ol></section>}
   </article></CitationDocument>;
 }
 export function TheoremRegistryView({ theoremId }: {theoremId?: string}) {

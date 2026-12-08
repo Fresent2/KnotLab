@@ -228,19 +228,19 @@ export function CourseLab({ visible, mode, onMode, lessonId, onLesson, visit, br
               <LessonStudyGuide key={lesson.id} lesson={lesson} onLesson={go} />
               {topologyLesson ? <>
                 <div className="lecture-intro"><p><ReadingText>{lesson.body}</ReadingText></p>{lesson.experiment ? <button ref={launch} className="primary" onClick={enter}>{lesson.action}<ArrowRight size={15} /></button> : <a className="primary" href={studyExperimentHref(lesson.id)}>打开本课建模与计算<ArrowRight size={15} /></a>}</div>
-                <CourseLecture lesson={lesson} onNode={onNode} visual={lesson.experiment && <SurgeryExperimentView key={lesson.id} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />} />
-                {formula}
               </> : <div className="course-intro"><div className="course-drawings">{art}</div>
                 <div className="course-prose"><p><ReadingText>{lesson.body}</ReadingText></p>
                   <button ref={launch} type="button" className="primary" onClick={enter}>{lesson.action} <ArrowRight size={15} /></button>
                   {formula}
                 </div>
               </div>}
-              {!topologyLesson && lesson.sections?.length ? <CourseLecture lesson={lesson} onNode={onNode} /> : null}
-              <CourseReading key={'worked-' + lesson.id} lesson={lesson} onExample={onExample} onNode={onNode} />
             </div>
             <CourseMarginNotes key={lesson.id} lesson={lesson} answerOpen={Boolean(disclosures[answerKey])} onAnswer={() => toggle(answerKey)} />
           </div>
+          <CourseLecture lesson={lesson} onNode={onNode} visual={topologyLesson && lesson.experiment &&
+            <SurgeryExperimentView key={lesson.id} config={experimentConfig!} onOpen={onExperiment} onChange={rememberExperiment} />} />
+          {topologyLesson && formula}
+          <CourseReading key={'worked-' + lesson.id} lesson={lesson} onExample={onExample} onNode={onNode}/>
           {bibliography}
           <nav className="course-paging" aria-label="小节翻页">
             <button disabled={!position} onClick={() => go(lessons[position - 1].id)}><ArrowLeft size={14} /> 上一节</button>

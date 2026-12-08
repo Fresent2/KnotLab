@@ -16,7 +16,8 @@ const baselineSources = read('evidence/iteration-10/curriculum/baseline-sources.
 const additionFile = read('data/knowledge/iteration-10/history-source-additions.json');
 const additions = Array.isArray(additionFile) ? additionFile : additionFile.sources;
 const journals = read('data/knowledge/journal-citations.json');
-const sources = [...baselineSources, ...additions].map(source => journals[source.id]
+const storySources = read('data/knowledge/history-story-sources.json');
+const sources = [...baselineSources, ...additions, ...storySources].map(source => journals[source.id]
   ? { ...source, publication: journals[source.id] } : source);
 for (const id of Object.keys(journals)) assert(sources.some(source => source.id === id), 'Unknown journal citation: ' + id);
 assert.equal(new Set(sources.map(source => source.id)).size, sources.length, 'Duplicate or replaced source ID');
@@ -40,4 +41,4 @@ assert.equal(new Set(figures.map(figure => figure.id)).size, figures.length, 'Du
 assert.equal(new Set(figures.map(figure => figure.number)).size, figures.length, 'Duplicate figure number');
 for (const old of baselineFigures.figures) assert.deepEqual(figures.find(figure => figure.id === old.id), old, 'Modified old figure metadata');
 emit('data/knowledge/textbook-figures.json', { ...baselineFigures, figures });
-console.log(JSON.stringify({ mode: check ? 'check' : 'export', sources: sources.length, newSources: additions.length, figures: figures.length, newFigures: courseFigures.length + historyFigures.length }));
+console.log(JSON.stringify({ mode: check ? 'check' : 'export', sources: sources.length, newSources: additions.length + storySources.length, figures: figures.length, newFigures: courseFigures.length + historyFigures.length }));

@@ -5,7 +5,7 @@
 ## 本轮源文件
 
 - `packages/knowledge-engine/knot-history.ts`：版本化历史内容类型、真实ID查找、错误深链接解析、问题/年份/阶段检索。
-- `apps/web/src/components/KnotHistory.tsx`与`knot-history.css`：独立历史阅读、当前注册表证明状态、原文位置、活动、关系和阅读状态。
+- `apps/web/src/components/KnotHistory.tsx`与`knot-history.css`：独立长篇故事阅读、原文脚注、目录筛选与阅读位置。正文在 data/knowledge/history-stories/，旧历史链接继续由目录解析。
 - `CourseHistoryContext.tsx`：旧课及知识对象通向实际历史节点；App保持旧模型与工作区状态。
 - `data/knowledge/iteration-10/`：课程overlay、13历史节点、4新来源、两组计算账本、图册和参数。
 - `export-iteration10-learning.mjs`：从不可变09快照合并sources/figures，复算全部课程阅读统计；不从正在导出的10复制基线。
